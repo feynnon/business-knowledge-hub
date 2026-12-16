@@ -1,0 +1,18 @@
+---
+title: "3 Simple Ways to Help Recover From a Bad Day"
+video_id: EA9QwEx9EL4
+url: https://www.youtube.com/watch?v=EA9QwEx9EL4
+date: unknown
+duration_s: 250
+type: videos
+---
+
+# 3 Simple Ways to Help Recover From a Bad Day
+
+[00:00] you're letting bad days get the best of you when you have a bad day you simply take way too long to recover today i'm going to tell you three things that you can employ to recover more quickly from bad days so you can get back on track with those good days [Music] hi eric partaker here author and peak performance expert super simple short message today just about how to recover from bad days and i want to give you three things that i always keep in mind to help me rebound much more quickly number one is to recognize that having a bad day is completely normal we're never if we're constantly measuring our success by only having great days we are sure as heck setting ourselves up for failure right it's just not the reality of life we have great days we have mediocre days we
+
+[01:02] have bad days but it's just how things flow tell the whole universe how the whole world flows you know up and down and it's how our days flow as well so recognize that it's completely normal to have a bad day there is nothing out of the ordinary with that happening number two remember to play the long game the secret to a life with a wonderful positive trajectory or a business that is doing super well is to not have no bad days at all but to recognize that it's about over a long period of time having more winning days than bad right so having more days that are going as well as you would like rather than the days that inevitably won't go as well as you like so remember to play the long game it's not about that specific moment or that day in question it's about over a long period of time are the majority of my days are am i doing the things such that the majority of my days have a
+
+[02:08] chance to be good days versus bad and last but not least when you do have a bad day you're playing the long game you have a bad day when you do have a bad day never to in a row so what i mean is think about how do i make the next day a rebound day whenever i have a bad day i go that's fine tomorrow's going to be great tomorrow's just destined to be a great rebound day and i think very proactively what are the things that i could do to make sure tomorrow is a rebound day because if you think about it if you take a moment and just you know stop for a moment and just think what are the conditions that enable a good day for you how much sleep does a good day typically begin with how do you start a good day how does your morning typically how is that structured when does your day end is there exercise in your day or not what is it that you're eating you know the conditions that enable a good day so when you're having a bad day
+
+[03:10] immediately zero in on what are the conditions that i need to put in place such that tomorrow is a rebound day such that i don't have two bad days in a row so try those three things to help you recover much more quickly from a bad day recognize that it's completely normal play the long game and make sure that you never have two in a row if you have a bad day make the next one a rebound day by employing the conditions that you know in your life lead to great days so i'd love to hear from you in the comments below what do you do to recover more quickly from days that you consider to be a setback or days that just aren't great how do you rebound more quickly from bad days leave a comment below let me know and also please hit like and subscribe so that you receive future updates [Music]

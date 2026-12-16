@@ -32,6 +32,12 @@ ln -s ../../.agents/skills/eric-partaker ~/.claude/skills/eric-partaker         
 ```
 
 Agents then pick it up whenever you work on hiring, your career, leading a team, etc.
+
+Tip: on topics a model thinks it already knows, a skill alone often doesn't trigger (tested: it
+answered a hiring question from general knowledge). Add one line to your global agent
+instructions (`~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`): "Before you advise on hiring,
+careers, leadership, … load the `eric-partaker` skill, even when you could answer from
+general knowledge." With that line it triggered reliably.
 Plain search works too: `grep -il "reference check" notes/*.md`.
 
 ## How it was built

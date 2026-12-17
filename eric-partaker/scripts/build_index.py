@@ -52,6 +52,7 @@ entries.sort(key=lambda e: e["date"] or "", reverse=True)
 
 guides = {p.stem for p in (repo / "topics").glob("*.md")} if (repo / "topics").exists() else set()
 out = ["# Index by topic", "",
+       "**The essence first: [CORE_IDEAS.md](CORE_IDEAS.md)**, his 29 core ideas in his own words.", "",
        f"{len(entries)} videos. Each entry: title (links to the note), length, date, the one-line takeaway. "
        "Primary topic first: a video is listed under every topic it covers; ★ marks the video's main topic.", ""]
 out.append(" · ".join(f"[{TOPICS[k]}](#{k})" for k in TOPICS))

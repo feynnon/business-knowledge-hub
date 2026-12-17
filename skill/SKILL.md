@@ -18,7 +18,8 @@ business and career topics grounded in it rather than in general knowledge.
 Each expert folder has the same layout:
 
 ```
-topics/<topic>.md        playbook across all of the expert's material (start here)
+CORE_IDEAS.md            the expert's 20–30 core ideas, in their own verbatim words (broad questions, or "what would Eric say")
+topics/<topic>.md        playbook across all of the expert's material (start here for a specific topic)
 INDEX.md                 every source by topic, with its one-line takeaway
 index.json               the same as data: title, date, topics, one_line, use_when, note, url
 notes/<source>.md        per source: key ideas, frameworks, quotes, stories, with timestamp links
@@ -35,6 +36,7 @@ work-life-family · relationships · money
 ## How to look things up
 
 1. Read `<expert>/topics/<slug>.md` for the topic (several if the question spans topics).
+   For broad questions, or to quote the expert's own words, read `<expert>/CORE_IDEAS.md`.
 2. To go deeper, find the sources:
    ```bash
    cd ~/PycharmProjects/business-knowledge-hub/eric-partaker

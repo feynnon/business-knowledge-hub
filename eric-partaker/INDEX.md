@@ -1,5 +1,7 @@
 # Index by topic
 
+**The essence first: [CORE_IDEAS.md](CORE_IDEAS.md)**, his 29 core ideas in his own words.
+
 118 videos. Each entry: title (links to the note), length, date, the one-line takeaway. Primary topic first: a video is listed under every topic it covers; ★ marks the video's main topic.
 
 [Hiring](#hiring) · [Being hired & career](#being-hired-career) · [Leadership](#leadership) · [Delegation](#delegation) · [Team performance](#team-performance) · [Culture](#culture) · [Feedback & coaching](#feedback-coaching) · [Communication & influence](#communication-influence) · [Scaling & growth](#scaling-growth) · [Strategy & planning](#strategy-planning) · [The CEO's role](#ceo-role) · [Entrepreneurship](#entrepreneurship) · [Decision-making](#decision-making) · [Productivity & focus](#productivity-focus) · [Prioritization](#prioritization) · [Time management](#time-management) · [Habits & discipline](#habits-discipline) · [Goals](#goals) · [Motivation & mindset](#motivation-mindset) · [Confidence & fear](#confidence-fear) · [Resilience & setbacks](#resilience-setbacks) · [Learning & mastery](#learning-mastery) · [Health & energy](#health-energy) · [Work, life & family](#work-life-family) · [Relationships](#relationships) · [Money](#money)

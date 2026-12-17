@@ -13,6 +13,7 @@ and subscribe to his channel.
 
 | Path | What |
 |---|---|
+| [`CORE_IDEAS.md`](CORE_IDEAS.md) | His 29 core ideas, in his own verbatim words, each linked to the moment in the video. Read this to remember him. |
 | [`INDEX.md`](INDEX.md) | Every video by topic, with its one-line takeaway. Start here. |
 | [`topics/`](topics/) | Playbooks per big topic (hiring, leadership, …), synthesized across all videos |
 | [`notes/`](notes/) | One note per video: key ideas, frameworks, quotes, stories, each with a timestamp link |

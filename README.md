@@ -16,6 +16,7 @@ Every expert folder has the same structure, so one agent skill covers them all:
 
 | Path | What |
 |---|---|
+| `<expert>/CORE_IDEAS.md` | The expert's core ideas in their own verbatim words |
 | `<expert>/topics/` | One playbook per topic (hiring, leadership, …), synthesized across all their material. Start here. |
 | `<expert>/INDEX.md` | Every source by topic, with its one-line takeaway |
 | `<expert>/notes/` | One note per source: key ideas, frameworks, quotes, stories, with timestamp links |

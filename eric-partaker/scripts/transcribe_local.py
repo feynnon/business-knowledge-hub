@@ -5,13 +5,19 @@ So: download audio with yt-dlp, cut it into 2-minute pieces with ffmpeg,
 transcribe each piece with a local speech model (`sokki transcribe`, Parakeet,
 ~50x real time on Apple Silicon), one paragraph per piece with its [mm:ss].
 
-Usage: python transcribe_local.py <repo_dir> <work_dir>
+Usage: python transcribe_local.py <repo_dir> <work_dir> [--channel URL] [--tabs videos,shorts]
+Audio and pieces are deleted once a video is transcribed.
 """
-import json, re, subprocess, sys
+import json, re, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-CHANNEL = "https://www.youtube.com/@EricPartaker1"
+def arg(name, default):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+CHANNEL = arg("--channel", "https://www.youtube.com/@EricPartaker1")
+TABS = arg("--tabs", "videos,shorts").split(",")
 CHUNK = 120
 repo, work = Path(sys.argv[1]), Path(sys.argv[2])
 out = repo / "transcripts"; out.mkdir(exist_ok=True)
@@ -63,10 +69,11 @@ def transcribe(item):
     meta[vid] = {"title": title, "duration_s": dur, "type": kind, "url": url, "file": fname,
                  "source": "local-stt"}
     meta_path.write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    shutil.rmtree(cdir, ignore_errors=True); audio.unlink(missing_ok=True)
     print("OK", title, flush=True)
 
 
-todo = [it for t in ("videos", "shorts") for it in listing(t)
+todo = [it for t in TABS for it in listing(t)
         if not (it[1] in meta and (out / meta[it[1]]["file"]).exists())]
 print(len(todo), "to transcribe", flush=True)
 with ThreadPoolExecutor(4) as ex:  # downloads in parallel, transcription one at a time (GPU)

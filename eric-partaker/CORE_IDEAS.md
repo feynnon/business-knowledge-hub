@@ -2,45 +2,153 @@
 
 The 29 ideas that carry Eric's channel, most important first: business and leading, then personal performance, then life. Every quote is verbatim from the transcripts and linked to its moment in the video; deeper material is in [topics/](topics/) and [notes/](notes/).
 
-## Contents
+## At a glance: what he does differently
 
-**Leading and scaling a business**
+Each idea with the line that carries its twist, in his words. The first group is where Eric differs from the usual advice: his own frameworks, mostly from the long 2025–26 videos. The second group is widely known advice that he phrases well; useful, but you will find it elsewhere too. Sources and more quotes are in each section below.
 
-1. ["Companies don't fail to scale, CEOs do"](#1-companies-dont-fail-to-scale-ceos-do)
-2. ["10x is easier than 10%"](#2-10x-is-easier-than-10)
-3. ["They have a focus problem": the 80/20, drilled down](#3-they-have-a-focus-problem-the-8020-drilled-down)
-4. ["Breaking seemingly impossible problems into smaller, more manageable parts"](#4-breaking-seemingly-impossible-problems-into-smaller-more-manageable-parts)
-5. ["Finding the real constraint"](#5-finding-the-real-constraint)
-6. ["Try to prove my strategy wrong"](#6-try-to-prove-my-strategy-wrong)
-7. ["10x people in 10x seats"](#7-10x-people-in-10x-seats)
-8. ["World-class at finding people who are": the five Rs](#8-world-class-at-finding-people-who-are-the-five-rs)
-9. ["Delegating people outcomes, not tasks"](#9-delegating-people-outcomes-not-tasks)
-10. ["Low altitude flying"](#10-low-altitude-flying)
-11. ["Being decisive is not about being right"](#11-being-decisive-is-not-about-being-right)
-12. ["Relentlessly reliable": do what you say](#12-relentlessly-reliable-do-what-you-say)
-13. ["A team, not a family"](#13-a-team-not-a-family)
-14. ["If your team's afraid to speak up, you've already failed as a leader"](#14-if-your-teams-afraid-to-speak-up-youve-already-failed-as-a-leader)
+### His own frameworks
 
-**Personal performance**
+**1. ["Companies don't fail to scale, CEOs do"](#1-companies-dont-fail-to-scale-ceos-do)**
 
-15. ["90 uninterrupted minutes on your number one priority"](#15-90-uninterrupted-minutes-on-your-number-one-priority)
-16. ["Single tasking is the antidote"](#16-single-tasking-is-the-antidote)
-17. ["A good enough result": 80/20 against perfectionism](#17-a-good-enough-result-8020-against-perfectionism)
-18. ["Either you run the day or the day runs you": the shutdown](#18-either-you-run-the-day-or-the-day-runs-you-the-shutdown)
-19. ["Action generates feeling": professional, not amateur](#19-action-generates-feeling-professional-not-amateur)
-20. ["I choose to start for just five minutes"](#20-i-choose-to-start-for-just-five-minutes)
-21. ["We step into our fears in order to build confidence"](#21-we-step-into-our-fears-in-order-to-build-confidence)
-22. ["Massive goals force us to commit before we're ready"](#22-massive-goals-force-us-to-commit-before-were-ready)
-23. ["Stress plus recovery equals growth"](#23-stress-plus-recovery-equals-growth)
-24. ["Discipline. That is your silver bullet": never two misses in a row](#24-discipline-that-is-your-silver-bullet-never-two-misses-in-a-row)
+- "The ones who stay stuck, they point outwards. The market's tough right now. I can't find good people."
+- "But the ones who scale, they look in the mirror first. Their answer starts with I. I set the goal too small. I hired for the business I had, not the one I want."
 
-**Life**
+**2. ["10x is easier than 10%"](#2-10x-is-easier-than-10)**
 
-25. ["You're either winning or learning"](#25-youre-either-winning-or-learning)
-26. ["What would the best version of me do right now?"](#26-what-would-the-best-version-of-me-do-right-now)
-27. ["We get to choose who we want to be"](#27-we-get-to-choose-who-we-want-to-be)
-28. ["Leadership starts at home"](#28-leadership-starts-at-home)
-29. ["Five more minutes … with a loved one"](#29-five-more-minutes--with-a-loved-one)
+- "You see a 10% goal basically gives you a longer to-do list, whereas a 10x goal makes it shorter because most of what you're doing today obviously isn't going to get you there."
+- The question: "If we had to hit this, how would we most likely get there?"
+
+**3. ["They have a focus problem": the 80/20, drilled down](#3-they-have-a-focus-problem-the-8020-drilled-down)**
+
+- "We didn't just apply the 80/20 once, we applied the 80/20 to the 80/20 and then again and again. … And you keep going until you land on something so specific that you can act on it this very week."
+- The test: "Imagine it's a few years from now and you've hit the target. We got there primarily because we … if you've written a list, you're not quite there yet."
+- In practice: "There were four activities generating 87% of them. … Well, we cut everything else. We stopped doing it. And here's the crazy thing, nothing broke."
+
+**4. ["Breaking seemingly impossible problems into smaller, more manageable parts"](#4-breaking-seemingly-impossible-problems-into-smaller-more-manageable-parts)**
+
+- "Now I apply what I call my 3172 formula and that's three times the leads, 1.7 times the close rate, and two times the price or the average contract value. … None of those three changes is a 10 x on its own."
+
+**5. ["Finding the real constraint"](#5-finding-the-real-constraint)**
+
+- Every month: "If everything in the business stayed exactly as it is today, what's the one area where change would have the biggest impact?"
+- "Sales, for example, is too broad to act on. We don't have a steady flow of qualified leads from bigger customers is something that's a lot easier to actually work on."
+- "So the constraint keeps changing. It keeps moving. And what I work on each month has to change with it."
+
+**6. ["Try to prove my strategy wrong"](#6-try-to-prove-my-strategy-wrong)**
+
+- "Before I put serious money into growth, I'd actually try to prove my strategy wrong."
+- "Plenty of people will tell you something's a great idea if it costs them nothing."
+- The 4D scorecard: "So the first D is demand. … The second D is for distribution. … And then delivery. … And then the final D is decision. So based on the evidence, do we scale it? Do we change it? Or do we drop it?"
+
+**7. ["10x people in 10x seats"](#7-10x-people-in-10x-seats)**
+
+- "McKinsey found that just 5% of roles can create 95% of a company's value."
+- "But when you fit the strategy around the people that you 've got, you know what happens? The strategy quietly shrinks to fit them."
+- The RACER test, first R: "If they magically left tomorrow or they just weren't in the role, would I race to rehire them?"
+- "Paying someone 50% more could be the cheapest hiring decision you ever make."
+
+**8. ["World-class at finding people who are": the five Rs](#8-world-class-at-finding-people-who-are-the-five-rs)**
+
+- "I don't start with the activities I want, I start with the results that I'm expecting. And those results have to come directly from your strategy."
+- "Don't hire the person who gives the best interview, hire the person who provides the best evidence that they can do the job."
+- "I treat the first 90 days as an actual part of the hiring process, not something that happens afterwards."
+
+**9. ["Delegating people outcomes, not tasks"](#9-delegating-people-outcomes-not-tasks)**
+
+- "There's one sentence I hear from founders more than any other, and it's it'll be faster to do it myself. And it is faster once, but then you do it again next week and the week after."
+- What you hand over: "The result that you want, the decisions that they can make without you, how you'll measure success, and when you'll review progress."
+
+**10. ["Low altitude flying"](#10-low-altitude-flying)**
+
+- "So if the way your business works today could 10x, you probably would have 10x it already."
+- "You don't fly the small plane harder. You need a higher performing aircraft. You need a jet."
+- "Now, counterintuitively, the higher you climb, the safer things get."
+
+**12. ["Relentlessly reliable": do what you say](#12-relentlessly-reliable-do-what-you-say)**
+
+- "At the end of every day I scored myself from 1 to 10 on two things. How reliable was I for other people today and how decisive was I?"
+- "The decisive ones were 12 times more likely to be high performing CEOs. And the reliable ones were 15 times more likely to succeed in their role."
+
+**15. ["90 uninterrupted minutes on your number one priority"](#15-90-uninterrupted-minutes-on-your-number-one-priority)**
+
+- "And you shouldn't try to squeeze that time into the end of your day or pour it on top of your week. You should create it by taking it out of the low altitude work"
+- "And before that block starts, decide what you want to have moved by the end of it."
+
+**25. ["You're either winning or learning"](#25-youre-either-winning-or-learning)**
+
+- "So either you're going to win or learn rather than win or lose. And the goal here is six or less L's a month and never two in a row."
+
+**27. ["We get to choose who we want to be"](#27-we-get-to-choose-who-we-want-to-be)**
+
+- "So in the health department, it's not me who goes to the gym in the morning. It's world fitness champions."
+- "Decide what's the one thing that you could be doing in the context of that day, which if you did that thing would prove that you're stepping into being that champion version of you."
+
+### Familiar ideas, in his phrasing
+
+**11. ["Being decisive is not about being right"](#11-being-decisive-is-not-about-being-right)**
+
+- "When you have somewhere between 40 and 70% of the information you think is available, make your move and use your gut instinct to fill in the rest."
+
+**13. ["A team, not a family"](#13-a-team-not-a-family)**
+
+- "families strive to stick together no matter what, whereas teams are optimized to win at all times."
+- "Keep score. People love scoreboards."
+
+**14. ["If your team's afraid to speak up, you've already failed as a leader"](#14-if-your-teams-afraid-to-speak-up-youve-already-failed-as-a-leader)**
+
+- "Infallible leaders make their team more likely to fail, so admit your mistakes."
+
+**16. ["Single tasking is the antidote"](#16-single-tasking-is-the-antidote)**
+
+- "If you stretch that loss across a 40-year career, the average person loses an entire decade."
+
+**17. ["A good enough result": 80/20 against perfectionism](#17-a-good-enough-result-8020-against-perfectionism)**
+
+- "When someone says that they're a perfectionist, what they're really saying is that they are dominated by fear."
+
+**18. ["Either you run the day or the day runs you": the shutdown](#18-either-you-run-the-day-or-the-day-runs-you-the-shutdown)**
+
+- "You schedule that appointment for 30 minutes before you would like your workday to end."
+- "You literally close your laptop down and you say shutdown complete."
+
+**19. ["Action generates feeling": professional, not amateur](#19-action-generates-feeling-professional-not-amateur)**
+
+- "Amateurs believe that feeling generates action. Whereas professionals flip the script and know that action generates feeling."
+
+**20. ["I choose to start for just five minutes"](#20-i-choose-to-start-for-just-five-minutes)**
+
+- "By using the word choose, you're putting yourself in the driver's seat, you're taking control."
+- "By focusing on starting, if I continually start, finishing takes care of itself."
+
+**21. ["We step into our fears in order to build confidence"](#21-we-step-into-our-fears-in-order-to-build-confidence)**
+
+- "We don't need confidence to step into our fears. The key skill to learn is that we step into our fears in order to build confidence."
+
+**22. ["Massive goals force us to commit before we're ready"](#22-massive-goals-force-us-to-commit-before-were-ready)**
+
+- "When you choose a goal that's huge, you have no choice but to commit before you're ready because there's no chance that you'll ever be ready enough to go after it."
+
+**23. ["Stress plus recovery equals growth"](#23-stress-plus-recovery-equals-growth)**
+
+- "But I was just focused on the stress piece and not the recovery piece. And so I wasn't getting true growth."
+
+**24. ["Discipline. That is your silver bullet": never two misses in a row](#24-discipline-that-is-your-silver-bullet-never-two-misses-in-a-row)**
+
+- "I much rather see somebody playing at an 80% level consistently than on occasion a hundred percent 100% and then 60% or 50%."
+- "Just have a simple rule of never two misses in a row."
+
+**26. ["What would the best version of me do right now?"](#26-what-would-the-best-version-of-me-do-right-now)**
+
+- "In that moment, pause and ask yourself, what would the best version of me do right now?"
+
+**28. ["Leadership starts at home"](#28-leadership-starts-at-home)**
+
+- "What is the one thing that I could be doing for each member of my family that I know that they would appreciate?"
+
+**29. ["Five more minutes … with a loved one"](#29-five-more-minutes--with-a-loved-one)**
+
+- "I looked up into the eyes of the paramedic looking down at me and I said, please don't let me die. I have a five-year-old son."
+- "I knew there had to be a way to perform at a super high level, achieve my dreams, achieve my full potential, but without sacrificing my health and relationships."
 
 
 ## 1. "Companies don't fail to scale, CEOs do"

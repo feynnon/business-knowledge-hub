@@ -1,0 +1,771 @@
+{
+ "file": "keynote-small-to-big-the-big-4-customer-acquisition-models_XwZH-lOKG9c.md",
+ "video_id": "XwZH-lOKG9c",
+ "title": "KEYNOTE: Small To BIG. The Big 4 Customer Acquisition Models.",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "lead-generation",
+  "offers",
+  "retention-monetization"
+ ],
+ "one_line": "Grow by acquiring customers at a profit within 30 days, making an offer people feel stupid refusing, tapping all six traffic sources, and raising lifetime gross profit so you can outspend everyone.",
+ "use_when": "Send someone here when they want a full checklist for getting more customers without capital, fixing a weak offer, picking traffic sources, or squeezing more profit from each customer.",
+ "ideas": [
+  {
+   "name": "Client-financed acquisition (30-day cash)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Make more gross profit from a customer in the first 30 days than it costs to acquire and fulfil two customers, so customers pay for your growth and capital stops being a constraint.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I have to generate more cash in the first 30 days of running an advertisement than it costs me to acquire two customers and the cost to fulfill both of them."
+    },
+    {
+     "ts": "10:00",
+     "text": "If I can make more than that in the first 30 days off of one customer, I can grow unlimited."
+    },
+    {
+     "ts": "12:00",
+     "text": "If you can execute client finance acquisition until your operations break, this will therefore eliminate the need for capital as a constraint on your growth."
+    }
+   ]
+  },
+  {
+   "name": "Spend to acquire customers at a profit, no marketing budget",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "If each new customer is net cash-flow positive before the credit card bill is due, acquisition stops being a bottleneck and a poor player can out-compete richer ones.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Because if you can spend to acquire customers at a profit as in they are net cash flow positive. It means I make money before I even have my credit card due, which means it eliminates, A, acquisition as a bottleneck in your business."
+    }
+   ]
+  },
+  {
+   "name": "Shorten the cash conversion cycle",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "The faster ad spend comes back as cash, the faster you can reinvest and grow, especially without funding.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The more you can condense the cash conversion cycle, the faster you can grow. All right, especially if you don't have funding, which I've never had."
+    }
+   ]
+  },
+  {
+   "name": "Two ways to grow: more customers, worth more",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "There are only two ways to grow a business: get more customers or make each customer worth more.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Number two, make customers worth more. There's no other way. That's it. Get more, make them worth more."
+    }
+   ]
+  },
+  {
+   "name": "Fast results: $1,036 to $112M with four frameworks",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Using the same four frameworks (math, offer, traffic, money) he doubled down repeatedly, spending $3.1M on ads for a 36 to 1 lifetime return.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Alright, so using the four frameworks, we're able to double down again and again. So that literally was my bank account and over the next 44 months we're able to spend 3.1 million in advertising, which gives us a 36 to 1 lifetime return on advertising."
+    }
+   ]
+  },
+  {
+   "name": "Set up a Facebook lead ad in about an hour",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Run a lead ad offering something free, send leads to a Google Sheet via Zapier, target locally or a lookalike of your customer list; it is easy and all on YouTube.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Number three, give away something free and then target the audience that you want. If you don't know how to target the audience that you want, take your existing customer list, Google how to set up a Facebook look-alike audience, and then run it to that audience."
+    },
+    {
+     "ts": "02:00",
+     "text": "This is not hard stuff. People just don't know how to do it. And now it's very easy and it's all on YouTube."
+    }
+   ]
+  },
+  {
+   "name": "Grand Slam Offer",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "A strong offer decommoditizes you, so people choose on value instead of price, and it lifts click-through, opt-ins, close rate and price at once.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "If you do this properly, it'll allow you to sell in a vacuum so you don't have price shopping or any of that stuff."
+    },
+    {
+     "ts": "14:00",
+     "text": "Alright, it creates a category of one and forces customers to make a values-based decision instead of a price-based decision."
+    }
+   ]
+  },
+  {
+   "name": "Free six-week challenge with deposit (gym story)",
+   "kind": "story",
+   "topic": "offers",
+   "gist": "Replacing a $99 a month bootcamp with a free challenge paid by a refundable deposit plus upsells cut acquisition cost tenfold and paid back 30 to 1 up front.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "I switched from a $99 a month bootcamp to a free six-week challenge."
+    },
+    {
+     "ts": "14:00",
+     "text": "My cost of acquisition dropped by a tenth, and we would get 30 to 1 up front before our membership dues."
+    }
+   ]
+  },
+  {
+   "name": "Pay only when they show up (agency offer story)",
+   "kind": "story",
+   "topic": "offers",
+   "gist": "Agencies switched from a $1,500 retainer to a one-time fee plus pay-per-show, which raised response, bookings and close rate and quadrupled the price.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "We switched that for the agencies that use our software to pay me once and then only pay me after that if someone shows up."
+    },
+    {
+     "ts": "16:00",
+     "text": "We went from the average agency getting half to one returns on their advertising to getting 11 to 1 returns before their retainer, before."
+    },
+    {
+     "ts": "16:00",
+     "text": "Closing percentage 2.3x because the offer was better."
+    }
+   ]
+  },
+  {
+   "name": "Seven levers of an offer",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "To improve an offer, work through promotion, core offer, bonuses, scarcity, urgency, guarantee and naming.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So when we're looking at offers, there's seven things that I'm looking at. So how can I how can I improve this offer?"
+    }
+   ]
+  },
+  {
+   "name": "Start with free: create flow, monetize, add friction",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Begin new businesses with a free offer because free converts five to ten times better, then monetize and add friction later.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I create flow, then I monetize the flow, and then I add friction."
+    },
+    {
+     "ts": "18:00",
+     "text": "So the point is is that typically free offers will convert at five to ten times any other type of offer."
+    }
+   ]
+  },
+  {
+   "name": "Four ways to display a discount",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Refresh a tired discount by showing it as a percentage, an absolute amount, a relatable equivalent, or old price versus new price.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "One thing that's important to look at with discounts is that there's four different ways of displaying them."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Premium offers and higher prices are the biggest profit lever; a small price increase can multiply profit.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "What's interesting about when you do premium offer is most of the time you just need to charge way more than you think you should."
+    },
+    {
+     "ts": "64:00",
+     "text": "And no one fucking pays attention to their prices. Pricing's everything. It's the number one lever on how much money you make."
+    },
+    {
+     "ts": "70:00",
+     "text": "On average we increase their recurring revenue by $38 a month. The average gym makes 12.5% net margins. The average gym is at $129 a month. So if I had $38 and they're making 12 and a half, I just 3.1x their profit."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Value rises with dream outcome and perceived likelihood of achievement and falls with time delay and effort and sacrifice; cutting delay and effort often beats promising more.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so there are four variables to value that we've broken down after looking at this at a lot of times and looking at a lot of offers."
+    },
+    {
+     "ts": "22:00",
+     "text": "When I look at Netflix and Amazon and these guys who are trying to make seamless experiences so that thoughts can become, you know, drones delivering packages at our door, is they're trying to eliminate as much effort, sacrifice, and time as possible for their customers, and that is how they're increasing value."
+    },
+    {
+     "ts": "24:00",
+     "text": "One of the easiest and best ways to make a product more valuable is look at what everyone else can do in a time period and cut it in half and then deliver that."
+    }
+   ]
+  },
+  {
+   "name": "Bonuses",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Stack bonuses after presenting the core offer; the core becomes the anchor, bonuses feel like a steal and replace discounting.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "So just like there's a price anchor, there's a product anchor. And so they think in their mind, this is what he has been trying to sell me this whole time."
+    },
+    {
+     "ts": "28:00",
+     "text": "So rather than ext rather than be like, well, let me talk to my manager if I can get you 10% off, it's like, well, how about we throw in this instead?"
+    },
+    {
+     "ts": "28:00",
+     "text": "So you can literally make products, put them on your site. You might sell and might not, it doesn't matter. The point is that they're perceived as valuable."
+    }
+   ]
+  },
+  {
+   "name": "Scarcity and urgency",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Scarcity is limited units, urgency is limited time; limit the bonuses, run rolling cohorts, and end and reskin promotions regularly.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "One is if you actually have a limited supply, that's awesome, right? But one of the things you can do is you can have a limited supply of bonuses."
+    },
+    {
+     "ts": "28:00",
+     "text": "So just a quick side note, the difference between scarcity and urgency is scarcity is a function of unit, units or quantity. Urgency is a function of time."
+    },
+    {
+     "ts": "30:00",
+     "text": "So it's saying, hey, we've got a new group of clients starting on Monday. You're not going to want to miss out."
+    }
+   ]
+  },
+  {
+   "name": "End promotions monthly and reskin them",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Close each promotion on a date and relaunch the same program under a new name so urgency is real every time.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So this is where you can reskin the same offer and say, hey, this this promotion, like you should end your promotions every month and then just re-skin them and then start it so that you just have this false urgency."
+    }
+   ]
+  },
+  {
+   "name": "Guarantees",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Stack an unconditional guarantee on one timeline with a conditional, bolder guarantee on another, and use the guarantee to close by asking for an informed decision.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I'm just asking you to make an informed decision, which you can only do on the inside of the program, which basically gets them to delay the decision by buying."
+    },
+    {
+     "ts": "32:00",
+     "text": "Here's what's cool. You can have an unconditional guarantee that's based on one timeline. And then you can have a conditional guarantee that's based on another timeline."
+    }
+   ]
+  },
+  {
+   "name": "Naming the offer",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Reskin the same offer with a fresh reason why, avatar, time frame and container name so marketing stays fresh without changing operations.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Then we call it the fall six-week challenge. Then we call it our spring 28-day blueprint. Then we call it our Halloween 42-day detox. Same exact thing. It just keeps it fresh."
+    },
+    {
+     "ts": "34:00",
+     "text": "Okay, so we have our magnetic reason. We have, we announce the avatar, so we say who we're looking for."
+    }
+   ]
+  },
+  {
+   "name": "Never Go Hungry Again (six traffic sources)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "There are six places to get customers: paid, earned and owned media, outbound, affiliates and partners, and referrals; pick the biggest pile of money you are ignoring and start there.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "So you've got paid media, you have earned media, you have owned media, you have outbound, you have affiliates and partners and your referrals, and I'll show you the the ways that we use each of these."
+    },
+    {
+     "ts": "58:00",
+     "text": "Most businesses would do very well if they just started up by picking the biggest pile of money in front of them."
+    },
+    {
+     "ts": "58:00",
+     "text": "I've literally I've never had less than 20 to 40% increase in number of customers from just doing one of these things."
+    }
+   ]
+  },
+  {
+   "name": "Fixed daily ad budget as a slush fund",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Pick an amount you are willing to blow on ads each month, always spend it, and learn by doing; start around $100 a day.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "One of the early marketing mentors that I had told me, instead of buying all these courses and coachings and whatever, just say whatever amount of money you're willing to blow every month on advertising and then always spend it."
+    },
+    {
+     "ts": "38:00",
+     "text": "And I just recommend people start at $100 a day and you'll start to see some traction."
+    }
+   ]
+  },
+  {
+   "name": "Money model",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Attract with a promotion, liquidate acquisition cost with an upfront cash offer, then upsell, downsell and feed into continuity.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "Then what we do is we give them some offer to liquidate our acquisition costs, our upfront cash offer. That's how we get all that money back."
+    }
+   ]
+  },
+  {
+   "name": "Limited free (give an inferior version, upsell the real one)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Offer a free but limited solution, then upsell the full primary offer.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And so that is someone someone comes in for something free, we give them an inferior offer, and then we upsell them the primary offer."
+    }
+   ]
+  },
+  {
+   "name": "Free with deposit (refundable on results)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Customers pay up front and get the program rebated if they do the habits or reach the outcome, which uses money as accountability and boosts results and retention.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Because what it does is it aligns the customer with their result when they don't have the they use the money as accountability. So your client success scores go through the roof."
+    }
+   ]
+  },
+  {
+   "name": "Giveaway with a first and second prize",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Give away your top package and make the consolation prize a discount, so every entrant ends up with a discount offer on your expensive package.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Okay, giveaways. Giveaways are awesome. The way you do giveaways properly, have a first place prize and a second place prize."
+    },
+    {
+     "ts": "42:00",
+     "text": "And by doing that, you give every single person a $600 off your $4,000 package. See? This works really well."
+    }
+   ]
+  },
+  {
+   "name": "Free with prepay (buy three, get free)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Sell bundles of recurring services up front with some free, which brings cash forward and cuts churn.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "But when you do this though, you get so much cash flow up front, you can you can pretty much outmarket all your competition. It's very cool. And churn on prepaid people is one-fifth of month-to-month people, FYI."
+    }
+   ]
+  },
+  {
+   "name": "Splinter free (give away one piece that needs the rest)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Give away one session of a service that cannot work alone, educate the customer on what it really takes, and then sell the membership.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "Because we know more about our service than our customer does."
+    },
+    {
+     "ts": "44:00",
+     "text": "You break off one piece, same thing like laser hair removal. You can't do one session of laser hair removal. You need all six, right?"
+    }
+   ]
+  },
+  {
+   "name": "Invisible free (card on file, free if they show up)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Offer an event for free with a card on file that is billed unless they attend, which forces show-ups and a captive audience for the pitch.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "what invisible free offer is, is I say, hey, you can come to this event absolutely free, but you print your credit card in."
+    },
+    {
+     "ts": "46:00",
+     "text": "If you if you're worried about people showing up, this is also a great way to get people to show up."
+    },
+    {
+     "ts": "46:00",
+     "text": "I'll wait for 250 or 200 and then I get everyone to show up because the only way they cannot get billed is by showing up and then you have everyone's captive attention and you can pitch your ass off."
+    }
+   ]
+  },
+  {
+   "name": "Own your branded search terms",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Bid on your own brand keywords so competitors do not show before you; the return on ad spend is huge and setup takes minutes.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "Alright, this is for Brett. So this is the easiest hack that everyone in the entire world can do that you probably aren't doing. Own your damn terms."
+    },
+    {
+     "ts": "46:00",
+     "text": "It's like 20 to 40 to 1. It's crazy. And it's so easy to set up."
+    }
+   ]
+  },
+  {
+   "name": "Quarterly four-day push to your list",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Share value regularly, then once a quarter run a four-day promotional blitz with real scarcity to your list.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "All right, so that means once a quarter, you do a four-day blitz. on your list and that's where you promote like fucking crazy for four days and they shut it with real scarcity on an offer."
+    }
+   ]
+  },
+  {
+   "name": "Nine-word email",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Email your list Dean Jackson's nine-word email asking if they still need help with the problem you solve.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "It's called the nine-word email because it has nine words in it. And it says, do you still need help getting that problem solved? That's it."
+    }
+   ]
+  },
+  {
+   "name": "Rule of 100",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Start outbound with 100 reachouts a day and give it six months; call your own leads first.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "From a strategy perspective, really quick, if you're starting out on this channel, I just tell everyone 100 reachouts a day. 100 a day, guarantee you will make more money."
+    },
+    {
+     "ts": "50:00",
+     "text": "First thing to do is to call your own leads, right? Seems obvious, but sometimes people have so many leads. I talked to a lot of marketers who've never talked to their leads and stuff like that."
+    },
+    {
+     "ts": "50:00",
+     "text": "And it took like a quarter, basically. It took like a quarter to ROI, but now it's about 20 to 1 for us."
+    }
+   ]
+  },
+  {
+   "name": "Integrate into a partner's onboarding",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Find who has a problem you can solve and get fully integrated into their onboarding so their distribution feeds your sales.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "And so the idea is I want to get into their onboarding process. The reason Prestige Labs, which is our supplement company, which does more revenue than my gym company does is because we use the distribution base and integrated the supplement stuff into the onboarding process at every gym that we work with."
+    }
+   ]
+  },
+  {
+   "name": "Be the affiliate first, give before you get",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Sending partners business for a 40 to 50 percent commission with no fulfilment is attractive, and sending first makes them send back.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "You can get 40%, 50% of top line revenue that you're sending over someone for none of the work."
+    },
+    {
+     "ts": "52:00",
+     "text": "And that may sound silly, but if you do it on a regular basis, people will do it, but you have to do it first. You have to sell their thing first and then they will return it."
+    }
+   ]
+  },
+  {
+   "name": "Teach partners' customers to sell their product",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Solve a partner's problem, like customers who cannot sell, and they will feed you people in return.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "You can take their customers, teach them how to sell their own product better, and then they will feed people to you because you're solving their problem."
+    }
+   ]
+  },
+  {
+   "name": "Referral golden ratio",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If a higher percentage of customers refer than leave, the business grows with no other effort.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "So this is the golden ratio. 30% of our customers still come from referrals. Our goal as a company is to get the percentage of customers who refer to be greater than the percentage of customers who leave."
+    },
+    {
+     "ts": "56:00",
+     "text": "If we can get a higher percentage of customers to send us someone than to leave, our business will grow with nothing else."
+    }
+   ]
+  },
+  {
+   "name": "Unlockable status bonus for referrals",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Reward referrers with unlockable, status-giving perks or event tickets instead of cash.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "And so when you do that, it's like a it's like a classy way of paying someone without having to pay them cash."
+    }
+   ]
+  },
+  {
+   "name": "Ask for referrals at the moment of a win",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Ask for testimonials and referrals right at the customer's first positive magical moment, because that is when they feel most grateful.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "And so, when you're doing testimonials or referrals, the moment you have the activation point, that first positive magical moment that you probably have choreographed in your customer onboarding experience, that's when you ask."
+    }
+   ]
+  },
+  {
+   "name": "Find the activation point from your longest customers",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Look at what your longest-staying customers did early on and model that as the activation point.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "Does everyone know what that is? If you don't, take your longest customers, look at what they did in their beginning, and then try and model that."
+    }
+   ]
+  },
+  {
+   "name": "Business genie: price beats clients and purchases",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Doubling clients, purchases per customer or price all raise profit, but doubling price multiplies it most and doubling lifespan also lets you spend more on acquisition.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "The advantage of this one is that your your LTD per customer is twice as high. So now I can spend more on the acquisition, right?"
+    },
+    {
+     "ts": "62:00",
+     "text": "If you double your price, you make six times the profit. So let me walk you through this."
+    }
+   ]
+  },
+  {
+   "name": "Lifetime gross profit (how to calculate)",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Lifetime gross profit per customer is total revenue times gross margin divided by customers ever acquired, or by churned customers if recurring; round down.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "So I've got the total money times the margin and then I just divide it by the total number of customers that ever signed up."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Whoever makes each customer worth the most can pay the most to acquire them, outbid every competitor and open every channel.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "The thing is is that eyeballs are never going to get cheaper than they are today."
+    },
+    {
+     "ts": "66:00",
+     "text": "This is probably my favorite quote of my own. The business owner that can make his clients more valuable to his business than his competition wins."
+    },
+    {
+     "ts": "68:00",
+     "text": "If I can make so much more money than the rest of my competitors, then I can own every eyeball that's in my audience because I'll set the CPM so high no one else can bid."
+    }
+   ]
+  },
+  {
+   "name": "Six ways to raise lifetime gross profit",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Increase price, cut fulfilment cost, increase number of purchases, upsell, downsell and cross-sell.",
+   "quotes": [
+    {
+     "ts": "86:00",
+     "text": "Six ways to increase LTGP. Increase price, reduce cost, increase number of purchases, upsells, downsells, cross-sells."
+    }
+   ]
+  },
+  {
+   "name": "Reduce cost of fulfillment",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Outsource administrative work cheaply and use software and technology to automate high-value labor, raising margin so you can spend more on acquisition.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "So number one is if you have people in your company that are doing like basic administrative or even semi-skilled work, you can outsource it for $4 an hour to fill updates, and they do a great job."
+    },
+    {
+     "ts": "72:00",
+     "text": "And so by doing that, we make the cost of fulfilling lead nurturing a hundredth of what it would normally be."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Get customers to buy more often by reducing churn through better service, activation and onboarding, and by following up for repeat purchases.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "So number one is decreasing churn, which is aka getting people to buy again. Alright? So that is providing a better service, doing more activation, more onboarding, etc."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Upsell either more of the same (units, time) or a better version (quality, speed, access); price the upsell at about five times the core.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "All right, so there's two types of upsells. Number one is you can sell more of something. One burger goes to two burgers. Number two is you can make a better burger."
+    },
+    {
+     "ts": "76:00",
+     "text": "If you are doing upsells many times, you want the upsell price to be five times the core offer price."
+    },
+    {
+     "ts": "78:00",
+     "text": "I 5x the price so that one out of five buys my five times higher price. And so I double the revenue of my business by adding a single upsell."
+    }
+   ]
+  },
+  {
+   "name": "Fast beats free",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Against a free competitor the only thing that wins is speed; people pay to skip the wait.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "The only thing that beats free is speed. Fast beats free. If once a year Chipotle gives away a free burrito to anyone who dresses like a burrito, and if I want to get Chipotle on Halloween, I gotta wait two hours."
+    }
+   ]
+  },
+  {
+   "name": "Downsell",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Downsells turn a no into a yes, or a leaver into a stayer by removing a feature, and are often higher margin; reward salespeople for selling them.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "There's two types of downsells. The people that were gonna say no that then say yes, and the second is people who were gonna leave but then stay."
+    },
+    {
+     "ts": "78:00",
+     "text": "Whoever sells the the lowest ticket thing that day, the lower ticket thing, the downsell, lunch is bought in that sales guy's honor. It worked better than commissions."
+    },
+    {
+     "ts": "80:00",
+     "text": "We're going to remove one thing that you don't care about. And so you probably have more than one service or feature that you offer. Remove one and then give it to them at the lesser price."
+    }
+   ]
+  },
+  {
+   "name": "Cross-sell the next natural need",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Map what customers do just before and after buying, then refer or build the next natural need and get paid for it.",
+   "quotes": [
+    {
+     "ts": "80:00",
+     "text": "Okay, what are all aspects of the customer journey immediately before and after purchasing permit? What is their next natural need?"
+    },
+    {
+     "ts": "82:00",
+     "text": "Right? So there are these next natural things that your customers are buying. Know what they are and then just provide them for them ahead of time and get paid for it."
+    }
+   ]
+  },
+  {
+   "name": "Loss leader front end, profit in cross-sells",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "If the core product has thin margin, sell it at or below cost and make the profit on the adjacent higher-margin add-ons.",
+   "quotes": [
+    {
+     "ts": "84:00",
+     "text": "enough juice in it, you can actually mark it down below the competitors, give it away for free or at a loss, called a loss leader, and then upsell the Coke and the fries because you know that's where all the profit is, right?"
+    }
+   ]
+  }
+ ]
+}

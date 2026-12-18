@@ -1,0 +1,195 @@
+{
+ "file": "my-address-to-the-gym-industry-at-the-onset-of-covid__tF3ODk56hg.md",
+ "video_id": "_tF3ODk56hg",
+ "title": "My Address To The Gym Industry At The Onset of COVID",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "offers",
+  "decision-making"
+ ],
+ "one_line": "In a shrinking market, pivot to the better opportunity vehicle (here remote, one-on-one fitness with a simple free-trial, upsell and continuity model) and don't let sunk costs cloud the decision.",
+ "use_when": "Send someone here when deciding whether to leave a shrinking market or business model, or when judging whether a model can be scaled by ordinary staff.",
+ "ideas": [
+  {
+   "name": "Starving crowd (market selection)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Market beats operator: a strong market with a weak operator beats the reverse, so check whether your market is growing, static or shrinking.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The reason that I wanted to start with that is that in the world of investments in finance, they have a saying which is in a if you have can pick between a strong operator and a weak in a weak market or a strong market with a weak operator in both cases the market wins"
+    },
+    {
+     "ts": "02:00",
+     "text": "And so I think what we've done, or what's happened in the marketplace, is that we've permanently trained consumers to consume or fill this need in a different way."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so I think that the market overall is shrinking and will continue to shrink for the foreseeable future."
+    }
+   ]
+  },
+  {
+   "name": "Sunk cost fallacy",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Past investment is irrelevant to the current decision; judge on the math, not on emotion about what you already spent.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So there's something called a sunk cost fallacy in economics, which basically means because I've invested XYZ before this moment, I'm going to use that to cloud the current decision at hand, right?"
+    },
+    {
+     "ts": "20:00",
+     "text": "If you spent $5,000 trying to fill the gym up because you have it versus spending $5,000 on something else, you will make more money and still be able to cover the costs better because the opportunity vehicle is superior."
+    },
+    {
+     "ts": "20:00",
+     "text": "Some of the guys you hear me talk about their names all the time, they've already sold their gyms and they've pivoted 100% to just going online because they sell the math. They didn't let their emotions cloud the judgment."
+    }
+   ]
+  },
+  {
+   "name": "Move to the better opportunity vehicle",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Same skills and marketing dollars earn more in remote delivery: easier lead flow, more freedom, better margins.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And that is because I believe that the best opportunity for gym owners is remote for a variety of reasons."
+    },
+    {
+     "ts": "06:00",
+     "text": "Why? Because you're no longer geographic constrained, you're far less temporally constrained, and financially the model is more profitable. Period."
+    },
+    {
+     "ts": "16:00",
+     "text": "Simply put, it is easier right now to get 50 new online clients than it is to get 50 in-person clients."
+    }
+   ]
+  },
+  {
+   "name": "Local lead generation fatigues, remote doesn't",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "A small radius burns out creative faster and costs more per lead, whereas online has near-unlimited audience.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "In a remote environment or an online environment, you have virtually unlimited lead generation. You will never fatigue the United States' need for weight loss."
+    },
+    {
+     "ts": "04:00",
+     "text": "I can tell you this right now firsthand on the GLX side, the people that we're working with for in-person versus remote, they they cycle through the copy and creative at three to four times the rate. It burns out much faster."
+    },
+    {
+     "ts": "04:00",
+     "text": "and that's pretty much what we're already seeing the lead costs on average across all the markets for in-person is about $30."
+    }
+   ]
+  },
+  {
+   "name": "Judge a model by its scalability, not its effort",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "He rejected outbound messaging, webinars and group challenges as vehicles because they are effort-heavy and clumpy and can't be scaled to others.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Fundamentally, why is it not something that I see as enormously valuable? Because it requires effort, right? Simply put, you have to spend two, three, four hours a day outbound messaging people."
+    },
+    {
+     "ts": "08:00",
+     "text": "And if you've seen all the gurus over the last 70 years, the reason none of them have an enormous business is because the vehicle is not that good. It's okay. Right? And with an okay vehicle, you can build an okay business."
+    }
+   ]
+  },
+  {
+   "name": "Offers anyone on the team can sell",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Design the sale so a low-skill person can close it: low-risk free trials scale, high-ticket sales don't outsource.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "For the sale itself, for a free trial sale, someone with very, very low skill set. can still sell a free trial on the phone. It is such a low-risk offer."
+    },
+    {
+     "ts": "12:00",
+     "text": "if you're having trouble outsourcing a $200 sale try outsourcing a $3,000 sale it's not going to happen"
+    }
+   ]
+  },
+  {
+   "name": "Money model",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Free-trial front end, a supplement sale and a one-on-one continuity at about $49 a week, so acquisition roughly breaks even on the first transaction.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Both of those sales are easy enough that you can scale them and break even or come close to it on the first transaction."
+    },
+    {
+     "ts": "22:00",
+     "text": "Do I believe that getting people to stay on continuity at $49 a week, $39 a week, $59 a week is something they will do for one-on-one training and support? Yes."
+    }
+   ]
+  },
+  {
+   "name": "Same-day offer with no payment today",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Close the trial on the phone with a lower price if they say yes today, but let them pay later with the card on file.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Getting someone to convert on a same-day offer where they don't even have to pay on that day, which is like, hey, normally it's 59, today it's 49, you don't have to say yes right now, or so you don't have to pay right now, just say yes right now, you want to use the card you have on file."
+    }
+   ]
+  },
+  {
+   "name": "Act inside the window when demand outruns supply",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "When demand for a service spikes faster than supply, move now before the window closes.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "I do think that we are actually on the precipice and we're currently in a golden opportunity era where there's this huge amount of demand for online services and there's not a lot of supply."
+    }
+   ]
+  },
+  {
+   "name": "Align with customers' success",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Be loyal to the customer's success, not to the old model: in B2B choose the model most likely to make customers money.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So, to put this statement open and clear, gym launch is loyal to gym owners. We are not loyal to gyms."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so to that end, if I'm in a B2B space, I have to align with a model that I believe has the highest likelihood of success and profitable growth for my customers."
+    }
+   ]
+  },
+  {
+   "name": "Owner stuck in the business never takes a vacation",
+   "kind": "story",
+   "topic": "work-life-family",
+   "gist": "As a gym owner he went five years without a real vacation, which is the freedom a remote model gives back.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "You know, I didn't take a vacation for five years. I never even left because I was so afraid."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "file": "every-business-is-limited-by-the-constraint-here-s-how-to-find-it_QtE6kk0158o.md",
+ "video_id": "QtE6kk0158o",
+ "title": "Every business is limited by the constraint. Here's how to find it.",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "decision-making",
+  "hiring"
+ ],
+ "one_line": "A system only grows up to its constraint, so diagnose the real bottleneck with funnel math before pushing on the wrong person, and treat hiring as its own marketing funnel.",
+ "use_when": "A goal keeps being missed quarter after quarter, someone needs to find the real bottleneck, or they struggle to recruit enough good people.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Any system grows only up to its constraint; adding potential elsewhere doesn't help.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Every system, you have potential and you have constraints. Most entrepreneurs spend all their time trying to add potential to their business thinking that they are solving the constraint. But we will always grow, any system will grow up to its constraint and no further."
+    },
+    {
+     "ts": "02:00",
+     "text": "And what makes macro speed happen is not is not the frenziness and the frenetic energy. It's knowing which problems to solve in what order."
+    }
+   ]
+  },
+  {
+   "name": "Misdiagnosed problem cost $10-12M",
+   "kind": "story",
+   "topic": "decision-making",
+   "gist": "The same goal was set two quarters in a row and pressure went on the sales manager, who wasn't the constraint; the real problem was the hiring funnel.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I had been driving this guy and putting my pressure on this guy when he was not the constraint of the system."
+    },
+    {
+     "ts": "00:00",
+     "text": "every outbound rep generates about $2 million a year in revenue for my business. And so for me to have six more reps is about $12 million."
+    }
+   ]
+  },
+  {
+   "name": "Do the funnel math to find the constraint",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Work backwards through candidates per hire and churn to see that the process can't reach the goal.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If we have 10 people who are working outbound, that's not the number, but let's just say it's 10, and we lose 20%, then it means we're losing two people a quarter."
+    },
+    {
+     "ts": "04:00",
+     "text": "she set them all up for the sales manager to do group interviews. And now he can do five group interviews for one hour per week and now he can pick one or two of those people and get them onboarded quickly and he can start hiring."
+    }
+   ]
+  },
+  {
+   "name": "Quad marketing calendar",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Market both externally and internally to both prospects and employees: four parallel marketing processes, most businesses run only one.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Internally, which is this way, you should be marketing to your employees so that you tell them about the vision and about the mission, about why you do what you do."
+    },
+    {
+     "ts": "06:00",
+     "text": "And I'll tell you the one that people miss the most. This one. It's that they don't have an acquisition process for getting new talent."
+    }
+   ]
+  },
+  {
+   "name": "Recruit like you sell: a talent acquisition funnel",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Run ads, generate and work leads, treat interviews as sales, make offers, onboard and keep managing employees, in parallel to the customer funnel.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So just like you, run ads, generate leads, nurture leads, set appointments, sell, fulfill. You should be able to run ads for new employees. You should be generating leads. You should be working those leads. You should be setting interviews, which are sales. You make job offers just like you make normal offers."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "file": "warren-buffett-s-1-rule-for-business-owners_EPEjYEihZ1s.md",
+ "video_id": "EPEjYEihZ1s",
+ "title": "Warren Buffett’s #1 Rule for Business Owners",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "strategy-planning",
+  "entrepreneurship"
+ ],
+ "one_line": "Track net free cash flow and take profit out of the business every month instead of reinvesting everything and hoping for an exit.",
+ "use_when": "A founder reinvests all profit, plans on a future exit, or asks which metric to track and when reinvesting is worth it.",
+ "ideas": [
+  {
+   "name": "Cash flow",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Net free cash flow is what an owner can take out after reinvesting to stay competitive; it is owner earnings and the number one metric he tracks.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "what net-free cash flow is, is the amount of money that an owner of a business can take out of the business after the business reinvests in staying ahead of the competition and maintaining its competitive advantage, right?"
+    },
+    {
+     "ts": "04:00",
+     "text": "the reason that I like net-free cash flow is that it focuses the entire company on not just making a profit, but making a profit in excess of what is required to continue to run and grow the business."
+    },
+    {
+     "ts": "06:00",
+     "text": "we hate companies where we buy them and then we take all the profit and have to reinvest all that money back into the same business, right? They're like, that sucks."
+    }
+   ]
+  },
+  {
+   "name": "Asset rich, cash poor: the gym story",
+   "kind": "story",
+   "topic": "resilience-setbacks",
+   "gist": "He kept opening new gym locations with profits, ended up with equipment and leases but no cash, and lost it all after selling cheaply.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "whenever I would make money from my gym, I would open up another location, which sucked, right? I mean, it sounds great, and but I was asset rich and cash poor."
+    },
+    {
+     "ts": "00:00",
+     "text": "I had equipment, I had leases, I had flooring, I had signage, I had lobbies, I had front desks, I had glass walls, I had all of the things except for money."
+    }
+   ]
+  },
+  {
+   "name": "The mythical exit is unlikely",
+   "kind": "number",
+   "topic": "strategy-planning",
+   "gist": "99 percent of businesses never sell and many exits are small, so building only for a sale means likely never being paid.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "The reality is this the chips are stacked against you. All right, 99% of businesses don't get sold ever, right? And so this idea that we're gonna have this mythical exit someday, right, for most businesses isn't true."
+    },
+    {
+     "ts": "02:00",
+     "text": "I think I all in got 200 grand, I think, for selling six locations. Like it was just not a lot, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "And so if you're doing this for one year, two years, five years solely with the hope that someday you're going to sell, well, I just want to break the news to you that you have a 99 to 1 chance of not actually succeeding doing that. And so you might as well take some money out of out of the business every month so you know you make money along the way."
+    }
+   ]
+  },
+  {
+   "name": "Do not grow fast for arbitrary reasons",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Growing fast to meet self-set or imagined expectations leads to wasteful, risky growth and loses the chance to be paid while you grow.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So a lot of times we want to grow really fast for no reason, only the arbitrary reasons that we set for ourselves and the expectations of others that we project, right? But there's really no reason to do it. But we end up just growing irresponsibly and then in so doing do it wastefully and expose ourselves to higher risk and more mistakes."
+    }
+   ]
+  },
+  {
+   "name": "Reward yourself for the risk you take",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Owners carry risk that employees would never accept and get used to it, so they must be paid for it through profit.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "do you understand the difference between like imagine working for an entire month right working your ass off every hour of the day right and then at the end of the month not only did I not pay you I just cleaned out your savings for working that hard."
+    },
+    {
+     "ts": "04:00",
+     "text": "we take on so much risk and you start to get used to the risk because you've just been doing it for such a long time. But you have to reward yourself for the risk that you are taking."
+    }
+   ]
+  },
+  {
+   "name": "Pay yourself every month above a non-negotiable line",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Set a fixed cash line the business must keep and take everything above it out every month; it is more fun, less stressful and gives a monthly feel for how you are doing.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And I can promise you, having done it both ways, taking money out of the business every month is way more fun. It's also way less stressful."
+    },
+    {
+     "ts": "10:00",
+     "text": "you need to come up with a line and you say this is our line, this is our non-negotiable. Everything over this we take out every month. All right. So everything over 100 grand, everything over 500 grand, we're going to take out of the business every single month."
+    },
+    {
+     "ts": "10:00",
+     "text": "But you should be able to deposit money in your account this month and be like, this was better than last month or this was worse than last month. And you gotta feel that, not just the numbers, but literally what you put into your account."
+    }
+   ]
+  },
+  {
+   "name": "Net free cash flow as home base (operational risk)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Every business faces operational risk, so bank the money each month because tomorrow may never come.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "As business owners, net-free cash flow is my home base. This is what I care about. This is the money that I get to deposit at the end of every month because tomorrow may never come."
+    }
+   ]
+  },
+  {
+   "name": "Cheap price and high return on capital (P/E and ROC)",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Buy businesses with a low price-to-earnings ratio and high return on capital, which together beat the market, though half of them tank.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "he posits that there are only two metrics that are really important for tracking for really getting above average returns all right the first is the PE ratio which is the price to earnings ratio"
+    },
+    {
+     "ts": "08:00",
+     "text": "The return on capital tells us the quality of the business that we're buying. which is how good is this business? A great business is a business that can take a small amount of money and make and generate lots of cash from it, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "by combining these two things, finding the companies that have the lowest PE ratio with the highest return on capital, you can consistently beat the market."
+    }
+   ]
+  },
+  {
+   "name": "Reinvest only at a high return, else buy the S&P",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Reinvest in the business only at the best return you can get; at 10 percent you may as well put the money in the S&P and build wealth outside the business.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "make sure that the dollars that you're choosing to reinvest, you're getting the best return on capital you possibly can. All right, so if you're reinvesting the business and you think you're going to get 10% back, well, you might as well just put it in the SP and get that, right?"
+    },
+    {
+     "ts": "12:00",
+     "text": "If you make a million bucks a year, you make 500,000 a year, and you just put it in the SP every single year, you're gonna be really, really wealthy, right?"
+    }
+   ]
+  }
+ ]
+}

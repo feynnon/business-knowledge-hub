@@ -1,0 +1,103 @@
+{
+ "file": "introduction-to-marketing-business-marketing-101_Cr0KdqZ954c.md",
+ "video_id": "Cr0KdqZ954c",
+ "title": "Introduction To Marketing | Business Marketing 101",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "lead-generation",
+  "scaling-growth",
+  "retention-monetization"
+ ],
+ "one_line": "Track three numbers, CAC, gross-profit LTV and 30-day cash, aiming for LTV to CAC above 3 to 1 and 30-day cash that covers CAC so customers are acquired with other people's money.",
+ "use_when": "Someone drowns in marketing metrics, needs to know if their ad spend is viable, or wants to fund growth without their own cash.",
+ "ideas": [
+  {
+   "name": "Cost of acquisition (CAC)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "CAC includes every cost of getting a customer: commissions, ad spend, the marketing team and software.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So that means your sales commission, that means your ad spend, it means the marketing team that created the inquiries, whatever. Your software that's associated with it, it's all of the costs of acquisition put together. That is CAC."
+    }
+   ]
+  },
+  {
+   "name": "LTV is gross profit, not revenue",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Define lifetime value as total gross profit over the customer's life; $700 of food at 10% margin is only $70.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So LTV is not the total revenue that I'm going to get over the lifespan of a customer, but for me it's the total gross profit that I'm going to get over the lifespan of a customer."
+    },
+    {
+     "ts": "02:00",
+     "text": "we're spending $200 to acquire a customer, who's gonna pay us $700? I would be like, that's horrible, because we only make $70 on the $700, which means that we're spending $200 to make $70."
+    },
+    {
+     "ts": "02:00",
+     "text": "And that's why it's so important to understand the gross margin of your business, right? Because this is where all of your decisions should be based off of."
+    }
+   ]
+  },
+  {
+   "name": "30-day cash",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Use 30-day cash instead of payback period: if 30-day cash covers CAC you can finance acquisition with a credit card, i.e. other people's money.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so what that means is that if I can if I can know what my 30-day cash value is and if I can get that to be at least equal to my CAC, then it means that I can use other people's money. to acquire customers."
+    },
+    {
+     "ts": "08:00",
+     "text": "And I was able to break even to then get all of this money that happens on the back end for free. That is the power of this concept."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Want gross-profit LTV at least three times CAC; with $800 gross profit, CAC must stay under about $266.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I want to always have greater, greater, than 3 to 1. Alright? 3 to 1 is the number that I am looking for, which means that I need to be able to generate more than three times the cost of acquisition in gross profit."
+    }
+   ]
+  },
+  {
+   "name": "30-day cash to CAC at least 1 to 1",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Second target: 30-day cash greater than CAC, so you break even in the first month and keep the rest as profit.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I want my 30-day cash in my tech to be at least greater than one so that I know that I can use other people's money, OPM, to acquire customers."
+    }
+   ]
+  },
+  {
+   "name": "Raise 30-day cash with upsells and extra offers",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "If metrics fall short, add an upsell, a first-week special offer, ancillary products or affiliate offers to lift 30-day cash.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Is there an upsell? Or is there is there some sort of liquidation thing? Can we give them some sort of special offer in their first week or two? Can we sell them ancillary products? Can we have an affiliate relationship?"
+    },
+    {
+     "ts": "08:00",
+     "text": "The reason this is important is that if I can make this really, really big, Then it means I can spend more to acquire on customers, which means I can even open up further my acquisition net and still make more money."
+    }
+   ]
+  }
+ ]
+}

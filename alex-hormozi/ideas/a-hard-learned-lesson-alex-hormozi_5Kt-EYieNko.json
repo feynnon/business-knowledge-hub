@@ -1,0 +1,123 @@
+{
+ "file": "a-hard-learned-lesson-alex-hormozi_5Kt-EYieNko.md",
+ "video_id": "5Kt-EYieNko",
+ "title": "A Hard Learned Lesson (ALEX HORMOZI)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "decision-making",
+  "productivity-focus",
+  "strategy-planning"
+ ],
+ "one_line": "Say no to most opportunities and tests by asking upside, downside and whether you can live with the downside, and bet big only on no-brainers.",
+ "use_when": "Someone is tempted by a new opportunity, test or pivot and needs a simple way to decide whether to take the bet or stay focused.",
+ "ideas": [
+  {
+   "name": "Say no as opportunities get sexier",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "At each level of success the opportunities get more attractive, so you have to relearn saying no at a bigger size.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The thing is is that at every opportunity level, as you level up, the opportunities become sexier, right? The woman in the red dress becomes more attractive because You know, in the very beginning, before you've made any money, anything is attractive."
+    }
+   ]
+  },
+  {
+   "name": "Upside, downside, can I live with it",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Three questions for any bet: what is my upside, what is my downside, and can I live assuming the downside happens.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so the three questions are really simple, which is why I've been using them so much, which is, what's my upside? What's my downside? And can I live assuming that the downside's gonna happen?"
+    },
+    {
+     "ts": "04:00",
+     "text": "Maybe I get a 10% boost. What's my downside? I lose 50% because the test doesn't work or it bombs, because what I'm going against is a control which has already been tested against other things and is working."
+    }
+   ]
+  },
+  {
+   "name": "Constrained bankroll changes the math of big bets",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "A 10% shot at a 100x payoff is a good bet mathematically, but with limited capital and bandwidth you may only get three tries.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Let's say you only go into the casino with $30. Then what do you do? Think about it. So that means that if you were to bet three times, you've got a one you've only you've only got a one out of three chance of ever of coming out of the casino with anything, right?"
+    },
+    {
+     "ts": "10:00",
+     "text": "But just remember you only might have three bets to make and you got a one out of ten shot. So use them wisely."
+    }
+   ]
+  },
+  {
+   "name": "Bet rarely, bet big on no-brainers",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "The best bettors, like Buffett and Munger, bet least often and only on no-brainers; a handful of bets made all their wealth.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The best the best betters, the best gamblers actually bet the le the least frequently. They actually bet the fewest amount of times, but when they bet, they bet big."
+    },
+    {
+     "ts": "06:00",
+     "text": "If you look at them, over 40 years, they only have 15 bets that have created all of the the billions that they've been able to generate."
+    }
+   ]
+  },
+  {
+   "name": "Business is betting",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Every business choice, such as hiring or marketing spend, is a bet, so choose the bets deliberately.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "It's should I hire a salesperson first or should I spend more on this marketing campaign? Should I test out this new follow up sequence or should we try and run and SEO."
+    }
+   ]
+  },
+  {
+   "name": "Cost of change from untested tweaks",
+   "kind": "story",
+   "topic": "productivity-focus",
+   "gist": "Launching a half-trained new process gives no clean answer and costs the team enormous disruption.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so what ends up happening is that your company and you incurred this enormous cost of change without real like without any real upside."
+    }
+   ]
+  },
+  {
+   "name": "Optimism as an Achilles heel",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "An entrepreneur's optimism makes them overestimate the chance of success and underestimate the cost of the bet.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Our optimism can become our Achilles heel because we believe that the chance of success is actually greater than it really is and we underestimate the cost of taking the bet."
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Keep the team executing fundamentals and improving 1% a day rather than changing everything every two weeks, so improvements compound.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "They just have to think how can we get one percent better every day rather than one percent better for two weeks and then change everything and then 1% better for two weeks and then change everything, right? Where they never actually get to get that long-term compounding improvement."
+    }
+   ]
+  }
+ ]
+}

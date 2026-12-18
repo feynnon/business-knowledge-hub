@@ -1,0 +1,74 @@
+{
+ "file": "you-can-turn-any-income-goal-into-action-steps-in-3-minutes_rNiMm4eVq4M.md",
+ "video_id": "rNiMm4eVq4M",
+ "title": "You Can Turn Any Income Goal Into Action Steps in 3 minutes",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "scaling-growth"
+ ],
+ "one_line": "Turn an income goal into weekly actions by working backwards from client value (LTV) through clients, calls, shows, ad spend and ad creation.",
+ "use_when": "Someone has a revenue goal and needs to know how many leads, calls and how much ad spend it takes.",
+ "ideas": [
+  {
+   "name": "Reverse-engineer an income goal",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Split the goal into client value (LTV) and number of clients, then work backwards with a small buffer at each step to weekly calls, ad spend and tasks.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "When people pay me 50 grand for six hours, I literally break it down into these two core pieces, which is how much is a client worth, how many do I need to sell?"
+    },
+    {
+     "ts": "00:00",
+     "text": "If you're just looking for a million gross, then you need to have your LTV at 10K, you need to sell 100 clients, right? Which means you need to sell two clients a week, 52, right? Times two. Give yourself a little bit of buffer."
+    },
+    {
+     "ts": "02:00",
+     "text": "yields me my 15 calls, 15 calls yields me 10 shows, 10 shows yields me two sales. And then because of the backend system that I built, I know that my LTV is 10 grand. And that's the game."
+    }
+   ]
+  },
+  {
+   "name": "Work backwards through close and show rates",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "From clients per week, use your close rate and show rate to compute the sales calls you must book, adding a buffer at each level.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So if it's two clients a week and I know that I close one out of five sales calls, then it means I need 10 sales calls a week that show."
+    },
+    {
+     "ts": "00:00",
+     "text": "And if I know that let's say your average show rate is 75%, then I'm just going to say 15, so it's at 66 to give myself again, at each level, I give myself a tiny buffer so that it makes it realistic that I'm going to achieve it."
+    }
+   ]
+  },
+  {
+   "name": "Budget ad spend from cost per call",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Multiply the calls needed by a safely padded cost per call to get weekly and daily ad spend.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "But let's say yours is 50, I would say, okay, I'm gonna safely budget 75. Right. And it's 15 calls. So that's 2250 per week in ad spend that I need to spend, which means that I'm spending, you know, divided by whatever, seven is $300 a day."
+    }
+   ]
+  },
+  {
+   "name": "Block calendar time for the ad work",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Turn the plan into calendar blocks: one day a month to make about 10 ads, a few hours a week to review and update them.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so that means I would block. one big calendar day per month to make all the ads and the copy and all that stuff. I block out two to four hours a week to review them, you know, update the copy, change, you know, change creative, et cetera."
+    }
+   ]
+  }
+ ]
+}

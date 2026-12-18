@@ -1,0 +1,203 @@
+{
+ "file": "the-4-stages-of-entrepreneurship_R7Fin9HFhoM.md",
+ "video_id": "R7Fin9HFhoM",
+ "title": "The 4 Stages of Entrepreneurship",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "hiring",
+  "strategy-planning"
+ ],
+ "one_line": "Each revenue stage has one job: one product on one channel to 1M, a backend to 10M, professional operations to 30M, then entrepreneurial division heads around a central core to 100M.",
+ "use_when": "A founder wants to know what to focus on at their current revenue level, or why they are stuck at a given size.",
+ "ideas": [
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Growth comes in four chapters: 0-1M, 1-10M, 10-30M and 30-100M+, each with a different bottleneck.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "which is the kind of four big, you know, chapters in the growth of a business. So zero to a million dollars a year, one to ten million dollars a year, ten to thirty million dollars a year, and then thirty to a hundred million dollars plus."
+    }
+   ]
+  },
+  {
+   "name": "One product on one channel",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "To reach the first million, nail one offer on one customer-acquisition channel with a reliable system, and ignore shiny objects.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "That means you learn how to figure out how to sell one thing on one channel."
+    },
+    {
+     "ts": "00:00",
+     "text": "The reason people get stuck in like 100, 300-ish like range is usually because they still haven't really nailed this. It's still haphazard."
+    },
+    {
+     "ts": "00:00",
+     "text": "but the business from the business standpoint it's very simple it's just one product on one channel and then you just make the math work."
+    },
+    {
+     "ts": "14:00",
+     "text": "If you're zero to a million, you don't need to worry about anything. You gotta sell one product on one channel. That's it."
+    }
+   ]
+  },
+  {
+   "name": "Personal problems cause founders to crash",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Early-stage founders often have a working system but sabotage it with anger and interpersonal drama.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Like they're they're they're super angry and they hate themselves and they're not good with people that type of thing like they a lot of times they have the right system they execute it and then they crash themselves"
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Going from 1M to 10M means adding a backend of cross-sells and upsells (a value ladder) rather than starting new businesses.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "getting to 10 is multi-products right now an important note here is that you're not starting multiple businesses right it's gonna be cross sales and upsells"
+    },
+    {
+     "ts": "02:00",
+     "text": "So that's in another way is creating a value ladder. It's creating a it's creating a backend, right? It's what's the what's the next level of service that we can provide these people?"
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A higher LTV from a backend lets you afford new, costlier acquisition channels.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "You 5x your LTV and it becomes 5K over the lifespan and now you're at 500,000 a month. And then because you're at 500,000 a month, you can start going to another channel because you can afford to do it because your LTV is higher."
+    }
+   ]
+  },
+  {
+   "name": "Professionalize the business at 10 to 30 million",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "At around 10M you need HR, legal, accounting and IT, because the founder's special sauce dilutes and you become a target; every large business runs this way.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "then like the thing that made you special, your special sauce here, which may have been a lot of you as the founder, is it starts to get diluted out, right?"
+    },
+    {
+     "ts": "04:00",
+     "text": "but you know what every massive business in the world was started by a founder right who probably didn't like that and the reason big businesses run like business business big businesses is because it's the only way to run big businesses"
+    },
+    {
+     "ts": "04:00",
+     "text": "And so professionalizing the business, especially from HR, legal, and accounting standpoint, comes here. And then the IT systems, all right?"
+    }
+   ]
+  },
+  {
+   "name": "Stuck between 30 and 100 million",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "His own company stalled around 30M because it needs more entrepreneurial drive spread through the team, not just the founder's.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I mean we've been we did 28, 37, 32, I think the last three years. So we've just really been stuck at this level."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so what ends up having to happen is that at this level you actually have to have more souls. You have to have more people with the juju right more people who can drive growth who can take initiative and seize opportunities, right?"
+    }
+   ]
+  },
+  {
+   "name": "Hire intrapreneurs, not entrepreneurs",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "True entrepreneurs hired as employees either lose their drive and complain or leave with business; hire people who love driving growth but prefer a safe paycheck.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so I had to learn that one the hard way multiple times in our business, which is don't hire entrepreneurs. All right. What you want to do is find entrepreneurs. All right. These are people who really prefer this they love the entrepreneurial drive of like driving growth, driving change, taking initiatives, building out new things, innovating, right?"
+    }
+   ]
+  },
+  {
+   "name": "Core operations plus profit centers",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Structure the large company as a central operational core (HR, legal, IT, finance) with product lines as profit centers, each run by its own head, like sub-CEOs.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So this is your this is your your HR, right, legal, IT, finance, right? That's your that's your core, all right? That's the core opposite of business. That has to happen or everyone goes to jail, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "If you listen to Jeff Bezos talk about his directors, he actually calls them CEOs. Because he's like, oh, that's CEO of that business, that's CEO of that business."
+    },
+    {
+     "ts": "08:00",
+     "text": "because if you really think about it, what ends up happening is that your business becomes a conglomeration of smaller sub businesses, right?"
+    }
+   ]
+  },
+  {
+   "name": "New product lines from existing resources",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Add services similar to your core using existing skills and infrastructure rather than launching an unrelated business; the supplement company was the wrong order.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "ideally when you're enumerating these product lines is you want to use the existing resources that you have and capital and infrastructure to create products that are similar but different right"
+    },
+    {
+     "ts": "12:00",
+     "text": "Whereas when I started the supplement company, that was a huge undertaking that probably wasn't the wisest decision."
+    }
+   ]
+  },
+  {
+   "name": "Do not start a division without a true leader",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Don't run a new product division until you have a leader as smart as you; growth is slow because it is all about people.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so until you have a true leader, and I'm saying a true leader, this person has to be as smart as you are, all right? Running a new product division, I would not recommend doing it, which is why business growth is slow, because it's all about the people."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Finding good people is the entrepreneur's hardest problem; since no leader is perfect, hire people with some battery included.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Every entrepreneur's biggest problem is they can't find good people. It's the hardest problem in the world. And it's also because we need to be better people to attract better people and also manage better people."
+    },
+    {
+     "ts": "14:00",
+     "text": "But I am an imperfect leader and I'm an imperfect manager, and so I have to find people. that have a little bit of battery included to to get the result that we're looking for."
+    }
+   ]
+  }
+ ]
+}

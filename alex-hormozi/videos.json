@@ -1061,6 +1061,16 @@
   "source": "local-stt",
   "date": "2025-04-03"
  },
+ "MzAIP_WJ-jE": {
+  "title": "Brutally Honest Truths That Give You an Unfair Advantage in Life",
+  "duration_s": "2180",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=MzAIP_WJ-jE",
+  "file": "brutally-honest-truths-that-give-you-an-unfair-advantage-in-life_MzAIP_WJ-jE.md",
+  "source": "local-stt",
+  "date": "2025-04",
+  "date_approx": true
+ },
  "orMbq2LtzKE": {
   "title": "He Makes $600,000,000/Yr Selling Bacon",
   "duration_s": "5579",
@@ -1151,52 +1161,6 @@
   "source": "local-stt",
   "date": "2025-01-04"
  },
- "jzKpAtzKQ54": {
-  "title": "Business Owners: You NEED to Know This Number",
-  "duration_s": "1707",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=jzKpAtzKQ54",
-  "file": "business-owners-you-need-to-know-this-number_jzKpAtzKQ54.md",
-  "source": "local-stt",
-  "date": "2024-06-30"
- },
- "Z2tgZC_XkT4": {
-  "title": "How to 10x Your Business Overnight with Influencers",
-  "duration_s": "2625",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=Z2tgZC_XkT4",
-  "file": "how-to-10x-your-business-overnight-with-influencers_Z2tgZC_XkT4.md",
-  "source": "local-stt",
-  "date": "2024-05-01"
- },
- "GkL2KDOf2NM": {
-  "title": "Billionaire Recession Advice: Stop Investing in THIS (2023)",
-  "duration_s": "447",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=GkL2KDOf2NM",
-  "file": "billionaire-recession-advice-stop-investing-in-this-2023_GkL2KDOf2NM.md",
-  "source": "local-stt",
-  "date": "2022-10-30"
- },
- "2lA_A8BGRRs": {
-  "title": "How To Build Large Sales Teams (Starting from 0)",
-  "duration_s": "683",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=2lA_A8BGRRs",
-  "file": "how-to-build-large-sales-teams-starting-from-0_2lA_A8BGRRs.md",
-  "source": "local-stt",
-  "date": "2022-09-27"
- },
- "MzAIP_WJ-jE": {
-  "title": "Brutally Honest Truths That Give You an Unfair Advantage in Life",
-  "duration_s": "2180",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=MzAIP_WJ-jE",
-  "file": "brutally-honest-truths-that-give-you-an-unfair-advantage-in-life_MzAIP_WJ-jE.md",
-  "source": "local-stt",
-  "date": "2025-04",
-  "date_approx": true
- },
  "sBJppqCeFGI": {
   "title": "Building a $5,000,000 Business for a Stranger in 42 Mins",
   "duration_s": "2537",
@@ -1226,6 +1190,15 @@
   "source": "local-stt",
   "date": "2025-01",
   "date_approx": true
+ },
+ "jzKpAtzKQ54": {
+  "title": "Business Owners: You NEED to Know This Number",
+  "duration_s": "1707",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=jzKpAtzKQ54",
+  "file": "business-owners-you-need-to-know-this-number_jzKpAtzKQ54.md",
+  "source": "local-stt",
+  "date": "2024-06-30"
  },
  "HxEQCHpZzHk": {
   "title": "How to Grow Your Business SO Fast in 2026 It Feels ILLEGAL",
@@ -1667,6 +1640,15 @@
   "date": "2024-06",
   "date_approx": true
  },
+ "Z2tgZC_XkT4": {
+  "title": "How to 10x Your Business Overnight with Influencers",
+  "duration_s": "2625",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Z2tgZC_XkT4",
+  "file": "how-to-10x-your-business-overnight-with-influencers_Z2tgZC_XkT4.md",
+  "source": "local-stt",
+  "date": "2024-05-01"
+ },
  "nIk3DedjxJM": {
   "title": "\"I'm Broke, What Business Do I Start?\"",
   "duration_s": "1483",
@@ -1917,6 +1899,24 @@
   "date": "2024-05",
   "date_approx": true
  },
+ "I64gYLBrics": {
+  "title": "How to make SO much money it makes you sick",
+  "duration_s": "3141",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=I64gYLBrics",
+  "file": "how-to-make-so-much-money-it-makes-you-sick_I64gYLBrics.md",
+  "source": "local-stt",
+  "date": "2023-10-25"
+ },
+ "GkL2KDOf2NM": {
+  "title": "Billionaire Recession Advice: Stop Investing in THIS (2023)",
+  "duration_s": "447",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=GkL2KDOf2NM",
+  "file": "billionaire-recession-advice-stop-investing-in-this-2023_GkL2KDOf2NM.md",
+  "source": "local-stt",
+  "date": "2022-10-30"
+ },
  "HVOubeXUcx0": {
   "title": "How I Gained 7.8 Million Followers In 40 Months (6 Key Lessons)",
   "duration_s": "2732",
@@ -1924,7 +1924,7 @@
   "url": "https://www.youtube.com/watch?v=HVOubeXUcx0",
   "file": "how-i-gained-7-8-million-followers-in-40-months-6-key-lessons_HVOubeXUcx0.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "sPkMHh8zTMI": {
@@ -1934,7 +1934,7 @@
   "url": "https://www.youtube.com/watch?v=sPkMHh8zTMI",
   "file": "7-ways-to-get-people-to-buy-more-times_sPkMHh8zTMI.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "VQM3DrnVTcs": {
@@ -1944,7 +1944,7 @@
   "url": "https://www.youtube.com/watch?v=VQM3DrnVTcs",
   "file": "100m-ceo-explains-how-to-build-a-brand-in-2024_VQM3DrnVTcs.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "IFpHasZ7jN4": {
@@ -1954,7 +1954,7 @@
   "url": "https://www.youtube.com/watch?v=IFpHasZ7jN4",
   "file": "54-1-of-people-who-try-this-make-their-1st-dollar-online_IFpHasZ7jN4.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "oys_fv25SYM": {
@@ -1964,7 +1964,7 @@
   "url": "https://www.youtube.com/watch?v=oys_fv25SYM",
   "file": "advice-i-wish-someone-gave-me-when-i-was-broke_oys_fv25SYM.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "tdLLGKoBojo": {
@@ -1974,7 +1974,7 @@
   "url": "https://www.youtube.com/watch?v=tdLLGKoBojo",
   "file": "i-lost-100-million-here-s-what-i-learned_tdLLGKoBojo.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "M4evdxF5G0s": {
@@ -1984,7 +1984,7 @@
   "url": "https://www.youtube.com/watch?v=M4evdxF5G0s",
   "file": "watch-this-if-you-want-to-find-your-purpose-in-life_M4evdxF5G0s.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "UxQJ64BNuco": {
@@ -1994,7 +1994,7 @@
   "url": "https://www.youtube.com/watch?v=UxQJ64BNuco",
   "file": "the-alex-hormozi-guide-to-haters-revealed_UxQJ64BNuco.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "oK2_u-uS_Bo": {
@@ -2004,7 +2004,7 @@
   "url": "https://www.youtube.com/watch?v=oK2_u-uS_Bo",
   "file": "money-lessons-i-learned-in-marriage_oK2_u-uS_Bo.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "nxL4ZfVqKLI": {
@@ -2014,7 +2014,7 @@
   "url": "https://www.youtube.com/watch?v=nxL4ZfVqKLI",
   "file": "seriously-watch-this-before-you-go-to-college_nxL4ZfVqKLI.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "5JLqmQlGG0U": {
@@ -2024,7 +2024,7 @@
   "url": "https://www.youtube.com/watch?v=5JLqmQlGG0U",
   "file": "if-i-wanted-to-get-rich-and-famous-this-is-what-i-d-do_5JLqmQlGG0U.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "jiCGLDhUCHY": {
@@ -2034,7 +2034,7 @@
   "url": "https://www.youtube.com/watch?v=jiCGLDhUCHY",
   "file": "if-i-were-single-and-starting-over-this-is-what-i-would-do_jiCGLDhUCHY.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "YZdE8U5eD_s": {
@@ -2044,7 +2044,7 @@
   "url": "https://www.youtube.com/watch?v=YZdE8U5eD_s",
   "file": "if-you-want-to-start-a-business-in-2024-watch-this-interview_YZdE8U5eD_s.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "pt50QF6al8g": {
@@ -2054,7 +2054,7 @@
   "url": "https://www.youtube.com/watch?v=pt50QF6al8g",
   "file": "brutally-honest-advice-to-build-your-confidence_pt50QF6al8g.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "3aAbKVSFP6k": {
@@ -2064,7 +2064,7 @@
   "url": "https://www.youtube.com/watch?v=3aAbKVSFP6k",
   "file": "getting-rich-isn-t-fun-ep-014_3aAbKVSFP6k.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "0_Gf5v8DEMY": {
@@ -2074,7 +2074,7 @@
   "url": "https://www.youtube.com/watch?v=0_Gf5v8DEMY",
   "file": "i-helped-business-owners-overcome-their-fear-of-failure_0_Gf5v8DEMY.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "DiQ3N8F1Hl8": {
@@ -2084,7 +2084,7 @@
   "url": "https://www.youtube.com/watch?v=DiQ3N8F1Hl8",
   "file": "brutally-honest-advice-to-my-poorer-younger-self_DiQ3N8F1Hl8.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "hGX_z5rXRlU": {
@@ -2094,7 +2094,7 @@
   "url": "https://www.youtube.com/watch?v=hGX_z5rXRlU",
   "file": "the-alex-hormozi-cookbook-revealed_hGX_z5rXRlU.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "hCgr7jT7JLA": {
@@ -2104,7 +2104,7 @@
   "url": "https://www.youtube.com/watch?v=hCgr7jT7JLA",
   "file": "answering-juicy-questions-about-our-relationship_hCgr7jT7JLA.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "QGcjweehrvU": {
@@ -2114,7 +2114,7 @@
   "url": "https://www.youtube.com/watch?v=QGcjweehrvU",
   "file": "million-dollar-equations_QGcjweehrvU.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "-NLqtk4F4oY": {
@@ -2124,7 +2124,7 @@
   "url": "https://www.youtube.com/watch?v=-NLqtk4F4oY",
   "file": "charlie-munger-changed-my-life-8-lessons_-NLqtk4F4oY.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "MNll1BaskLA": {
@@ -2134,7 +2134,7 @@
   "url": "https://www.youtube.com/watch?v=MNll1BaskLA",
   "file": "how-to-win-at-anything_MNll1BaskLA.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "Tu6YDG0AZ5k": {
@@ -2144,7 +2144,7 @@
   "url": "https://www.youtube.com/watch?v=Tu6YDG0AZ5k",
   "file": "i-m-facing-a-billion-dollar-decision-ep-012_Tu6YDG0AZ5k.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "OvEfWrDOfNk": {
@@ -2154,7 +2154,7 @@
   "url": "https://www.youtube.com/watch?v=OvEfWrDOfNk",
   "file": "why-i-don-t-go-home-for-the-holidays_OvEfWrDOfNk.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "CaiLcj6tzBQ": {
@@ -2164,7 +2164,7 @@
   "url": "https://www.youtube.com/watch?v=CaiLcj6tzBQ",
   "file": "the-business-model-that-s-so-simple-anyone-can-try-it_CaiLcj6tzBQ.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "U_s0ekwPK5g": {
@@ -2174,7 +2174,7 @@
   "url": "https://www.youtube.com/watch?v=U_s0ekwPK5g",
   "file": "81-minutes-of-money-making-advice-you-needed-to-know-yesterday_U_s0ekwPK5g.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "ABOd589OyTM": {
@@ -2184,7 +2184,7 @@
   "url": "https://www.youtube.com/watch?v=ABOd589OyTM",
   "file": "my-full-body-workout-with-chris-williamson_ABOd589OyTM.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "VBoRLJimVzc": {
@@ -2194,7 +2194,7 @@
   "url": "https://www.youtube.com/watch?v=VBoRLJimVzc",
   "file": "if-i-wanted-to-become-a-millionaire-in-2024-this-is-what-i-d-do-full-b_VBoRLJimVzc.md",
   "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "mHrAjWni65E": {
@@ -2204,17 +2204,7 @@
   "url": "https://www.youtube.com/watch?v=mHrAjWni65E",
   "file": "how-to-get-rich-this-black-friday_mHrAjWni65E.md",
   "source": "local-stt",
-  "date": "2022-10",
-  "date_approx": true
- },
- "I64gYLBrics": {
-  "title": "How to make SO much money it makes you sick",
-  "duration_s": "3141",
-  "type": "videos",
-  "url": "https://www.youtube.com/watch?v=I64gYLBrics",
-  "file": "how-to-make-so-much-money-it-makes-you-sick_I64gYLBrics.md",
-  "source": "local-stt",
-  "date": "2022-10",
+  "date": "2023-10",
   "date_approx": true
  },
  "ln24y0FPJHo": {
@@ -2777,6 +2767,15 @@
   "date": "2022-10",
   "date_approx": true
  },
+ "2lA_A8BGRRs": {
+  "title": "How To Build Large Sales Teams (Starting from 0)",
+  "duration_s": "683",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=2lA_A8BGRRs",
+  "file": "how-to-build-large-sales-teams-starting-from-0_2lA_A8BGRRs.md",
+  "source": "local-stt",
+  "date": "2022-09-27"
+ },
  "7sLXhCDRaV8": {
   "title": "10 Different Ways To Break Down Making $1 Million",
   "duration_s": "447",
@@ -2844,7 +2843,7 @@
   "url": "https://www.youtube.com/watch?v=-TOYJHax5x8",
   "file": "how-i-wrote-a-1-bestseller-with-0-and-no-publisher_-TOYJHax5x8.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "JsXZzgD_k9k": {
@@ -2854,7 +2853,7 @@
   "url": "https://www.youtube.com/watch?v=JsXZzgD_k9k",
   "file": "this-one-thing-will-make-you-a-better-entrepreneur_JsXZzgD_k9k.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "bx48qPlaGvE": {
@@ -2864,7 +2863,7 @@
   "url": "https://www.youtube.com/watch?v=bx48qPlaGvE",
   "file": "my-best-sales-tactic-to-make-a-ton-of-money_bx48qPlaGvE.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "7DKXLasU4Kg": {
@@ -2874,7 +2873,7 @@
   "url": "https://www.youtube.com/watch?v=7DKXLasU4Kg",
   "file": "how-to-never-feel-stressed-again_7DKXLasU4Kg.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "yEKu6q0W3gs": {
@@ -2884,7 +2883,7 @@
   "url": "https://www.youtube.com/watch?v=yEKu6q0W3gs",
   "file": "how-to-make-a-ton-of-money-in-just-a-few-minutes_yEKu6q0W3gs.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "_ArQlwPvGUA": {
@@ -2894,7 +2893,7 @@
   "url": "https://www.youtube.com/watch?v=_ArQlwPvGUA",
   "file": "a-magic-business-genie-grants-you-3-wishes__ArQlwPvGUA.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "PFKGHL1MqkU": {
@@ -2904,7 +2903,7 @@
   "url": "https://www.youtube.com/watch?v=PFKGHL1MqkU",
   "file": "investor-3min-morning-routine-it-just-works_PFKGHL1MqkU.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "7ITff1fIbSc": {
@@ -2914,7 +2913,7 @@
   "url": "https://www.youtube.com/watch?v=7ITff1fIbSc",
   "file": "how-to-grow-an-audience-if-you-have-0-followers_7ITff1fIbSc.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "5RiR6cBLkFg": {
@@ -2924,7 +2923,7 @@
   "url": "https://www.youtube.com/watch?v=5RiR6cBLkFg",
   "file": "why-you-should-quit-college_5RiR6cBLkFg.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "Q2JCTCQzgKM": {
@@ -2934,7 +2933,7 @@
   "url": "https://www.youtube.com/watch?v=Q2JCTCQzgKM",
   "file": "from-rock-bottom-to-breakthrough-if-you-re-feeling-down-watch-this_Q2JCTCQzgKM.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "LMlbWtUFa4E": {
@@ -2944,7 +2943,7 @@
   "url": "https://www.youtube.com/watch?v=LMlbWtUFa4E",
   "file": "how-billionaires-make-their-billions_LMlbWtUFa4E.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "LvHDT0ZxSmw": {
@@ -2954,7 +2953,7 @@
   "url": "https://www.youtube.com/watch?v=LvHDT0ZxSmw",
   "file": "launch-a-physical-product-brand-the-right-way_LvHDT0ZxSmw.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "dZ7xeVCYC5M": {
@@ -2964,7 +2963,7 @@
   "url": "https://www.youtube.com/watch?v=dZ7xeVCYC5M",
   "file": "how-i-would-invest-1000-if-i-were-in-my-20s_dZ7xeVCYC5M.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "hrp3ehx_lJM": {
@@ -2974,7 +2973,7 @@
   "url": "https://www.youtube.com/watch?v=hrp3ehx_lJM",
   "file": "how-i-hacked-my-brain-to-feel-gratitude-all-the-time_hrp3ehx_lJM.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "MD5-HByRxoA": {
@@ -2984,7 +2983,7 @@
   "url": "https://www.youtube.com/watch?v=MD5-HByRxoA",
   "file": "1-2m-followers-in-6-months-my-content-marketing-strategy-revealed_MD5-HByRxoA.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "JDkiAxSd5Ms": {
@@ -2994,7 +2993,7 @@
   "url": "https://www.youtube.com/watch?v=JDkiAxSd5Ms",
   "file": "my-employees-don-t-take-my-business-serious-why_JDkiAxSd5Ms.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "JShQ8BX08rs": {
@@ -3004,7 +3003,7 @@
   "url": "https://www.youtube.com/watch?v=JShQ8BX08rs",
   "file": "10-keys-to-a-terrible-business-partnership-guaranteed_JShQ8BX08rs.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "NA61omfYgvI": {
@@ -3014,7 +3013,7 @@
   "url": "https://www.youtube.com/watch?v=NA61omfYgvI",
   "file": "applying-100m-offers-to-e-commerce-i-m-pissed_NA61omfYgvI.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "IMowPVgcWbA": {
@@ -3024,7 +3023,7 @@
   "url": "https://www.youtube.com/watch?v=IMowPVgcWbA",
   "file": "the-simple-managerial-framework-that-changed-my-business_IMowPVgcWbA.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "EUW3rMp-Uvg": {
@@ -3034,7 +3033,7 @@
   "url": "https://www.youtube.com/watch?v=EUW3rMp-Uvg",
   "file": "biggest-mistake-that-stopped-me-from-getting-past-30m_EUW3rMp-Uvg.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "A9qHKjFPJ-E": {
@@ -3044,7 +3043,7 @@
   "url": "https://www.youtube.com/watch?v=A9qHKjFPJ-E",
   "file": "2-types-of-business-risk-and-the-one-i-choose-every-time_A9qHKjFPJ-E.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "To8jcTDwcxc": {
@@ -3054,7 +3053,7 @@
   "url": "https://www.youtube.com/watch?v=To8jcTDwcxc",
   "file": "why-i-chose-to-disappoint-my-dad_To8jcTDwcxc.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "6nkoXslz_pI": {
@@ -3064,7 +3063,7 @@
   "url": "https://www.youtube.com/watch?v=6nkoXslz_pI",
   "file": "why-i-don-t-follow-my-feelings_6nkoXslz_pI.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "AGCtZmgJ1JA": {
@@ -3074,7 +3073,7 @@
   "url": "https://www.youtube.com/watch?v=AGCtZmgJ1JA",
   "file": "how-i-learned-to-sell-mindset-training_AGCtZmgJ1JA.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "x1CtbsEqxW0": {
@@ -3084,7 +3083,7 @@
   "url": "https://www.youtube.com/watch?v=x1CtbsEqxW0",
   "file": "i-lived-on-0-income-for-3-years-growing-my-business_x1CtbsEqxW0.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "Ul87yrDKZ78": {
@@ -3094,7 +3093,7 @@
   "url": "https://www.youtube.com/watch?v=Ul87yrDKZ78",
   "file": "how-to-close-the-sale-when-the-prospect-says-i-left-my-wallet-at-home_Ul87yrDKZ78.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "OVhNSzFSoZs": {
@@ -3104,7 +3103,7 @@
   "url": "https://www.youtube.com/watch?v=OVhNSzFSoZs",
   "file": "100m-ceo-shares-the-secret-to-the-fastest-road-to-financial-freedom_OVhNSzFSoZs.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "WsYgWC7NmO8": {
@@ -3114,7 +3113,7 @@
   "url": "https://www.youtube.com/watch?v=WsYgWC7NmO8",
   "file": "top-10-fast-business-lessons-from-my-last-10-years_WsYgWC7NmO8.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "pmxzhyF0NrE": {
@@ -3124,7 +3123,7 @@
   "url": "https://www.youtube.com/watch?v=pmxzhyF0NrE",
   "file": "2-signs-that-you-will-become-wealthy-one-day_pmxzhyF0NrE.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "WrCt0R3FBFs": {
@@ -3134,7 +3133,7 @@
   "url": "https://www.youtube.com/watch?v=WrCt0R3FBFs",
   "file": "how-i-built-a-1-2m-follower-audience-in-6-months_WrCt0R3FBFs.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
   "date_approx": true
  },
  "FXzDLLdxsCk": {
@@ -3144,7 +3143,1915 @@
   "url": "https://www.youtube.com/watch?v=FXzDLLdxsCk",
   "file": "100m-ceo-teaches-the-quickest-way-to-increase-revenue-without-more-mar_FXzDLLdxsCk.md",
   "source": "local-stt",
-  "date": "2022-09",
+  "date": "2022-05",
+  "date_approx": true
+ },
+ "XwZH-lOKG9c": {
+  "title": "KEYNOTE: Small To BIG. The Big 4 Customer Acquisition Models.",
+  "duration_s": "5265",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=XwZH-lOKG9c",
+  "file": "keynote-small-to-big-the-big-4-customer-acquisition-models_XwZH-lOKG9c.md",
+  "source": "local-stt",
+  "date": "2022-05-17"
+ },
+ "rl_IkHyKHJI": {
+  "title": "Why losing friends is normal...",
+  "duration_s": "720",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=rl_IkHyKHJI",
+  "file": "why-losing-friends-is-normal_rl_IkHyKHJI.md",
+  "source": "local-stt",
+  "date": "2022-05-13"
+ },
+ "pWbSl7d0tEc": {
+  "title": "I sold 8 businesses by age 32 [here’s how]",
+  "duration_s": "2543",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=pWbSl7d0tEc",
+  "file": "i-sold-8-businesses-by-age-32-here-s-how_pWbSl7d0tEc.md",
+  "source": "local-stt",
+  "date": "2022-05-11"
+ },
+ "QQGHCG8d1So": {
+  "title": "I emailed myself all of my failures for the last 5 years...this is what I learned..",
+  "duration_s": "3367",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=QQGHCG8d1So",
+  "file": "i-emailed-myself-all-of-my-failures-for-the-last-5-years-this-is-what-_QQGHCG8d1So.md",
+  "source": "local-stt",
+  "date": "2022-05-06"
+ },
+ "NcD2t9qt-fM": {
+  "title": "The Best SALES TRAINING On The Internet",
+  "duration_s": "4999",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=NcD2t9qt-fM",
+  "file": "the-best-sales-training-on-the-internet_NcD2t9qt-fM.md",
+  "source": "local-stt",
+  "date": "2022-05-03"
+ },
+ "yr1DrcPCKEg": {
+  "title": "How the ULTRA WEALTHY get loans to buy cool stuff...",
+  "duration_s": "450",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=yr1DrcPCKEg",
+  "file": "how-the-ultra-wealthy-get-loans-to-buy-cool-stuff_yr1DrcPCKEg.md",
+  "source": "local-stt",
+  "date": "2022-04-28"
+ },
+ "WRW7eY6K4Jo": {
+  "title": "They lied to you: Why Punishment DOESN'T WORK..",
+  "duration_s": "505",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=WRW7eY6K4Jo",
+  "file": "they-lied-to-you-why-punishment-doesn-t-work_WRW7eY6K4Jo.md",
+  "source": "local-stt",
+  "date": "2022-04-25"
+ },
+ "9ySuYdJ0H4s": {
+  "title": "REPROGRAM your mind to be rich in 22 minutes....",
+  "duration_s": "1320",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=9ySuYdJ0H4s",
+  "file": "reprogram-your-mind-to-be-rich-in-22-minutes_9ySuYdJ0H4s.md",
+  "source": "local-stt",
+  "date": "2022-04-22"
+ },
+ "kzKxrifSMNg": {
+  "title": "How the best entrepreneurs REDEFINE reality..",
+  "duration_s": "847",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=kzKxrifSMNg",
+  "file": "how-the-best-entrepreneurs-redefine-reality_kzKxrifSMNg.md",
+  "source": "local-stt",
+  "date": "2022-04-20"
+ },
+ "bP_rsdO3hWM": {
+  "title": "Why selfcare makes you poor & fragile [trigger warning]",
+  "duration_s": "227",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bP_rsdO3hWM",
+  "file": "why-selfcare-makes-you-poor-fragile-trigger-warning_bP_rsdO3hWM.md",
+  "source": "local-stt",
+  "date": "2022-04-08"
+ },
+ "FNJpJG-sSXM": {
+  "title": "Biden's tax plan.....",
+  "duration_s": "1228",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=FNJpJG-sSXM",
+  "file": "biden-s-tax-plan_FNJpJG-sSXM.md",
+  "source": "local-stt",
+  "date": "2022-04-06"
+ },
+ "pw1PcHfYP2w": {
+  "title": "Starting a software company is a TERRIBLE F@#$ING IDEA... [TRIGGER WARNING]",
+  "duration_s": "647",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=pw1PcHfYP2w",
+  "file": "starting-a-software-company-is-a-terrible-f-ing-idea-trigger-warning_pw1PcHfYP2w.md",
+  "source": "local-stt",
+  "date": "2022-04-04"
+ },
+ "_33XVdvO4Gc": {
+  "title": "The day when everything changed for me...",
+  "duration_s": "625",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_33XVdvO4Gc",
+  "file": "the-day-when-everything-changed-for-me__33XVdvO4Gc.md",
+  "source": "local-stt",
+  "date": "2022-03-30"
+ },
+ "-Pz0NpcILOY": {
+  "title": "I increased my wealth EXPONENTIALLY using the power of INVERSE thinking...",
+  "duration_s": "1020",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=-Pz0NpcILOY",
+  "file": "i-increased-my-wealth-exponentially-using-the-power-of-inverse-thinkin_-Pz0NpcILOY.md",
+  "source": "local-stt",
+  "date": "2022-03-28"
+ },
+ "aOq1Hdz0w3k": {
+  "title": "What I look for to invest in companies [no bs]",
+  "duration_s": "730",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=aOq1Hdz0w3k",
+  "file": "what-i-look-for-to-invest-in-companies-no-bs_aOq1Hdz0w3k.md",
+  "source": "local-stt",
+  "date": "2022-03-25"
+ },
+ "MwhsM7qijy8": {
+  "title": "6 Ways Small Businesses Beat Big(ger) Competitors...",
+  "duration_s": "706",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=MwhsM7qijy8",
+  "file": "6-ways-small-businesses-beat-big-ger-competitors_MwhsM7qijy8.md",
+  "source": "local-stt",
+  "date": "2022-03-23"
+ },
+ "RBR4BwOVNvs": {
+  "title": "I sold everything",
+  "duration_s": "1348",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=RBR4BwOVNvs",
+  "file": "i-sold-everything_RBR4BwOVNvs.md",
+  "source": "local-stt",
+  "date": "2022-03-21"
+ },
+ "Jv3GmZ9Odko": {
+  "title": "What Millionaires Know That You Don't",
+  "duration_s": "506",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Jv3GmZ9Odko",
+  "file": "what-millionaires-know-that-you-don-t_Jv3GmZ9Odko.md",
+  "source": "local-stt",
+  "date": "2022-03-18"
+ },
+ "bHnVItVGJPA": {
+  "title": "$100M Salesman Reveals #1 Persuasion Hack",
+  "duration_s": "705",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bHnVItVGJPA",
+  "file": "100m-salesman-reveals-1-persuasion-hack_bHnVItVGJPA.md",
+  "source": "local-stt",
+  "date": "2022-03-16"
+ },
+ "55H71isO_Bo": {
+  "title": "I will never lose sleep again after learning this..",
+  "duration_s": "1689",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=55H71isO_Bo",
+  "file": "i-will-never-lose-sleep-again-after-learning-this_55H71isO_Bo.md",
+  "source": "local-stt",
+  "date": "2022-03-14"
+ },
+ "YaNX49ygr0I": {
+  "title": "How to get what you want...",
+  "duration_s": "962",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=YaNX49ygr0I",
+  "file": "how-to-get-what-you-want_YaNX49ygr0I.md",
+  "source": "local-stt",
+  "date": "2022-03-11"
+ },
+ "sij16VKQL2M": {
+  "title": "The biggest mistake in your 20's that will make you poor in your 30's",
+  "duration_s": "334",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=sij16VKQL2M",
+  "file": "the-biggest-mistake-in-your-20-s-that-will-make-you-poor-in-your-30-s_sij16VKQL2M.md",
+  "source": "local-stt",
+  "date": "2022-03-09"
+ },
+ "Ec41cSp_tWc": {
+  "title": "Why direct response marketers get rich...not wealthy",
+  "duration_s": "973",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Ec41cSp_tWc",
+  "file": "why-direct-response-marketers-get-rich-not-wealthy_Ec41cSp_tWc.md",
+  "source": "local-stt",
+  "date": "2022-03-07"
+ },
+ "j536U19iTwk": {
+  "title": "Want to be rich? Stop letting THIS affect you...",
+  "duration_s": "782",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=j536U19iTwk",
+  "file": "want-to-be-rich-stop-letting-this-affect-you_j536U19iTwk.md",
+  "source": "local-stt",
+  "date": "2022-03-04"
+ },
+ "kX2EJSwOCug": {
+  "title": "If you think like this, you will stay poor and unhappy...",
+  "duration_s": "614",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=kX2EJSwOCug",
+  "file": "if-you-think-like-this-you-will-stay-poor-and-unhappy_kX2EJSwOCug.md",
+  "source": "local-stt",
+  "date": "2022-03-02"
+ },
+ "-TydwZMX8wM": {
+  "title": "How society fools the poor with \"work/life balance\"",
+  "duration_s": "586",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=-TydwZMX8wM",
+  "file": "how-society-fools-the-poor-with-work-life-balance_-TydwZMX8wM.md",
+  "source": "local-stt",
+  "date": "2022-02-28"
+ },
+ "7NqsFh5ej0w": {
+  "title": "The first 5 hires EVERY entrepreneur should make...or go broke...",
+  "duration_s": "525",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=7NqsFh5ej0w",
+  "file": "the-first-5-hires-every-entrepreneur-should-make-or-go-broke_7NqsFh5ej0w.md",
+  "source": "local-stt",
+  "date": "2022-02-23"
+ },
+ "VgEvIIpDYG8": {
+  "title": "The 10 Minute MILLIONAIRE entrepreneur advice for people starting from ZERO",
+  "duration_s": "642",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=VgEvIIpDYG8",
+  "file": "the-10-minute-millionaire-entrepreneur-advice-for-people-starting-from_VgEvIIpDYG8.md",
+  "source": "local-stt",
+  "date": "2022-02-21"
+ },
+ "kW2vDMAmlPI": {
+  "title": "$100M CEO: How I know who to trust...",
+  "duration_s": "855",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=kW2vDMAmlPI",
+  "file": "100m-ceo-how-i-know-who-to-trust_kW2vDMAmlPI.md",
+  "source": "local-stt",
+  "date": "2022-02-16"
+ },
+ "_gcqwupsza8": {
+  "title": "I Sold My Company at 31: My Detailed Breakdown of the Decision",
+  "duration_s": "1985",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_gcqwupsza8",
+  "file": "i-sold-my-company-at-31-my-detailed-breakdown-of-the-decision__gcqwupsza8.md",
+  "source": "local-stt",
+  "date": "2022-02-14"
+ },
+ "lRyGIzW9d9k": {
+  "title": "The anti-routine...[what billionaires use to win]",
+  "duration_s": "669",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=lRyGIzW9d9k",
+  "file": "the-anti-routine-what-billionaires-use-to-win_lRyGIzW9d9k.md",
+  "source": "local-stt",
+  "date": "2022-02-07"
+ },
+ "2tHlHWgDRdQ": {
+  "title": "The reason you are not successful...",
+  "duration_s": "798",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=2tHlHWgDRdQ",
+  "file": "the-reason-you-are-not-successful_2tHlHWgDRdQ.md",
+  "source": "local-stt",
+  "date": "2022-02-04"
+ },
+ "oi7bnS8uyJM": {
+  "title": "30 Minutes of sales training that will explode your business in 2022",
+  "duration_s": "1875",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=oi7bnS8uyJM",
+  "file": "30-minutes-of-sales-training-that-will-explode-your-business-in-2022_oi7bnS8uyJM.md",
+  "source": "local-stt",
+  "date": "2022-01-21"
+ },
+ "okA9Yt2KZuk": {
+  "title": "How I Scaled My Sales Team [Compensation, Recruiting & Training]",
+  "duration_s": "4179",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=okA9Yt2KZuk",
+  "file": "how-i-scaled-my-sales-team-compensation-recruiting-training_okA9Yt2KZuk.md",
+  "source": "local-stt",
+  "date": "2022-01-19"
+ },
+ "qxQIcDrre1E": {
+  "title": "Watch these 55 minutes if you want to be a millionaire in 2022..",
+  "duration_s": "3218",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=qxQIcDrre1E",
+  "file": "watch-these-55-minutes-if-you-want-to-be-a-millionaire-in-2022_qxQIcDrre1E.md",
+  "source": "local-stt",
+  "date": "2021-12-31"
+ },
+ "_8olk4-VFP8": {
+  "title": "7 figure CONFIDENTIAL meeting LEAKED - business growth STRATEGY exposed...",
+  "duration_s": "644",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_8olk4-VFP8",
+  "file": "7-figure-confidential-meeting-leaked-business-growth-strategy-exposed__8olk4-VFP8.md",
+  "source": "local-stt",
+  "date": "2021-12-22"
+ },
+ "eVY4Zo-hpqU": {
+  "title": "How I Put Out So Much Content Despite Being Part-Time",
+  "duration_s": "708",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=eVY4Zo-hpqU",
+  "file": "how-i-put-out-so-much-content-despite-being-part-time_eVY4Zo-hpqU.md",
+  "source": "local-stt",
+  "date": "2021-12-20"
+ },
+ "oW6JkqL6sdM": {
+  "title": "A DOER's approach to PROCRASTINATION",
+  "duration_s": "600",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=oW6JkqL6sdM",
+  "file": "a-doer-s-approach-to-procrastination_oW6JkqL6sdM.md",
+  "source": "local-stt",
+  "date": "2021-12-17"
+ },
+ "AH_R5cZNFFc": {
+  "title": "*REVEALED* Compensation plans that ACTUALLY WORK...",
+  "duration_s": "422",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=AH_R5cZNFFc",
+  "file": "revealed-compensation-plans-that-actually-work_AH_R5cZNFFc.md",
+  "source": "local-stt",
+  "date": "2021-12-15"
+ },
+ "SbZFTPJ9KZU": {
+  "title": "The 4 RAREST skills on earth that make BILLIONAIRES...",
+  "duration_s": "583",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=SbZFTPJ9KZU",
+  "file": "the-4-rarest-skills-on-earth-that-make-billionaires_SbZFTPJ9KZU.md",
+  "source": "local-stt",
+  "date": "2021-12-13"
+ },
+ "7YMjZgr7sHM": {
+  "title": "$100M CEO: \"How to make the HARD decisions that change your life\"",
+  "duration_s": "567",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=7YMjZgr7sHM",
+  "file": "100m-ceo-how-to-make-the-hard-decisions-that-change-your-life_7YMjZgr7sHM.md",
+  "source": "local-stt",
+  "date": "2021-12-10"
+ },
+ "o7R_K6LwKNk": {
+  "title": "$100M CEO: \"Why therapists failed me...\" [language warning]",
+  "duration_s": "947",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=o7R_K6LwKNk",
+  "file": "100m-ceo-why-therapists-failed-me-language-warning_o7R_K6LwKNk.md",
+  "source": "local-stt",
+  "date": "2021-12-08"
+ },
+ "ahslH-8qoFY": {
+  "title": "The Truth About Retiring At Age 31",
+  "duration_s": "810",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ahslH-8qoFY",
+  "file": "the-truth-about-retiring-at-age-31_ahslH-8qoFY.md",
+  "source": "local-stt",
+  "date": "2021-12-06"
+ },
+ "gN--zZi3Nfc": {
+  "title": "Why entrepreneurs stay broke and sad [trigger warning]",
+  "duration_s": "854",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=gN--zZi3Nfc",
+  "file": "why-entrepreneurs-stay-broke-and-sad-trigger-warning_gN--zZi3Nfc.md",
+  "source": "local-stt",
+  "date": "2021-12-03"
+ },
+ "F3NyhOtRpOE": {
+  "title": "GROWTH LEVERS: Big Business Owner Explains Real World Tactics That Work",
+  "duration_s": "2897",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=F3NyhOtRpOE",
+  "file": "growth-levers-big-business-owner-explains-real-world-tactics-that-work_F3NyhOtRpOE.md",
+  "source": "local-stt",
+  "date": "2021-12-01"
+ },
+ "GDqmlwY_uj4": {
+  "title": "How I find MILLION DOLLAR opportunities...",
+  "duration_s": "709",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=GDqmlwY_uj4",
+  "file": "how-i-find-million-dollar-opportunities_GDqmlwY_uj4.md",
+  "source": "local-stt",
+  "date": "2021-11-29"
+ },
+ "52tcB5FopAg": {
+  "title": "How wealthy people avoid paying taxes..my new plan",
+  "duration_s": "489",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=52tcB5FopAg",
+  "file": "how-wealthy-people-avoid-paying-taxes-my-new-plan_52tcB5FopAg.md",
+  "source": "local-stt",
+  "date": "2021-11-26"
+ },
+ "cX7cCA3Be8A": {
+  "title": "The 4 Tiny Habits That Made Me The Most Money",
+  "duration_s": "953",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=cX7cCA3Be8A",
+  "file": "the-4-tiny-habits-that-made-me-the-most-money_cX7cCA3Be8A.md",
+  "source": "local-stt",
+  "date": "2021-11-24"
+ },
+ "sGHbp0Vr1dQ": {
+  "title": "Why I don't go home for the holidays",
+  "duration_s": "1181",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=sGHbp0Vr1dQ",
+  "file": "why-i-don-t-go-home-for-the-holidays_sGHbp0Vr1dQ.md",
+  "source": "local-stt",
+  "date": "2021-11-22"
+ },
+ "PArqypiHcyQ": {
+  "title": "IMPORTANT: How to get more sex and increase your revenue...(this works)",
+  "duration_s": "777",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=PArqypiHcyQ",
+  "file": "important-how-to-get-more-sex-and-increase-your-revenue-this-works_PArqypiHcyQ.md",
+  "source": "local-stt",
+  "date": "2021-11-19"
+ },
+ "6ZEZWuVC8-8": {
+  "title": "Millionaire explains why time is NOT the most precious resource...",
+  "duration_s": "1063",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=6ZEZWuVC8-8",
+  "file": "millionaire-explains-why-time-is-not-the-most-precious-resource_6ZEZWuVC8-8.md",
+  "source": "local-stt",
+  "date": "2021-11-17"
+ },
+ "Lxp-e5NionA": {
+  "title": "How I recruit the best employees in the world...",
+  "duration_s": "554",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Lxp-e5NionA",
+  "file": "how-i-recruit-the-best-employees-in-the-world_Lxp-e5NionA.md",
+  "source": "local-stt",
+  "date": "2021-11-15"
+ },
+ "EZLQzR-_83A": {
+  "title": "The first product you must sell in a new business...",
+  "duration_s": "526",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=EZLQzR-_83A",
+  "file": "the-first-product-you-must-sell-in-a-new-business_EZLQzR-_83A.md",
+  "source": "local-stt",
+  "date": "2021-11-12"
+ },
+ "y3T4GqoH0Us": {
+  "title": "How I became #1 in a \"saturated\" industry in my 20s...",
+  "duration_s": "763",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=y3T4GqoH0Us",
+  "file": "how-i-became-1-in-a-saturated-industry-in-my-20s_y3T4GqoH0Us.md",
+  "source": "local-stt",
+  "date": "2021-11-10"
+ },
+ "ErWpi_91b70": {
+  "title": "Why daily routines make you poor & fragile [trigger warning]",
+  "duration_s": "609",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ErWpi_91b70",
+  "file": "why-daily-routines-make-you-poor-fragile-trigger-warning_ErWpi_91b70.md",
+  "source": "local-stt",
+  "date": "2021-11-08"
+ },
+ "RsXcCjLtnsA": {
+  "title": "How I make friends with BILLIONAIRES [5 Steps]",
+  "duration_s": "391",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=RsXcCjLtnsA",
+  "file": "how-i-make-friends-with-billionaires-5-steps_RsXcCjLtnsA.md",
+  "source": "local-stt",
+  "date": "2021-11-05"
+ },
+ "gZvW1Hghv6U": {
+  "title": "the brutal truth behind passive income",
+  "duration_s": "654",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=gZvW1Hghv6U",
+  "file": "the-brutal-truth-behind-passive-income_gZvW1Hghv6U.md",
+  "source": "local-stt",
+  "date": "2021-11-03"
+ },
+ "aOUK4DG0-kM": {
+  "title": "This first hire nearly bankrupt me...but was worth it..",
+  "duration_s": "371",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=aOUK4DG0-kM",
+  "file": "this-first-hire-nearly-bankrupt-me-but-was-worth-it_aOUK4DG0-kM.md",
+  "source": "local-stt",
+  "date": "2021-11-01"
+ },
+ "cGup9yYrOoc": {
+  "title": "How I CRUSH copycats, thieves and competition.",
+  "duration_s": "667",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=cGup9yYrOoc",
+  "file": "how-i-crush-copycats-thieves-and-competition_cGup9yYrOoc.md",
+  "source": "local-stt",
+  "date": "2021-10-29"
+ },
+ "RpqSy5V1fFQ": {
+  "title": "My Unconventional Diet Explained in 15min",
+  "duration_s": "937",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=RpqSy5V1fFQ",
+  "file": "my-unconventional-diet-explained-in-15min_RpqSy5V1fFQ.md",
+  "source": "local-stt",
+  "date": "2021-10-27"
+ },
+ "neTSqOAMgao": {
+  "title": "Explaining How Anyone Can Make $100M® Offers",
+  "duration_s": "2972",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=neTSqOAMgao",
+  "file": "explaining-how-anyone-can-make-100m-offers_neTSqOAMgao.md",
+  "source": "local-stt",
+  "date": "2021-10-25"
+ },
+ "QtE6kk0158o": {
+  "title": "Every business is limited by the constraint. Here's how to find it.",
+  "duration_s": "472",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=QtE6kk0158o",
+  "file": "every-business-is-limited-by-the-constraint-here-s-how-to-find-it_QtE6kk0158o.md",
+  "source": "local-stt",
+  "date": "2021-10-22"
+ },
+ "MA-5y9s80Qs": {
+  "title": "The SIMPLE FORMULA that has DESTROYED BILLION DOLLAR BUSINESSES",
+  "duration_s": "429",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=MA-5y9s80Qs",
+  "file": "the-simple-formula-that-has-destroyed-billion-dollar-businesses_MA-5y9s80Qs.md",
+  "source": "local-stt",
+  "date": "2021-10-20"
+ },
+ "O1As2zxy0es": {
+  "title": "The Only 4 Ways To Scale A Service Business (PICK ONE)",
+  "duration_s": "864",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=O1As2zxy0es",
+  "file": "the-only-4-ways-to-scale-a-service-business-pick-one_O1As2zxy0es.md",
+  "source": "local-stt",
+  "date": "2021-10-18"
+ },
+ "E732S9fteRc": {
+  "title": "5 Things that BILLIONAIRES think about that MILLIONAIRES don't...",
+  "duration_s": "603",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=E732S9fteRc",
+  "file": "5-things-that-billionaires-think-about-that-millionaires-don-t_E732S9fteRc.md",
+  "source": "local-stt",
+  "date": "2021-10-15"
+ },
+ "ebrcIErJi10": {
+  "title": "Why PRETENDING to be RICH will make you POOR..",
+  "duration_s": "501",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ebrcIErJi10",
+  "file": "why-pretending-to-be-rich-will-make-you-poor_ebrcIErJi10.md",
+  "source": "local-stt",
+  "date": "2021-10-13"
+ },
+ "DpbXWP8fLbc": {
+  "title": "How to get unlimited funding to build your business in 30 days...",
+  "duration_s": "443",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=DpbXWP8fLbc",
+  "file": "how-to-get-unlimited-funding-to-build-your-business-in-30-days_DpbXWP8fLbc.md",
+  "source": "local-stt",
+  "date": "2021-10-11"
+ },
+ "3P1XjUvo1b4": {
+  "title": "I cracked Starbucks RECURRING SALES model and built a FORTUNE...",
+  "duration_s": "756",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=3P1XjUvo1b4",
+  "file": "i-cracked-starbucks-recurring-sales-model-and-built-a-fortune_3P1XjUvo1b4.md",
+  "source": "local-stt",
+  "date": "2021-10-08"
+ },
+ "JbxxxVXzHEg": {
+  "title": "5 UNTAPPED Industries that could make you a BILLIONAIRE",
+  "duration_s": "310",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=JbxxxVXzHEg",
+  "file": "5-untapped-industries-that-could-make-you-a-billionaire_JbxxxVXzHEg.md",
+  "source": "local-stt",
+  "date": "2021-10-06"
+ },
+ "BZQtuK-ucDM": {
+  "title": "NEVER lower your prices...",
+  "duration_s": "530",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=BZQtuK-ucDM",
+  "file": "never-lower-your-prices_BZQtuK-ucDM.md",
+  "source": "local-stt",
+  "date": "2021-10-04"
+ },
+ "f_ceDZqhKbw": {
+  "title": "\"My business has stopped growing..what should I do?\"",
+  "duration_s": "565",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=f_ceDZqhKbw",
+  "file": "my-business-has-stopped-growing-what-should-i-do_f_ceDZqhKbw.md",
+  "source": "local-stt",
+  "date": "2021-10-01"
+ },
+ "a0hUVFYzv3k": {
+  "title": "LEAKED: Street millionaire employee training...how he REALLY got rich..",
+  "duration_s": "2824",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=a0hUVFYzv3k",
+  "file": "leaked-street-millionaire-employee-training-how-he-really-got-rich_a0hUVFYzv3k.md",
+  "source": "local-stt",
+  "date": "2021-09-29"
+ },
+ "m-7VjocC76M": {
+  "title": "How To Make BUCKETS of Money In SERVICE Businesses",
+  "duration_s": "509",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=m-7VjocC76M",
+  "file": "how-to-make-buckets-of-money-in-service-businesses_m-7VjocC76M.md",
+  "source": "local-stt",
+  "date": "2021-09-24"
+ },
+ "gxKxeie5JFo": {
+  "title": "Hard Money Lending EXPLAINED [I lent $3,000,000 using this]",
+  "duration_s": "594",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=gxKxeie5JFo",
+  "file": "hard-money-lending-explained-i-lent-3-000-000-using-this_gxKxeie5JFo.md",
+  "source": "local-stt",
+  "date": "2021-09-22"
+ },
+ "ThSFgC_4NVA": {
+  "title": "How to sell a product - The most PURSUASIVE tactic you can use...",
+  "duration_s": "576",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ThSFgC_4NVA",
+  "file": "how-to-sell-a-product-the-most-pursuasive-tactic-you-can-use_ThSFgC_4NVA.md",
+  "source": "local-stt",
+  "date": "2021-09-20"
+ },
+ "Xb9ZOA6zypU": {
+  "title": "My 7 year journey to making my first million.",
+  "duration_s": "1864",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Xb9ZOA6zypU",
+  "file": "my-7-year-journey-to-making-my-first-million_Xb9ZOA6zypU.md",
+  "source": "local-stt",
+  "date": "2021-09-17"
+ },
+ "sEQNnsaeiAs": {
+  "title": "I STARTED AND SOLD 6 BUSINESSES BY AGE 32...my boring formula..",
+  "duration_s": "910",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=sEQNnsaeiAs",
+  "file": "i-started-and-sold-6-businesses-by-age-32-my-boring-formula_sEQNnsaeiAs.md",
+  "source": "local-stt",
+  "date": "2021-09-15"
+ },
+ "uRhArskhqms": {
+  "title": "Entrepreneurs, your lack of focus is killing your business.",
+  "duration_s": "739",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=uRhArskhqms",
+  "file": "entrepreneurs-your-lack-of-focus-is-killing-your-business_uRhArskhqms.md",
+  "source": "local-stt",
+  "date": "2021-09-13"
+ },
+ "jOM0m34dxz4": {
+  "title": "Netflix's Recurring Revenue Tactics Can Scale Any Business",
+  "duration_s": "950",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=jOM0m34dxz4",
+  "file": "netflix-s-recurring-revenue-tactics-can-scale-any-business_jOM0m34dxz4.md",
+  "source": "local-stt",
+  "date": "2021-09-10"
+ },
+ "TNQyFxVbkBs": {
+  "title": "How MILLIONAIRES become BILLIONAIRES...",
+  "duration_s": "512",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=TNQyFxVbkBs",
+  "file": "how-millionaires-become-billionaires_TNQyFxVbkBs.md",
+  "source": "local-stt",
+  "date": "2021-09-08"
+ },
+ "-fV1MZe2vzs": {
+  "title": "A BILLIONAIRE taught me how to think like a BILLIONAIRE..",
+  "duration_s": "592",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=-fV1MZe2vzs",
+  "file": "a-billionaire-taught-me-how-to-think-like-a-billionaire_-fV1MZe2vzs.md",
+  "source": "local-stt",
+  "date": "2021-09-06"
+ },
+ "s59jbVBprn0": {
+  "title": "Entrepreneurs, stop starting new businesses. Fix the one you've got.",
+  "duration_s": "683",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=s59jbVBprn0",
+  "file": "entrepreneurs-stop-starting-new-businesses-fix-the-one-you-ve-got_s59jbVBprn0.md",
+  "source": "local-stt",
+  "date": "2021-09-03"
+ },
+ "bxs5pN0ZnRw": {
+  "title": "This is my plan to become a BILLIONAIRE.",
+  "duration_s": "644",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bxs5pN0ZnRw",
+  "file": "this-is-my-plan-to-become-a-billionaire_bxs5pN0ZnRw.md",
+  "source": "local-stt",
+  "date": "2021-09-02"
+ },
+ "8GRfCTu9Lsg": {
+  "title": "Brutally Honest Business Lessons I Learned from My Wife",
+  "duration_s": "1019",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=8GRfCTu9Lsg",
+  "file": "brutally-honest-business-lessons-i-learned-from-my-wife_8GRfCTu9Lsg.md",
+  "source": "local-stt",
+  "date": "2021-09-01"
+ },
+ "R9gHvJxHRhA": {
+  "title": "We're giving away all our money.",
+  "duration_s": "868",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=R9gHvJxHRhA",
+  "file": "we-re-giving-away-all-our-money_R9gHvJxHRhA.md",
+  "source": "local-stt",
+  "date": "2021-08-30"
+ },
+ "zh0bklzwI3g": {
+  "title": "How to Pick the Right Mentor",
+  "duration_s": "616",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=zh0bklzwI3g",
+  "file": "how-to-pick-the-right-mentor_zh0bklzwI3g.md",
+  "source": "local-stt",
+  "date": "2021-08-27"
+ },
+ "FKWEybUIda4": {
+  "title": "I quit advertising..this is why",
+  "duration_s": "1035",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=FKWEybUIda4",
+  "file": "i-quit-advertising-this-is-why_FKWEybUIda4.md",
+  "source": "local-stt",
+  "date": "2021-08-20"
+ },
+ "EdUAAVKl_io": {
+  "title": "I Built a Business That Runs Without Me",
+  "duration_s": "460",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=EdUAAVKl_io",
+  "file": "i-built-a-business-that-runs-without-me_EdUAAVKl_io.md",
+  "source": "local-stt",
+  "date": "2021-08-18"
+ },
+ "MLkFOaxIdxM": {
+  "title": "The Biggest Mistake Everyone is Making",
+  "duration_s": "672",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=MLkFOaxIdxM",
+  "file": "the-biggest-mistake-everyone-is-making_MLkFOaxIdxM.md",
+  "source": "local-stt",
+  "date": "2021-08-16"
+ },
+ "4vLgOX1Ykjg": {
+  "title": "I told myself I was wealthy until it came true.",
+  "duration_s": "716",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=4vLgOX1Ykjg",
+  "file": "i-told-myself-i-was-wealthy-until-it-came-true_4vLgOX1Ykjg.md",
+  "source": "local-stt",
+  "date": "2021-08-13"
+ },
+ "OmDv6-651SM": {
+  "title": "My SIMPLE voice tweak that EXPLODED OUR REVENUE...",
+  "duration_s": "482",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=OmDv6-651SM",
+  "file": "my-simple-voice-tweak-that-exploded-our-revenue_OmDv6-651SM.md",
+  "source": "local-stt",
+  "date": "2021-08-11"
+ },
+ "kULFeI3LRYk": {
+  "title": "I SPENT $100,000 on courses, so you don't have to...",
+  "duration_s": "1054",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=kULFeI3LRYk",
+  "file": "i-spent-100-000-on-courses-so-you-don-t-have-to_kULFeI3LRYk.md",
+  "source": "local-stt",
+  "date": "2021-08-09"
+ },
+ "s3tH9Sz1fEc": {
+  "title": "I stepped down as CEO...and created a PASSIVE INCOME machine..",
+  "duration_s": "570",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=s3tH9Sz1fEc",
+  "file": "i-stepped-down-as-ceo-and-created-a-passive-income-machine_s3tH9Sz1fEc.md",
+  "source": "local-stt",
+  "date": "2021-08-06"
+ },
+ "aO56wn5sBSA": {
+  "title": "A BILLIONAIRE told me how to invest my money...this is my plan..",
+  "duration_s": "727",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=aO56wn5sBSA",
+  "file": "a-billionaire-told-me-how-to-invest-my-money-this-is-my-plan_aO56wn5sBSA.md",
+  "source": "local-stt",
+  "date": "2021-08-04"
+ },
+ "ug5N9qmFVKQ": {
+  "title": "How I'm building a BILLION DOLLAR empire working 2-3 days per week..",
+  "duration_s": "769",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ug5N9qmFVKQ",
+  "file": "how-i-m-building-a-billion-dollar-empire-working-2-3-days-per-week_ug5N9qmFVKQ.md",
+  "source": "local-stt",
+  "date": "2021-08-02"
+ },
+ "K3cSPJDlcVc": {
+  "title": "Entrepreneurs Get Stuck For 3 Reasons",
+  "duration_s": "421",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=K3cSPJDlcVc",
+  "file": "entrepreneurs-get-stuck-for-3-reasons_K3cSPJDlcVc.md",
+  "source": "local-stt",
+  "date": "2021-07-30"
+ },
+ "Ikm8tTuA10Q": {
+  "title": "Why you should NEVER  listen to your parents at any age...",
+  "duration_s": "371",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Ikm8tTuA10Q",
+  "file": "why-you-should-never-listen-to-your-parents-at-any-age_Ikm8tTuA10Q.md",
+  "source": "local-stt",
+  "date": "2021-07-28"
+ },
+ "rX5zKeQu7ow": {
+  "title": "We fired everyone who was late...this is why..",
+  "duration_s": "568",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=rX5zKeQu7ow",
+  "file": "we-fired-everyone-who-was-late-this-is-why_rX5zKeQu7ow.md",
+  "source": "local-stt",
+  "date": "2021-07-26"
+ },
+ "sSEm3qJUh9s": {
+  "title": "POOR & WEAK? WATCH THIS!",
+  "duration_s": "976",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=sSEm3qJUh9s",
+  "file": "poor-weak-watch-this_sSEm3qJUh9s.md",
+  "source": "local-stt",
+  "date": "2021-07-23"
+ },
+ "AM_-lnyY70M": {
+  "title": "How the rich avoid paying taxes - the Augusta Rule LOOPHOLE",
+  "duration_s": "239",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=AM_-lnyY70M",
+  "file": "how-the-rich-avoid-paying-taxes-the-augusta-rule-loophole_AM_-lnyY70M.md",
+  "source": "local-stt",
+  "date": "2021-07-21"
+ },
+ "Gy-RmpRif-I": {
+  "title": "How To Raise Your Prices [plus the letter I actually sent to customers]",
+  "duration_s": "502",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Gy-RmpRif-I",
+  "file": "how-to-raise-your-prices-plus-the-letter-i-actually-sent-to-customers_Gy-RmpRif-I.md",
+  "source": "local-stt",
+  "date": "2021-07-19"
+ },
+ "A4L3byKcYQg": {
+  "title": "Scaling Business Explained With One Formula",
+  "duration_s": "594",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=A4L3byKcYQg",
+  "file": "scaling-business-explained-with-one-formula_A4L3byKcYQg.md",
+  "source": "local-stt",
+  "date": "2021-07-16"
+ },
+ "PxpPynt1mis": {
+  "title": "Here's Why I Always Give Away a % of My Business",
+  "duration_s": "552",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=PxpPynt1mis",
+  "file": "here-s-why-i-always-give-away-a-of-my-business_PxpPynt1mis.md",
+  "source": "local-stt",
+  "date": "2021-07-14"
+ },
+ "Gh9zWsP8JpI": {
+  "title": "How To Upsell More Customers By Reversing Your Pricing",
+  "duration_s": "329",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Gh9zWsP8JpI",
+  "file": "how-to-upsell-more-customers-by-reversing-your-pricing_Gh9zWsP8JpI.md",
+  "source": "local-stt",
+  "date": "2021-07-12"
+ },
+ "V7oUcAfof34": {
+  "title": "I OWN 6 multimillion dollar companies...this is how I do it...",
+  "duration_s": "507",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=V7oUcAfof34",
+  "file": "i-own-6-multimillion-dollar-companies-this-is-how-i-do-it_V7oUcAfof34.md",
+  "source": "local-stt",
+  "date": "2021-07-09"
+ },
+ "_x6n-CmZqjo": {
+  "title": "A BILLIONAIRE told me how to make BILLION DOLLARS...here's my plan...",
+  "duration_s": "1146",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_x6n-CmZqjo",
+  "file": "a-billionaire-told-me-how-to-make-billion-dollars-here-s-my-plan__x6n-CmZqjo.md",
+  "source": "local-stt",
+  "date": "2021-07-07"
+ },
+ "lIC8fYbrkII": {
+  "title": "How To Scale Yourself: The What-Why-How Framework",
+  "duration_s": "410",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=lIC8fYbrkII",
+  "file": "how-to-scale-yourself-the-what-why-how-framework_lIC8fYbrkII.md",
+  "source": "local-stt",
+  "date": "2021-07-05"
+ },
+ "bkPwFqa89gE": {
+  "title": "Unconventional Productivity Habits That Made Me Successful",
+  "duration_s": "426",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bkPwFqa89gE",
+  "file": "unconventional-productivity-habits-that-made-me-successful_bkPwFqa89gE.md",
+  "source": "local-stt",
+  "date": "2021-07-02"
+ },
+ "GO6VCcLlnLs": {
+  "title": "How I RAISE PRICES without losing sales...(using this psychological trick)",
+  "duration_s": "435",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=GO6VCcLlnLs",
+  "file": "how-i-raise-prices-without-losing-sales-using-this-psychological-trick_GO6VCcLlnLs.md",
+  "source": "local-stt",
+  "date": "2021-06-30"
+ },
+ "oLsWhSRypzM": {
+  "title": "Never start a business until you hear this..(3 THINGS THAT MAY CHANGE YOUR MIND)",
+  "duration_s": "802",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=oLsWhSRypzM",
+  "file": "never-start-a-business-until-you-hear-this-3-things-that-may-change-yo_oLsWhSRypzM.md",
+  "source": "local-stt",
+  "date": "2021-06-28"
+ },
+ "al_WXFDbN8I": {
+  "title": "How gurus lie about how much MONEY they make...I'm calling it out..",
+  "duration_s": "1086",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=al_WXFDbN8I",
+  "file": "how-gurus-lie-about-how-much-money-they-make-i-m-calling-it-out_al_WXFDbN8I.md",
+  "source": "local-stt",
+  "date": "2021-06-25"
+ },
+ "42SOlVhDwWE": {
+  "title": "1 SIMPLE mental technique that will SKYROCKET your sales...",
+  "duration_s": "505",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=42SOlVhDwWE",
+  "file": "1-simple-mental-technique-that-will-skyrocket-your-sales_42SOlVhDwWE.md",
+  "source": "local-stt",
+  "date": "2021-06-23"
+ },
+ "CRMT2yubBxc": {
+  "title": "The best way to invest your money...nobody will tell you this.",
+  "duration_s": "613",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=CRMT2yubBxc",
+  "file": "the-best-way-to-invest-your-money-nobody-will-tell-you-this_CRMT2yubBxc.md",
+  "source": "local-stt",
+  "date": "2021-06-21"
+ },
+ "YhxiVIQp_ws": {
+  "title": "How the rich avoid paying taxes...MY strategy - Part 1",
+  "duration_s": "548",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=YhxiVIQp_ws",
+  "file": "how-the-rich-avoid-paying-taxes-my-strategy-part-1_YhxiVIQp_ws.md",
+  "source": "local-stt",
+  "date": "2021-06-18"
+ },
+ "iFhiK5zORGk": {
+  "title": "How To Charge Exorbitant Prices",
+  "duration_s": "515",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=iFhiK5zORGk",
+  "file": "how-to-charge-exorbitant-prices_iFhiK5zORGk.md",
+  "source": "local-stt",
+  "date": "2021-06-16"
+ },
+ "BnvkMpUu-7c": {
+  "title": "My 4-Part Invesing Model (with real example)",
+  "duration_s": "588",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=BnvkMpUu-7c",
+  "file": "my-4-part-invesing-model-with-real-example_BnvkMpUu-7c.md",
+  "source": "local-stt",
+  "date": "2021-06-14"
+ },
+ "ZfaZYFx89UU": {
+  "title": "The 4 Ways Fortunes Are Made (and how I stumbled into one)",
+  "duration_s": "474",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ZfaZYFx89UU",
+  "file": "the-4-ways-fortunes-are-made-and-how-i-stumbled-into-one_ZfaZYFx89UU.md",
+  "source": "local-stt",
+  "date": "2021-06-11"
+ },
+ "DAm0EOes5to": {
+  "title": "What I Learned After Countless Failed Business Partnerships",
+  "duration_s": "619",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=DAm0EOes5to",
+  "file": "what-i-learned-after-countless-failed-business-partnerships_DAm0EOes5to.md",
+  "source": "local-stt",
+  "date": "2021-06-09"
+ },
+ "9xFtox66U28": {
+  "title": "When Money Stopped Mattering",
+  "duration_s": "486",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=9xFtox66U28",
+  "file": "when-money-stopped-mattering_9xFtox66U28.md",
+  "source": "local-stt",
+  "date": "2021-06-07"
+ },
+ "d0dBZbd13jM": {
+  "title": "9 Money Beliefs of the Ultra Wealthy",
+  "duration_s": "1942",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=d0dBZbd13jM",
+  "file": "9-money-beliefs-of-the-ultra-wealthy_d0dBZbd13jM.md",
+  "source": "local-stt",
+  "date": "2021-06-04"
+ },
+ "q32-l3Yoqg4": {
+  "title": "I Taught 116+ Salesmen My Closing Framework",
+  "duration_s": "2169",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=q32-l3Yoqg4",
+  "file": "i-taught-116-salesmen-my-closing-framework_q32-l3Yoqg4.md",
+  "source": "local-stt",
+  "date": "2021-06-02"
+ },
+ "gpKz22P84iM": {
+  "title": "The Talent Grid - How I Recognize Skill in Self & Team",
+  "duration_s": "743",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=gpKz22P84iM",
+  "file": "the-talent-grid-how-i-recognize-skill-in-self-team_gpKz22P84iM.md",
+  "source": "local-stt",
+  "date": "2021-05-31"
+ },
+ "7C-P-ctmhuU": {
+  "title": "4 Perspective Shifts That Keep Me Going",
+  "duration_s": "784",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=7C-P-ctmhuU",
+  "file": "4-perspective-shifts-that-keep-me-going_7C-P-ctmhuU.md",
+  "source": "local-stt",
+  "date": "2021-05-28"
+ },
+ "t7o8dtUWPQg": {
+  "title": "Millionaire Reveals “7 Things I Wish They Taught In School”",
+  "duration_s": "776",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=t7o8dtUWPQg",
+  "file": "millionaire-reveals-7-things-i-wish-they-taught-in-school_t7o8dtUWPQg.md",
+  "source": "local-stt",
+  "date": "2021-05-26"
+ },
+ "noO8ERpgMr4": {
+  "title": "“The 3 Evil Es” That Almost Killed My Business",
+  "duration_s": "814",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=noO8ERpgMr4",
+  "file": "the-3-evil-es-that-almost-killed-my-business_noO8ERpgMr4.md",
+  "source": "local-stt",
+  "date": "2021-05-24"
+ },
+ "R7JOslrt51o": {
+  "title": "This is why I was Poor",
+  "duration_s": "1171",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=R7JOslrt51o",
+  "file": "this-is-why-i-was-poor_R7JOslrt51o.md",
+  "source": "local-stt",
+  "date": "2021-05-21"
+ },
+ "c5Lw12PXkgU": {
+  "title": "How I Lost $217,000 on A Day Trade & How I Trade Now",
+  "duration_s": "585",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=c5Lw12PXkgU",
+  "file": "how-i-lost-217-000-on-a-day-trade-how-i-trade-now_c5Lw12PXkgU.md",
+  "source": "local-stt",
+  "date": "2021-05-19"
+ },
+ "t9Vv7rK-4Jc": {
+  "title": "I Broke Down Every High Margin Service Into 6 Buckets [Delivery Cube]",
+  "duration_s": "552",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=t9Vv7rK-4Jc",
+  "file": "i-broke-down-every-high-margin-service-into-6-buckets-delivery-cube_t9Vv7rK-4Jc.md",
+  "source": "local-stt",
+  "date": "2021-05-17"
+ },
+ "C_SgvSvJZdk": {
+  "title": "The 8 Laws of Business I Learned From Charlie Munger",
+  "duration_s": "1208",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=C_SgvSvJZdk",
+  "file": "the-8-laws-of-business-i-learned-from-charlie-munger_C_SgvSvJZdk.md",
+  "source": "local-stt",
+  "date": "2021-05-14"
+ },
+ "vKnAWYqMJ10": {
+  "title": "I Spent $312,900 Living Like The 1% (Here's What I Learned)",
+  "duration_s": "811",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=vKnAWYqMJ10",
+  "file": "i-spent-312-900-living-like-the-1-here-s-what-i-learned_vKnAWYqMJ10.md",
+  "source": "local-stt",
+  "date": "2021-05-12"
+ },
+ "9Dc2UQbQNTo": {
+  "title": "3 Landing Page Tests To Skyrocket Conversions & Optins",
+  "duration_s": "280",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=9Dc2UQbQNTo",
+  "file": "3-landing-page-tests-to-skyrocket-conversions-optins_9Dc2UQbQNTo.md",
+  "source": "local-stt",
+  "date": "2021-05-10"
+ },
+ "awOQDy_o9ww": {
+  "title": "How to buyback your time as a business owner",
+  "duration_s": "554",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=awOQDy_o9ww",
+  "file": "how-to-buyback-your-time-as-a-business-owner_awOQDy_o9ww.md",
+  "source": "local-stt",
+  "date": "2021-05-07"
+ },
+ "EPEjYEihZ1s": {
+  "title": "Warren Buffett’s #1 Rule for Business Owners",
+  "duration_s": "755",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=EPEjYEihZ1s",
+  "file": "warren-buffett-s-1-rule-for-business-owners_EPEjYEihZ1s.md",
+  "source": "local-stt",
+  "date": "2021-05-05"
+ },
+ "ZZZNsDs2G_s": {
+  "title": "Wealth Principle #1: Get Paid First",
+  "duration_s": "530",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ZZZNsDs2G_s",
+  "file": "wealth-principle-1-get-paid-first_ZZZNsDs2G_s.md",
+  "source": "local-stt",
+  "date": "2021-05-04"
+ },
+ "-is6Z2T2h8o": {
+  "title": "All Entrepreneurs Have Only 1 Problem...",
+  "duration_s": "684",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=-is6Z2T2h8o",
+  "file": "all-entrepreneurs-have-only-1-problem_-is6Z2T2h8o.md",
+  "source": "local-stt",
+  "date": "2021-04-29"
+ },
+ "Tw6kJkVcTL0": {
+  "title": "1 SKILL That Is HARD To Learn, BUT Will Pay Off FOREVER",
+  "duration_s": "831",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Tw6kJkVcTL0",
+  "file": "1-skill-that-is-hard-to-learn-but-will-pay-off-forever_Tw6kJkVcTL0.md",
+  "source": "local-stt",
+  "date": "2021-04-27"
+ },
+ "ETEFhDICm5o": {
+  "title": "Close High-Ticket Sales By Saying \"NO\"",
+  "duration_s": "439",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ETEFhDICm5o",
+  "file": "close-high-ticket-sales-by-saying-no_ETEFhDICm5o.md",
+  "source": "local-stt",
+  "date": "2021-04-22"
+ },
+ "Q2VUuUGfpNY": {
+  "title": "6 Hacks To Make More Money [Increase LTV] Without More Customers",
+  "duration_s": "674",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Q2VUuUGfpNY",
+  "file": "6-hacks-to-make-more-money-increase-ltv-without-more-customers_Q2VUuUGfpNY.md",
+  "source": "local-stt",
+  "date": "2021-04-20"
+ },
+ "0BZ7-PZR8jE": {
+  "title": "How I Got 106M Impressions With Ads",
+  "duration_s": "814",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=0BZ7-PZR8jE",
+  "file": "how-i-got-106m-impressions-with-ads_0BZ7-PZR8jE.md",
+  "source": "local-stt",
+  "date": "2021-04-15"
+ },
+ "R7Fin9HFhoM": {
+  "title": "The 4 Stages of Entrepreneurship",
+  "duration_s": "945",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=R7Fin9HFhoM",
+  "file": "the-4-stages-of-entrepreneurship_R7Fin9HFhoM.md",
+  "source": "local-stt",
+  "date": "2021-04-13"
+ },
+ "QbDFCbpmI6w": {
+  "title": "The Actual Secret Behind Mastering Sales & Marketing",
+  "duration_s": "539",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=QbDFCbpmI6w",
+  "file": "the-actual-secret-behind-mastering-sales-marketing_QbDFCbpmI6w.md",
+  "source": "local-stt",
+  "date": "2021-04-08"
+ },
+ "KNl83INePXI": {
+  "title": "\"I'm Broke... What Should I Do?\"",
+  "duration_s": "788",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=KNl83INePXI",
+  "file": "i-m-broke-what-should-i-do_KNl83INePXI.md",
+  "source": "local-stt",
+  "date": "2021-04-06"
+ },
+ "UR9dO1jZemE": {
+  "title": "Easiest Way To Get Your First 5 Clients [if you have no budget]",
+  "duration_s": "346",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=UR9dO1jZemE",
+  "file": "easiest-way-to-get-your-first-5-clients-if-you-have-no-budget_UR9dO1jZemE.md",
+  "source": "local-stt",
+  "date": "2021-04-01"
+ },
+ "BSwJQsogah0": {
+  "title": "Investor Boils Down Business Growth to Simple Math",
+  "duration_s": "584",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=BSwJQsogah0",
+  "file": "investor-boils-down-business-growth-to-simple-math_BSwJQsogah0.md",
+  "source": "local-stt",
+  "date": "2021-03-30"
+ },
+ "sKCrYIWPHLc": {
+  "title": "I Built My $100M Business WRONG...",
+  "duration_s": "579",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=sKCrYIWPHLc",
+  "file": "i-built-my-100m-business-wrong_sKCrYIWPHLc.md",
+  "source": "local-stt",
+  "date": "2021-03-25"
+ },
+ "yJfn_pWzFqg": {
+  "title": "Top Signs You Have The Wrong Business Partner",
+  "duration_s": "731",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=yJfn_pWzFqg",
+  "file": "top-signs-you-have-the-wrong-business-partner_yJfn_pWzFqg.md",
+  "source": "local-stt",
+  "date": "2021-03-18"
+ },
+ "JfbtySq6_B4": {
+  "title": "Sell Anything To Anyone With This Unusual Method",
+  "duration_s": "434",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=JfbtySq6_B4",
+  "file": "sell-anything-to-anyone-with-this-unusual-method_JfbtySq6_B4.md",
+  "source": "local-stt",
+  "date": "2021-03-16"
+ },
+ "RZbpSe9pdFs": {
+  "title": "3 Steps To Starting (Or Fixing) Any Business",
+  "duration_s": "427",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=RZbpSe9pdFs",
+  "file": "3-steps-to-starting-or-fixing-any-business_RZbpSe9pdFs.md",
+  "source": "local-stt",
+  "date": "2021-03-11"
+ },
+ "VaE4pcf9PI8": {
+  "title": "\"What Business Should I Start in 2021?\" [Perfect Business Model]",
+  "duration_s": "978",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=VaE4pcf9PI8",
+  "file": "what-business-should-i-start-in-2021-perfect-business-model_VaE4pcf9PI8.md",
+  "source": "local-stt",
+  "date": "2021-03-04"
+ },
+ "Cr0KdqZ954c": {
+  "title": "Introduction To Marketing | Business Marketing 101",
+  "duration_s": "607",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Cr0KdqZ954c",
+  "file": "introduction-to-marketing-business-marketing-101_Cr0KdqZ954c.md",
+  "source": "local-stt",
+  "date": "2021-02-23"
+ },
+ "Fy8XX8EuEnA": {
+  "title": "Big Business Owner Shares 1 YR of Wealth Lessons in 63min",
+  "duration_s": "3802",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Fy8XX8EuEnA",
+  "file": "big-business-owner-shares-1-yr-of-wealth-lessons-in-63min_Fy8XX8EuEnA.md",
+  "source": "local-stt",
+  "date": "2021-01-26"
+ },
+ "1IhvZC-Wpqs": {
+  "title": "Marketing Mastery - How To Get Your Ideal Clients To Come To You",
+  "duration_s": "365",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=1IhvZC-Wpqs",
+  "file": "marketing-mastery-how-to-get-your-ideal-clients-to-come-to-you_1IhvZC-Wpqs.md",
+  "source": "local-stt",
+  "date": "2020-12-29"
+ },
+ "CojS0DwflXc": {
+  "title": "3 Simple Steps To Close Any Sale",
+  "duration_s": "854",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=CojS0DwflXc",
+  "file": "3-simple-steps-to-close-any-sale_CojS0DwflXc.md",
+  "source": "local-stt",
+  "date": "2021-03",
+  "date_approx": true
+ },
+ "rnvOwA39dDg": {
+  "title": "How To Retire Early (and be in the top 1%)",
+  "duration_s": "1097",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=rnvOwA39dDg",
+  "file": "how-to-retire-early-and-be-in-the-top-1_rnvOwA39dDg.md",
+  "source": "local-stt",
+  "date": "2021-02",
+  "date_approx": true
+ },
+ "xQLQoGD6Sjg": {
+  "title": "The Choice | How To Improve Decision Making Skills",
+  "duration_s": "411",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=xQLQoGD6Sjg",
+  "file": "the-choice-how-to-improve-decision-making-skills_xQLQoGD6Sjg.md",
+  "source": "local-stt",
+  "date": "2021-02",
+  "date_approx": true
+ },
+ "9xAMe0QBFhU": {
+  "title": "If You Don't Understand Margin, You Don't Understand Business",
+  "duration_s": "816",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=9xAMe0QBFhU",
+  "file": "if-you-don-t-understand-margin-you-don-t-understand-business_9xAMe0QBFhU.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "w9Zvk70uj5Q": {
+  "title": "How To Create Luck",
+  "duration_s": "535",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=w9Zvk70uj5Q",
+  "file": "how-to-create-luck_w9Zvk70uj5Q.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "FTgJ0mQi0uU": {
+  "title": "#1 Lesson for Young Entrepreneurs from $100M CEO | Alex Hormozi",
+  "duration_s": "617",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=FTgJ0mQi0uU",
+  "file": "1-lesson-for-young-entrepreneurs-from-100m-ceo-alex-hormozi_FTgJ0mQi0uU.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "4LeHKDGmEIQ": {
+  "title": "This is Why You're Not Happy - Eye Opening",
+  "duration_s": "846",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=4LeHKDGmEIQ",
+  "file": "this-is-why-you-re-not-happy-eye-opening_4LeHKDGmEIQ.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "bSYfZdAE8Ks": {
+  "title": "Don't Start a Business Until You Watch This...",
+  "duration_s": "949",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bSYfZdAE8Ks",
+  "file": "don-t-start-a-business-until-you-watch-this_bSYfZdAE8Ks.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "cemduJKQl5w": {
+  "title": "Recruiting and Hiring Tips - How to Hire The Best Employees",
+  "duration_s": "1844",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=cemduJKQl5w",
+  "file": "recruiting-and-hiring-tips-how-to-hire-the-best-employees_cemduJKQl5w.md",
+  "source": "local-stt",
+  "date": "2021-01",
+  "date_approx": true
+ },
+ "LqC-oXjatmA": {
+  "title": "The Key To Finding a Profitable Market",
+  "duration_s": "428",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=LqC-oXjatmA",
+  "file": "the-key-to-finding-a-profitable-market_LqC-oXjatmA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "6KRpQvWNpm4": {
+  "title": "The Realization That Reshaped My Approach To Business",
+  "duration_s": "689",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=6KRpQvWNpm4",
+  "file": "the-realization-that-reshaped-my-approach-to-business_6KRpQvWNpm4.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "s9fSDCRPQNA": {
+  "title": "Why The First $100k is the Toughest | Charlie Munger Secrets",
+  "duration_s": "646",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=s9fSDCRPQNA",
+  "file": "why-the-first-100k-is-the-toughest-charlie-munger-secrets_s9fSDCRPQNA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "imd_QRQbVeY": {
+  "title": "Negative Emotional Motivation",
+  "duration_s": "523",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=imd_QRQbVeY",
+  "file": "negative-emotional-motivation_imd_QRQbVeY.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "Kj3xhPRJtQA": {
+  "title": "The Wealthiest 1% Get There By Doing THIS",
+  "duration_s": "77",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Kj3xhPRJtQA",
+  "file": "the-wealthiest-1-get-there-by-doing-this_Kj3xhPRJtQA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "4XWlHPyAico": {
+  "title": "3 Ways To Increase Wealth Through Business Now",
+  "duration_s": "532",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=4XWlHPyAico",
+  "file": "3-ways-to-increase-wealth-through-business-now_4XWlHPyAico.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "xy1h4qqF778": {
+  "title": "The \"Assumed Close\": How to Close Deals Without Resistance",
+  "duration_s": "421",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=xy1h4qqF778",
+  "file": "the-assumed-close-how-to-close-deals-without-resistance_xy1h4qqF778.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "vHi18F4yyH4": {
+  "title": "The Mind-Blowing Reason A Competitor Made Twice As Much As Me",
+  "duration_s": "94",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=vHi18F4yyH4",
+  "file": "the-mind-blowing-reason-a-competitor-made-twice-as-much-as-me_vHi18F4yyH4.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "ZuFSLAw2pEI": {
+  "title": "This Lesson Cost me $5,000,000...",
+  "duration_s": "79",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ZuFSLAw2pEI",
+  "file": "this-lesson-cost-me-5-000-000_ZuFSLAw2pEI.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "OyGKFhTf0go": {
+  "title": "The Copy Rule I Learned From The Best Copywriter I Know",
+  "duration_s": "308",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=OyGKFhTf0go",
+  "file": "the-copy-rule-i-learned-from-the-best-copywriter-i-know_OyGKFhTf0go.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "9lLLBlo0YXA": {
+  "title": "Say THIS When Your Competition is CHEAPER",
+  "duration_s": "253",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=9lLLBlo0YXA",
+  "file": "say-this-when-your-competition-is-cheaper_9lLLBlo0YXA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "rNiMm4eVq4M": {
+  "title": "You Can Turn Any Income Goal Into Action Steps in 3 minutes",
+  "duration_s": "144",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=rNiMm4eVq4M",
+  "file": "you-can-turn-any-income-goal-into-action-steps-in-3-minutes_rNiMm4eVq4M.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "ZLGqnXkjfsQ": {
+  "title": "How To Level Up In Business - Understanding Tradeoffs",
+  "duration_s": "927",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=ZLGqnXkjfsQ",
+  "file": "how-to-level-up-in-business-understanding-tradeoffs_ZLGqnXkjfsQ.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "3iHzbqKw7GA": {
+  "title": "No Opportunity is Forever (And this is why thats good...)",
+  "duration_s": "311",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=3iHzbqKw7GA",
+  "file": "no-opportunity-is-forever-and-this-is-why-thats-good_3iHzbqKw7GA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "yAVI0PS-hzU": {
+  "title": "Unlock High Income Skills Without a Degree",
+  "duration_s": "582",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=yAVI0PS-hzU",
+  "file": "unlock-high-income-skills-without-a-degree_yAVI0PS-hzU.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "JfcIUxa8Nn0": {
+  "title": "Serial CEO Sells 4 Companies Using This Ancient Business Strategy",
+  "duration_s": "698",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=JfcIUxa8Nn0",
+  "file": "serial-ceo-sells-4-companies-using-this-ancient-business-strategy_JfcIUxa8Nn0.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "y4VoOKa1ywQ": {
+  "title": "The #1 Way To Increase Profits",
+  "duration_s": "541",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=y4VoOKa1ywQ",
+  "file": "the-1-way-to-increase-profits_y4VoOKa1ywQ.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "XZEjp2mP1U0": {
+  "title": "How to Scale Your Business Fast",
+  "duration_s": "989",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=XZEjp2mP1U0",
+  "file": "how-to-scale-your-business-fast_XZEjp2mP1U0.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "bgmh7p1s7zs": {
+  "title": "How I Built A 20+ Sales Team [The Process]",
+  "duration_s": "631",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bgmh7p1s7zs",
+  "file": "how-i-built-a-20-sales-team-the-process_bgmh7p1s7zs.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "XC_lklN9KmE": {
+  "title": "Your Inflow Is Your Bottleneck (ALEX HORMOZI)",
+  "duration_s": "1043",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=XC_lklN9KmE",
+  "file": "your-inflow-is-your-bottleneck-alex-hormozi_XC_lklN9KmE.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "JSsuK_0kdzA": {
+  "title": "The Oh Sh*t Moment (ALEX HORMOZI)",
+  "duration_s": "956",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=JSsuK_0kdzA",
+  "file": "the-oh-sh-t-moment-alex-hormozi_JSsuK_0kdzA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "5Kt-EYieNko": {
+  "title": "A Hard Learned Lesson (ALEX HORMOZI)",
+  "duration_s": "688",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=5Kt-EYieNko",
+  "file": "a-hard-learned-lesson-alex-hormozi_5Kt-EYieNko.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "-UvmyixFszw": {
+  "title": "4 Steps to Maximizing Revenue Generated Per Customer",
+  "duration_s": "891",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=-UvmyixFszw",
+  "file": "4-steps-to-maximizing-revenue-generated-per-customer_-UvmyixFszw.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "3oD41B66NsM": {
+  "title": "The Sweet Spot (ALEX HORMOZI)",
+  "duration_s": "362",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=3oD41B66NsM",
+  "file": "the-sweet-spot-alex-hormozi_3oD41B66NsM.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "bpPoIOPgoAw": {
+  "title": "Why I Turned down two people who offered me $50K (ALEX HORMOZI)",
+  "duration_s": "410",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=bpPoIOPgoAw",
+  "file": "why-i-turned-down-two-people-who-offered-me-50k-alex-hormozi_bpPoIOPgoAw.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "7wN8n3qrqnQ": {
+  "title": "Why Coaches Get So Much Hate (ALEX HORMOZI)",
+  "duration_s": "749",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=7wN8n3qrqnQ",
+  "file": "why-coaches-get-so-much-hate-alex-hormozi_7wN8n3qrqnQ.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "pxVeOkOVr2w": {
+  "title": "The Offer Is King (ALEX HORMOZI)",
+  "duration_s": "824",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=pxVeOkOVr2w",
+  "file": "the-offer-is-king-alex-hormozi_pxVeOkOVr2w.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "j1tA4l7R2c0": {
+  "title": "How To Close Prospects By Saying \"No\" First (ALEX HORMOZI)",
+  "duration_s": "494",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=j1tA4l7R2c0",
+  "file": "how-to-close-prospects-by-saying-no-first-alex-hormozi_j1tA4l7R2c0.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "mOKl6dodMTg": {
+  "title": "Reopening the Right Way (ALEX HORMOZI)",
+  "duration_s": "768",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=mOKl6dodMTg",
+  "file": "reopening-the-right-way-alex-hormozi_mOKl6dodMTg.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "gza5RtQCVsA": {
+  "title": "How To Close Everyone Downselling Like A Pro (ALEX HORMOZI)",
+  "duration_s": "680",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=gza5RtQCVsA",
+  "file": "how-to-close-everyone-downselling-like-a-pro-alex-hormozi_gza5RtQCVsA.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "iwskrByMIqo": {
+  "title": "How To Win Sales Without Being Skilled (ALEX HORMOZI)",
+  "duration_s": "657",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=iwskrByMIqo",
+  "file": "how-to-win-sales-without-being-skilled-alex-hormozi_iwskrByMIqo.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "YQZK6JVkl4c": {
+  "title": "Leveling Up Why We Get Stuck (ALEX HORMOZI)",
+  "duration_s": "557",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=YQZK6JVkl4c",
+  "file": "leveling-up-why-we-get-stuck-alex-hormozi_YQZK6JVkl4c.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "JOY6ZzBMb_4": {
+  "title": "Simple Operational Framework (ALEX HORMOZI)",
+  "duration_s": "847",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=JOY6ZzBMb_4",
+  "file": "simple-operational-framework-alex-hormozi_JOY6ZzBMb_4.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "Kk6Vdfdwmxw": {
+  "title": "5 Ways To Increase Lead Quality (ALEX HORMOZI)",
+  "duration_s": "513",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=Kk6Vdfdwmxw",
+  "file": "5-ways-to-increase-lead-quality-alex-hormozi_Kk6Vdfdwmxw.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "hnfh2jqNVEQ": {
+  "title": "Pricing Lessons From a Private Equity God",
+  "duration_s": "1149",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=hnfh2jqNVEQ",
+  "file": "pricing-lessons-from-a-private-equity-god_hnfh2jqNVEQ.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "3ktgTBNlg7M": {
+  "title": "What I Would Do If I Had My Gyms (Do This in 2020) [ALEX HORMOZI]",
+  "duration_s": "935",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=3ktgTBNlg7M",
+  "file": "what-i-would-do-if-i-had-my-gyms-do-this-in-2020-alex-hormozi_3ktgTBNlg7M.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "kGfzLjPNsBU": {
+  "title": "How To Make Ad Headlines That Get Clicks [ALEX HORMOZI]",
+  "duration_s": "734",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=kGfzLjPNsBU",
+  "file": "how-to-make-ad-headlines-that-get-clicks-alex-hormozi_kGfzLjPNsBU.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "_tF3ODk56hg": {
+  "title": "My Address To The Gym Industry At The Onset of COVID",
+  "duration_s": "1644",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_tF3ODk56hg",
+  "file": "my-address-to-the-gym-industry-at-the-onset-of-covid__tF3ODk56hg.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "SvIcS-Q1Hl4": {
+  "title": "If you're struggling with cash flow, Watch This",
+  "duration_s": "799",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=SvIcS-Q1Hl4",
+  "file": "if-you-re-struggling-with-cash-flow-watch-this_SvIcS-Q1Hl4.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "PZjJEQMgyMM": {
+  "title": "I've met Arnold 4 times. Here's what I learned.",
+  "duration_s": "1155",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=PZjJEQMgyMM",
+  "file": "i-ve-met-arnold-4-times-here-s-what-i-learned_PZjJEQMgyMM.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "4PX-hE6LTSU": {
+  "title": "#1 Mistake I'm Seeing Gyms Make Right Now [ALEX HORMOZI]",
+  "duration_s": "928",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=4PX-hE6LTSU",
+  "file": "1-mistake-i-m-seeing-gyms-make-right-now-alex-hormozi_4PX-hE6LTSU.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "aiS5qH7UMX4": {
+  "title": "Sell Anywhere (SELL TO ANY CUSTOMER in 2018)",
+  "duration_s": "83",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=aiS5qH7UMX4",
+  "file": "sell-anywhere-sell-to-any-customer-in-2018_aiS5qH7UMX4.md",
+  "source": "local-stt",
+  "date": "2020-12",
+  "date_approx": true
+ },
+ "w5g0JiO7OdE": {
+  "title": "I paid 0% tax on 56% of my income...here's how..",
+  "duration_s": "2121",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=w5g0JiO7OdE",
+  "file": "i-paid-0-tax-on-56-of-my-income-here-s-how_w5g0JiO7OdE.md",
+  "source": "local-stt",
+  "date": "2022-01",
+  "date_approx": true
+ },
+ "RzswhUHnTHA": {
+  "title": "I spent $2,000,000 and it didn't make me happy..",
+  "duration_s": "763",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=RzswhUHnTHA",
+  "file": "i-spent-2-000-000-and-it-didn-t-make-me-happy_RzswhUHnTHA.md",
+  "source": "local-stt",
+  "date": "2021-08",
+  "date_approx": true
+ },
+ "_qspvJAq34M": {
+  "title": "How I got 700 people to pay me $40,000 each...no bs..",
+  "duration_s": "1118",
+  "type": "videos",
+  "url": "https://www.youtube.com/watch?v=_qspvJAq34M",
+  "file": "how-i-got-700-people-to-pay-me-40-000-each-no-bs__qspvJAq34M.md",
+  "source": "local-stt",
+  "date": "2021-08",
   "date_approx": true
  }
 }

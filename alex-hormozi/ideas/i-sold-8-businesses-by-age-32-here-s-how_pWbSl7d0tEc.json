@@ -1,0 +1,379 @@
+{
+ "file": "i-sold-8-businesses-by-age-32-here-s-how_pWbSl7d0tEc.md",
+ "video_id": "pWbSl7d0tEc",
+ "title": "I sold 8 businesses by age 32 [here’s how]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "money",
+  "entrepreneurship"
+ ],
+ "one_line": "Selling a business for real money to an institutional buyer takes a business with no deal killers, a good banker, hundreds of contacted buyers, tough negotiating on terms, and roughly a year of slog.",
+ "use_when": "Someone wants to sell their company, asks what makes a business sellable or valuable, how to pick and pay a banker, or how to negotiate an offer, earnout, escrow or non-compete.",
+ "ideas": [
+  {
+   "name": "Selling a business",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "A big sale runs in phases (prerequisites, find a banker, prep, marketing, close) and most businesses fail already at the prerequisites because they are not valuable to institutional buyers.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So phase zero zero is the prerequisites. These are the things that must be done or even even are required for you to be able to sell or have any kind of enterprise value to begin with, which I'm going to be really rude with you. Most companies, most businesses are not valuable at all."
+    },
+    {
+     "ts": "02:00",
+     "text": "All right, prerequisites. So these are deal killers. These are things that make a deal not actually happen, which I'll be real with you is the vast majority of the time."
+    }
+   ]
+  },
+  {
+   "name": "Enterprise value is a discount on future sales",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A business is worth its total future sales discounted for risk, so show lots of future sales that are very likely to happen.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Enterprise value is a discount applied to future sales, to future sales, which means you have to take the total amount of sales that a business takes between now and the end of time, and then you apply a discount to it, which basically means risk."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so if you can show that you have a lot of future sales that are going to happen and it's very, very likely that they, that they're going to occur, then you'll have a very, very valuable business."
+    }
+   ]
+  },
+  {
+   "name": "Key man risk",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "If customers come for the founder rather than the business, the business is worth nothing to a buyer, so remove yourself over years before selling.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Like, are people coming for you? If they're coming for you, then they're not going to come for your business, which means that when you leave, the business is worthless, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "in acquisition.com we work with companies that have Keyman and we work them over the next three to five years to help them not have Keyman risk, which is how we were able to exit Gym Launch"
+    }
+   ]
+  },
+  {
+   "name": "Deal killers: customer concentration, no repeatable acquisition, single channel",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Buyers discount or walk away when a few customers make up the business, there is no defined way of getting customers, or one channel brings them all.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The biggest one though is that people are too small. The next one is that there's a customer concentration, meaning you have too few customers that equate to the business, right?"
+    },
+    {
+     "ts": "10:00",
+     "text": "Single channel dependence, meaning you only have one way of getting customers, you have no other way, and if tomorrow that shut off, you'd be screwed."
+    }
+   ]
+  },
+  {
+   "name": "Sell before the decline",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Most founders sell too late; a business gains value with age while it is stable or growing, but once it declines nobody wants to catch a falling knife.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "getting the timing wrong is a huge issue and a lot of people sell too late very few people sell too early most people sell too late in my opinion"
+    },
+    {
+     "ts": "06:00",
+     "text": "a business is always going to go up in value over time except when it doesn't and in case it becomes unsellable."
+    }
+   ]
+  },
+  {
+   "name": "Realistic sale multiples",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Institutional deals median around 6.7x trailing twelve months, while most small businesses sell privately for 1x to 3x, so headline multiples are not what you will get.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The point is that the multiple was 6.7 times trailing 12 months. And that is for institutional buyers, right?"
+    },
+    {
+     "ts": "06:00",
+     "text": "Now, you might not have an institutional buyer, which is why the vast majority of businesses that get sold get sold in private deals for like 1x, 2x, 3x."
+    }
+   ]
+  },
+  {
+   "name": "Growth and a believable growth story",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Buyers extrapolate recent trend in both directions and pay for what the business will become, so grow for 12 to 18 months before the deal and tell a credible 10x story.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So if the business isn't growing, you're going to get a big discount on it."
+    },
+    {
+     "ts": "08:00",
+     "text": "So if you have even a tiny amount of decline, people see that as a big red flag because then they'll extrapolate that into infinity."
+    },
+    {
+     "ts": "08:00",
+     "text": "Because people are buying not to buy your business, they're buying your business for what they think the business will become."
+    }
+   ]
+  },
+  {
+   "name": "Find a banker who sold your kind and size of business",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Network for introductions to bankers, send a one-page teaser, and pick one that recently sold similar businesses of your size.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "If someone, you know, has sold lots of e-commerce but they've only done deals that are like 500 million and up and you're doing like 10 million top line, you're not going to be a fit for them because the buyers that they already know are not going to want to buy your thing because the check is too small."
+    },
+    {
+     "ts": "12:00",
+     "text": "the process here goes like you network for as many introductions as you can to bankers who are relevant to your size and your space. You send them the one-page teaser so that you can get them interested."
+    },
+    {
+     "ts": "14:00",
+     "text": "But the real thing you want is people who have sold businesses similar to yours in terms of market and size in recent history."
+    }
+   ]
+  },
+  {
+   "name": "Negotiate the banker's fee structure",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Watch the banker's minimums, what the fee is calculated on (cash received, not enterprise value), breakup fees and upfront payments.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So the things that like you really want to be cognizant of is is the minimums and especially how they're gonna get paid like what number are they getting paid off are they getting paid off the total enterprise value or are they gonna get paid off the cash you receive right"
+    }
+   ]
+  },
+  {
+   "name": "Bankers are like real estate agents, you sell your story",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Bankers want a deal done more than the best deal, and nobody knows your business's selling points like you, so feed them the story.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "these people are like real estate agents they're trying to sell both sides they're trying to get a deal done more than the best deal"
+    },
+    {
+     "ts": "16:00",
+     "text": "You will sell your company better than almost any banker, all right? So they are going to be experts in the process. You will be the one who's gonna be an expert at selling your company"
+    }
+   ]
+  },
+  {
+   "name": "Write down your number before the process starts",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Decide in writing what you would accept before bankers inflate your expectations, because selling is emotional.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Like decide, write down a number before you start the process and talking to all these guys because they'll blow your mind up and they'll tell you that they're you're gonna sell for a billion dollars and then you sell for not a billion dollars, okay?"
+    },
+    {
+     "ts": "16:00",
+     "text": "because this is one of the most emotional processes you can possibly go through. It's selling a part of yourself, selling a part of your identity."
+    }
+   ]
+  },
+  {
+   "name": "Willingness to walk away",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "You win negotiations before they start by having options, and institutions only move when you say a point is a deal breaker.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "you have to be willing to walk away from the table in order to get the best deal"
+    },
+    {
+     "ts": "18:00",
+     "text": "which is why you win negotiations before you start them by having options. All right, you want to have an amazing business. You want to have a business you don't want to sell. That's the best way to sell a business, is to not want to sell it."
+    },
+    {
+     "ts": "18:00",
+     "text": "What you want to say here is that if I don't get this, the deal is off."
+    }
+   ]
+  },
+  {
+   "name": "Contact hundreds of buyers",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "The sale is a funnel: about 500 buyers contacted yields roughly 98 NDAs, 14 IOIs, 2 to 4 LOIs and one deal, and bankers must be pushed to follow up.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "From there, about half of those, you'll do kind of like management presentations. From there, you'll get two to four LOIs and IOI is the indication of interest, which is non-binding."
+    },
+    {
+     "ts": "20:00",
+     "text": "If you've talked to 10 people, then lo and behold, you probably are not going to get a good number, right? And so that's how this process works."
+    },
+    {
+     "ts": "20:00",
+     "text": "And the thing is a lot of these guys are lazy. So you have to push them on these numbers to send out more, like repeat, follow up with these people."
+    }
+   ]
+  },
+  {
+   "name": "A sale takes 12 to 18 months",
+   "kind": "number",
+   "topic": "strategy-planning",
+   "gist": "From starting to money in the bank takes a year or more, so you need a management team that keeps growing the business while you are absorbed.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "From the time you start this process to the time you get a check in your bank account is usually 12 to 18 months."
+    },
+    {
+     "ts": "30:00",
+     "text": "I'm not saying that that's typical, but I'm saying like you need to be prepared for a year. Like, and it's going to be a year slog."
+    },
+    {
+     "ts": "32:00",
+     "text": "So like you really need a strong management team in place who can continue to grow the business without you."
+    }
+   ]
+  },
+  {
+   "name": "Price versus terms: what you really get",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Earnouts, seller financing, rolled equity, team bonuses, taxes and fees can turn a $100 million headline into $17 million in cash, so terms matter as much as price.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Well, we're going to put 25 million in earnout, 25 million is going to be seller financed, you're going to roll 20%, which is 20 million. So there's $30 million left. And so we'll give you $30 million in cash."
+    },
+    {
+     "ts": "26:00",
+     "text": "So you sold your business for $100 million, but you only got 17 million bucks, right? That's why this stuff matters."
+    },
+    {
+     "ts": "26:00",
+     "text": "So you want to make sure that you know why you are selling and what the most important things are for you and you need to ruthlessly, ruthlessly communicate that to the bankers."
+    }
+   ]
+  },
+  {
+   "name": "State your exit terms up front",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Hormozi told every buyer from the start that he wanted a full leadership exit with no transition, earnout or seller financing.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "I said that up front to everybody. I said, this is a full leadership exit. I will not be involved. I will not have a transition."
+    }
+   ]
+  },
+  {
+   "name": "Pick the buyer you like",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Strategic buyers pay the best multiples but are rarer; beyond price, choose people with relevant experience whom you and your team like, since many regret taking the highest offer.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "So the ideal way to exit is to a strategic is you'll get the best multiples. But to be fair, there are more financial buyers than there are strategic."
+    },
+    {
+     "ts": "26:00",
+     "text": "So like you can have assholes who pay you a little bit more and then really nice guys who pay you a little bit less. Life's short, man."
+    }
+   ]
+  },
+  {
+   "name": "Don't let speed be used against you",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Buyers promise fast closes for a lower price and then take as long as they want; ignore it, and note that a long process favours the buyer.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "I had every single person try to use speed as a selling point. I thought it was legit the first time. They said 30-day close and it took, sorry, they said four, I said 30-day close and it took 112 days."
+    },
+    {
+     "ts": "32:00",
+     "text": "The longer the process takes, it is in the buyer's advantage that it take a long time. All right. So you want a fast close. They want a slow close."
+    },
+    {
+     "ts": "38:00",
+     "text": "I'm repeating this don't let speed be a negotiating tool used against you all right it doesn't matter they're gonna take as long as they want so don't let them use that against you"
+    }
+   ]
+  },
+  {
+   "name": "Due diligence: numbers, legal, customers, employees",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Buyers audit quality of earnings, legal compliance, interview customers and employees, and run background checks, so be ready for all of it.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Then they'll do legal diligence so they're going to make sure you actually own the company. Do you have any lawsuits against you?"
+    },
+    {
+     "ts": "30:00",
+     "text": "this may sound freaky, but that's what they're gonna do. They're gonna talk to your customers, they're gonna talk to your employees, they're gonna interview them."
+    }
+   ]
+  },
+  {
+   "name": "Non-compete: know what you do next",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Tell buyers honestly what you plan to do next and write the non-compete specifically around it; equity rolled into the buyer can extend the restriction.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "And this is, and the best thing to do with the non-competees is know what you're going to do next. Because if you know what you're going to do next, then you can be very specific with the language and you can make sure that you're 100% covered"
+    }
+   ]
+  },
+  {
+   "name": "Fight over definitions in the contract",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Redefining a single term can change a whole agreement, so narrow definitions instead of only fighting clauses.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "just changing the definition of a single word can run through an entire agreement. And sometimes rather than fighting on clauses, it's better to really narrow down the definition of what you're trying to define."
+    }
+   ]
+  },
+  {
+   "name": "Working capital and escrow",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Negotiate to leave as little working capital as possible in the business and keep escrow under 10%, since escrow is the buyer's insurance.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "you want that to be as little as possible so that as so that you can take as much of that cash to the bank account in addition to what they're going to pay you."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so escrow amounts, like if you can keep it under 10%, you're rocking. All right. Now they're gonna probably keep some of it there, and that's because they keep that as insurance."
+    }
+   ]
+  }
+ ]
+}

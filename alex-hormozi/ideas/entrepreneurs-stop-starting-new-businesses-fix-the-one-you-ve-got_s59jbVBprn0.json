@@ -1,0 +1,138 @@
+{
+ "file": "entrepreneurs-stop-starting-new-businesses-fix-the-one-you-ve-got_s59jbVBprn0.md",
+ "video_id": "s59jbVBprn0",
+ "title": "Entrepreneurs, stop starting new businesses. Fix the one you've got.",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "entrepreneurship"
+ ],
+ "one_line": "When your business plateaus, don't start another one: find the single constraint, phrase it as a question, and remove it.",
+ "use_when": "A founder is stuck at a revenue level and tempted by a new business, product line or side project.",
+ "ideas": [
+  {
+   "name": "Fix the business you have, don't start another",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Being stuck in one business is a reason to solve that problem, not to launch a second business that will hit the same ceiling.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "why don't you want to take the thing that's making you $550,000 a month that you grew in two years and just take that to $5 million a month?"
+    },
+    {
+     "ts": "02:00",
+     "text": "Because you got stuck in this existing business, you thought the solution would be, I will start another business."
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "We need reminding more than teaching; repeat the actions that already worked.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "We need to be reminded more than we need to be taught. Do the boring work, repeat successful actions."
+    }
+   ]
+  },
+  {
+   "name": "Why businesses really plateau",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The only blameless plateau is a saturated or shrinking market; otherwise the reason is that you don't know how yet.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Because this is true, like I have the only reason a business should plateau that is reasonable, that is not your fault, is that you have reached the total addressable market, as in, you have saturated the total the total market of that thing."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so that is the only logical reason that a business can plateau that is not in your control and unless you're selling to newspapers, which you're probably not, the reason is much simpler, which is you just don't know how."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "A system grows until constrained; remove the one constraint, then the next one appears, and focusing on one at a time makes fast growth feel manageable.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I'm a big believer in the theory of constraints, which means that a system will grow until it is constrained, right? It has a constraint, and then once you remove the constraint, it'll continue to grow, right, until it reaches another constraint."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so each time there's going to be a constraint and we just have to focus our attention towards the constraint. And then in so doing we will debottleneck and we will naturally grow to the next level."
+    }
+   ]
+  },
+  {
+   "name": "Ask: what's stopping us from 5x?",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Start any growth conversation by asking what is stopping the current run rate from being 5x; until that is answered nothing else matters.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I'll just ask the question, which is, whatever the run rate is at the moment, let's say it's a million dollars a month, I'm like, what's stopping us from being at 5 million a month?"
+    }
+   ]
+  },
+  {
+   "name": "Ignore everything except the constraint",
+   "kind": "story",
+   "topic": "productivity-focus",
+   "gist": "A $150k/month owner could improve pricing, messaging and LTV, but the only thing that mattered was building a scaled sales team.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Sure, you could improve your pricing. Sure, you could do these other things, but the thing that is stopping this business from growing is that you do not have a scaled sales team and you don't have that skill."
+    }
+   ]
+  },
+  {
+   "name": "Phrase the deficiency as a question",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Turn 'I don't know what to do' into a specific skill question (how do I recruit and train a sales team?) so it becomes solvable.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So let's phrase the deficiency as a question, which is how do I learn how to recruit, manage, and s and train a sales team?"
+    },
+    {
+     "ts": "08:00",
+     "text": "When you when we we phrase the questions like that, then they become problems that we can solve, right?"
+    }
+   ]
+  },
+  {
+   "name": "A business grows to the level of its founder",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "The next business will cap at the same size as the last unless your beliefs, traits or skills change.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But the reality is, and this is what I have found over and over again, is that the businesses will grow to the level of incompetence of the entrepreneur. So if you're a $4 million entrepreneur, the next business will be a $4 million business."
+    }
+   ]
+  },
+  {
+   "name": "You can't be CEO of two things",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "One business is hard enough; adding another multiplies the complexity.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so the point of this is that you can't be CEO of two things. It's hard enough to be in one business."
+    }
+   ]
+  }
+ ]
+}

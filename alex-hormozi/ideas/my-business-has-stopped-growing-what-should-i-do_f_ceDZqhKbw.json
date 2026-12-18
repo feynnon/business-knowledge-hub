@@ -1,0 +1,118 @@
+{
+ "file": "my-business-has-stopped-growing-what-should-i-do_f_ceDZqhKbw.md",
+ "video_id": "f_ceDZqhKbw",
+ "title": "\"My business has stopped growing..what should I do?\"",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "retention-monetization"
+ ],
+ "one_line": "Work out your growth ceiling from new sales, price and churn; cutting churn is usually far easier than multiplying acquisition, and you grow by removing the biggest constraint.",
+ "use_when": "Someone's recurring-revenue business has plateaued and they need to find the real bottleneck, or they don't know their churn and lifetime value.",
+ "ideas": [
+  {
+   "name": "Hypothetical max (revenue ceiling from churn)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Divide price by monthly churn to get lifetime value, and multiply by new sales per month to get the revenue ceiling the business asymptotes toward.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "All right, so now we take our price, all right, which is $1,000 per client per month, we divide it by that 13% churn. And we get $7,700, all right, roughly."
+    },
+    {
+     "ts": "08:00",
+     "text": "You don't know where you're going to cap out, which means you don't know where your weak points are."
+    }
+   ]
+  },
+  {
+   "name": "Know your numbers in your head",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "An entrepreneur who needs finance to produce reports before making directional decisions is weak; you should do the key calculations on a napkin.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If you have to rely on your your systems, if you have to rely on finance to get you the reports, to get to make general directional decisions, then you're gonna be weak as an entrepreneur because you have to be able to to do these calculations in your head back of napkin."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Private equity wants about 80% yearly retention; 13% monthly churn means you keep under 20% of customers per year.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And FYI, for a company to have enterprise value, most private equity firms want to see 80% yearly retention, meaning you keep 80% you keep 80% of your clients per year."
+    }
+   ]
+  },
+  {
+   "name": "Cut churn before multiplying acquisition",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Dropping churn from 13% to 3% lifts LTV from $7,700 to $33,000 without changing anything else, which is easier than 10xing acquisition.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So if we've changed this to just 3% churn, all right, the new LTV becomes $33,000 per customer. Now, this business all of a sudden, without changing anything else, becomes a $3.3 million per month business."
+    },
+    {
+     "ts": "06:00",
+     "text": "But which of these do you think is easier to do? 10xing the acquisition or simply dropping your churn from 13 to 3%?"
+    }
+   ]
+  },
+  {
+   "name": "Only two ways to grow",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A business grows only by getting more customers or making each customer worth more.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "That's it. You can only grow a business by getting more customers or making them worth more. Period. That's all we have to do."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Lifetime gross profit per customer sets how much you can spend to acquire a customer and still be profitable.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So the lifetime gross profit per customer is $7,000, which means as long as we're spending less than $7,000 to acquire a customer, we are going to be a profitable business, right?"
+    }
+   ]
+  },
+  {
+   "name": "Buyer value: growth times stickiness times profit",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Potential buyers judge a business on growth, stickiness and profit, and the three multiply together.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "you could pretty much multiply these things together which is if I have a super fast growth company all of the revenue is super sticky and we're very profitable then this is going to be a very valuable business"
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A business grows up to its nearest constraint, so find the biggest one and remove it instead of doing many things.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Because I'm a big believer in the theory of constraints, which is a business will grow up to its nearest constraint. And so all I try and do is simply remove the constraints of the business to allow it to grow."
+    }
+   ]
+  }
+ ]
+}

@@ -57,10 +57,10 @@ def transcribe(item):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(audio), "-ac", "1", "-ar", "16000",
                     "-f", "segment", "-segment_time", str(CHUNK), str(cdir / "%04d.wav")], check=True)
     def stt(chunk):
-        for attempt in range(3):  # parallel calls can hang now and then
+        for attempt in range(2):  # a call can hang now and then (normal: ~4 s per piece)
             try:
                 r = subprocess.run(["sokki", "transcribe", str(chunk), "--json"],
-                                   capture_output=True, text=True, timeout=90)
+                                   capture_output=True, text=True, timeout=30)
                 return json.loads(r.stdout).get("text", "").strip()
             except (subprocess.TimeoutExpired, json.JSONDecodeError):
                 print("retry", chunk, flush=True)

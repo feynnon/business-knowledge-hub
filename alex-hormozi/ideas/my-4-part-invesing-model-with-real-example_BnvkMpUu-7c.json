@@ -1,0 +1,118 @@
+{
+ "file": "my-4-part-invesing-model-with-real-example_BnvkMpUu-7c.md",
+ "video_id": "BnvkMpUu-7c",
+ "title": "My 4-Part Invesing Model (with real example)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "decision-making"
+ ],
+ "one_line": "Judge any investment through four lenses (yield, capital preservation, tax advantage, equity growth), shown by contrasting a bad startup note with his $100k-a-month bridge loan.",
+ "use_when": "Someone is evaluating an investment, loan or debt deal and needs a checklist, or asks what a good private-lending deal looks like.",
+ "ideas": [
+  {
+   "name": "Four lenses for any investment",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Evaluate every investment on yield, capital preservation, tax advantage and equity growth, each on a scale rather than yes/no.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Number one is Yield, all right, which is how much money cash flow is coming to me every single month. Alright, that is one way that you look at the investment. The next way is capital preservation, which is how likely am I am I going to be preserving my capital that my money is going to come back to me?"
+    },
+    {
+     "ts": "02:00",
+     "text": "when you're looking at any kind of investment or anywhere to put your money, look through this lens of one, two, three, four and think, okay, to what extent is my capital being preserved? To what extent am I getting the yield? How what are my tax advantages? Am I growing?"
+    }
+   ]
+  },
+  {
+   "name": "Spotting a bad deal: the startup note",
+   "kind": "story",
+   "topic": "money",
+   "gist": "A 10% unsecured note to a startup fails every lens: capital unlikely preserved, mediocre yield, no upside, and after tax it barely beats inflation.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I was like 10%. I was like you're going to get taxed at 45% right of that 10%, which really means your effective increase is going to be 5.5%."
+    },
+    {
+     "ts": "04:00",
+     "text": "this is borderline unethical how bad this deal is."
+    },
+    {
+     "ts": "08:00",
+     "text": "either they're absolutely have absolutely have no idea what they're doing, or they're expecting that you have no idea what you're doing."
+    }
+   ]
+  },
+  {
+   "name": "Lending only gets you the downside",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "When you lend you receive only the agreed cash and share the downside, not the upside, so the downside protection must be strong.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "when you ever do money lending, all you get is guaranteed cash and you participate on the downside. So you really need to make sure the downside's good."
+    }
+   ]
+  },
+  {
+   "name": "Protect capital with collateral and guarantees",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "In the bridge loan he checked the asset was worth twice the loan, saw real offers with earnest money, and took personal guarantees from both buyers.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I have four offers on the building already between 5.1 and 5.6 million. Alright? And I was like, okay, so now I know that this is reasonable. And he sent me the offers over so I knew that they were good."
+    },
+    {
+     "ts": "06:00",
+     "text": "I asked to have a personal guarantee from him and the partner. Alright. So just in case these three offers fall through, on top of the fourth offer with the earnest money, I got personal guarantees by both the buyers of the building."
+    }
+   ]
+  },
+  {
+   "name": "Be the bank: bridge loan structure",
+   "kind": "number",
+   "topic": "money",
+   "gist": "A $2.5M short-term bridge loan at 4% per month with a minimum two-month carry and up to 90 days earns $100k a month, because borrowers pay for speed.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "the way that I wrote the note is I get 48% to 96% per year."
+    },
+    {
+     "ts": "08:00",
+     "text": "I set up a minimum carry for that of times two, I'm giving them up to 90 days where they can continue to pay."
+    }
+   ]
+  },
+  {
+   "name": "Deal flow comes to people known to have money",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "The more deals you do, the more people know you can write checks, so you move up lists and see better deals.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "the more deals you do, the more people know that you have money, that you can do deals, and then the more they reach out to you, right?"
+    }
+   ]
+  },
+  {
+   "name": "Demand a higher yield when taxed as income",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Interest is taxed as regular income at the top bracket, so a debt deal must be very good; his deal still nets about 27% after tax.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "my after tax rate on this is gonna be like 27% return. So for me, 27% return still makes sense after taxes and everything."
+    }
+   ]
+  }
+ ]
+}

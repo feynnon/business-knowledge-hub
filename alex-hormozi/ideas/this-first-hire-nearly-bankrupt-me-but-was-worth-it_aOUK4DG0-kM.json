@@ -1,0 +1,130 @@
+{
+ "file": "this-first-hire-nearly-bankrupt-me-but-was-worth-it_aOUK4DG0-kM.md",
+ "video_id": "aOUK4DG0-kM",
+ "title": "This first hire nearly bankrupt me...but was worth it..",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "hiring",
+  "delegation"
+ ],
+ "one_line": "Make your first hires to buy back time: hand off the lowest-value, most time-consuming tasks first, usually admin help or fulfillment help.",
+ "use_when": "A founder asks when to make a first hire, who to hire first, or how to decide what to delegate.",
+ "ideas": [
+  {
+   "name": "You never know when to hire",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "No signal tells you the right moment; use a decision rule instead.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Number one question I get all the time is when should I hire? Who do I hire? At what point do I know it's right? And the first secret to this is that you're never gonna know."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "List where your time goes, value each activity by what it earns you, and hand off first the low-value ones that eat the most time.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so what you want to look at here is ascribe a value to each of these types of things. Now you can look at market value or what I prefer to do is which of these things is making me the most money."
+    },
+    {
+     "ts": "04:00",
+     "text": "As you go up this this ladder, they should be the things that take you that bring the most amount of money and the least amount of time."
+    }
+   ]
+  },
+  {
+   "name": "Play defense: outsource low-risk work first",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Don't outsource what's crucial early; start with admin and billing, which are less likely to hurt the business.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so we're not going to outsource something that's crucial to the business at this early stage when we have something, let's say admin and billing, that we can outsource earlier on that have a lower likelihood of impacting your business in a negative way. All right, so we're really trying to play defense here when we're looking at how we're going to hire."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Many people solve problems that aren't real constraints; pick the problem you're truly solving.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Most people start solving problems that don't even exist or solving problems that aren't even problems in their business. They're not even constraints that exist."
+    }
+   ]
+  },
+  {
+   "name": "Hire to buy back time",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "The point of a hire is to get the most time back for the least money; entrepreneurship is repeatedly buying back time and raising your skill level.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so the objective of the hire should be to give you time. It should be to give you time back. And so the idea is how can I get the most time back for the least amount of money?"
+    },
+    {
+     "ts": "02:00",
+     "text": "And independent of what everyone says, the process of entrepreneurship is just buying back time and increasing your level of skill so that you can do higher and higher revenue activities to the point where the only thing, and I'll tell you where the the final place that you'll have is that you'll just be making decisions."
+    }
+   ]
+  },
+  {
+   "name": "Highest level: decisions and vision",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "At the top you make decisions and provide the shared vision as the lens others use to decide.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And then beyond that, it's having a vision that everyone is aligned with that they're making their decisions through. You provide the lens through which people underneath of you make decisions in alignment so that they can move the entire organization forward on your behalf."
+    }
+   ]
+  },
+  {
+   "name": "First hire: admin helper or first follower",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "The first hire is usually general admin help or a believer in your vision, often a spouse or partner who is more invested than an employee.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now, when you're starting out, most times, most times, what you will need to end up doing, your first, one of your first two hires will be one of these two things. A, it will be some sort of administrative help or some sort of first follower who will help you, who believes in you, believes in your vision."
+    }
+   ]
+  },
+  {
+   "name": "First hire: fulfillment help",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "The other typical first hire helps deliver the service; for a bootstrapped founder the first two hires are admin or fulfillment.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Number one is usually either an admin slash helper for you or Company somebody to help with customer fulfillment. Those are typically one of the first two hires you will have."
+    }
+   ]
+  },
+  {
+   "name": "Productize the service so someone else can deliver it",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Narrow the customer and outcome so the result is replicable; expect to work double while building the infrastructure.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "It is productizing the service. And so that means that In the beginning, you'll need to always work overtime because you're basically working one and a half or double. So you're working on doing the business things while also building the infrastructure or foundation so that other people can work within this model."
+    }
+   ]
+  }
+ ]
+}

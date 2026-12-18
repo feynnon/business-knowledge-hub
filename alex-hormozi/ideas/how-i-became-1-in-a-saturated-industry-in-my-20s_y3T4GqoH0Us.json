@@ -1,0 +1,178 @@
+{
+ "file": "how-i-became-1-in-a-saturated-industry-in-my-20s_y3T4GqoH0Us.md",
+ "video_id": "y3T4GqoH0Us",
+ "title": "How I became #1 in a \"saturated\" industry in my 20s...",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "strategy-planning"
+ ],
+ "one_line": "He cut churn across thousands of gyms by interviewing the few owners with under 3% monthly churn and keeping only the practices they all shared.",
+ "use_when": "Someone has a recurring-revenue or service business that loses customers, or needs a method to solve a hard problem nobody on the team knows the answer to.",
+ "ideas": [
+  {
+   "name": "Interview the top performers to solve a hard problem",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Find the few people in your community who already solved the problem, interview each, and keep only what most of them share.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So if you sit on top of a community, all of the solutions to all of the problems that you have already exist in that community. Someone has solved it."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so all you have to do is get all the smartest people in one room and then interview them. Tabulate the answers, use a weighing system of which of these answers comes up most frequently, and then consolidate to what are the fewest number of these things that everyone is doing to solve this complex problem."
+    },
+    {
+     "ts": "02:00",
+     "text": "I put a poll in the group and I said, hey, if you've had less than 3% monthly churn for six straight months, I'd like to invite you to a roundtable."
+    }
+   ]
+  },
+  {
+   "name": "Voting system: what everyone does is what matters",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "When consolidating expert answers, treat each practice like a vote: what all of them do matters, what one does is noise.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "think about this like a voting system. If if you if if all of them are doing one thing, then that's probably an important thing."
+    },
+    {
+     "ts": "06:00",
+     "text": "If I've got 20 guys and there's something that only one of them is doing, it's probably not important because the other 19 are accomplishing the objective without doing it."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Monthly churn compounds: 3% churn keeps 69% of customers a year, 9% keeps only 32%, which also makes a business hard to sell.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now, 3% is like the top 1% of gyms, I'll be real with you. Like most gyms do not do that. The industry average is about 9%."
+    },
+    {
+     "ts": "02:00",
+     "text": "Look at the difference there. 32% of your clients are still there, meaning you lose 68% of your of your recurring clients if your monthly churn is 9%."
+    },
+    {
+     "ts": "02:00",
+     "text": "This is why people don't want to buy these types of businesses. This is what makes your business unsellable."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Lifetime value is monthly price divided by monthly churn, so cutting churn from 9% to 3% triples revenue per customer.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If they pay $100 a month, you're gonna get 33 months out of this person because it's 100 divided by 0.03."
+    },
+    {
+     "ts": "04:00",
+     "text": "So the people who had conquered their churn made three times more revenue per customer than everyone else."
+    }
+   ]
+  },
+  {
+   "name": "Track the churn metric",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "The first thing every low-churn owner did was measure churn and focus on it.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And the first one being they actually track it and focus on the metric, which 95% of people don't even do, which is why most people are poor."
+    }
+   ]
+  },
+  {
+   "name": "Escalate when a customer stops using the service",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "If a customer isn't consuming the service by midweek, reach out repeatedly right away to get them back in.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Some of them did it by Friday, some of them did it by Tuesday, but the end point was if someone was not consuming the service, they immediately escalated it and would repeatedly try and contact them to get them scheduled for time to come in, which means they had accountability around consumption."
+    }
+   ]
+  },
+  {
+   "name": "Exit interviews turn cancels into upsells",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Making leavers talk to someone yields data on what's broken and often resells them into a higher-level package.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Number two, the vast majority of them had exit interviews, meaning if someone wanted to leave, they would have to come in and talk to somebody."
+    },
+    {
+     "ts": "06:00",
+     "text": "And the things that they're venting about, it sounds like pain, means it can be solved, which means a lot of times over half those people get resold into a higher level package."
+    }
+   ]
+  },
+  {
+   "name": "Member events build community",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Run some community event on a regular cadence; quarterly is usually enough.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Number three, they all did member events, all right, so they had some sort of community component that happened on a regular basis."
+    }
+   ]
+  },
+  {
+   "name": "Personalized handwritten cards",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Send handwritten cards that name a specific improvement the customer made, not a generic thank-you.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And here's the key point about how these cards had to be written. They had to be personalized."
+    }
+   ]
+  },
+  {
+   "name": "Check in as a human every two weeks",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "A personal check-in text every 14 to 21 days, unrelated to the service, shows you care.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Every two weeks they were able to contact them on a personal basis, independent of the service-based stuff. So it's just checking in on them as humans every other week or so."
+    }
+   ]
+  },
+  {
+   "name": "Do not automate what you should systematize",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Customers pay for your attention, so build a system around communication but keep a human in it; automated care withdraws goodwill.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "All right, people want your attention. And so do not automate what you should systematize."
+    },
+    {
+     "ts": "12:00",
+     "text": "It's better to say nothing at all than to automate things for the most part."
+    }
+   ]
+  }
+ ]
+}

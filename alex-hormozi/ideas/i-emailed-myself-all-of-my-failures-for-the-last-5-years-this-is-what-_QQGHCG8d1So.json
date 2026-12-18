@@ -1,0 +1,543 @@
+{
+ "file": "i-emailed-myself-all-of-my-failures-for-the-last-5-years-this-is-what-_QQGHCG8d1So.md",
+ "video_id": "QQGHCG8d1So",
+ "title": "I emailed myself all of my failures for the last 5 years...this is what I learned..",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "motivation-mindset",
+  "scaling-growth",
+  "hiring"
+ ],
+ "one_line": "Hormozi's 2021 lessons: think in long time horizons, hire great people and trust them, respect that the market matters more than the manager, use leverage and scarcity, and measure life by more than money.",
+ "use_when": "Someone needs perspective on long-term thinking, hiring and trusting A-players, goal setting, leverage, scarcity or what success is for.",
+ "ideas": [
+  {
+   "name": "Selling a business",
+   "kind": "number",
+   "topic": "money",
+   "gist": "In 2021 he sold two-thirds of Prestige Labs at a $46.2 million valuation, all cash with no earnout, seller financing or transition period.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "It was an all-cash deal for us. There was no earnout, there was no seller financing, there was no transition period."
+    }
+   ]
+  },
+  {
+   "name": "Legacy is a myth",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Most people forget you quickly, so live by your own values instead of chasing legacy or others' opinions.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And it gives me a lot of perspective in the things that we find important and how much we value the opinions of others when most of them won't even remember after we die, like even a few weeks later."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so we have these ideas of legacy and they are not real because if you just take out the time horizon for any reasonable period of time, a thousand years, ten thousand years, we will be forgotten, right?"
+    }
+   ]
+  },
+  {
+   "name": "Hard work is the goal",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "After a year off that felt empty, he concluded that meaningful hard work and becoming is the success itself.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The becoming is the is the success. And so hard work is the goal."
+    },
+    {
+     "ts": "08:00",
+     "text": "And after not working for almost an entire year. I can tell you, for me, no bueno."
+    }
+   ]
+  },
+  {
+   "name": "Price no longer confers value",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "When money is no constraint, judge things by function and liking, not price or status.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But price no longer confers value if you don't feel like the price gives you status because you don't get your status from the expensiveness of the thing or the cost of the things that you wear."
+    }
+   ]
+  },
+  {
+   "name": "Diminishing returns of money",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Consuming more brings less benefit, and having more shows you were as happy with less.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so realizing that there's a diminishing marginal return with money was like an interesting conclusion to like realize myself."
+    },
+    {
+     "ts": "10:00",
+     "text": "And I think what's interesting is that having more allows you to realize that you were just as happy when you had less."
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Wealth comes from owning and waiting; pick games where you win if you wait because few will play them.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And at the end of the day, like for me, I realize that the wealth is built through the owning and not the selling."
+    },
+    {
+     "ts": "10:00",
+     "text": "But now it's like, I would love to have the games where you cannot win unless you wait because I know so few people will play."
+    },
+    {
+     "ts": "54:00",
+     "text": "The people who talk about today, tomorrow, next week, this month make less money than the people we're talking about five years from now."
+    }
+   ]
+  },
+  {
+   "name": "Longest time horizon wins",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Extending your time horizon removes expectations, kills short-term plays and gives a competitive advantage.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "And so if you could extend the time horizon to infinit infinite, then you basically remove your expectations. And when you can create without expectations, you usually end up creating better stuff."
+    },
+    {
+     "ts": "26:00",
+     "text": "And the most successful people that I know have the longest time horizons. And in game theory, the person with the longest time horizon wins."
+    },
+    {
+     "ts": "26:00",
+     "text": "And so I think it's all about being long-term selfish rather than short-term selfish."
+    }
+   ]
+  },
+  {
+   "name": "Do less and do different",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Instead of asking what someone ahead does that you don't, ask what they lack that you have; if you're maxed out, do fewer and different things.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so it's not about doing more because what you're doing is already maxed out. It's about doing less and about doing different."
+    }
+   ]
+  },
+  {
+   "name": "85-year-old decision framework",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Ask your 85-year-old self for advice; you usually know what to do and lack the courage, and few decisions really matter.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "That may be true for you too, is that a lot of times we don't have as much ignorance as we think we do. We just have a lot more fear to take that action."
+    },
+    {
+     "ts": "14:00",
+     "text": "Like, I would give everything I have to be 32 again. 85-year-old self would give everything he has, all the billions of dollars just to be 32 again."
+    }
+   ]
+  },
+  {
+   "name": "Inversion thinking",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "List how you would destroy your business, marriage or sale, then reverse the list to get your priorities.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And then all you have to do is reverse those. And those become your strategic anchors. Those becomes the the biggest priorities in the business that you need to do more of."
+    },
+    {
+     "ts": "16:00",
+     "text": "If I wanted to sell this person, what would I do? Great, what would I, to make, to guarantee that they would never buy, what would I do?"
+    }
+   ]
+  },
+  {
+   "name": "Financing raises what people can pay",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "If you help customers find the money, they find a way to buy; industries with easy lending sell at higher prices.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If you can find people the money to pay, they will find a way to make it work."
+    }
+   ]
+  },
+  {
+   "name": "Sell the goal, not the program",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "People buy outcomes, so sell the end state instead of the program or membership.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Number two, whenever possible, especially within services, sell to goal rather than selling programs."
+    },
+    {
+     "ts": "16:00",
+     "text": "And the reason for that is because people want to buy the outcome. They don't want to buy your program."
+    }
+   ]
+  },
+  {
+   "name": "Charity as a self-funding for-profit",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A self-growing company that gives a fixed share of profit beats a charity that must solicit goodwill.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And the only solution that I could think of was creating a true for-profit type business that would attract the best talent who could grow the thing and then dedicate a specific percentage of the profit every year, no matter what, that would go to the causes, right?"
+    }
+   ]
+  },
+  {
+   "name": "Talk only about what you have experienced",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Social content should come from your own experience; don't regurgitate what others already said.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so it either has to be true because you've done it or it is true to you."
+    },
+    {
+     "ts": "20:00",
+     "text": "The schedule felt very constraining to me and when I didn't have the schedule I ended up making more."
+    }
+   ]
+  },
+  {
+   "name": "Make content for yourself",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Create as documentation or art, assuming no one will see it; making it to get something is usually worse and people sense it.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And I heard this from Grant that I really liked. He said, assume no one will ever see it and make it anyways."
+    },
+    {
+     "ts": "24:00",
+     "text": "If you're making something to do something, it's usually not as good and people can sense it."
+    }
+   ]
+  },
+  {
+   "name": "People feel intention",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "People sniff out intent and tone more than words, so tell the truth and be trustworthy.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so the easiest way to get people to believe you is to tell the truth. And if you do want to sell people stuff, just tell them you're trying to sell them shit."
+    },
+    {
+     "ts": "22:00",
+     "text": "Tone, like in selling, matters more than words."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so the easiest way to become to become trusted is to be trustworthy, right? Is to actually have people's best interests in mind."
+    }
+   ]
+  },
+  {
+   "name": "Market over manager",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "The market you are in matters more than how hard you row, so ride trends and swing hard when one appears.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And so it really was very humbling for me to see that like, yes, indeed, market is stronger than the manager."
+    },
+    {
+     "ts": "28:00",
+     "text": "The thing is is that when those occasions do happen, swing hard at that fat pitch because you don't know when the next one's gonna come."
+    },
+    {
+     "ts": "28:00",
+     "text": "But I would urge you that if you are in something and something is grow is is crushing it, don't think it's because of you, but do go all in."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Business is about people, and it is better to find already-great people than to teach someone to swing.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "I used to think it was all about strategy. Now I think it's all about people."
+    },
+    {
+     "ts": "32:00",
+     "text": "Right, I would rather find people who are really, really good already and then orient them rather than try and teach someone how to do the thing."
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurs are made, not born",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Entrepreneurial streak is a continuum that circumstances change, so hire for alignment and intrinsic motivation.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "I really do think more and more that entrepreneurs are made rather than born."
+    }
+   ]
+  },
+  {
+   "name": "Extend trust to the right person",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Micromanaging means you don't trust them or hire badly; give trust first once you have the right person.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "It's like either the person has the the talent and you need to trust them or they don't have the talent which means you suck at hiring."
+    },
+    {
+     "ts": "34:00",
+     "text": "And so once you do have the right person, you we have to extend trust even if that person hasn't, quote, earned it yet, because it's the only way that the machine runs."
+    }
+   ]
+  },
+  {
+   "name": "Get out of the center to break a plateau",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Stuck near 30 million for almost four years, growth came when others became the leaders driving it, which needs a level 10 opportunity.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "I kept trying to make me the center, but it had to be everyone else."
+    },
+    {
+     "ts": "34:00",
+     "text": "In order to attract level 10 talent, you have to have a level 10 opportunity."
+    },
+    {
+     "ts": "34:00",
+     "text": "And it is just as hard to accomplish a big goal as it is a little goal and it takes just as long."
+    }
+   ]
+  },
+  {
+   "name": "Leadership is character",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "You won't be smarter than your hires, so you attract them with mission and who you are.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "The only way to attract those people is obviously to have a mission that that makes sense that they want to be a part of."
+    }
+   ]
+  },
+  {
+   "name": "Battle of will, not intellect",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "Entrepreneurship is an infinite game where the goal is to keep playing, so endurance wins.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Sometimes we need to eat shit for an extended period of time. And entrepreneurship is a battle of will, not intellect."
+    },
+    {
+     "ts": "36:00",
+     "text": "Because since it is an infinite game, which means that the point of the game is to keep the game going. The point of the game is to keep playing, not to win."
+    }
+   ]
+  },
+  {
+   "name": "Frame is everything",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "How you frame a conversation, ad or offer changes how everything after it is perceived; Dean Graziosi re-shot two sentences and made $100M+.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "How you frame a conversation, how you frame a situation, how you frame a circumstance to yourself or others will massively change how they perceive the remaining information that they that gets transmitted to them."
+    },
+    {
+     "ts": "38:00",
+     "text": "And if we look back on the best ads that you have, those hooks, you know, Ogilvy, I think, said, once you've written your headline, you've spent 80 cents out of your dollar in advertising."
+    }
+   ]
+  },
+  {
+   "name": "Audit who drains you",
+   "kind": "tactic",
+   "topic": "health-energy",
+   "gist": "People either help you become who you want to be or they don't; review your recent texts and phase out those who take from you.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And so the next one that I want to cover is people are either helping you become the person you want to be or they are not. There is no in-between."
+    },
+    {
+     "ts": "40:00",
+     "text": "And I just feel like the easiest Lipman test is look at your phone, look through your last week of texts, and then think about which of these people were trying to take something from you."
+    }
+   ]
+  },
+  {
+   "name": "Measure success with multiple metrics",
+   "kind": "principle",
+   "topic": "work-life-family",
+   "gist": "Someone is always doing better, so track body, marriage, finances, business, team and kids, not only money.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And so I think it's useful to have multiple metrics for measurement. So you can have your body, you can have your marriage, you can have your finances, you can have your business, you can have your team, you can have your kids, you can have whatever."
+    }
+   ]
+  },
+  {
+   "name": "Simple attainable goals",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Set reasonable goals (10-20% growth per quarter) and keep hitting them instead of missing huge ones.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "But everyone wants to double every 90 days and that's just not realistic."
+    },
+    {
+     "ts": "42:00",
+     "text": "Because I feel like it's better to just keep setting goals and keep crushing goals than to set goals and then miss them."
+    }
+   ]
+  },
+  {
+   "name": "Invest only in what you know",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Be contrarian against the cycle and put money where your expertise gives outsized returns, with a margin of safety.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "Like when everyone's buying and and buying inflated prices, that's when you have to hold and just wait."
+    },
+    {
+     "ts": "42:00",
+     "text": "Leila and I have really committed to just only investing in things we know, which is why we work with internet businesses, because it's the businesses we know, right?"
+    }
+   ]
+  },
+  {
+   "name": "Creative work before lunch, meetings after",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Protect mornings for creative work, batch meetings in the afternoon and Mondays, and leave free space on the calendar.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "But if I do creative stuff in the morning, I still feel like I'm very effective on meetings after that for s for whatever reason."
+    },
+    {
+     "ts": "44:00",
+     "text": "So I might have a free day and not get anything done, and then I might have a free day and crush it, but I know that having free days makes me more than never having free days."
+    }
+   ]
+  },
+  {
+   "name": "Excellence takes rewrites",
+   "kind": "story",
+   "topic": "learning-mastery",
+   "gist": "The gap between good and great is vast; he rewrote $100M Offers four times end to end.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "Like I rewrote this book four times. End to end. The Leeds book, I've now, I'm on my sixth version and it's still not done yet because it's it's it's honestly a more complicated topic."
+    }
+   ]
+  },
+  {
+   "name": "Scarcity and urgency",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Limiting supply creates clarity, value and demand, and lets you pick customers without need.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And so creating and imposing limits creates clarity of thinking, it creates clear value, and you actually end up getting more people who want it because it is scarce."
+    },
+    {
+     "ts": "48:00",
+     "text": "Right? And then when you so choose to, you have built up sufficient demand that when you open up the door, the slots fill back up and you can close it again."
+    }
+   ]
+  },
+  {
+   "name": "Four Cs of leverage",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Income is proportional to leverage: collaboration (people), capital (other people's money), code (software), content (media).",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "The amount we make, amount of money we make is directly proportional to the amount of leverage that we are able to employ."
+    },
+    {
+     "ts": "48:00",
+     "text": "You've got capital, which is using other people's money, you've got code, which is using software."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so now when I look at opportunity, it's how can I employ the most leverage in the opportunity because then all leverage does is give you higher output per unit of effort or time."
+    }
+   ]
+  },
+  {
+   "name": "Turn envy into curiosity",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "Learn from anyone doing better than you instead of excusing it; ask how they do it.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "Whenever someone's doing better than you at anything, there's something we can learn from them, right?"
+    },
+    {
+     "ts": "52:00",
+     "text": "And so the biggest goal was to reframe my envy into curiosity, which is, how are they doing that?"
+    }
+   ]
+  },
+  {
+   "name": "Waiting is an active decision",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Inaction and waiting are choices; some things simply take time.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "The last piece is seasons of waiting. Waiting and inaction are active decisions. Charlie Marbert talks about this when it comes to investing."
+    }
+   ]
+  }
+ ]
+}

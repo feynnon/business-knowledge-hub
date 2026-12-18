@@ -1,0 +1,42 @@
+{
+ "file": "this-lesson-cost-me-5-000-000_ZuFSLAw2pEI.md",
+ "video_id": "ZuFSLAw2pEI",
+ "title": "This Lesson Cost me $5,000,000...",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "retention-monetization"
+ ],
+ "one_line": "Cutting prices to fix churn cost him $5 million: lower prices do not bring a proportional rise in sales or retention.",
+ "use_when": "Someone, or their team, wants to lower prices because of churn or slow sales.",
+ "ideas": [
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "A price decrease never produces a matching increase in sales.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The decrease in price never equates to the corresponding increase in sales. I'll give you one hard-learned example that I had."
+    }
+   ]
+  },
+  {
+   "name": "The $5 million price cut",
+   "kind": "story",
+   "topic": "pricing",
+   "gist": "His team pushed to cut the price from $800 to $600 a week to fix 15% monthly churn; profit fell $400,000 a month and churn stayed the same.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So we said we're going to go from 800 a week to 600 a week. That was going to be our price drop."
+    },
+    {
+     "ts": "00:00",
+     "text": "First off, I got complaints from clients because they were upset that they had paid more. Number two, I cut my profit by $400,000 a month and my churn remained the same. Wow. So that series of employees lost me $5 million."
+    }
+   ]
+  }
+ ]
+}

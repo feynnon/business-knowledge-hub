@@ -1,0 +1,155 @@
+{
+ "file": "investor-boils-down-business-growth-to-simple-math_BSwJQsogah0.md",
+ "video_id": "BSwJQsogah0",
+ "title": "Investor Boils Down Business Growth to Simple Math",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "pricing",
+  "strategy-planning"
+ ],
+ "one_line": "Break a revenue goal down into weekly dollars, units, calls and clicks using your lifetime value; the higher the deal size, the fewer things you must sell.",
+ "use_when": "Someone has a revenue or income goal and needs to turn it into daily activity targets, or is choosing a price point.",
+ "ideas": [
+  {
+   "name": "Work backwards from the revenue goal",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Break the yearly goal into month, week and day, then into units, so you hit a precise target instead of a fuzzy one.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so the number one way that I know that someone has no chance in actually doing this is they don't even know the math behind how to accomplish their goals, right?"
+    },
+    {
+     "ts": "02:00",
+     "text": "you'll notice I'm gonna keep breaking this down because it's really difficult to hit fuzzy targets right I heard this from Jason Fladland fuzzy targets don't get hit right so we need to make this a very precise clean pristine target all right"
+    },
+    {
+     "ts": "02:00",
+     "text": "Now I like weeks because weeks are like normal cycles. Daily can be a little bit too volatile until you get to like 10 fit, you know, 10 million plus per year."
+    }
+   ]
+  },
+  {
+   "name": "Lifetime value sets the unit count",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Divide the weekly revenue target by the customer's total lifetime value to get the units you must sell; LTV can come from price, repeat purchases or retention.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now, I want to be really clear about this. You don't have to sell a $1,000 widget. for this for the math that I'm about to share with you to make sense. All right. It just means that your total lifetime value of a customer is $1,000."
+    }
+   ]
+  },
+  {
+   "name": "Back-solve the funnel from deals to calls to clicks",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "From deals per day, use close rate, show rate and conversion rates to compute how many calls, appointments, clicks or outreach attempts you need each day.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now, the thing is, is I may know my math, right, and know that five deals a day, we close, let's say, one out of three deals, one out of three phone calls, which means I'm going to do 15 phone calls a day who show up, right?"
+    },
+    {
+     "ts": "04:00",
+     "text": "So if I need five quote sales per day with an the lifetime value of a thousand and I know that it takes a hundred clicks to get one purchase, then I need 500 clicks a day."
+    }
+   ]
+  },
+  {
+   "name": "Deal size is the main variable",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "A million-dollar business is nine 10k deals a month or hundreds of cheap ones; the lower the price the more units and operations you need.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "You could either sell, you know, nine 10k deals per month and have a million dollar business. Wow, right? You could sell one 100k deal per month to have a million dollar business. That sounds pretty chill."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so you can kind of see how much harder it gets the lower the price is."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "When starting out, sell premium, high-touch offers and over-deliver instead of worrying about scale.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so it's been it's this is just the conclusion that I've made throughout my life. Is that especially when you're starting out, I think it's easier to start with premium things as in like it's easier to just over-deliver like crazy for a client rather than trying to think about like how do I make this scalable?"
+    }
+   ]
+  },
+  {
+   "name": "Low-priced offers need operational excellence",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "At $10 to $100 a month the hard part is operations and supporting huge volume, a different skill from marketing and selling.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Because the reason that this is so hard for people, this $100 a month or even $10 a month range, is it's the operations behind it. You have to be able to support so much volume that you're very good with people."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Customers are too hard to acquire to have a low lifetime value, so raise what each customer is worth rather than only raising the ticket price.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Like you have to find a way to get your LTV higher because it's just too hard. Like acquiring customers is just too difficult to not have a high LTV."
+    },
+    {
+     "ts": "08:00",
+     "text": "So it doesn't have to be your ticket price that has to be low. It's just like you have to find ways to make customers worth more, right?"
+    }
+   ]
+  },
+  {
+   "name": "Reverse the math on a salesperson's income goal",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Divide the income goal by your commission per sale and check whether the number of calls required is reasonable, since every role is capped by time.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Make this whatever your product is, your commission. Right. So if you want to make a million dollars deal as a salesperson, right, then you need to sell, like and let's say you get a $1,000 commission, then you need to sell 83 units a month of your thing."
+    }
+   ]
+  },
+  {
+   "name": "A high-paying job is an underrated route",
+   "kind": "principle",
+   "topic": "being-hired-career",
+   "gist": "A well-paid job built on one skill reaches a high income faster and with far less risk than learning every skill to run a business.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I think it it's just if I'm being realistic, if you're looking at the odds, I think it's far, far, far more likely that you can achieve a six-figure or multi-six figure income fast by having a really high-paying job because you've acquired a skill than trying to learn basically all the skills and own your own business."
+    }
+   ]
+  },
+  {
+   "name": "Top 1% income and net margin math",
+   "kind": "number",
+   "topic": "money",
+   "gist": "The top 1% in America earns about $400,000 a year, which a 40% net margin business reaches at a million in revenue.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Mind you, to be in the top 1% in America, it's $400,000 a year. All right. And so let's say you have a business that runs 40% net margins, which, mind you, is very good."
+    }
+   ]
+  }
+ ]
+}

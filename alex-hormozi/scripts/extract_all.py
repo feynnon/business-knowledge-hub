@@ -25,7 +25,9 @@ and fix any idea whose quotes were all dropped. Edit nothing else."""
 
 
 def transcribing():
-    return ".hormozi\t" in subprocess.run(["screen", "-ls"], capture_output=True, text=True).stdout
+    """True while a transcription job of this expert is queued or running in build-slot."""
+    r = subprocess.run([str(Path.home() / ".local/bin/build-slot"), "status"], capture_output=True, text=True)
+    return "hormozi transcribe" in r.stdout
 
 
 def batches():

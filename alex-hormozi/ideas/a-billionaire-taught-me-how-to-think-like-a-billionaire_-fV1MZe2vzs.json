@@ -1,0 +1,118 @@
+{
+ "file": "a-billionaire-taught-me-how-to-think-like-a-billionaire_-fV1MZe2vzs.md",
+ "video_id": "-fV1MZe2vzs",
+ "title": "A BILLIONAIRE taught me how to think like a BILLIONAIRE..",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "decision-making",
+  "leadership"
+ ],
+ "one_line": "Two thinking errors cost entrepreneurs the most: treating a dichotomy to be managed as a problem to be solved, and treating a continuum as a yes/no binary.",
+ "use_when": "Someone is stuck going back and forth (delegate vs micromanage, variety vs consistency) or says a channel or strategy 'doesn't work'.",
+ "ideas": [
+  {
+   "name": "Dichotomy to manage, not a problem to solve",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Some tensions (micromanaging vs abdication, variety vs consistency) never get solved and must be managed in the middle, not eliminated.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And instead of thinking of it as a problem to be solved, it is instead a dichotomy to be managed, as in micromanaging is not good on this extreme and you know complete delegation on this side is not good either way, right?"
+    },
+    {
+     "ts": "04:00",
+     "text": "It's like, oh, you guys are spending all this effort trying to solve a problem that is unsolvable. This is a dichotomy that must be managed and will never be eliminated."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "story",
+   "topic": "delegation",
+   "gist": "He swung between abdicating and micromanaging, and both made him a bottleneck in different ways.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And then yet again, the problem would arise where people were not doing what I wanted them to do, but for different reasons, because they felt completely stifled."
+    },
+    {
+     "ts": "00:00",
+     "text": "They wouldn't take initiative because they felt like they needed my sign-off and everything."
+    }
+   ]
+  },
+  {
+   "name": "Ask: what problem are we solving?",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When someone dumps context or decisions on you, pause them with 'what problem are we solving?' and check whether it is even a problem.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And I'll I'll just usually pause them and be like, what problem are we solving? It usually gets them to stop, right?"
+    },
+    {
+     "ts": "02:00",
+     "text": "But the first one is when you define what problems you are solving, you might even have to ask the question, is it a problem?"
+    }
+   ]
+  },
+  {
+   "name": "Most problems are not existential threats",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "People misprioritize ordinary problems as threats to survival, when they are a normal part of business that improves over time through systems.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so a lot of times people misprioritize problems because they perceive them as as threats to existence when in reality they are a course of doing business and things that we can constantly improve, right?"
+    }
+   ]
+  },
+  {
+   "name": "Continuum, not binary",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Reality sits on continuums; yes/no labels are brain shorthand that make decisions less accurate, so ask 'to what extent'.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "But biology and reality exist on continuums, as in to what extent did you go off of your diet, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "I might as well eat 19 pizzas because I'm off, because that's the psychological shorthand, the psychological binary of yes or no."
+    }
+   ]
+  },
+  {
+   "name": "'It doesn't work' means to what extent",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Instead of saying a channel like Facebook doesn't work, find where the fall-off is and how far it got.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so people want to shorten a problem into yes, it works, no, it doesn't work, when so much of business and problem solving is understanding the nuance between where we're starting and where we're going."
+    },
+    {
+     "ts": "06:00",
+     "text": "It is not that it doesn't work, it is just we only got it to work this percent, right?"
+    }
+   ]
+  },
+  {
+   "name": "Precise language, precise thinking",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Collect mental models and ask precise questions; precise language leads to precise thinking and better answers.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If we can be precise with our language, we can prove precise with our thinking. If we can ask the right questions, we will get the right answers."
+    }
+   ]
+  }
+ ]
+}

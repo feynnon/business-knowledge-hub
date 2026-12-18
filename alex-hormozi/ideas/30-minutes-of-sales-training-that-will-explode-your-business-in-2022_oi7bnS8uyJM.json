@@ -1,0 +1,367 @@
+{
+ "file": "30-minutes-of-sales-training-that-will-explode-your-business-in-2022_oi7bnS8uyJM.md",
+ "video_id": "oi7bnS8uyJM",
+ "title": "30 Minutes of sales training that will explode your business in 2022",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "team-performance",
+  "hiring"
+ ],
+ "one_line": "A question-based sales script (CLOSER), real conviction in the product, and daily drilled training with game tape let you scale a sales team that closes at your own rate.",
+ "use_when": "Someone is writing their first sales script, onboarding or training salespeople, or wondering why some reps close and others don't.",
+ "ideas": [
+  {
+   "name": "Closer framework",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "A question-based call script in the steps Clarify, Label, Overview, Sell the vacation, Explain away concerns, Reinforce.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "All right, and this works for B2C sales, it works for B2B B2B sales, it works for $500 tickets, it works for $100,000 tickets, the process is the same."
+    },
+    {
+     "ts": "04:00",
+     "text": "And then finally, and this is something that we actually added in. My original framework for my first couple years was close. And then we added the R because when you do this, it actually can transitions into the onboarding process that will get higher LTV per customer, lower churn, lower refunds, lower chargebacks, which are sales guys, and you will be happy about."
+    }
+   ]
+  },
+  {
+   "name": "Clarify why they are here",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Open the call by asking why the prospect reached out and what goal they want to reach.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Alright, so C, clarify why they are there. When I look at creating a script, the first thing we ask is like, why the hell are you here? What made you reach out to us today?"
+    }
+   ]
+  },
+  {
+   "name": "Label them with a problem",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Get the prospect to admit a problem they want solved, because you can't sell a cure to someone who doesn't admit the illness.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Label them with a problem. We can't cure cancer unless they admit that they have it."
+    },
+    {
+     "ts": "02:00",
+     "text": "Well it's like, well I'm assuming you're not hopping on sales calls all day just trying to for find information. Is there a problem you're trying to solve?"
+    }
+   ]
+  },
+  {
+   "name": "Pain cycle (what have you tried)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Loop through what they tried, how long, how it worked and what else, until they feel they have tried everything.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "How this is what we call the pain cycle, it's a four-step process. What have you tried so far to accomplish this? How long did you do that for? How long ago? How'd that work for you? What else have you tried?"
+    }
+   ]
+  },
+  {
+   "name": "Sell the vacation (Maui)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Sell the destination and the experience of arriving, not the modules or mechanics; every tier arrives at the same place, only speed and comfort differ.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Because what we're trying to do is get them to understand what they're going to experience, not how they're going to experience it."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so we're not selling TSA, we're not selling your modules, your mailplans, your macros, your workout, your sport team, your URLs, your whatever, right? We're selling Maui, we're selling the final destination."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so everyone gets to Maui. The variables are the squee, the speed, and the quality of the journey. Alright, the likelihood of arrival is assumed."
+    }
+   ]
+  },
+  {
+   "name": "Three-point pitch with 30-second stories",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Keep the pitch under three minutes: sell three things, each with a memorized 30-second anecdote that answers what the prospect just said.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "If we see any hesitation, you have a 30-second story that's memorized."
+    },
+    {
+     "ts": "08:00",
+     "text": "All I do is I tell three stories that make complete sense to everything you just told me, and then we transition."
+    }
+   ]
+  },
+  {
+   "name": "Question-based script",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Scripts built from questions, not paragraphs, let a rep find their way back when the call wanders, which makes them scalable.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Most of this script, and this is what makes it scalable, is a question-based framework, which means if you get lost, you can find your way back again."
+    }
+   ]
+  },
+  {
+   "name": "Objection: I can't afford it (Ferrari test)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "If they would find the money for a Ferrari at five grand, can't afford it really means they don't see the value, so it is the team's job to build value.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "if we were giving away Ferraris right now for five grand, do you think they'd find a way to get the money? Yes. So that simply they do not understand the value we're trying to provide."
+    },
+    {
+     "ts": "10:00",
+     "text": "And if you can get your team to believe that, then they understand that it is always their fault if someone cannot afford the program."
+    }
+   ]
+  },
+  {
+   "name": "Objection: decision maker (past agreements)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Circumvent by asking what happens if the partner says no, then use past agreements, then ask forgiveness rather than permission.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So the first thing we say is, well, what if they say no? One out of three times they'll be like, well I'd probably do it anyways."
+    },
+    {
+     "ts": "12:00",
+     "text": "We say, well, does your business partner know that you guys are struggling on sales? Well yeah. Does he approve of that? Well no. Then why would he be against something that he already doesn't approve of? That doesn't make any sense."
+    }
+   ]
+  },
+  {
+   "name": "Objection: stalls (teach them to decide)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Stalling comes from fear of a wrong decision, so teach the prospect how to decide and offer a delayed payment as the last resort.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And with stalls, we just teach people to make decisions. People are just so afraid of making the wrong decision. They're petrified. And so what we do is we literally teach them on the call, here's how you make a decision."
+    },
+    {
+     "ts": "12:00",
+     "text": "And if for some reason, we haven't closed them at this point, we say, how about this? Let's take a card down, we'll delay the payment to Friday."
+    }
+   ]
+  },
+  {
+   "name": "Reinforce the decision in the first 48 hours",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Right after the sale send a personal welcome, because customers decide whether they like you in the first 48 hours.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So personalized video from the CEO, hey, welcome aboard, so happy to have you, thank you for trusting us with your business."
+    },
+    {
+     "ts": "14:00",
+     "text": "the customer is usually deciding whether or not they like your business in the first 48 hours after the sale. I learned this later."
+    }
+   ]
+  },
+  {
+   "name": "Tone carries the emotional message",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Words persuade the logical brain, tone persuades the emotional brain that actually decides, so you need both.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Because the words are the logic, right? What you're actually saying is talking to the logical brain. How you say it is talking to the emotional brain, right? And that's the one that's making decisions."
+    },
+    {
+     "ts": "16:00",
+     "text": "So we need the words for the logical influence, we need the tone for the emotional influence, we need both."
+    }
+   ]
+  },
+  {
+   "name": "Conviction corrects your tone",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "If a rep truly believes in the product their tone fixes itself; lack of belief shows up in how they speak.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Conviction will correct your tone. If you believe in what you sell, you will say it the right way."
+    },
+    {
+     "ts": "18:00",
+     "text": "That's what you'd say if you believed. Right, the way you say and what you'd say would be entirely different."
+    }
+   ]
+  },
+  {
+   "name": "Raise conviction: testimonials, fix the product",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Build team conviction by reading testimonials daily, fixing the product instead of blaming customers, and letting support explain what customers get.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Alright, reread the testimonials out loud daily in front of your sales team."
+    },
+    {
+     "ts": "20:00",
+     "text": "Number two, fix everything you can about the product. This is obvious. But I want to say it directly, like don't blame the customer for lack of success because it doesn't help anyone, right?"
+    }
+   ]
+  },
+  {
+   "name": "Study the hot streak",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "When a rep is on a closing streak, their calls are the best training footage because you see mastery in the wild.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "That becomes the sales training for that person. Because the way they ask the question, at what point, how they closed, that's how it's perfect. And so they should study the best game footage when they're on a streak."
+    }
+   ]
+  },
+  {
+   "name": "Six Cs of scaling a sales team",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Closer sequence, consistent daily training and conviction, call recordings, communication cycles, cut the fat, competition and career path.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So closure sequence is the first C, which we went over earlier. The second C is consistent daily training and conviction, and I'll show you how to do each of these. Call recordings, you gotta record them. Communication cycles, cuts, and competition. Those are the six C's."
+    },
+    {
+     "ts": "22:00",
+     "text": "These are the six Cs that I use to scale teams, from little guy to lots of guys."
+    }
+   ]
+  },
+  {
+   "name": "Train the sales team daily (talk and listen)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Run 60 minutes of daily training: read the script aloud with the right tone, drill objections, and review a call recording.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Number two, consistent daily training. This is the number one thing if you take one thing away from this besides conviction, because that'll do more for yourselves than anything, this is the second biggest thing."
+    },
+    {
+     "ts": "24:00",
+     "text": "For talking, we have them read the script out loud and the questions with the correct tonality for 25 minutes, and if they fuck up, they start again. Simple. Five minutes, we drill obstacle overcomes."
+    },
+    {
+     "ts": "24:00",
+     "text": "Listening. So every day we'll listen to a 30-minute recording and we'll go with what went right in this call, what went wrong, what are you going to do next time? Very simple."
+    }
+   ]
+  },
+  {
+   "name": "Record calls and review game tape",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Record every sales call so the team can study film the way sports teams do.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "This is like every NBA team, they play the game and they watch the game footage, right? Why are we not doing that with the sales team?"
+    }
+   ]
+  },
+  {
+   "name": "Give one thing to work on",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Feedback works when it names one thing to fix, not a list of corrections.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "But if he just said, hey, Take another 20 swins and just put one thumb under the other one. I'd have one thing to work on and I could probably get better."
+    }
+   ]
+  },
+  {
+   "name": "Cut underperformers fast",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "New salespeople who can't close in the first one to two weeks won't turn the corner, and keeping them hurts them and the team.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "When you hire salespeople, at least in my experience, like it's sink or swim. Like if a guys, if guys can't close in the first week to two weeks unless it's some sort of crazy complex thing, They ain't closing, right?"
+    }
+   ]
+  },
+  {
+   "name": "Sales competitions and career path",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Run six-week competitions in small teams and give small pay milestones so repetitive sales work shows visible progress.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so having competition on a regular basis, what we have found is that six-week cycles tends to work best. It is long enough that they believe they can accomplish something, but short enough they believe it's going to happen soon."
+    },
+    {
+     "ts": "28:00",
+     "text": "you can have minor, minor road milestones, like 50 deals closed, 100 deals closed, 150 deals closed, right? And they just get a little, just a little net, you know, they go from 500 a deal to 525 a deal."
+    }
+   ]
+  },
+  {
+   "name": "Separate inbound and outbound setters and closers",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Different lead types need their own setters and closers, because mixing them in one rep costs conversion.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "Outbound and inbound, keep them separated, and we also have setters and closers for both of those teams."
+    }
+   ]
+  },
+  {
+   "name": "Train reps on the prospect, not the product",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Reps should know everything about the prospect; product-focused sales training is a mistake.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so right now if your sales training is focused on your product, you're doing it wrong."
+    }
+   ]
+  },
+  {
+   "name": "Call back old leads",
+   "kind": "story",
+   "topic": "sales",
+   "gist": "When funnels failed he phoned old webinar no-shows and made about 100k in a day.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so I went and called back all these webinar leads that never showed up or never bought or whatever and ended up doing like 100,000 in sales in a day."
+    }
+   ]
+  }
+ ]
+}

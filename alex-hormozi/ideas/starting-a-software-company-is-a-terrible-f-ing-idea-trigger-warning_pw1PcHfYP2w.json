@@ -1,0 +1,179 @@
+{
+ "file": "starting-a-software-company-is-a-terrible-f-ing-idea-trigger-warning_pw1PcHfYP2w.md",
+ "video_id": "pw1PcHfYP2w",
+ "title": "Starting a software company is a TERRIBLE F@#$ING IDEA... [TRIGGER WARNING]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "Service or info businesses should not bolt on software to get stickiness or a higher exit multiple; make the service stickier instead, because multiples come from retention and growth.",
+ "use_when": "Someone running a service, agency or course business is tempted to build a software product to improve retention or valuation.",
+ "ideas": [
+  {
+   "name": "Don't bolt software onto a service business",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Bad software on top of a service business is not sticky, costs money and distracts from the main game; you are either service or tech.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "It's because they think that one, it's going to make their service company stickier because they're like, oh, software is sticky. No, no, no, no. Software is not sticky. Really good software is sticky. Your software will not be sticky and will just cost you a lot of money."
+    },
+    {
+     "ts": "06:00",
+     "text": "No, you're not. You're either service or you're tech. Period."
+    }
+   ]
+  },
+  {
+   "name": "Portfolio theory and sunk cost",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "VCs survive by making 100 bets; as one bet your odds are very low, and taking your eye off the main game plus sunk cost and ego destroys both businesses.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "the reason that their portfolio theory works is because they make a hundred bets knowing that two of them are going to carry the entire portfolio. The thing is is that when you are one of those hundred the likelihood that yours succeeds is very very low."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so what you do is you take your eye off the main game and then play the one in 50 game likelihood of succeeding and then you end up basically destroying both"
+    }
+   ]
+  },
+  {
+   "name": "Selling a business",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Valuation multiples come from how likely future sales are (risk-adjusted return), not from being tech; a service that never loses clients and keeps expanding is valuable.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "The future value of a company is based on a discount applied to future sales between now and the day that the company dies."
+    },
+    {
+     "ts": "04:00",
+     "text": "If you have a service business that never loses anyone and each and each client continues to spend more with you over time, you're gonna have a very valuable business, period."
+    }
+   ]
+  },
+  {
+   "name": "Software churn benchmark",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Software churn is measured annually; above about 10% annual churn you are effectively a service business.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so if you have less than or above 10% annual churn on your software, you're fucked. You're just a service business, right?"
+    }
+   ]
+  },
+  {
+   "name": "Acquirers are smarter than you",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Buyers with real money look at usage data and will not pay tech multiples for software tacked onto a service.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Like the people who are going to give you the money are smarter than you. They're smarter than me. They're smarter than all of us."
+    },
+    {
+     "ts": "04:00",
+     "text": "They're not fucking idiots. They know it's not it's not software that people are using because they're going to look at time on screen."
+    }
+   ]
+  },
+  {
+   "name": "Specialist competitors copy you",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Real software competitors will copy your product quickly and offer a better experience for less, leaving you with a worse value proposition.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And if you do have real competitor in that place who really does play the software game, they'll just look at your shit and copy it in two seconds because software is a competitive space."
+    }
+   ]
+  },
+  {
+   "name": "Make your service stickier",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Instead of building software, make the service stickier, acquire similar companies, add affiliates, referrals, ads and outbound, to grow the value of what you have.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Instead, Alex's recommendation is stick to your game. If you have a service company, just make your service stickier. Make it more likely that people will stay with you. That will increase the value of your company."
+    }
+   ]
+  },
+  {
+   "name": "Play the game where you have an advantage",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "If you are not a true tech person, stay in the game you are best at.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And if you're not a tech guy and that's not your world, then play the game you're best at where you have a competitive advantage."
+    }
+   ]
+  },
+  {
+   "name": "Product-market fit for software: buy, use, tell",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Software has product-market fit only when people buy it on its own, use it regularly, and tell others about it.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "People need to buy it so that we know that the problem that we are solving is valuable to to them. They need to use it regularly on their own and they need to tell other people specifically about the software. Until those three things occur, the software is not valuable."
+    }
+   ]
+  },
+  {
+   "name": "Use affiliate deals instead of building",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "If you send serious traffic to someone's software you can negotiate large affiliate commissions without the cost of running the product.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "you can probably negotiate 20, 30, sometimes 40, 50% affiliate relationships, depending on, you know, the type of software, et cetera."
+    }
+   ]
+  },
+  {
+   "name": "Resist getting fancy at $1-3 million",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Around one to three million in revenue founders try to escape servicing customers; the real issue is usually that they are not fulfilling their promises.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "this tends to happen right around that like, I want to say like one to three-ish million dollar mark is when people think they're going to get cute, they're going to get fancy."
+    },
+    {
+     "ts": "08:00",
+     "text": "Like when you look at yourself in the mirror and be like, they're not staying because we are not fulfilling our promises. And then that is where you actually start."
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A good business with referrals, reputation and low churn takes time; there is no shortcut, you just have to be better.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "That's how a good business runs. And it takes time to get there. And people get impatient. And so they try and think that there's a shortcut and there isn't."
+    }
+   ]
+  }
+ ]
+}

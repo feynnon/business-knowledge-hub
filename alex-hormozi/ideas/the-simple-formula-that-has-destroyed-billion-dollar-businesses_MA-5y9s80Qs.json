@@ -1,0 +1,106 @@
+{
+ "file": "the-simple-formula-that-has-destroyed-billion-dollar-businesses_MA-5y9s80Qs.md",
+ "video_id": "MA-5y9s80Qs",
+ "title": "The SIMPLE FORMULA that has DESTROYED BILLION DOLLAR BUSINESSES",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "offers"
+ ],
+ "one_line": "Plot price, value and cost of goods: the goal is huge value that costs almost nothing, which creates a customer surplus that drives word of mouth.",
+ "use_when": "Someone wants to diagnose their business model, improve margins or build a product that grows by referral.",
+ "ideas": [
+  {
+   "name": "Three lines: price, value, cost of goods",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Every product has a price line, a value line and a cost-of-goods line, and moving them defines the business type.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "You have price, you have value, and you have cost of goods. All right, so every line has every business has these three lines within everything that they sell."
+    }
+   ]
+  },
+  {
+   "name": "Customer surplus",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "The gap between what customers pay and the value they get; the bigger it is, the more value they perceive and the more viral the business.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Customer surplus is the excess between what they pay and what they get. The higher the surplus, the greater the distance between these two things here, the more value they will perceive that they have gotten from your services."
+    }
+   ]
+  },
+  {
+   "name": "Netflix: low price, near-zero marginal cost",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Netflix priced far below a Blockbuster rental while the cost of adding a customer was almost nothing, keeping margins high.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "what they did was they priced it so low but their cost of goods was still lower because the cost of the incremental cost of adding a single customer was is basically nothing, right?"
+    }
+   ]
+  },
+  {
+   "name": "Typical low-margin business shape",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "High cost of goods with a surplus means a service business with thin margins and little to reinvest.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "This is going to be a business that is probably operationally difficult, probably a service-based business, and probably runs on very thin margins."
+    }
+   ]
+  },
+  {
+   "name": "Excessive value at almost no cost",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Aim to provide something excessively valuable that costs almost nothing to make.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "My goal is always to find a way to provide something that's excessively valuable, that costs me almost nothing to make."
+    },
+    {
+     "ts": "06:00",
+     "text": "I'd rather have something that costs me a penny that I can sell for 10 cents that has the value of $10. And if you have that kind of value that you're able to deliver, you will make a literal F ton of money."
+    }
+   ]
+  },
+  {
+   "name": "Grow on word of mouth",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "A big customer surplus makes people tell friends, so acquisition cost drops to zero and growth becomes quadratic rather than linear.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "which is the antithesis of what everyone in the marketing world will tell you. But the goal should always be to have a business that grows on word of mouth."
+    },
+    {
+     "ts": "04:00",
+     "text": "If you have the surplus big enough and you go from good to great and great to so good that people cannot help but tell their friends about you remarkable or remark worthy, that is how good it is. Then you will have more customers that you know what to do with and your cost of acquisition will be zero and your your business will grow quadratically, not linearly."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose: maximize value first, then cut cost of goods",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "When diagnosing a problem, first ask how to provide the most value, then how to drive cost of goods down dramatically.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "But when I'm trying to diagnose a problem that I want to solve as an entrepreneur, I think, how can I provide the most value? Step one. Step two, how can I lower my cost of goods sold to a crazy degree?"
+    }
+   ]
+  }
+ ]
+}

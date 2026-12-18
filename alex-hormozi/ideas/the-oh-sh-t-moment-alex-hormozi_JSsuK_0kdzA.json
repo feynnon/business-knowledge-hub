@@ -1,0 +1,143 @@
+{
+ "file": "the-oh-sh-t-moment-alex-hormozi_JSsuK_0kdzA.md",
+ "video_id": "JSsuK_0kdzA",
+ "title": "The Oh Sh*t Moment (ALEX HORMOZI)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "lead-generation",
+  "decision-making"
+ ],
+ "one_line": "Don't wait out a disruption hoping the old normal returns: convenience wins, so move to the lower-overhead remote model and decide with math instead of fear.",
+ "use_when": "Someone is holding out for a market shock to pass, or is weighing a local, in-person business against a remote one with a wider reach.",
+ "ideas": [
+  {
+   "name": "Convenience always wins",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "People choose the more convenient option over the better experience, so bet on convenience when a disruption forces new habits.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so the reality is that people will always choose their convenience. And I think what happened very like recently or currently right now is that a huge piece of the marketplace that never otherwise would have tried online training or maybe would have in the next decade, it took all of the remote services and dragged it 10 years into the future in terms of mass adoption."
+    },
+    {
+     "ts": "12:00",
+     "text": "It was just kind of easier for me because convenience and speed always win with humans. Always. You have to always bet on convenience because we are lazy, right?"
+    }
+   ]
+  },
+  {
+   "name": "Don't wait it out (denial phase)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Waiting for things to go back to normal is denial; fewer customers will return than you expect, so act now.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And I guess I'm here to say that I don't think that's gonna work out for you. And here's here's why I don't think sitting and waiting is going to work out for you and hoping that when you open your gym it's gonna work out."
+    },
+    {
+     "ts": "02:00",
+     "text": "because it's so easy to rationalize our like human beings don't want to think of bad case scenarios. And so we rationalize that we don't need to change, right?"
+    }
+   ]
+  },
+  {
+   "name": "Marketing matters most in a downturn",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "When demand is weaker, marketing becomes more important because you must differentiate and be seen more than competitors.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "that will be when marketing is more important than ever because you're going to have to differentiate"
+    }
+   ]
+  },
+  {
+   "name": "Business owner, not gym owner",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "If the goal is maximum income, you must decide whether you want to be a business owner or an operator of one facility; one site rarely makes a million.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And the question is whether or not you want to be a business owner or a gym owner. And that's a very real question."
+    },
+    {
+     "ts": "14:00",
+     "text": "And I think in the post-Corona economy, the businesses that will win are the ones that have lower overhead and have higher margins and have a higher ability to reach customers where they're at."
+    }
+   ]
+  },
+  {
+   "name": "More at-bats beat a higher closing rate",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Getting twice as many leads into a sales conversation outweighs a lower close rate per conversation.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So they have twice as many at bats. And so even if they're not as good on the phone, they're not twice as bad over the phone, right? And so they're a little, if you look at right now the average closing percentage to 29%. So they're closing 29% over the phone. They were closing 42% in person."
+    }
+   ]
+  },
+  {
+   "name": "Bigger radius means cheaper, steadier leads",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Widening the geographic radius multiplies reachable people (area grows quadratically), which lowers lead cost and ends lead-flow struggles.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "But it's because when you draw from bigger radius, you get cheaper leads. That's just period. If you run a a an ad nationally, it's just as like challenge or whatever, you'll get, you know, 25 cent leads."
+    },
+    {
+     "ts": "08:00",
+     "text": "if you have a 12 inch pizza and you have a 24 inch pizza a 24 inch pizza is not twice as big as a 12 inch pizza you can fit like four 12 inch pizzas inside of a 24 inch pizza because that's how circles work with it's called quadratic expansion but anyways"
+    }
+   ]
+  },
+  {
+   "name": "Remote gym unit economics",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Average remote gyms break even on the front end and reach about $10,000 a month of recurring revenue within 30 days of ad spend.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "if if you spend $1,500, you'll make $6,000 in front-end revenue in 30 days. That's what the math is, right? That's the average."
+    },
+    {
+     "ts": "10:00",
+     "text": "That's a $10,000 a month business remote. And you can do it in 30 days. Like averages. If you're average, you can do it in 30 days right now."
+    }
+   ]
+  },
+  {
+   "name": "Make decisions with math, not emotion",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Let the numbers decide instead of fear and discomfort about learning a new skill such as selling over the phone.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I'm just willing to make decisions with math. If you are able to make decisions with math right now and not let your emotions and not let your fear and not let your discomfort around learning a new skill, which is selling over the phone, because this is the only thing you have to do."
+    }
+   ]
+  },
+  {
+   "name": "Use the disruption as the reason for the change",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "The shock gives a ready answer to why you now sell remotely, so you can preface the call with it and carry on as normal.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Because this has given us the biggest reason of all time, the biggest why am I remote? Why are you doing this over the phone? Why are we doing this online?"
+    }
+   ]
+  }
+ ]
+}

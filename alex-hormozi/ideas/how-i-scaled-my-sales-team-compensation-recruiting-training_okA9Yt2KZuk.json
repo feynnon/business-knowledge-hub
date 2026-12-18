@@ -1,0 +1,671 @@
+{
+ "file": "how-i-scaled-my-sales-team-compensation-recruiting-training_okA9Yt2KZuk.md",
+ "video_id": "okA9Yt2KZuk",
+ "title": "How I Scaled My Sales Team [Compensation, Recruiting & Training]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "scaling-growth",
+  "team-performance"
+ ],
+ "one_line": "Build an outbound sales farm (BDR, SDS, closer) with a visible promotion ladder, hire proven builders for each layer, and make the business sellable by removing yourself, one skill at a time.",
+ "use_when": "Send someone here when they want to build or pay an outbound or high-ticket sales team, design a career ladder for salespeople, or decide whether and how to sell or step back from their company.",
+ "ideas": [
+  {
+   "name": "What buyers discount: churn, founder brand, one channel",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Buyers and bankers marked down the business for customer churn, the founder being the brand, and dependence on a single ad channel.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And the first year of that was us realizing that we didn't actually have a business. We had a big guru brand, right? At the end of the day, I was at the events. I was the one who made the products. I was the one who did the coaching calls every week."
+    },
+    {
+     "ts": "04:00",
+     "text": "the three big things they said were churn, in terms of how long customers stayed. They said, My name being the brand and the fact that we were channel dependent on Instagram and Facebook and that was it."
+    }
+   ]
+  },
+  {
+   "name": "Outbound as a second channel",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Add a manual outbound engine as a second lead channel once you pass about 10 million, because it cannot be switched off by an ad platform and acquirers value it.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So the outbound process takes significantly longer than most people expect. That being said, it's part of the reason that private equity and potential acquirers will value it, is because it is the sturdy machine."
+    },
+    {
+     "ts": "04:00",
+     "text": "Because if tomorrow Facebook ads shut me down, it doesn't matter. Because if I literally have a phone, we can make money, like a phone."
+    },
+    {
+     "ts": "08:00",
+     "text": "If you're below 10 million, I don't think you need to worry about this. But once you're you know once you're at 10 million, I think adding the second channel is important."
+    }
+   ]
+  },
+  {
+   "name": "Outbound ramp numbers and minimum ticket",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "Outbound sales grow roughly linearly (1, 2, 4 sales in the first months, 45 a month by month 14) and only make sense with a ticket of 15,000 or more.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So the first month we made one sale. The second month we made two sales. The third month, we made four sales."
+    },
+    {
+     "ts": "06:00",
+     "text": "If you want to do outbound, your ticket has to be at least 15,000. Like it, the, the, the, the, uneconomics don't really work."
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Keep funding a new channel as long as you see progress through the funnel, however slow, and give the builder leeway as long as progress is visible.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "But but I was like, guys, as long as we are seeing progress through the funnel, we have to continue because the end goal is I either have to own this thing for the rest of my life, which is okay,"
+    },
+    {
+     "ts": "56:00",
+     "text": "So I have very low patience if I see no progress. If I see progress, you can go as long as you want."
+    }
+   ]
+  },
+  {
+   "name": "BDR, SDS, business consultant sales org",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Split outbound sales into three roles that feed each other like a Christmas tree: BDRs book appointments, SDSs qualify and deliver value, business consultants close.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So we've got BDRs as level one. Level two, we've got SDS, which is sales development specialists. These guys qualify the leads and provide the value that the original person was promising. The third person is what we call BCs, so business consultants, and these are the closers, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "You got the base of BDRs who feed half as many SDSs who then feed half as many BCs. In this model, if you replace a BDR mentally with what an advertisement used to do, that's exactly how this functions."
+    }
+   ]
+  },
+  {
+   "name": "Cold-call volume and four-hour shifts",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Give BDRs a list, 100 dials a day in a four-hour block, expect about 20 pickups and two shows, and use data scraping, enrichment and local-area-code dialing to make it work.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "we scrape lists off of Google we have VAs in the Philippines enrich the data which just means that they make sure that these are real real gym owners that have actual facilities and these numbers work and these emails are verified."
+    },
+    {
+     "ts": "10:00",
+     "text": "He said, if you give them eight hours of pay, he's like, they'll do five and a half hours of calls. He's like, so you might as well do four hours of pay and get three and a half."
+    },
+    {
+     "ts": "10:00",
+     "text": "So from there, you'll get your 100 dials, you'll get 20% to pick up. So it's 100 to 20. From the 20, we will have two who schedule and show."
+    }
+   ]
+  },
+  {
+   "name": "Outbound is a formula, not a mood",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Unlike ads, outbound starts from a constant (100 calls) and everything after it is a predictable ratio, so you can pay and forecast off it.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Outbound, it starts with a constant. You make 100 calls. Yep. And everything after that is just formula, right? 100 calls means means we should get two people to show"
+    }
+   ]
+  },
+  {
+   "name": "Easy-to-train entry role: let everyone in",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Because the BDR job takes two days to learn and has no cost per lead, do not screen hard; let people in and let results decide.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "the nice thing with the BDRs is it takes two days to ramp them up. It's not a hard position to teach."
+    },
+    {
+     "ts": "42:00",
+     "text": "basically my team was screening way too hard for BDRs and my sales manager didn't know. And so we were like, no, no, no, just let them all in and we'll see how they do because the cost, because it takes two days to ramp them up and we don't really have any cost per lead, right?"
+    }
+   ]
+  },
+  {
+   "name": "Lead magnet",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "The free thing you offer on a cold call must be something the prospect truly wants, even if you deliver it manually at first.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And I don't think like lead magnets and stuff like that is valuable. Like it's gotta be like it has to be something that people really want in your space."
+    },
+    {
+     "ts": "14:00",
+     "text": "I think we walk them through how to set up their sales room and the scripting that they use that that we get, you know, that'll double the amount of people who sign up or whatever."
+    }
+   ]
+  },
+  {
+   "name": "Deliver real value before the pitch (SDS call)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "The qualifying specialist actually delivers the promised help, shows domain expertise with a few in-depth nuggets, then switches hats near the end to open the sales conversation.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Now here's the key point is that we want to show expertise. So the SDS for us almost exclusively is ex-clients."
+    },
+    {
+     "ts": "16:00",
+     "text": "And the idea is if we can show a couple of like really in-depth nuggets that are like, shit, I didn't think about that, while they're going through the process, they're like, fuck, these guys know what they're talking about."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so what happens is we terminate the value delivery and we purposely leave about 15 minutes at the end, you know, of dead time that we would transition to getting them set up on another call."
+    }
+   ]
+  },
+  {
+   "name": "Live warm handoff to the closer",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "To get qualified prospects to show for the closing call, call the closer live on speakerphone and have them join the Zoom for a short rapport-only introduction.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So then we call the closer. Yeah. We call the closer live and then they have a dialogue that's scripted, but it's speakerphone."
+    },
+    {
+     "ts": "18:00",
+     "text": "Guy hops into the Zoom, makes the introduction, and the goal here is not to sell them. The goal is just to connect them and build a rapport."
+    },
+    {
+     "ts": "18:00",
+     "text": "We could not get the SDS to show for the closed calls. Like those, the qualified appointments, we couldn't get them. They would set it, but they wouldn't show up."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "Treat cold calling as advertising: paying BDRs 50 dollars per show works out to about 500 dollars per close against a 40,000 dollar LTV.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The cost to acquire a customer from an advertising, I'll use cold calling as the advertising here, is they get they get they get 50 bucks for every show. So it's $500, right? So it's $500 in in BDRs per close, which for a $40,000 LTV is pretty cool."
+    },
+    {
+     "ts": "20:00",
+     "text": "It takes a long time to build and it's and it also is impossible to break. And I can tell you, I sleep so much better as a business owner knowing that no matter what happens tomorrow, we're going to close deals."
+    }
+   ]
+  },
+  {
+   "name": "Sales farm system (minor leagues to the bigs)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Treat BDR as double A, SDS as triple A and closer as the big leagues so you grow your own closers who earned their skills on cold calls, which lifted inbound close rates.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So we've got double A, we've got AAA, and we've got the bigs. Right. And so double A is the BDRs, triple A is the SDSs, and then the bigs is like the big leagues, right?"
+    },
+    {
+     "ts": "22:00",
+     "text": "human resource training system itself becomes an asset to the business because we know that when someone works their way up from being a BDR all the way to a BC, they know how to fucking close."
+    },
+    {
+     "ts": "22:00",
+     "text": "Because these people were never spoiled with inbound leads. They got hung up on and cussed at."
+    }
+   ]
+  },
+  {
+   "name": "Career ladder with milestones",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Split each sales role into junior, associate, regular and senior levels, each earned after about eight weeks of measurable output, with tiny pay bumps and real title bumps, so people always see progress.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So think about your highest churn positions, right? The reason that the positions are high churn is because they cannot see progress. People lose hope when they run out of future, right?"
+    },
+    {
+     "ts": "22:00",
+     "text": "And so it's my belief that a salesperson has like six to eight weeks esteem in them before they start getting disheartened."
+    },
+    {
+     "ts": "24:00",
+     "text": "Now each one of these gives them a bump in title and a bump in pay. The pay bump is virtually inconsequential. We go from 50 bucks to like 55 bucks."
+    },
+    {
+     "ts": "24:00",
+     "text": "The benefit of this is it also eliminates all the HR conversations for I want more money. We're like, here's the path."
+    }
+   ]
+  },
+  {
+   "name": "You earn the ability to be promoted, and you can drop back down",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Reaching the top of a level only makes you eligible; a promotion to closer is a two-week try-or-die with 10 deals, and falling below qualifiers sends you back down.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Once they get to the top of this ladder, this is the key key nuance. You don't get promoted. You get the ability to be promoted."
+    },
+    {
+     "ts": "26:00",
+     "text": "You have to you have to continue to earn your position. If you, if you drop below qualifiers, you drop down. You go back to AAA, just like baseball."
+    },
+    {
+     "ts": "26:00",
+     "text": "they've got two weeks to show us if they can close if they can't close in two weeks they drop back down they get 10 deals if everyone's curious you get 10 deals to try you don't close one out of 10 you're out"
+    },
+    {
+     "ts": "26:00",
+     "text": "I have yet to find a killer who doesn't close in the first two weeks. Yeah. Not once. Yeah. Tons of guys who start hot and then fizzle, but no one who starts cold and then gets good."
+    }
+   ]
+  },
+  {
+   "name": "Attract entry-level talent with the upside, not the base",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "A 40,000 dollar entry role attracts good people because the visible path leads to 200,000 dollars in nine to 12 months with no degree.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "You attract them because they know that the guys who win the lottery make 200 grand a year. And they know because they have a clear career path in front of them that if they hit their metrics, they could get there in 9 to 12 months."
+    },
+    {
+     "ts": "24:00",
+     "text": "what job in the world can you go from zero to 200,000 a year in nine to 12 months with no degree? Here you can because we're pure meritocracy and the numbers don't lie."
+    }
+   ]
+  },
+  {
+   "name": "Closer framework",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "A question-based closing sequence (CLOSER): clarify why they came, label the outcome, overview past pain, sell the education, explain away concerns, reinforce the decision.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Each of these is kind of a milestone along the path. So C is clarify why they're there, right?"
+    },
+    {
+     "ts": "30:00",
+     "text": "so as soon as we get it then we nail them down and we label it which is L. So it's like okay so I hear what you're saying. This is the reason you show up for the call so I just want to be clear that if we achieve this outcome for you you would be happy right"
+    },
+    {
+     "ts": "30:00",
+     "text": "so we go to O, which is overview your past pain, right? We call this the pain cycle."
+    },
+    {
+     "ts": "30:00",
+     "text": "because the goal here is to make them feel like they're six inches away and they need one link to be successful."
+    }
+   ]
+  },
+  {
+   "name": "Sell the destination, not the plane flight",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "In the sell step, talk about the outcome and status the customer gets, limit it to three points with a short analogy each, and skip mechanics like calls and support.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "a lot of salespeople will sell your program, right? Which is the plane flight. They're selling TSA, airbags, take your shoes off,"
+    },
+    {
+     "ts": "32:00",
+     "text": "And when we do the seller vacation, we typically will limit it to three main points. And I think it's just because human attention span isn't that good."
+    },
+    {
+     "ts": "32:00",
+     "text": "We don't talk about fucking Zoom calls. We don't talk about support. We don't talk about hours. They don't talk about any of that because that doesn't matter."
+    }
+   ]
+  },
+  {
+   "name": "Question-based framework, not scripts",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "To ramp salespeople faster, teach a diagnostic, question-based framework instead of rigid scripts, which suit only cheap, fast transactional sales.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "All right, so for ramping up sales guys faster, question-based framework, not scripting. This is just in my experience, it's easier to teach people."
+    },
+    {
+     "ts": "28:00",
+     "text": "It's always a question-based framework, so we like questions because people can just like say get off into Jupyter and you just ask them another question that brings them back."
+    }
+   ]
+  },
+  {
+   "name": "Concession and reciprocity on objections",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When a prospect resists, add a bonus and say fair enough; people feel obliged to be fair in return.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "and then we say, fair enough, because all we're doing is concession, reciprocity. Fair enough. And people don't like to feel like they are not being fair."
+    }
+   ]
+  },
+  {
+   "name": "Spouse or partner objection: past agreements",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Answer a decision-maker objection by walking through what the partner already agrees with, so the present decision follows the past agreement.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "does your spouse or business partner know that you are struggling with this? Yes. Do they want you to continue to struggle with this? No. Why would they be against you fixing something they already know you're struggling with and they don't want you to keep struggling with?"
+    }
+   ]
+  },
+  {
+   "name": "Sales is a transference of conviction",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Instead of drilling price objections, build the salesperson's belief in the product, because belief transfers to the buyer.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "We don't drill price stuff that much. We drill the sales team on their conviction."
+    },
+    {
+     "ts": "36:00",
+     "text": "I would stack as many sales appointments as I possibly could while the wayouts were happening. Because my sales team was just watching people just hit their goal and hit their goal and they're like, dude, just sign up."
+    },
+    {
+     "ts": "36:00",
+     "text": "And everyone knows that sales is a transference of conviction, right? It's a transference of belief. And the bridge of that is trust, right?"
+    }
+   ]
+  },
+  {
+   "name": "Three-yes decision framework for I need to think about it",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Handle delay by asking three yes/no questions (can we help, do you like us, can you afford it) and positioning yourself as the source of the information they actually need.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "So first question, yes or no. Do you think that we can help you solve this problem? Yes. Cool. Do you like me or do you want to work with us as a company? Yes. Cool. Do you have access to the amount of money that is required to start? Yes or no? If it's yes, yes, yes, let's rock and roll."
+    },
+    {
+     "ts": "38:00",
+     "text": "Because at the end of the day, you don't need more time, you need more information to make a decision, and I'm your source of information and I can do this all day."
+    }
+   ]
+  },
+  {
+   "name": "Reinforce the decision (handshake from sales to success)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Expect remorse the moment the card goes through, so reinforce the decision and have the next team member call within the hour referencing the customer's own goal.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And so the point here is that the moment they close, the moment the card goes through, they're going to have immediate remorse. And so our goal is to totally reinforce the decision, personalize vision."
+    },
+    {
+     "ts": "40:00",
+     "text": "hey, I heard you're trying to retire your wife. I think that's amazing. I hear that you were trying to get to $10,000 a month. I think you're going to blow that away."
+    }
+   ]
+  },
+  {
+   "name": "Selling a business",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Build the company so it is sellable (it can be sold to yourself), because a sellable asset sits on your balance sheet and buyers finance with debt, not cash.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "And so the thing that we build has to be sellable. That's just my conclusion. It has to be sellable, or you'll eventually burn out."
+    },
+    {
+     "ts": "44:00",
+     "text": "You have to sell the business, but it doesn't mean you have to have another acquirer. You can sell the business from yourself to yourself."
+    },
+    {
+     "ts": "44:00",
+     "text": "So if someone's going to buy your business for a big amount of money, they're not actually going to pay for your business, right? They're going to put 30% down like you do for a house, and then they're going to get a bank to finance the rest, right?"
+    }
+   ]
+  },
+  {
+   "name": "A 100 million sale is really about 40 million",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Headline sale prices shrink through seller notes, earnouts, rolled equity, broker fees, bonuses, escrow and capital gains tax.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "they'll probably give you, you know, 60 million up front, and then you'll have a $10 million seller note that you finance for five years. And then you'll have you'll have an earnout, right, for another 20 million."
+    },
+    {
+     "ts": "46:00",
+     "text": "So now your $100 million sale is 40 million bucks. It's not as cool, right? At least for me, like hearing how it, how, how it would break down."
+    }
+   ]
+  },
+  {
+   "name": "The stories we tell about selling versus the reality",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Check the sale story (reputation, money, freedom) against reality: little changes in net worth, and the buyer wants about as much of your time as you give now.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "the amount of stuff they want you to do is going to be directly proportional to how much stuff you're doing now. So if you want to sell the business, you got to do it in a way that you're not doing anything. And if you're not doing anything, then why sell the fucking business?"
+    },
+    {
+     "ts": "48:00",
+     "text": "I had the story of what the sale was going to mean to me in terms of my reputation, which was completely living in other people's eyes, which was useless and irrelevant and not true."
+    },
+    {
+     "ts": "48:00",
+     "text": "And so thing by thing, there's the story of what we think it is versus the reality of what it is."
+    }
+   ]
+  },
+  {
+   "name": "Buy, build, refinance; match the conditions instead of selling",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "The wealthiest owners keep and refinance their companies; sell only if you think the party is over, otherwise recreate your desired post-sale life while keeping the asset.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "the wealthiest people in the world, and I'm I'm stealing this from Sharon, is they buy and they build and then they refinance. So you don't need to sell. And the only reason that you would sell is because you think the party's over."
+    },
+    {
+     "ts": "50:00",
+     "text": "He owns his company 100% outright and he does 26% net margins, privately held. That means he took home $935 million in income last year. The secret to his success, he said, I've been doing the same thing for 40 years."
+    },
+    {
+     "ts": "50:00",
+     "text": "He's like, match the conditions. He's like, what does your life look like? after the sale, tactically, yeah. Is there a way that we can make your life look this way before the sale and keep the damn thing?"
+    }
+   ]
+  },
+  {
+   "name": "Take your name off the door",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Becoming founder-independent is a roughly three-year process: build siloed specialists rather than generalists, and slowly replace the founder's face in the ads.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "So the name off the door, I just want to prepare everyone, is like a is like a three-year process. So it takes a lot more time than you think it will."
+    },
+    {
+     "ts": "52:00",
+     "text": "So first thing is we edified customers into specialists. And the the key nuance here is that we don't make generalists because generalists means they can replace you."
+    },
+    {
+     "ts": "56:00",
+     "text": "On the the marketing side, we slowly introduced other people in the ads until eventually it was just them in the ads, right?"
+    }
+   ]
+  },
+  {
+   "name": "Beta process (productize what top customers do)",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Collect customers' problems, round-table the top 1% on the top problem, keep only what all of them do, productize it, test it on weaker customers and report results, so a process generates innovation instead of the founder.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "for us we look at the top 1%. So we've got a thousand locations, top 1% is 10 people. So I want a group of 10 to 20 that are in the top echelon."
+    },
+    {
+     "ts": "54:00",
+     "text": "And the point here is not to do all of the things they do, but to do the things that all of them do. And so a lot like the list that I had for reducing churn was like 180 items between all the guys."
+    },
+    {
+     "ts": "54:00",
+     "text": "you take the guys who are the bottom 10% and some middle guys. And you say, hey, I have now productized the solution and you deliver it the same way you would to your customers"
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Past a certain size, hire people who have already built the thing, give them upside and leeway, and pay champions well.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "You can't hire people with the intention of training them to do the thing. It's not, hey, we need to build an outbound team together. It's, I know that you built two outbound teams for similar type products as me. I need you to do the same thing here."
+    },
+    {
+     "ts": "56:00",
+     "text": "that we're not looking for people who know how to run, but we're looking for people who have already run an Olympic gold and want to run another one."
+    },
+    {
+     "ts": "58:00",
+     "text": "But like you need to find champions and you got to pay them well and it will be worth it."
+    }
+   ]
+  },
+  {
+   "name": "Give leaders their own P&L (business of businesses)",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "When growth stalls because you are the fuel, build business units on shared services and pay unit leaders on their line's growth, even 300 to 500 thousand a year.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "If you want it to be a business, if it's you with a thousand helpers, it's not a business. It's just a really high-paying job, right?"
+    },
+    {
+     "ts": "58:00",
+     "text": "And he said, if you're stuck here, it's because you're the only one that's, you're the juju. You're the steam, you're the fuel behind the growth of this thing. But at a certain point, there's only so much that one person can push."
+    },
+    {
+     "ts": "60:00",
+     "text": "And the people who drive those are responsible and compensated based on the growth of their business line or their product line. And so then you get people who can start making 300 grand, 400 grand a year, 500 grand a year if they crush it. And they should because otherwise they'll just start their own version of your business."
+    },
+    {
+     "ts": "60:00",
+     "text": "there's somebody who's better than me at marketing. Yeah, there totally is. It's it, it's bad for the ego and good for the business."
+    }
+   ]
+  },
+  {
+   "name": "Freedom to, not freedom from",
+   "kind": "story",
+   "topic": "motivation-mindset",
+   "gist": "After replacing himself, Alex was bored for months until he stopped chasing freedom from work and gave himself permission to do the work he loves.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "i thought that it was freedom from work when when in reality what i should have done was freedom to do things that i wanted"
+    },
+    {
+     "ts": "62:00",
+     "text": "I spent the last months, nine months doing nothing and being bored out of my mind and wondering why I even existed. And then it just eventually gave myself permission to just do the things that I like doing."
+    }
+   ]
+  },
+  {
+   "name": "Identity",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Moving from CEO to owner is emotionally hard because each level of entrepreneurship means relinquishing control, and the last 10 percent needs the opposite of what got you to 90 percent.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "Like everything that you do to get to like 90% of the finish line, the last 10% requires you to do the complete opposite."
+    },
+    {
+     "ts": "64:00",
+     "text": "So everything about every entrepreneurship, every level of entrepreneurship, based on my observation, my personal experience has been it's it's relinquishing control, or at least the perception of control."
+    }
+   ]
+  },
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "At each size you must give up a function: fulfillment past 1M, selling toward 10M, marketing toward 30M, leading past 50M; the path runs from doing to managing to leading to deciding.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "You're also giving up, if you're going one to 10, you can't sell anymore, right? You need someone, you need a team of people who are selling on your behalf."
+    },
+    {
+     "ts": "66:00",
+     "text": "It's my opinion that 10 to 10 to 30-ish is you have to give up the marketing."
+    },
+    {
+     "ts": "66:00",
+     "text": "It's like you got to stop doing, then you go to managing and then you go to leading and then you go to decision making."
+    },
+    {
+     "ts": "68:00",
+     "text": "each one of the skills gets the next skill. You have to learn how to close, you got to learn how to teach other people to close. Right. Then once you have other people closing, you got to learn how to teach lots of people to close and maintain. them. Then you got to learn how to recruit a sales manager who knows how to do that."
+    }
+   ]
+  },
+  {
+   "name": "Ask what you are holding on to",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If growth is stuck, identify what you are clinging to and replace yourself with a leader who can train, recruit and keep culture.",
+   "quotes": [
+    {
+     "ts": "68:00",
+     "text": "Is that so if you're stuck right now, you have to think, what do what am I holding on to that I need to give up?"
+    },
+    {
+     "ts": "66:00",
+     "text": "it feels good but you're still way poorer than somebody's got 20 sales guys closing for them so like just get over it"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "file": "biden-s-tax-plan_FNJpJG-sSXM.md",
+ "video_id": "FNJpJG-sSXM",
+ "title": "Biden's tax plan.....",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "entrepreneurship"
+ ],
+ "one_line": "Hormozi explains the proposed 2021 tax changes, argues a tax on unrealized gains would punish founders, and floats zero income tax plus a big death tax instead.",
+ "use_when": "Someone asks how unrealized capital gains taxes, C corp vs LLC or capital gains timing affect founders, or about Hormozi's views on wealth, legacy and taxation.",
+ "ideas": [
+  {
+   "name": "Unrealized gains tax would punish founders",
+   "kind": "number",
+   "topic": "money",
+   "gist": "In his worked example a founder whose company grows from 200 to 250 million would owe about 80% of their cash income in tax, which makes founder risk untenable.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "if you paid all your taxes up front, then you would pay 25 million, sorry, 20 million of your 25 million in taxes. 20 out of 25 million in taxes. It's an 80% tax rate. That's really aggressive."
+    },
+    {
+     "ts": "12:00",
+     "text": "because if you disincentivize the very people who are building the things that grow this economy, it makes the risk that a founder takes on virtually untenable."
+    }
+   ]
+  },
+  {
+   "name": "Private capital beats government capital",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "He argues the private sector allocates capital about ten times better than government, so shifting money to the state wastes it.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "the private sector deploys capital 10 times more effectively than the government does. And so you're basically taking money out of people's hands who are very good at deploying capital and putting it into hands people's hands who are very bad at deploying capital."
+    }
+   ]
+  },
+  {
+   "name": "Wealthy investors fund innovation",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Startups get their first funding from wealthy people, so taxes that discourage them starve innovation.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Where do you think so many of these, you know, really exciting, you know, startups, software companies, et cetera, get their initial funding from? Wealthy people."
+    }
+   ]
+  },
+  {
+   "name": "Wealth and investing",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Real wealth is built through growth in equities, meaning the things you are building, not through income.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "the real wealth is always built in growth of equities, growth of the things that you're building, right?"
+    }
+   ]
+  },
+  {
+   "name": "Higher capital gains tax makes people hold",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "A higher capital gains tax will not stop investing but will make people delay selling and realizing gains.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now, what I do think it will do is it will get a lot of people to not realize their capital gains because they're going to hope for a change in in leadership, which is exactly what I would do."
+    }
+   ]
+  },
+  {
+   "name": "Entity choice: C corp vs LLC",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "A C corp only makes sense if you will reinvest retained earnings; otherwise most small businesses do better as LLCs, so compare side by side with an accountant.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now the C corp structure makes the most sense if you plan on continuing to redeploy capital within the business."
+    },
+    {
+     "ts": "06:00",
+     "text": "you have to do a cost analysis on both in terms of how you plan on redeploying the capital so that you can and most accounting firms will be able to do a side-by-side comparison for you."
+    }
+   ]
+  },
+  {
+   "name": "Don't over-optimize taxes, build the business",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Do the normal tax planning but spend your time building the business, because that is where most wealth comes from.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "i wouldn't i wouldn't you know encourage you to spend a tremendous amount of time wasting on this stuff rather than building your business because that's where we're gonna build the most of your wealth"
+    }
+   ]
+  },
+  {
+   "name": "The hope of making it inspires entrepreneurs",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Most entrepreneurs are driven by the hope of one day getting there, even though odds are against them, so removing that incentive does real damage.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Stats would show that it's probably not going to be you. But just the hope, just the the idea that you could someday get there is what inspires the vast majority of entrepreneurs, I think."
+    }
+   ]
+  },
+  {
+   "name": "Zero income tax, big capital gains tax",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "His radical idea is near-zero income tax so workers keep what they earn, paired with heavy tax on passive investment gains.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Number one is decrease income tax dramatically to 0% and then have an enormous capital gains tax. And the reason for that is because most people who are poor make money off of income, right? Most people who are wealthy make money off of their investing investments."
+    }
+   ]
+  },
+  {
+   "name": "Death tax idea (give wealth away)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "A near-100% death tax with low taxes during life would push the wealthy to give their money away privately, where it is used better.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "because I think that money ruins people when you have not earned it. The alternative would be to have basically like a 100% death tax. Decrease the taxes dramatically on income and capital gains throughout the entire life that someone has, but basically eliminate the transfers of wealth."
+    },
+    {
+     "ts": "18:00",
+     "text": "I think that would be a really cool way to incentivize everybody who accumulates a lot of wealth to end up giving it away."
+    }
+   ]
+  },
+  {
+   "name": "Legacy is a myth",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Over a long enough horizon descendants will not know who you were, so legacy is mostly a myth.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "because, you know, you multiply out your generations 5,000 years, they won't know who you are, just like you don't know the people who you came from. And so the idea of legacy is kind of a myth when you expand it over a long enough time horizon."
+    }
+   ]
+  },
+  {
+   "name": "Three generations of wealth",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "First-generation builders differ from later generations, who tend to maintain and then destroy inherited wealth.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "first generation is very, very different from second and third generation wealth. They talk about it all the time. The per one, you know, one first generation builds it, second generation maintains it, third generation. destroys it."
+    }
+   ]
+  }
+ ]
+}

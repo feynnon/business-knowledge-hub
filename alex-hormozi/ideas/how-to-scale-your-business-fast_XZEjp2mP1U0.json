@@ -1,0 +1,139 @@
+{
+ "file": "how-to-scale-your-business-fast_XZEjp2mP1U0.md",
+ "video_id": "XZEjp2mP1U0",
+ "title": "How to Scale Your Business Fast",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "retention-monetization",
+  "strategy-planning"
+ ],
+ "one_line": "Inflow divided by outflow (churn) gives your hypothetical max, lifetime value and spend limit; improve price, churn or inflow to scale.",
+ "use_when": "Someone wants to know whether their recurring business is growing or shrinking, where it will level out, or how much they can spend to acquire a customer.",
+ "ideas": [
+  {
+   "name": "Pi equation (inflow over outflow)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Divide inflow by outflow rate to get the hypothetical maximum your business will level out at.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "It is a simple equation. It is a division equation. All right, very simple. Draw a big line here. All right. And what it essentially is, I'll draw a smaller one here just so you can see it, is inflow."
+    },
+    {
+     "ts": "02:00",
+     "text": "So I know that if I'm signing up five people every month and I'm losing 10% of my clients every month, that I will reach a business that has 50 clients."
+    }
+   ]
+  },
+  {
+   "name": "Hypothetical max of customers",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Five new customers a month with 10% churn caps at 50; two a month with 10% churn means shrinking from 30 to 20.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If we had the same equation where I said I had 30 people right now and I said I'm signing up two people a month, right, and I've got 10% churn, then I know that the hypothetical max of that is 20."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Lifetime value is monthly revenue divided by monthly churn, which tells you how much you can spend to acquire a customer (aim for 3 to 1).",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So if I know that my average person pays me $1,000 a month and I know that on average 20% of my customers leave every month, then I know that my customers are on average worth $5,000, which is $1,000 divided by 0.2."
+    },
+    {
+     "ts": "06:00",
+     "text": "I know that I can spend at least $1,000, $2,000 to go acquire this customer. Right? I'm using rough math, it'd be less than 2,000, you want to be a 3 to 1."
+    }
+   ]
+  },
+  {
+   "name": "Revenue cap from new business over churn",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Signing $10,000 of new business a month with 10% revenue churn caps monthly revenue at $100,000; compare it to current revenue to see if you are growing.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I'm signing up $10,000 a month of new business, all right? That's what I'm signing up in new business per month. All right, now if I know that I'm losing, again, 10% of my revenue per month, then I know that's 10%, oops, which is 0.1, right? Or 0.1, then I know that this business is going to cap out at $100,000 per month."
+    }
+   ]
+  },
+  {
+   "name": "Growth slows as churn eats a bigger share",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Without negative churn, growth decelerates toward the cap, and businesses usually top out at 80-90% of the max.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Unless you have negative churn, which most people do not have in in service-based businesses, what's going to happen is that your rate of growth is going to slow."
+    },
+    {
+     "ts": "08:00",
+     "text": "Realistically, though most businesses have enough volatility that once you're at about 80, 90% of your max, which would be like right here, right? It's realistically where you'll usually end up capping up."
+    }
+   ]
+  },
+  {
+   "name": "Golden ratio (referrals beat churn)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "If the referral percentage exceeds the churn percentage you get net negative churn and unending growth without paid ads.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "If 10% of your customers were to refer a new customer every month and 5% of your customers leave every month then you have 10% over 5%. And it means that your business will double every growth period."
+    },
+    {
+     "ts": "10:00",
+     "text": "This is called net negative churn. This is where you have a business that grows faster than it turns on its own without paid advertising because your product is so good."
+    }
+   ]
+  },
+  {
+   "name": "Stay the course: recurring revenue takes time",
+   "kind": "principle",
+   "topic": "patience",
+   "gist": "If you keep adding the same inflow each month without shiny-object syndrome, you reach the cap; knowing the math brings peace of mind.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "If you just keep doing what you're doing and you don't break it and you don't get entrepreneurial ADD and you don't get shiny objects in the room, if you just keep doing what you're doing and every month you drop another 20 in, right? You drop another 20 in, you drop another 20 in, then you're going to get to $100,000 a month."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Three levers: price, churn and inflow; raise lifetime value via price or churn, or raise inflow.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Either I have to increase the lifetime value, I have to by either increasing the price or decreasing the churn, which is one of those two things. Or I have to increase my inflow."
+    }
+   ]
+  },
+  {
+   "name": "First questions to ask a struggling owner",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Ask inflow, churn, average price per user and current revenue to diagnose any business.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "When I'm trying to figure out what their business is, like, what's your inflow? What's your churn? What's your average price per user? It's the first thing I'm asking."
+    }
+   ]
+  }
+ ]
+}

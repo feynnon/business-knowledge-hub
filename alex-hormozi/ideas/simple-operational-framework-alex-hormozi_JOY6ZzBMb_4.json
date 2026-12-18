@@ -1,0 +1,147 @@
+{
+ "file": "simple-operational-framework-alex-hormozi_JOY6ZzBMb_4.md",
+ "video_id": "JOY6ZzBMb_4",
+ "title": "Simple Operational Framework (ALEX HORMOZI)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "scaling-growth",
+  "delegation"
+ ],
+ "one_line": "Structure operations as outcomes, then activities, time per activity and expected inflow, put them on each role's calendar, and use time studies to find waste.",
+ "use_when": "You wonder how many people to hire, what each role should do all day, or why staff say they're too busy.",
+ "ideas": [
+  {
+   "name": "Operations: outcomes, activities, time, inflow",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "List the desired outcomes, the activities needed, how long each takes per customer, and the expected inflow to build each role.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "this is how I've thought about operations is just in terms of activities and units of time and then expected inflow. And so based on those three variables of this is how many people are coming in, these are the activities that need to happen and this is how long they should take"
+    },
+    {
+     "ts": "12:00",
+     "text": "first look at the the outcomes that you want, the activities you need to generate, that that outcome, how long those activities take per customer, per unit, and then you can extrapolate out based on the volume, based on the inflow, what each role needs to do"
+    }
+   ]
+  },
+  {
+   "name": "Operators make more money",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The people better at operations make more money; promoters often skip studying operations, which decides success.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The people who are better at operating are the ones who make more money."
+    }
+   ]
+  },
+  {
+   "name": "Business as a pipeline from click to resell",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "See the business as a pipeline from click to opt-in, schedule, show, buy and buy again, with a clear activity at each step.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I think of business very much as a pipeline, which is from click to close to resell, right?"
+    }
+   ]
+  },
+  {
+   "name": "Put activities on the role's calendar",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "For each role, place the activities and their allocated time on the working-day calendar.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "when you're creating each of the roles that are going to support you, you need to look at a calendar and look at what the times of day that this person is going to be working and what they're going to be doing with each hour of their day. And so you simply take the activities and the allocated time that they need to work and place those on their calendar."
+    }
+   ]
+  },
+  {
+   "name": "Online fitness example: sales call, onboarding, ascension",
+   "kind": "story",
+   "topic": "team-performance",
+   "gist": "At 10 new clients a week, 30-minute front-end, onboarding and ascension calls plus daily fulfillment add up to a six-hour day for one coach.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "if you know that your front-end sale is 30 minutes, your nutrition appointment is 30 minutes, and then your ascension is 30 minutes, then for every client that you're bringing in, you have an hour and a half per week that's going to be allocated, right?"
+    },
+    {
+     "ts": "04:00",
+     "text": "the keys to scaling is that eventually it becomes too much for one person to do all of those activities, and then you start blocking entire pieces of that type of activity to the next person, right?"
+    }
+   ]
+  },
+  {
+   "name": "Check utilization before hiring",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Compare each person's real utilization to the plan; at 40% utilization they don't need another hire, and ask what they're doing instead.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I know you're only at 40% utilization. Why are you telling me that you're too busy right now? Why are you telling me that I need to hire another coach? What else are you doing that is not within these parameters?"
+    }
+   ]
+  },
+  {
+   "name": "You get what you tolerate",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Expect people to work efficiently; the culture and tolerance of the leader determine how work gets done.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I would still expect people to be perfectly efficient because I think you don't you get what you tolerate."
+    }
+   ]
+  },
+  {
+   "name": "Time study",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Have people log every 15 minutes for a week to expose useful activity, unneeded work and dishonesty.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "a time study is very simple you have an excel sheet you have every 15 minutes of the day and then you just have them write down what they did for each of those 15 minutes"
+    },
+    {
+     "ts": "12:00",
+     "text": "you are never more efficient than when you do a time study"
+    }
+   ]
+  },
+  {
+   "name": "Employees often don't know what's valuable",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "People who do low-value work usually don't see the bigger picture, so fix it with a process or refocus them.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "they're not trying to hurt your business is simply because a lot of people just don't even know it's valuable right and so they they're they're trying to work they're trying to provide value but a lot of times they just don't get how like they just a lot of times they don't understand the b the bigger picture"
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Copycats are a tenth the size because the boring, repetitive work of meetings and training the team is what propels a company.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "it's the boring work, it's the, it's the it's the rolling your sleeves up, it's the repetitive work, it's the meetings and training your team on improving how good they are at doing the things that is ultimately the thing that's gonna propel a company."
+    }
+   ]
+  }
+ ]
+}

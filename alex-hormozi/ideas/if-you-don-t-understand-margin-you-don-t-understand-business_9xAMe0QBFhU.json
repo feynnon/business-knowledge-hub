@@ -1,0 +1,127 @@
+{
+ "file": "if-you-don-t-understand-margin-you-don-t-understand-business_9xAMe0QBFhU.md",
+ "video_id": "9xAMe0QBFhU",
+ "title": "If You Don't Understand Margin, You Don't Understand Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "scaling-growth",
+  "money"
+ ],
+ "one_line": "Get service businesses above 80% gross margin by cutting delivery cost or raising price, because each point of gross margin multiplies net profit and room to acquire customers.",
+ "use_when": "A business owner works hard but has nothing left at month end, is afraid to raise prices, or wants to know how to compute and fix gross margin.",
+ "ideas": [
+  {
+   "name": "Gross margin for a service business",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Gross margin is revenue minus the incremental cost of one more unit of service, divided by revenue; overhead like rent and HR is not counted.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so the cost of goods sold for a service business, which is what the majority of people are listening to this are using, is the incremental cost of the additional unit, which means that that doesn't count your front desk roll, that doesn't count your HR directory, it doesn't count your rent."
+    },
+    {
+     "ts": "02:00",
+     "text": "But the gross margin, in my opinion, well they're both obviously very important, but the gross margin is the one that begets, that creates the net margin."
+    }
+   ]
+  },
+  {
+   "name": "Get gross margin above 80%",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "His rule of thumb is that any service business should be over 80% gross margin.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Alright, so let's use the 80% example, which by the way is my rule of thumb. This is the number that I get any service-based business over. Alright? Doesn't matter what you're selling, this is what you have to get over."
+    }
+   ]
+  },
+  {
+   "name": "Small margin gains double net profit",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Moving gross margin from 66% to 80% takes net margin from 12% to 26%, more than doubling take-home.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "What that does is you now have 26% net margins at the thing of the year. We more than doubled, we 2.2x how much you make. So do you think this is important? Can I double how much you make simply by changing this one number? Yes."
+    }
+   ]
+  },
+  {
+   "name": "Two levers: cut cost or raise price",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "To raise gross margin, either lower the cost of fulfilling the thing or charge more; a $20 cost needs a $100 price for 80%.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so the two ways you can do it, just as a quick recap, to increase your gross margin, is number one, you can decrease the cost. And number two, You can increase the price. And that is how you can increase your gross margin percentage."
+    },
+    {
+     "ts": "04:00",
+     "text": "that means that you'd have to charge $100 for your $20 thing to have an 80% margin. And so way number one, you decrease the cost of fulfilling the thing. Way number two, you increase the price, right?"
+    }
+   ]
+  },
+  {
+   "name": "Each step up in gross margin doubles productivity",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Going from 90 to 95 percent halves cost per customer, so you can serve twice as many for the same cost; the biggest businesses run about 99%.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The difference between 90 and 95% gross margins, again, twice as profitable. And what I mean by that is that you can sell twice as many people for the same cost. That is the magic and that is how you scale."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so by the way, all successful businesses that, the biggest businesses in the world, they're not running 80% margins. They're running 99% gross margins."
+    }
+   ]
+  },
+  {
+   "name": "Get over the mental barrier on charging",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Entrepreneurs feel bad charging a lot for things that cost little to deliver, but without the margin there is no profit and no ability to scale or help more people.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so this is where a lot of entrepreneurs get messed up because they feel bad about charging a lot for their services or a lot for their products or whatever, right?"
+    },
+    {
+     "ts": "06:00",
+     "text": "So you gotta get over this mental barrier that you have around What you're able to charge for things that don't cost you a lot of money."
+    }
+   ]
+  },
+  {
+   "name": "Margin must fund marketing and overhead",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Everything else, including rent, payroll, software and customer acquisition, has to be paid out of the gross margin that remains.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now from that $80, and here's what's important, you have to pay for everything else in the business and have enough money to market to acquire more customers, and you have to have enough money to have a profit, right?"
+    }
+   ]
+  },
+  {
+   "name": "Coach cost example: 75% to 80%",
+   "kind": "story",
+   "topic": "pricing",
+   "gist": "A coach paid $4,000 for 40 clients paying $400 a month leaves 75%; paying the coach less or charging $20 more gets him to 80%.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "so what would he need to do? He either has to pay this guy less or he's got to charge charge more money a year."
+    }
+   ]
+  }
+ ]
+}

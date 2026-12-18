@@ -1,0 +1,91 @@
+{
+ "file": "the-1-way-to-increase-profits_y4VoOKa1ywQ.md",
+ "video_id": "y4VoOKa1ywQ",
+ "title": "The #1 Way To Increase Profits",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "pricing",
+  "entrepreneurship"
+ ],
+ "one_line": "All business is arbitrage between markets: pick the opportunity with the biggest gap that fits your skills, and price by what the market allows, not your cost.",
+ "use_when": "Someone is choosing which business or market to enter, or feels guilty about charging far more than something costs to make.",
+ "ideas": [
+  {
+   "name": "All business is arbitrage",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "You buy in one market and sell in another; profit is the size of the inefficiency, and a supply chain is a series of such markets.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The definition of arbitrage is where you buy in one market, right, at one cost, and then you sell in another market at another cost."
+    },
+    {
+     "ts": "00:00",
+     "text": "The more I thought about this concept, the more I realized that all business is arbitrage. And how much money you make and the extent to which you crush it will be dictated by how big the arbitrage is."
+    }
+   ]
+  },
+  {
+   "name": "Economic profit vs accounting profit (opportunity cost)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Economic profit subtracts the opportunity cost of using your resources in this market instead of another.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "An economic profit is where you take the revenue minus the explicit cost of doing business, and then you also subtract out the opportunity cost, which is the implicit cost, of using the resources that you have in that particular market or path versus another opportunity."
+    }
+   ]
+  },
+  {
+   "name": "Pick the arbitrage that fits your skills",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "List arbitrage opportunities against your skills, team and resources and choose the best fit; this answers what you can be best in the world at.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Of all the different ways I could make money, which is the best? given my resources, skills, talent, team, etc. And then if I look at all of those things on a board, these are the things that we're absolutely amazing at, and these are the different arbitrage opportunities that exist, which of these arbitrage opportunities will be best fit for the skills, talents, traits, team, etc. that I have?"
+    }
+   ]
+  },
+  {
+   "name": "Growing markets hold bigger arbitrage",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Growing markets have more demand, so a larger gap between what you can buy cheaply and what buyers pay.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The growth of the marketplace overall, there are growing markets like online fitness is a growing market, right? And so it means that there's likely going to be arbitrage, a greater degree of arbitrage, because there's going to be more demand."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Price is limited only by market demand and has no relation to your cost; drop moral guilt about margins.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "That price that you charge should never be in any way relation to what it costs you and only related to what the market will allow."
+    }
+   ]
+  },
+  {
+   "name": "Sellers hold the information advantage",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Big businesses run on extraordinary arbitrage: Verizon adds users for pennies, Facebook sells eyeballs far above their cost.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "All businesses arbitrage, it all functions off of an information advantage between the buyer and the seller. The seller always has the information advantage, or many times has the information advantage."
+    }
+   ]
+  }
+ ]
+}

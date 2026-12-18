@@ -1,0 +1,139 @@
+{
+ "file": "5-ways-to-increase-lead-quality-alex-hormozi_Kk6Vdfdwmxw.md",
+ "video_id": "Kk6Vdfdwmxw",
+ "title": "5 Ways To Increase Lead Quality (ALEX HORMOZI)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "lead-generation",
+  "marketing-content",
+  "strategy-planning"
+ ],
+ "one_line": "Five levers raise lead quality (targeting, steps, offer type, application, value first) but each cuts volume, so usually fix the monetization model behind the lead instead.",
+ "use_when": "Someone complains their leads are weak or unqualified, or has more traffic than the sales team can handle.",
+ "ideas": [
+  {
+   "name": "Five ways to raise lead quality",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Lead quality goes up through targeting, more steps, the nature of the offer, an application, and giving value first, each at the cost of volume.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so each of these will increase quality, but typically decrease volume."
+    },
+    {
+     "ts": "00:00",
+     "text": "So without further ado, the five ways that you can increase lead quality. Number one, your targeting."
+    }
+   ]
+  },
+  {
+   "name": "Targeting by zip code, income or profession",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Narrowing targeting to rich zip codes, income levels or professions raises lead quality but makes leads pricier and volume lower.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If you go to only the rich zip codes, you're going to have, you know, higher quality leads in general, right? That being said, if you're doing those zip codes, just understand that other people are also marketing those zip codes and they will probably also be more expensive and your volume would be lower."
+    }
+   ]
+  },
+  {
+   "name": "More steps filter for qualified leads",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "The more steps a prospect must take to reach you, the more pain and motivation they have, so the more qualified they are.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If someone has to do 10 steps in order to get on the phone with you versus one step, they're going to be more qualified because they took more action, so they're more in pain and they're more likely to want to work with you, right?"
+    }
+   ]
+  },
+  {
+   "name": "Free giveaway versus straight-to-call offer",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "A giveaway brings huge volume of lower-quality leads while a straight-to-call offer brings fewer, better-qualified ones, so the back-end mousetrap must fit.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "But if you don't do a giveaway and you do a straight to call, then that person is going to be more qualified than somebody who is opting in for just like a giveaway or whatever, right?"
+    },
+    {
+     "ts": "02:00",
+     "text": "if you are having someone opt in for a giveaway, you will have more volume by a ton."
+    }
+   ]
+  },
+  {
+   "name": "Use an application to qualify leads",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "An application with paragraph answers, stated goals and a price floor filters leads before they reach you.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Simply adding an application before they have access to you will increase the quality of the lead."
+    },
+    {
+     "ts": "02:00",
+     "text": "if you want to and have big balls which I would encourage you to do put some sort of minimum amount if you're if you're if your things you know let's say your thing's a thousand bucks say hey are you willing to spend at least $500 on on the thing"
+    }
+   ]
+  },
+  {
+   "name": "Give, give, give, ask (content)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Ads that teach something tactical attract more qualified leads because the prospect already sees you as an authority.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Versus a video that might be five minutes long and provides a tremendous amount of value, tactical importance that they can immediately implement in their lives, then that person might be more qualified if they come in because they're like, you, this person has already provided me value."
+    }
+   ]
+  },
+  {
+   "name": "Start with the widest net, put the onus on the model",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Get volume first, then build offers, upsells and sequences on the back end so you can afford any traffic, rather than tweaking the front end.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I try and start with the biggest, widest net as possible and then work backwards. And so what I mean is I just want to get flow."
+    },
+    {
+     "ts": "06:00",
+     "text": "put the onus on the model rather than on the marketing, and typically you'll make more money."
+    }
+   ]
+  },
+  {
+   "name": "Know your numbers by day (LTV to CAC)",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "Know how much cash each dollar of ad spend returns at day 15, 30 and 60 before deciding on marketing changes.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "you should know that for every $1 I put in here, at day 15, I'm at $1, at day 30 I'm at $3.5. At day 60, I'm at $7. If you don't have those numbers, it will be much more difficult to make decisions about your marketing without that."
+    }
+   ]
+  },
+  {
+   "name": "When to add lead qualifiers",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Add qualifiers only when you have more volume than you can handle or want a higher ticket, accepting to pay more per lead.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Because I can't even handle the flow that's coming in, then in that instance it would be worth it for me to double my lead costs because it doesn't matter as as much to me and I I can't handle the operational flow."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "file": "how-to-scale-yourself-the-what-why-how-framework_lIC8fYbrkII.md",
+ "video_id": "lIC8fYbrkII",
+ "title": "How To Scale Yourself: The What-Why-How Framework",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "delegation",
+  "scaling-growth"
+ ],
+ "one_line": "When an employee isn't delivering, check three things in order: do they know what to do, do they know how, and do they know why it matters.",
+ "use_when": "Send someone here when an employee or manager isn't doing what they want and they need a simple diagnostic before blaming the person.",
+ "ideas": [
+  {
+   "name": "What-why-how framework (diagnose why people don't execute)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "If employees aren't getting the outcome, it's a gap in knowing what to do, knowing how, or being motivated by why, and simple scales.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If for some reason in your company, right, you're not getting the outcome from the employees that you want, then it is one of these three things that's the issue. And I believe that simplicity, you know, simple scales, fancy fails."
+    },
+    {
+     "ts": "06:00",
+     "text": "And this is typically, I would say, the the worst scenario, which is where somebody just feels worthless. And so these people tend to check out."
+    }
+   ]
+  },
+  {
+   "name": "If it's not written, it never happened",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Clarity comes first: confirm every directive in writing in Slack, Asana or email, since no record means it didn't happen.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So if someone doesn't is not doing what I want them to do, the first question I ask is like, did you know what I wanted you to do? Was it clear? And one of the rules that we have is it's not written, it never happened."
+    }
+   ]
+  },
+  {
+   "name": "Assume it's my fault",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "When someone isn't executing, start by assuming you failed to communicate what or how.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If someone is not executing, I just have to think to myself, I always assume it's my fault. And then I think, okay, well, they either just don't know what I want them to do, or they don't know how I want them to do it"
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "If they know what but not how, provide a training, course, call or a peer or manager to teach them.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Do I need to provide a training for you? Do I need to buy a course for you? Do I need to hop on a call and explain it to you? Does another employee need to train you?"
+    }
+   ]
+  },
+  {
+   "name": "Tie every role to the bottom line",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Employees who don't see why their work matters become busy cogs, so connect each function to how it contributes to the bottom line.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "One of the number one feelings that people or employees will have is they feel like what their their work doesn't matter. And that's what creates, you know, meaningless work, busy work, people who just try and look busy when they're not actually doing anything."
+    },
+    {
+     "ts": "04:00",
+     "text": "We have to tie and make sure that everyone understands how you contribute to the bottom line, why it's important. That's the first level of understanding for motivation here, right?"
+    }
+   ]
+  },
+  {
+   "name": "Scale decision making with culture and training",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Culture (what to do and why) plus training (how) are what you scale when you scale decision making and service.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Especially as you scale, because when you scale service, especially, does anyone know what the two things that you scale are? I'll tell you what they are. It's culture and training. That is what happens when you scale decision making, all right? That is how you scale decision making is culture and training."
+    }
+   ]
+  },
+  {
+   "name": "Spot which of the three is missing",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Employees usually have two of the three; the missing one shows up as hiding, paralysis or working on the wrong things.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So an employee, for example, that knows what to do and is motivated to do it and but's not doing it because they don't know how, they'll usually pretend that they're busy because they're so ashamed of the fact that they don't know what they're doing, but they really like love the company and want to help."
+    },
+    {
+     "ts": "04:00",
+     "text": "an employee who is motivated and has the training. But doesn't know what you want them to do, a lot of times is just paralyzed or starts executing on things that are not relevant."
+    }
+   ]
+  }
+ ]
+}

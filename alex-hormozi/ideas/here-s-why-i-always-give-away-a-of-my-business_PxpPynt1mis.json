@@ -1,0 +1,122 @@
+{
+ "file": "here-s-why-i-always-give-away-a-of-my-business_PxpPynt1mis.md",
+ "video_id": "PxpPynt1mis",
+ "title": "Here's Why I Always Give Away a % of My Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "leadership"
+ ],
+ "one_line": "Phantom equity lets you give key employees a share of the upside without a real equity transfer, tax hit or liability, so they think like owners.",
+ "use_when": "Send someone here when they want to incentivize or retain a key hire with equity-like upside and need to know how phantom equity, vesting and sizing work.",
+ "ideas": [
+  {
+   "name": "Grow the pie: make employees wealthy",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "A smaller slice of a bigger pie beats a big slice of a small one, so help employees build wealth through the business.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Because I have realized over time is that in order to grow my slice of the pie, it's better to get a bigger pie and have more people get wealthy."
+    },
+    {
+     "ts": "00:00",
+     "text": "And one of my rules of life is the more money I make other people, the more money I make. And that is not just limited to your customers. It's also applies to your employees."
+    }
+   ]
+  },
+  {
+   "name": "Phantom equity",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Phantom equity is unvested equity that only vests on triggers such as a sale, giving employees owner-like upside without owning shares.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "so phantom equity is simply put Equity that is not vested, but has events that can trigger its vesting."
+    },
+    {
+     "ts": "02:00",
+     "text": "The objective of Phantom Equity is to get owner-like thinking and owner-like engagement, owner-like behavior among people who are not majority owners of the business."
+    }
+   ]
+  },
+  {
+   "name": "Give equity to key players in proportion to contribution",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Don't give huge chunks away early; give proportional phantom equity to key players, and use performance pay where the work is measurable.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I feel like now I've kind of fallen in the middle path of I don't need to give huge chunks away to people. I need to find people who are key key players and give them phantom equity that is proportional to the effort and the contribution that they have."
+    },
+    {
+     "ts": "04:00",
+     "text": "I used to give away disproportionate chunks and I ended up paying for it. And then later I ended up trying to find ways to incentivize and attract high-level employees."
+    },
+    {
+     "ts": "00:00",
+     "text": "And after talking about it a little bit more, it became clear that it really should just have a performance relationship and not give up equity."
+    }
+   ]
+  },
+  {
+   "name": "Phantom equity tax and liability protection",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Because nothing transfers until a trigger, the employee isn't taxed up front and carries no personal liability.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So you make it phantom equity because it doesn't technically invest unless a trigger occurs. And so what that does is it means that they don't have to get taxed on it, right?"
+    }
+   ]
+  },
+  {
+   "name": "Vesting schedule with a cliff",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Spread the grant over years and add a one-year cliff so nothing vests early and leavers lose the unvested part.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So for example, you could say, I want to give you 5% of this company and I want to give it to you every five years, which means you get 1% a year for the next five years. And you could say, hey, I want to create a cliff, which means that after the first year, the entire first percent vests, and then after that every quarter, another 0.25% vests after that."
+    },
+    {
+     "ts": "06:00",
+     "text": "Now, A, upon the termination of the employee, you can have them not get those. And you can also write that into the original agreement, which means that if you leave, you lose your phantom equity, right? Which also gets people to stick with it over the longer term, which is why companies employ this structure."
+    }
+   ]
+  },
+  {
+   "name": "How much phantom equity to give",
+   "kind": "number",
+   "topic": "team-performance",
+   "gist": "Senior leaders typically get half a percent to 2%, and a true executive running much of the company can reach 3-5%.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "But what I learned from the, you know, the mentors that I have spoken with, typically when you're having a a leadership type position who's a senior leadership, so somebody who's like on the executive track, they might get between half a percent to 2%, depending again on the value of the business, their seniority, their experience, etc."
+    },
+    {
+     "ts": "06:00",
+     "text": "And if you have a true executive that's a a huge value ad that is leading, you know, almost half the company, et cetera, then that is where, you know, sometimes 3%, 4%, 5% can can come into play."
+    }
+   ]
+  },
+  {
+   "name": "Equity and profit share are separate levers",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Owning equity and receiving profit distributions are independent, so each can be negotiated on its own.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "You can be an equity owner and not participate in profit distributions. You can also participate in profit distributions and not be an equity owner. So these things are not connected."
+    }
+   ]
+  }
+ ]
+}

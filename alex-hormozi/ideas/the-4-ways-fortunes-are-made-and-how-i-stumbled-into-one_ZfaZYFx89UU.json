@@ -1,0 +1,135 @@
+{
+ "file": "the-4-ways-fortunes-are-made-and-how-i-stumbled-into-one_ZfaZYFx89UU.md",
+ "video_id": "ZfaZYFx89UU",
+ "title": "The 4 Ways Fortunes Are Made (and how I stumbled into one)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "money",
+  "entrepreneurship"
+ ],
+ "one_line": "Fortunes come from four types of leverage (labor, capital, code, media); the newest two are permissionless and carry near-zero incremental cost.",
+ "use_when": "Someone wants to scale beyond trading time for money, asks about leverage, wealth versus money, or why moving from services to media or software lifted margins.",
+ "ideas": [
+  {
+   "name": "Money vs wealth",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Money is only a medium of transfer; wealth is owning assets that earn while you sleep, so practitioners must become owners.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Money is simply the way that we transfer wealth from one person to another, all right? That's all it is. It just functions as a medium of transfer."
+    },
+    {
+     "ts": "00:00",
+     "text": "Wealth is about assets that earn while you sleep, meaning that you don't have to trade any time to have these assets make you money."
+    },
+    {
+     "ts": "00:00",
+     "text": "poor people do the wrong things, rich people do the right things, wealthy people own the right things."
+    }
+   ]
+  },
+  {
+   "name": "Four types of leverage",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Fortunes are built through labor, capital, code and media; labor and capital need others' permission, code and media do not.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "the four types of leverage that exist, and then within those types of leverage, permission and permissionless leverage, and how you can harness those things in your business so that you can make them into things that can build fortunes."
+    },
+    {
+     "ts": "02:00",
+     "text": "one of the key tenets of these first two is that these are permission-based leverage. You need other people's permission."
+    }
+   ]
+  },
+  {
+   "name": "Labor leverage",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Labor lets you buy other people's time instead of trading your own, but it is the hardest leverage to employ.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now labor is the hardest type of leverage to employ. It'll impress your parents, but it won't actually, it's one of the hardest things to employ."
+    }
+   ]
+  },
+  {
+   "name": "Capital leverage",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Using other people's money to buy appreciating assets gives effectively infinite returns on the money you put in; it built the Buffett and Munger fortunes.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I have to pay back the $100 plus some interest, but then everything else I get to keep. And so that is a type of capital where if you think about how much my returns were, they were basically infinite because I didn't put any money down."
+    }
+   ]
+  },
+  {
+   "name": "Code leverage",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Software costs nothing extra to serve one more user, which is why code builds today's fortunes.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "with code, it costs zero dollars to have an additional person consume or get utility from what the code does."
+    }
+   ]
+  },
+  {
+   "name": "Media leverage",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Owning an audience lets you keep selling eyeballs at no incremental cost, giving near-100% gross margins; he switched from done-for-you service to licensing media.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "when you have media, you have a captured amount of eyeballs. You can continually sell those eyeballs, and as they grow, you just continue to sell them and it costs no incremental amount. And so the gross margins on this are basically 100%."
+    },
+    {
+     "ts": "04:00",
+     "text": "When I transitioned my company from doing a done-for-you service where I used to fly out as a sales team and fill up locations of brick and mortar facilities to licensing media, I was able to sell at zero incremental cost."
+    }
+   ]
+  },
+  {
+   "name": "Stack multiple types of leverage",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The biggest fortunes combine two or three leverage types, such as other people's money funding labor that writes code sold as media.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "if you can employ multiple types of leverage, then you juice the returns even more."
+    },
+    {
+     "ts": "06:00",
+     "text": "They're taking other people's money to get other people's labor to write the code that then they sell as media once they acquire all of the eyeballs."
+    }
+   ]
+  },
+  {
+   "name": "Permissionless leverage is available to anyone",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Blogs, videos and podcasts are free to start, and as permission needed falls, building fortunes gets easier; apply one leverage type to make your business more valuable.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "as time has progressed, the ways to build fortunes have increased and the level of permission that's required has decreased."
+    },
+    {
+     "ts": "06:00",
+     "text": "try and tap into one of these four types of leverage because if you do that, I can guarantee you will make more money"
+    }
+   ]
+  }
+ ]
+}

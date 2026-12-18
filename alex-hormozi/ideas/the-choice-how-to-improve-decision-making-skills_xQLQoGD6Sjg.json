@@ -1,0 +1,119 @@
+{
+ "file": "the-choice-how-to-improve-decision-making-skills_xQLQoGD6Sjg.md",
+ "video_id": "xQLQoGD6Sjg",
+ "title": "The Choice | How To Improve Decision Making Skills",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "decision-making",
+  "resilience-setbacks",
+  "strategy-planning"
+ ],
+ "one_line": "Judge a decision by the quality of its process, not its outcome, and do not rewrite your decision framework after every miss.",
+ "use_when": "Someone regrets a decision because the outcome was bad (or a missed opportunity paid off) and wants to change their approach in reaction.",
+ "ideas": [
+  {
+   "name": "Separate decision quality from outcome",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "You can make the right decision and get the wrong outcome; evaluate the decision on what you knew and why you made it.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And the hardest part about entrepreneurship and really, I mean, I think almost life in general is that you can make the right decision and have the wrong outcome."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so this has been one of the most powerful concepts for me as an entrepreneur because what it does is it allows me to separate the outcome from the quality of the decision."
+    }
+   ]
+  },
+  {
+   "name": "Your decision-making process is your most valuable asset",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Your picker decides whom you marry, what business you pursue and how you price; it is worth more than money, which you can rebuild.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "But the thing is, is your decision-making process is ultimately the most valuable thing that you have, right? It's what makes you, it's your picker, right?"
+    }
+   ]
+  },
+  {
+   "name": "Apply the framework to all decisions, not just the missed winner",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Before adopting the framework that would have won one deal, apply it to all the deals it would have lost; the net would hurt you (Dalio).",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I have to think to myself, if I were to use the decision-making framework that would have made that deal a winner, then I have to apply that same framework to all of these other businesses or situations that would have been losers. And my net net of having that different decision-making framework would ultimately cause me to lose."
+    }
+   ]
+  },
+  {
+   "name": "Do not judge past decisions with today's information",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Hindsight uses information you did not have then; calling a past call wrong can be poisonous and untrue.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "But when I thought back about why I made the decision, I would make the same decision today."
+    },
+    {
+     "ts": "04:00",
+     "text": "But you can't use the information that you have today to make the decision that you would have made in the past."
+    }
+   ]
+  },
+  {
+   "name": "Tweak your calculus only on repeated mistakes",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Revisit your decision framework only if you keep repeating the same mistake from poor calculation.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now if you make a mistake because you had poor calculations and you repeat the same mistake over and over again, then you should consider looking at your decision making calculus and see if you need to tweak some things, right?"
+    }
+   ]
+  },
+  {
+   "name": "The batter who strikes out",
+   "kind": "story",
+   "topic": "resilience-setbacks",
+   "gist": "Even the best batter fails two of three times; keep the same swing over many at-bats and the right decisions outweigh the wrong ones.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Like you can be the best at this thing and still only be right a certain percentage of the time, right?"
+    }
+   ]
+  },
+  {
+   "name": "Never bet the farm",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Do not put everything on one bet when you cannot afford to lose.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "you want to make sure that you never bet the farm and you don't put everything on black when you cannot afford to lose, right?"
+    }
+   ]
+  },
+  {
+   "name": "Invest in things with intrinsic value (Buffett on Bitcoin)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Buffett avoids speculative assets bought only because someone else will pay more later; he buys things that have intrinsic value and produce.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "But his argument was simple. It is speculative, which means I'm buying it not because it has intrinsic value, but only because I believe that someone else will buy it for more later, right?"
+    }
+   ]
+  }
+ ]
+}

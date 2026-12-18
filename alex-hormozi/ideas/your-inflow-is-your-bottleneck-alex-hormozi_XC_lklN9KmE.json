@@ -1,0 +1,175 @@
+{
+ "file": "your-inflow-is-your-bottleneck-alex-hormozi_XC_lklN9KmE.md",
+ "video_id": "XC_lklN9KmE",
+ "title": "Your Inflow Is Your Bottleneck (ALEX HORMOZI)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "sales",
+  "strategy-planning"
+ ],
+ "one_line": "Work backwards from your goal using acceptable churn and close rates to the sales appointments, leads and calendar time you need, because inflow is usually the cap.",
+ "use_when": "Someone has a member, customer or revenue goal but isn't selling or generating leads at the volume the math requires, or fears the workload of growth.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Most of the time inflow is the cap; work backwards from acceptable metrics to the time and people needed.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And yet They don't follow the simple math of getting there. And so most times the inflow is the cap, right?"
+    },
+    {
+     "ts": "16:00",
+     "text": "And so that is my message for the week is that your inflow is probably your bottleneck and there has to be acceptable metrics that you can extrapolate off of and then work backwards into how much time that's required and how many people are required to help you get there."
+    }
+   ]
+  },
+  {
+   "name": "Reverse the math from the goal",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Take your target, subtract churn, divide by close rate to get the sales you need per month, week and day.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "If I'm gonna lose 20 customers a month and I'm at 200 and I want to get to 400, a lot of times you don't just double your inflow. Like sometimes you have to do even more than that because you also lose some efficiency on the back."
+    },
+    {
+     "ts": "08:00",
+     "text": "If you want to grow to, let's say, 300 members, okay? And let's say your return is 10%. That means you need to sign up 30 people per month to break even."
+    },
+    {
+     "ts": "08:00",
+     "text": "Let's say you convert half, because to get the 300, you have some skills, right? So you're converting half your front-end people, which means you're at 60 new signups per month. That's 15 a week."
+    }
+   ]
+  },
+  {
+   "name": "Goals disconnected from the required actions",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "People set goals without doing the basic math of the actions needed, then balk when they see what it takes.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Most times people have goals and are disconnected from the actions that are required to get there, right? The numbers, the basic math, and most people just don't do the math, right?"
+    },
+    {
+     "ts": "02:00",
+     "text": "And so what's interesting for me is most people want a full gym until they actually have a full gym or see what's required to get a full gym, right?"
+    }
+   ]
+  },
+  {
+   "name": "From appointments back to ad spend",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "Roughly 15 leads a day at $10 each is about $4,500 a month in ad spend, and 30 meetings a week is five a day.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So if you're not selling, let's say you're selling six days and you're selling 30. So you gotta sell five people a day. Or sorry, meet with five people per day, which is not that unreasonable. It's five 30-minute sessions. It's two and a half hours, three hours of sales a day."
+    },
+    {
+     "ts": "12:00",
+     "text": "Well, right, let's back into it. 15 leads a day, 10 bucks a lead, or $150 a day. It's $4,500 in ad spend per month. Just the math."
+    }
+   ]
+  },
+  {
+   "name": "Easy in, easy out (acceptable churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Services are easy to join and leave, so accept a back-end churn trend and use the advantage of fast inflow.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I would like to give you permission that if you have a service based business, all right, services of any kind, anything that is easy in is easy out."
+    },
+    {
+     "ts": "04:00",
+     "text": "But if you have easy in and you're not maximizing the fact that that's your advantage in services that you can scale quickly, right, your inflow, then you're not using one of the primary advantages of being a service provider."
+    }
+   ]
+  },
+  {
+   "name": "Inflow never stops (sell and fulfill at once)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Don't run ads in bursts and then pause to service people; to scale you must sign up and fulfill concurrently, week after week.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "No, no, no, no, no, no. If you want to scale, your inflow never stops. You have to be able to sign up people this week and next week and the week after that and the week after that and fulfill. You need to be doing both things concurrently."
+    }
+   ]
+  },
+  {
+   "name": "Block the time on the calendar",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Compute how long each sales, onboarding and retention activity takes, block it in the team's calendars and hire the person who removes the bottleneck.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Right, they have to know that the first two hours of the day it's blocked on their time and is going for outbound for for ongoing fulfillment. Like they're reaching out to your existing customers to make sure that they stay."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so if you're looking at this, this is the game, is how long does it take? How many of them do we have? Block the time. And that is how you scale. That's it, that's all there is, right?"
+    }
+   ]
+  },
+  {
+   "name": "Champions have short memories (accept the no)",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "At scale many people will say no, so you have to be emotionally fine with it and move on to the next call.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "It's like, cool, move on. Champions have short memories, right? They bounce back fast. They're unaffected by losses because they're just thinking, I know I need to close half."
+    },
+    {
+     "ts": "12:00",
+     "text": "Here's the news flash. If you have to meet with 200 people, a hundred people are gonna say no. And you have to be emotionally okay with that because you just understand the numbers, right?"
+    }
+   ]
+  },
+  {
+   "name": "Want to be a champion or an also-ran",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Big goals demand matching effort; priorities are ranked, never really conflicting, so decide which matters more.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "It's like, well, I want to be a champion bodybuilder. Okay. Well, I can only work out three days a week for an hour. Okay. Good luck."
+    },
+    {
+     "ts": "14:00",
+     "text": "And that could go into a whole nother thing about like priorities are just priorities. There's never really conflicting priorities. You just have one that is a bigger priority than another."
+    }
+   ]
+  },
+  {
+   "name": "Don't wait for perfect metrics",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "You won't get orders-of-magnitude improvements in close or retention, so work from realistic metrics instead of waiting to improve them.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "but you have to understand you're not gonna have orders of magnitude improvements you're not gonna sell 100% of people who show up you're not gonna keep 100% of people month over month it just doesn't happen right"
+    },
+    {
+     "ts": "16:00",
+     "text": "you're always gonna try to improve and that's normal but if you wait for always your improvements you will never start and you will never get to where you're trying to go."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "file": "how-the-ultra-wealthy-get-loans-to-buy-cool-stuff_yr1DrcPCKEg.md",
+ "video_id": "yr1DrcPCKEg",
+ "title": "How the ULTRA WEALTHY get loans to buy cool stuff...",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "decision-making"
+ ],
+ "one_line": "Margin loans against stocks give very cheap, tax-free borrowing, but the margin-call risk is large, so borrow little or stay unlevered.",
+ "use_when": "Someone asks how the wealthy borrow against their investments, whether to use margin or debt, or how much risk leverage adds.",
+ "ideas": [
+  {
+   "name": "Borrow against your portfolio (margin loans)",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Banks lend 50-65% of your portfolio value at 1-2% with no fees, which works as a revolving credit line.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So those banks will typically give 50, 60, sometimes 65% of the total assets in your portfolio as an asset-backed loan, which is a margin-based loan."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so that means that if I had $100,000 and I had 65% that I could take as a loan, then I could get an additional $65,000 at 1 to 2%, which is crazy."
+    },
+    {
+     "ts": "00:00",
+     "text": "the nice thing about this is that there's no closing costs, there's no fees, there's no startups, there's no nothing. You just pay the interest while you hold the money."
+    }
+   ]
+  },
+  {
+   "name": "Borrow instead of sell (wealthy avoid income tax)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "The ultra-wealthy borrow against appreciating stock instead of selling, so they avoid income tax as long as the stock outgrows the loans.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "when they go IPO and they've got a billion dollars worth of stock and something, they just take loans against those stocks. They don't have to pay income tax. They take loans against the stock, they buy stuff, and the amount that the stock goes up year over year exceeds what they borrow and they can borrow more and they keep doing that until they die and never pay taxes."
+    }
+   ]
+  },
+  {
+   "name": "Margin call risk",
+   "kind": "number",
+   "topic": "money",
+   "gist": "If a crash cuts a $100k portfolio to $50k after a 60% loan, you must repay half the loan or they sell your holdings at the bottom.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so let's say that you took out a 60%, you max this puppy out, right, on your $100,000. Let's say that your portfolio, because of a crash in the marketplace, drops to $50,000."
+    },
+    {
+     "ts": "04:00",
+     "text": "to to be in accordance with the the risk tolerance that they have you need to be 60% of the new $50,000 value which means that's $30,000 is what you're allowed to borrow, which means you have to pay back the 30 of the 60 that you borrowed originally."
+    }
+   ]
+  },
+  {
+   "name": "Borrow only 10-20% of the limit",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "If you use margin, borrow far under the limit so a margin call can never force a sale, since forced sales happen when assets are worth least.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So if you want to use the your, you know, borrow on margin, borrow 10%, borrow 20% tops, keep it way underneath so that there's literally no way that a margin call would come up where you'd actually have to sell some of your stuff."
+    },
+    {
+     "ts": "06:00",
+     "text": "Because the thing is is the moment when they get you to sell it is the moment when it's worth the least."
+    }
+   ]
+  },
+  {
+   "name": "Use cheap margin only for short, secured deals",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "He borrows on margin only for six to twelve month deals like secured hard-money loans paying 12-20%, where he can repay quickly.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I tend to use margin for very short-term type things. So like six months, 12 months transaction stuff. So like if I do like private lending for hard money loans, things like that, that's a perfect thing for me. So it's like if I'm making 12% or 15 or 20% on the money from a hard money loan, I can borrow at one to two and I know I'm going to get paid back"
+    }
+   ]
+  },
+  {
+   "name": "Stay under-levered",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Debt is risk that over a long horizon can wipe you out, so he runs debt-free: doubling his money changes little, losing it all changes everything.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Debt is a version of risk, and risk, if extended over a long enough time horizon, exposes you to zero, meaning you could lose it all."
+    },
+    {
+     "ts": "04:00",
+     "text": "Because me doubling my money makes no difference in my life, but me losing all my money makes a very big difference. And so for me, why risk something that I don't want to lose for something that I don't need?"
+    },
+    {
+     "ts": "04:00",
+     "text": "for me, the objective of money was freedom, not more money. Just a side note. Now, I do subscribe to something Dave Ramsey said that really resonates with me."
+    },
+    {
+     "ts": "06:00",
+     "text": "And that's just not my game personally. And we still built a nine-figure net worth without any of that. And so I think you can do it."
+    }
+   ]
+  },
+  {
+   "name": "Google the answer yourself",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Staying poor is partly asking a question and not looking up an answer that is easily searchable.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so please, for the love of God, one of the best ways to stay poor is to have a question and then not Google the answer."
+    }
+   ]
+  },
+  {
+   "name": "Don't do what everyone else is doing",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Over-borrowing is what crashes markets, so be smarter than the crowd to end up with what others lack.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And we want to be a little smarter and try not to do what everyone else is doing so that we can have what no one else has."
+    }
+   ]
+  }
+ ]
+}

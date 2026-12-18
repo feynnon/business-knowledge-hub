@@ -1,0 +1,178 @@
+{
+ "file": "netflix-s-recurring-revenue-tactics-can-scale-any-business_jOM0m34dxz4.md",
+ "video_id": "jOM0m34dxz4",
+ "title": "Netflix's Recurring Revenue Tactics Can Scale Any Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "Every business can be more recurring; use the eight Cs (consumption, collateral, cost of switching, choice, control of money flow, cause, community, contracts) to make recurring revenue stickier.",
+ "use_when": "Someone says they have no recurring revenue, has churn, or wants to design or improve a continuity or subscription offer.",
+ "ideas": [
+  {
+   "name": "Every business can add recurring revenue",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Recurring revenue is a continuum, not a yes/no; any business can become more recurring, and doing so is the biggest lever on enterprise value.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "In this video, what I want to talk to you about is how we two and a half xed the lifetime value of our physical products business by adding in recurring revenue."
+    },
+    {
+     "ts": "00:00",
+     "text": "And I think that that is binary thinking, which is you either are a recurring revenue business or you are not a recurring revenue business, when in reality is to what extent are you a recurring revenue business?"
+    },
+    {
+     "ts": "02:00",
+     "text": "Every business on a long enough time horizon is recurring if done properly, right? And you can either choose to make it more recurring or less recurring."
+    }
+   ]
+  },
+  {
+   "name": "Eight Cs of recurring revenue",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "A checklist of eight levers (consumption, collateral, cost of switching, choice, control of money flow, cause, community, contracts) to push on as continuums.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And there are eight Cs, because I'm trying to make this you know memorable for myself too, that you can implement to make your recurring revenue more sticky."
+    },
+    {
+     "ts": "02:00",
+     "text": "And the idea is not that you want to have all eight. I mean, it would be magical if you had all eight, but if you can at least think through each of these Cs as ways that you can bolster or make your business more recurring than it was before, and each of these individuals you can do better or worse."
+    }
+   ]
+  },
+  {
+   "name": "Consumption (keep them consuming)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Stickiness rises with consumption: better onboarding, more product value and more habit-forming use make people keep paying.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "To the same degree, Netflix has a recurring revenue business and it's not like they have contracts or anything like that, but it is purely based on consumption."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so that creates, that means going through, you know, creating better onboarding experiences, improving the actual value of the product itself, making it more addictive in nature, et cetera, right?"
+    }
+   ]
+  },
+  {
+   "name": "Collateral (hold something of theirs)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Secure the recurring fee against something the customer keeps with you, like stored goods, files or CRM contacts.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "if you go to storage they have your physical goods they have your stuff right and so you must continue to pay because they have your stuff right it's a secured continuity stream"
+    }
+   ]
+  },
+  {
+   "name": "Cost of switching (the bigger the head, the longer the tail)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "A large upfront fee or effort makes people less likely to cancel the small recurring fee afterwards.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So a way of doing this, for example, would be if I were selling a $100 a month continuity, if I told someone that they had to spend $5,000 one time to begin working with me and then it was $100 a month, the likelihood that they would cancel would be significantly lower."
+    },
+    {
+     "ts": "04:00",
+     "text": "I talk about this briefly inside the the $100 million offers book, which is the bigger the head, the longer the tail."
+    },
+    {
+     "ts": "06:00",
+     "text": "Basically the harder it is to get into something, the the psychological bias against the harder it will be to get out."
+    }
+   ]
+  },
+  {
+   "name": "Decrease the customer's alternatives",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Fewer choices means stickier revenue; patents, trade secrets, a unique process and niching down all reduce alternatives.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So if there are ways that we can decrease the alternatives that someone can have because we have a unique competitive process or a trade secret that we have that allows us to do something differently or better than everyone else."
+    },
+    {
+     "ts": "06:00",
+     "text": "This is also the reason that niching down is so valuable for many businesses, especially if they're starting out, because there might not be anyone else who will have their unique combination of skills, resources, et cetera, to provide the value in the way that they do."
+    }
+   ]
+  },
+  {
+   "name": "Control of the money flow (get paid first)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Fees that are taken off the top before the customer sees them are noticed less and so are stickier.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "they're gonna take their fee before they pay you know the government takes their fee, which is your taxes if you're an employee, before you pay, which is why most employees don't have nearly the same gripe with taxes as most business owners"
+    },
+    {
+     "ts": "12:00",
+     "text": "Is there a way that we can figure out how to get paid first or get paid off the top or somehow tie it so that our fees are less"
+    }
+   ]
+  },
+  {
+   "name": "Build a cause people identify with",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "When customers tie their identity to your cause, as with churches and charities, they keep paying; build a movement.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so if people are aligned with the cause, then they will continue to pay because they're getting value because they associate their identity with that cause."
+    },
+    {
+     "ts": "08:00",
+     "text": "This is why building movements within businesses are so valuable, because then we can we can act and function far more like a church can in in the fact that people will associate their identities with the cause and continue to pay because of who they are and because of what they believe that the cause represents."
+    }
+   ]
+  },
+  {
+   "name": "Community (people don't leave their identity)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "People keep paying to stay part of a community because leaving would contradict their identity; strengthen the ties so leaving feels like leaving a community, not a business.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "People continue to pay for things if they feel like they're they're becoming a part of a community and they would have to sacrifice their identity."
+    },
+    {
+     "ts": "14:00",
+     "text": "how many more ways can we strengthen and tie the community together so that people feel like they're leaving a community, not a business, which is much harder, and then in so doing make our revenue stickier?"
+    }
+   ]
+  },
+  {
+   "name": "Package month-to-month as a contract",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Selling a six-month, $12,000 program instead of $2,000 a month pay-as-you-go keeps people longer and can double or triple lifetime gross profit.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Now, if I know that my recurring revenue stream as a month-to-month version only has, let's say, four months of stick, if I can sell this as a $12,000 package, the likelihood that I get that extra one or two months is high."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so just by making that tiny change in terms of how we're positioning, we might be able to increase our LTV or probably lifetime gross profit by 2 or 3x simply by making that one change."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "file": "pricing-lessons-from-a-private-equity-god_hnfh2jqNVEQ.md",
+ "video_id": "hnfh2jqNVEQ",
+ "title": "Pricing Lessons From a Private Equity God",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "lead-generation",
+  "scaling-growth"
+ ],
+ "one_line": "Score your customers, find the high-LTV vein by studying who left, qualify the front end, and set expectations and onboarding so customers decide to stay early.",
+ "use_when": "Customers churn or need too much support, or you consider qualifying leads, setting expectations or fixing onboarding.",
+ "ideas": [
+  {
+   "name": "Score leads and customers to find the high-LTV vein",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Analyze prospects, opportunities and customers by value, find the bucket of high-LTV customers, then expand and focus on it.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "One of the things that most companies don't do is they don't score their leads, right? They don't score their prospects, they don't score their customers based on the value of that customer, right?"
+    },
+    {
+     "ts": "02:00",
+     "text": "they parse out the data and they start trying to find the veins or the buckets of the most valuable customers. Once they find those buckets, that vein of customers that's more valuable, what they then do is they basically expand and focus on that vein of high LTV customers."
+    }
+   ]
+  },
+  {
+   "name": "Simple systems and fundamentals win",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Even the biggest software turnaround firm sticks to simple systems and processes; the most advanced never skip fundamentals.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "he's like, we we stick to simple, simple systems, simple processes."
+    }
+   ]
+  },
+  {
+   "name": "Study who left to find your best customers",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Look at the last 90 days of leavers and escalations: age, job, goals, what they bought, money down, continuity, to see who is good or bad.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "look over the last three months, okay, look at the people who left your business. All right, and this is where you get the the best data is from all the people who leave."
+    },
+    {
+     "ts": "10:00",
+     "text": "What's their age? What's their, you know, what's their job? What are their goals? What did they sign up for? How much money down did they start with?"
+    }
+   ]
+  },
+  {
+   "name": "Qualify the front end (Gym Launch case)",
+   "kind": "story",
+   "topic": "lead-generation",
+   "gist": "Requiring at least 25 clients, a signed lease and full-time owners cut sales from 100+ to 40-50 a month but escalations from 22 to zero.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Once we qualified prospects that they had to have at least 25 clients, they had to have a signed lease, they had to be a full-time gym owner, right? And ideally, this was optional, but ideally have one employee or more"
+    },
+    {
+     "ts": "06:00",
+     "text": "that cut our inflow in half by qualifying our customers right by by really making sure that the people who are coming in were the best fit who could serve the best right here's what's cool on our side now that we've done this in the first four weeks in the four week period since then the people who started after those qualifications we've had zero escalations from those people. Prior to that, we have, we had 22 escalations"
+    }
+   ]
+  },
+  {
+   "name": "Better-qualified customers pay more and need less",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "The higher-qualified vein paid more, earned more and needed less work, a recipe for higher profit and happier customers.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "this new vein of customer who's higher qualified is paying more, is making more, requires less work. Now that sounds like a recipe for a higher profit business, right?"
+    }
+   ]
+  },
+  {
+   "name": "Cutting inflow also cuts operational load",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Losing half your inflow looks bad short term, but overhead and issues from poor-fit customers fall too.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "in the short term you could be like, oh my gosh, my inflow cut in half. But so did all my operational overhead and and the issues that like all that work that the team had to put together to try and service these people who were not necessarily the best fit."
+    }
+   ]
+  },
+  {
+   "name": "Customers decide to stay in the sale and onboarding window",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Customers decide whether to stay between the sale and the start of using the product, so choreograph onboarding and the first contact.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "customers in a recurring-based business or really any business decide whether they're going to stay at two points in the beginning of your life cycle, all right, between the sale and when they start getting the thing, right? The service, the product, the whatever. And once they start using the the product, the implementation or onboarding period."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Onboard by demonstrating the skills with the customer and having them duplicate the process so they are self-sufficient.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "the way to do that is to demonstrate the skills that they're going to need to be able to use to use your services. Right. And so whether that like they not just, not just saying, hey, yeah, you should download this app, yeah, yeah, you'll figure it out, but actually doing it with them, holding their hand and then having them duplicate the process"
+    }
+   ]
+  },
+  {
+   "name": "Expectations are everything (don't sell hot)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Set expectations you can beat; selling hot with impossible expectations disappoints customers who actually got good results.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "expectations are everything. And if you set proper expectations for what is going to happen next, and then you fulfill that beautifully, your trust with the prospect goes up."
+    },
+    {
+     "ts": "12:00",
+     "text": "this is what we call selling hot. It's where you where you set expectations so high it's impossible for you to ever fulfill, or for you to hit that with the majority of customers"
+    }
+   ]
+  },
+  {
+   "name": "Market with average results, not best results",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Show the average customer result and ideally sell on the bottom 25% so most people overachieve their expectations.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "in an ideal world, you would probably try and sell on the bottom 25% of results so that the expectations are so low that everyone is excited about the fact that they're overachieving from that. from that baseline that you have set for them."
+    }
+   ]
+  },
+  {
+   "name": "Customer who succeeds can still be disappointed",
+   "kind": "story",
+   "topic": "retention-monetization",
+   "gist": "Someone who makes $20,000 in month one or loses five pounds in 14 days is disappointed only because expectations were too high.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Now, why would they be disappointed? Only one reason, because the expectations that were set for them in the sale and in the orientation were were too high for the average person"
+    }
+   ]
+  }
+ ]
+}

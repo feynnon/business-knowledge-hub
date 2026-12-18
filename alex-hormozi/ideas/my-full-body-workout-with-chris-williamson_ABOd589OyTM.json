@@ -1,0 +1,167 @@
+{
+ "file": "my-full-body-workout-with-chris-williamson_ABOd589OyTM.md",
+ "video_id": "ABOd589OyTM",
+ "title": "My Full Body Workout (with Chris Williamson)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "habits-discipline",
+  "learning-mastery",
+  "productivity-focus"
+ ],
+ "one_line": "Hormozi's gym routine shows his habits: one simple routine for years, shore up the weakest area, learn from people ahead of you, and do the most important thing first.",
+ "use_when": "Send someone here for how Hormozi trains, structures his day and learns, or for short asides on staying disciplined, recovering from setbacks and why Acquisition.com avoids 100x bets.",
+ "ideas": [
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "After trying many methods he settled on a few things that matter and repeats the same routine every session for years.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I mean like I've been doing this for 20 years. So like like I've I've done iterations. I've been doing this for 10. Like I haven't I haven't changed it because it's like it's right."
+    },
+    {
+     "ts": "02:00",
+     "text": "I did all sorts of programs and methodologies for a while before I kind of like actually learned the few things that matter."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Put your biggest weakness first and give it extra volume, and skip what isn't your constraint.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "When I put them first and then I doubled the amount of volume and I did them at every workout rather than like two times a week. that's when my calf started to really grow."
+    },
+    {
+     "ts": "42:00",
+     "text": "And if I ever identify that I have a weakness, like a clear visual weakness, then that moves up in the workout, like I'll I'll really prioritize."
+    }
+   ]
+  },
+  {
+   "name": "Buy experience from people ahead of you",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Getting with people far ahead of you is the biggest shortcut, because they spot what you miss; pay for their experience instead of learning from your own scars.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "The greatest hack of all time, whether it's bodybuilding or business, is getting with people who are far ahead of you."
+    },
+    {
+     "ts": "14:00",
+     "text": "And it's invaluable, which is why I've I've tried to buy any experience I can from anybody who's willing to sell it to me. I'd rather get the lesson without the scar."
+    }
+   ]
+  },
+  {
+   "name": "Do the most important thing first",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Protect the morning for the single top priority, with no meetings until noon, and swap the priority as it changes.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I mean I I pretty much just write the same time every day, which is when I wake up. And then I write till noon."
+    },
+    {
+     "ts": "20:00",
+     "text": "I don't take meetings until noon or one. And then that first slot gets switched out with whatever the priority is."
+    }
+   ]
+  },
+  {
+   "name": "Work alongside others to push harder",
+   "kind": "tactic",
+   "topic": "habits-discipline",
+   "gist": "Training with other people makes him work harder, longer and with better form than alone.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I would say that I far prefer working out with other people whenever I can, just because I I train harder, I train longer, I do more sets, I probably do better form."
+    }
+   ]
+  },
+  {
+   "name": "Patience means doing something in the meantime",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "The most disciplined people aren't tougher; they find something they enjoy that does the hard thing, like pickleball for cardio.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So, that goes to what Trevor was talking about, where the people who are the quote most disciplined aren't actually more disciplined. They figure out something to do in the meantime."
+    }
+   ]
+  },
+  {
+   "name": "Come back from setbacks at a lower load",
+   "kind": "tactic",
+   "topic": "resilience-setbacks",
+   "gist": "After an injury, return right away at the lowest weight that doesn't hurt and build back up instead of taking months off.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "So I hurt myself on this machine and then I dropped it down to like the lowest thing I do that didn't hurt. And then I just added back rather than be like, oh, I'm gonna take like two months off or whatever."
+    }
+   ]
+  },
+  {
+   "name": "Compress your writing until nothing is left to cut",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Write, then repeatedly cut and tighten until every sentence is needed; his book went from a thousand-plus pages to about 270.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And then basically taking what I wrote, cutting out half of it, filling in the other half, cutting half of it again, filling in the next half, cutting."
+    },
+    {
+     "ts": "22:00",
+     "text": "It still meant the same thing. One of them is not required. And we just do that over and over and over again."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so like each one of those 25 to 30 pages was probably like a 150 page relevant book that just got squeezed until there was nothing left we could cut."
+    }
+   ]
+  },
+  {
+   "name": "Start from what worked, then extract the principles",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Begin with real examples that worked and keep testing until the principles can't be disproved, so the framework is valid and usable.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So the goal was like if I can make something that no one can disprove, then it can become canon and people can use it."
+    },
+    {
+     "ts": "24:00",
+     "text": "Well, we just start with what worked and then we try and figure out what makes it work always."
+    }
+   ]
+  },
+  {
+   "name": "Acquisition.com",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Acquisition.com prefers steady multiples on everyday businesses over VC-style 100x bets that burn founder relationships.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And for us, I would rather have all of our businesses triple over five years, get same or better returns than those guys do, and not burn 49 relationships."
+    },
+    {
+     "ts": "42:00",
+     "text": "And I'd rather take a 10x when I can get it than force 100x and lose the 10x, you know, in the process."
+    }
+   ]
+  }
+ ]
+}

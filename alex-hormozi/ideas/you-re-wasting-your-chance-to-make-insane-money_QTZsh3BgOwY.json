@@ -1,0 +1,563 @@
+{
+ "file": "you-re-wasting-your-chance-to-make-insane-money_QTZsh3BgOwY.md",
+ "video_id": "QTZsh3BgOwY",
+ "title": "You're WASTING Your Chance to Make INSANE Money",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "retention-monetization",
+  "pricing"
+ ],
+ "one_line": "Most struggling businesses suffer from six fixable problems (too many avatars, underpricing, overcompensation, overextension, no data, plus a weak back end), and fixing data, onboarding, renewals and ascensions took one portfolio company from 5% to 30% profit.",
+ "use_when": "Send someone here when their business is stuck or unprofitable and they need a diagnosis, when they want to raise prices on existing customers, cut churn, or stop expanding too early.",
+ "ideas": [
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Serving every avatar makes marketing, sales and delivery all harder; narrow the messaging and front end to the one segment with the best LTV to CAC.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now, the reason for that is because when you sell to too many different people, you have too many different expectations that have to be set on the front end. So it makes your marketing less effective because you have to be everything to everyone, which means you're nothing to no one."
+    },
+    {
+     "ts": "02:00",
+     "text": "If you get narrower in your messaging, you will have a higher response rate in general from that particular segment."
+    },
+    {
+     "ts": "04:00",
+     "text": "So the fix here is you look at the LTV to CAC, you see the one that has the greatest discrepancy relative to how much, how big the market is, and then you cut one of the front ends to the one that you get the best return on adspend, and then either you bridge to the second or cut the second off."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Don't price off the market average; raise the price for new customers first and treat the extra no's as a math problem, since a doubled price with a lower close rate still wins.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so most people, when they pick how much they're going to charge, they just look at the marketplace."
+    },
+    {
+     "ts": "04:00",
+     "text": "And one of the things that people don't understand is that you will get more nos, but you can also make more money."
+    },
+    {
+     "ts": "06:00",
+     "text": "you just have to let this be a math problem and then solve for it."
+    }
+   ]
+  },
+  {
+   "name": "Raise prices on existing customers with a discount cushion",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "After the higher price works on new customers, tell existing customers by email: remind them of value, explain the reinvestment, then soften the raise with a temporary discount equal to their current price.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so you give them the price raise, but you soften the price raise with the discount. And then people are much more comfortable having a discount disappear than a price go up."
+    },
+    {
+     "ts": "10:00",
+     "text": "If you're a one-time purchase went like don't even worry about it. Just raise the price, you'll be fine."
+    }
+   ]
+  },
+  {
+   "name": "Test new compensation on new hires first",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "If you overpay (for example revenue share), reset compensation with existing staff using the same steps as a price raise, but first prove the new structure by hiring new people on it.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so if you recall what I said earlier, you want to test this on new customers first, right? Well, you also want to test this on new employees first."
+    },
+    {
+     "ts": "14:00",
+     "text": "The key is on both of these scenarios, it's like you try with something new, you make sure it works, and then you can go back and say, see, I'm not being unreasonable."
+    }
+   ]
+  },
+  {
+   "name": "Revenue share without cost responsibility is a red flag",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Paying someone a share of top-line revenue while they carry none of the costs leaves you unable to fix the business model, because any pricing improvement is a free raise for them.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Because if you go make, if you go fix the pricing and fix the upsell, the person is just getting basically a free raise for no value provided."
+    }
+   ]
+  },
+  {
+   "name": "The swamp: one hire can eat your profit",
+   "kind": "number",
+   "topic": "hiring",
+   "gist": "At $1-3M revenue, a $100K hire at 25% margins must add $400K revenue just to break even, so hire as carefully as you would buy expensive software.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "If you were to go sign up for a software for $100,000 a year, you would Google consumer affairs, you look at every single review, you get like seven different demos to make sure that it did exactly what you want, but then you hire this person after one conversation you had at lunch because a friend of yours made the introduction."
+    },
+    {
+     "ts": "18:00",
+     "text": "This person to pay for themselves is gonna have to generate $400,000 per year if your margins stay the same, just to cover the $100,000 that they cost you."
+    },
+    {
+     "ts": "18:00",
+     "text": "typically during one to three million in revenue, we, you know, Leila and I refer to that as the swamp."
+    }
+   ]
+  },
+  {
+   "name": "Woman in the red dress (shiny object overextension)",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "New opportunities distract from the core business; look at the problems you already have and grow by getting better, not by choosing to get bigger.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so women in the red dress look attractive. They distract you from the main thing. But if it's not one of you, if it's not the core business, it's something that's been sent to destroy you."
+    },
+    {
+     "ts": "22:00",
+     "text": "You will not grow bigger by choosing to get bigger. When you choose to get bigger, you will get bloated."
+    },
+    {
+     "ts": "24:00",
+     "text": "the new business is sitting on your desk in front of you. It's the work in front of you. That's where the next customer comes from."
+    }
+   ]
+  },
+  {
+   "name": "Remove what makes it suck (delay, effort, sacrifice, risk, inconsistency)",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Once people want your promise, value comes from removing friction: delay, effort, sacrifice, risk and inconsistency; fix them one by one and what remains is value.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Delay makes this suck. Effort that they now have to do, this is new things they have to do that they don't want to do as a result of the purchase. Sacrifice, what are the things that they have to stop doing that they wish they could keep doing as a result of the purchase?"
+    },
+    {
+     "ts": "22:00",
+     "text": "If 95% of the time your cell phone worked and 5% it didn't, you would hate your cell phone."
+    },
+    {
+     "ts": "26:00",
+     "text": "And so if you're curious about what the iPhone is, the iPhone is what's left after you remove everything that sucks from a phone."
+    }
+   ]
+  },
+  {
+   "name": "Don't expand before you can run six months without you",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Overextension (more locations, products, service lines) happens when growth is forced; the readiness test is that the business maintains or grows for six months without the owner, and a manager who doesn't call you.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And so now you're working at three locations, doing three times the work, but now you make zero dollars in profit."
+    },
+    {
+     "ts": "28:00",
+     "text": "the business has to go for six months without you. And it has to maintain or grow in that period of time."
+    },
+    {
+     "ts": "30:00",
+     "text": "A pipe bursts. What do you do? If your first inclination is call me, that's not the deal. What do you think I'm gonna do? I'm gonna call a plumber."
+    }
+   ]
+  },
+  {
+   "name": "Overextension is a who problem",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Expansion needs a who to own the new thing or the current thing; overextending without one is driven by greed or envy and trades long-term cash for short-term ego.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "But in either instance, overextension occurs when you don't have a good enough who. And then you decide to do it anyways. And that's because of greed."
+    },
+    {
+     "ts": "32:00",
+     "text": "And if you measure on a longer time horizon, you feed your ego in the short term and you empty your bank account in the long term."
+    }
+   ]
+  },
+  {
+   "name": "Measurement as intervention (track everything)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Without data you are guessing; simply tracking a metric (profit, close rate, weight) makes it improve and makes decisions obvious.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "I'm gonna give you a term right now that I want you to write down if you're if you're at home, which is measurement as intervention."
+    },
+    {
+     "ts": "36:00",
+     "text": "If you don't track what your close rates are, you don't care. If you don't track what your profit is, you don't care."
+    },
+    {
+     "ts": "38:00",
+     "text": "track your profit every month, guess what will happen? Your profit will improve."
+    }
+   ]
+  },
+  {
+   "name": "Track the two funnels: click to close, and close to resell",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "The core data is the front-end pipeline from click to close and the back-end pipeline from close to resell (activation, time to value, churn, ascension); if you can track only one, track the back-end one.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "So let me answer that question. You want to collect the pipeline. And that goes from click to close."
+    },
+    {
+     "ts": "38:00",
+     "text": "You have another funnel that goes from close to resell. Which is, okay, now that I've closed somebody, what's the likelihood that they buy again or ascend into something else?"
+    }
+   ]
+  },
+  {
+   "name": "Find the activation point",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Reverse-engineer what customers who stay did early, then design onboarding to get every customer to do that on purpose.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "The easiest way to do that is look at the people who are currently staying and paying and look at what they did earlier and then try and reverse engineer that outcome for everyone."
+    },
+    {
+     "ts": "52:00",
+     "text": "like we knew that if somebody got a $2,000 sale at a gym within their first seven days, they were worth three times more to us as a business owner."
+    },
+    {
+     "ts": "52:00",
+     "text": "And this is where you say, what do all my successful customers look like? What did they do? And then how do I get all my customers to do that on purpose instead of on accident?"
+    }
+   ]
+  },
+  {
+   "name": "Fix churn through onboarding",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Build a strong onboarding that restates the customer's goals repeatedly and ties them to the actions that drive time to value.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "if you take one thing from this whole video, it's that you want to create a really beautiful onboarding process. Like if you had only one thing to take away, it would be onboarding. Like you fix churn through onboarding."
+    },
+    {
+     "ts": "52:00",
+     "text": "And so sales hands off a customer to customer success. And in the onboarding, you want to restate their goals multiple times so that they know that you know what their goals are."
+    }
+   ]
+  },
+  {
+   "name": "Improve the product by deletion (keep-one-thing survey)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Overwhelm drives churn; list every feature, ask customers which single one they'd keep, then quietly remove the lowest-ranked one and see who complains.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "A lot of times, if you want to improve the quality of a product or service, it actually comes from deletion, not addition."
+    },
+    {
+     "ts": "56:00",
+     "text": "If I got rid of everything except one thing which would you want to keep."
+    },
+    {
+     "ts": "56:00",
+     "text": "don't tell people you remove it just remove it and see who complains and if no one complains congratulations you just got to make the same money for doing less"
+    }
+   ]
+  },
+  {
+   "name": "Deleting the 35-person tech support department",
+   "kind": "story",
+   "topic": "retention-monetization",
+   "gist": "At Gym Launch a survey showed the 35-person tech support team was low value; he deleted it and churn and sales did not change, as in Icahn's 11-floor story.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "And so I deleted the department, which is a very nice way of saying that I released people to free, free agency."
+    },
+    {
+     "ts": "58:00",
+     "text": "And so after months and months and months, He decided to get rid of the entire 11 floors. He fired everyone. And he said, the weirdest thing happened, nothing."
+    },
+    {
+     "ts": "58:00",
+     "text": "And so the thing is is that we as entrepreneurs oftentimes think that to solve problems, we add bodies. And then bodies tend to multiply because other people tend to try and solve solutions by just saying, I'll hire more people."
+    }
+   ]
+  },
+  {
+   "name": "Ask customers where the value is (CSAT and NPS)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Consistently survey customers with CSAT and the harsh NPS scale to learn whether value is delivered; NPS is hard to inflate (Apple 61, Chick-fil-A 58).",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "And so to prevent against that, consistently asking your customers where the value is being provided is an excellent way to determine whether or not value is being provided."
+    },
+    {
+     "ts": "60:00",
+     "text": "And anything that is a six or below is considered a negative one. Crazy. Someone gives you a six, it's a negative one. Seven and eight are both zeros, and then only nine and ten are plus one."
+    },
+    {
+     "ts": "60:00",
+     "text": "And so like Chick-fil-A is a 58, just to give you a context here in terms of like some exceptional businesses and how hard it is."
+    }
+   ]
+  },
+  {
+   "name": "Track qualified and total ascension rates",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Measure ascension two ways, among qualified customers and among all customers, to tell whether the problem is qualification or the core product.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "You can do qualified ascensions, which is what percentage of customers who are qualified to ascend, then ascended, and what percentage of total customers in total ascend."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Churn is the share of last month's customers who left; even 5% monthly churn loses over half your base yearly, so it's very hard to outsell bad churn.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "So churn percentage is what percentage customers from last month are still here this month?"
+    },
+    {
+     "ts": "62:00",
+     "text": "if you have 5% monthly churn, you're going to lose over half of your customers every year, which means you have to sell half the year just to break even on your growth. Very hard to outsell bad churn."
+    }
+   ]
+  },
+  {
+   "name": "Keep moving the customer's goalpost",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Capture the customer's goal on the sales call, restate it at onboarding, keep it updated for everyone who touches them, and set a new goal once they hit one.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "And so we want to make sure that all of the people who are touching the customer, weirdos, know what the current goal of the customer is."
+    },
+    {
+     "ts": "64:00",
+     "text": "Right? You just keep moving the goalpost. Just like you do for yourself, just do it for them."
+    }
+   ]
+  },
+  {
+   "name": "Fix revenue retention before scaling acquisition",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A business that renews customers compounds, while one that loses everyone yearly must keep scaling the front end; rushing to sell hides the retention problem until it becomes a monster.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "So both of these businesses have 300 customers three years later, but which business would you rather have? Well, I'll tell you which one I would rather have."
+    },
+    {
+     "ts": "66:00",
+     "text": "And so this is why when you're building a business, everybody's in a rush. But being in a rush is what ensures that it takes much longer for you."
+    }
+   ]
+  },
+  {
+   "name": "Contextualize conversations and tie renewal to the customer's goal",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Keep notes on every customer so they never repeat themselves, and frame renewing as the way to reach their goal.",
+   "quotes": [
+    {
+     "ts": "68:00",
+     "text": "And so one of the easiest ways to piss off a customer is to have them repeat themselves. And so as I was alluding to earlier, you want to think about all the stuff that sucks about an experience and remove all the friction."
+    },
+    {
+     "ts": "68:00",
+     "text": "So basically we're like, hey, you want this big goal. Renewing is the way that you get there."
+    }
+   ]
+  },
+  {
+   "name": "Run renewals at the event that already converts best",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Find when and where customers renew most often (here, live events) and make that happen regularly and on purpose with a choreographed sales outcome.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "And we said, what if instead of having these happen on accident, we had them happen on purpose? Instead of them happening randomly, we had them happen regularly."
+    }
+   ]
+  },
+  {
+   "name": "Sell the next step mid-journey, not at the end (open loop)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Make ascension offers at several points (24 hours, time to value, halfway, big milestone) while the loop is still open, instead of only at the end when people close it.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "And believe it or not, most people try and get all of their ascensions here, which is why they don't make them."
+    },
+    {
+     "ts": "72:00",
+     "text": "I have this weird belief that people basically close this loop and it's closing as they get to the end of something. And so we want to sell them when it's most open."
+    },
+    {
+     "ts": "72:00",
+     "text": "And I learned this from weight loss. When I had six-week challenges, I upsold people at 24 hours and I upsold people at the halfway and I upsold people at the at the end."
+    }
+   ]
+  },
+  {
+   "name": "Pay customer success for sets, closers for sales",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Map the customer journey with milestones that trigger a handoff; paying CSMs for good passes and closers commission turned ascensions from 0-1 to 5-6 per month.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "And so if they did a good pass-off, they got money just for the intro. Then obviously the closures would get commissions on the sales."
+    },
+    {
+     "ts": "74:00",
+     "text": "we went from zero to one per month, happening randomly, to five to six per month."
+    },
+    {
+     "ts": "74:00",
+     "text": "this added an extra $2 million in revenue to the business which drops almost disproportionately to bottom line so added $2 million in EBITDA just from doing these things."
+    }
+   ]
+  },
+  {
+   "name": "Hiring offer: fix pay, experience and benefits to attract talent",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "When you can't fill a role, treat the job post as an offer and make it irresistible; underpaying yields underqualified people or half an employee.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "And so what happens is when you underpay people, one is you're going to get underqualified people. And if you do get qualified people, they'll often just take side work or second jobs in order to make a full income for themselves."
+    },
+    {
+     "ts": "48:00",
+     "text": "And so basically we just made an irresistible offer a grand slam offer if you will but to hire employees"
+    },
+    {
+     "ts": "48:00",
+     "text": "If you're asking for 10 years of experience and you're starting somebody's salary at at 50K, it's probably unlikely that you're like for almost any role, it's really unlikely that you're going to get somebody."
+    }
+   ]
+  },
+  {
+   "name": "Reboot a team by diluting it with better hires",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Replace a weak department by hiring aggressively at better pay alongside the old team, so the good people drive results and the rest leave without disrupting the business.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "we actually fired 90% of the baseline team. And that was because we had hired the wrong people."
+    },
+    {
+     "ts": "46:00",
+     "text": "And so because of that, we're able to shift the entire concentration of the team without disrupting the business."
+    }
+   ]
+  },
+  {
+   "name": "What a good head of customer success looks like",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "A CS leader should be accountable, customer-obsessed, operational, and willing to jump in and talk to customers, not blame customers or the team.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "A true CS leader is a leader. They are accountable. They hold themselves accountable. They hold the team accountable. And ultimately they want to deliver value."
+    },
+    {
+     "ts": "44:00",
+     "text": "Now, a good telltale sign of a CS leader is that they're they're immediately willing to jump in, roll their sleeves up, and talk to customers."
+    }
+   ]
+  },
+  {
+   "name": "Build the back end first, then outspend on acquisition",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Make the back end so profitable (renewals, ascensions) that you can outspend competitors on acquisition; profit is disproportionately made there.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "I typically build businesses back to front. I try and solve how do we make this thing so unbelievably profitable so that I can then outspend everybody else on the acquisition."
+    }
+   ]
+  },
+  {
+   "name": "Stabilize the business before pouring on ad spend",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Spending more on ads for a business with a bad experience just compounds a negative reputation; fix the holes in the bucket first, however long (6-24 months) it takes.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "If this particular founder had spent, you know, 10 times the money on advertising, it would have been a calamitous event. It would have been horrible for the business because all it would have done was compounded a negative reputation"
+    },
+    {
+     "ts": "78:00",
+     "text": "improve the bucket, fix all the holes, then and now we can pour as much as we want on the front end."
+    }
+   ]
+  },
+  {
+   "name": "Know where the bodies are buried",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "A leader must know the problems in every department reporting to them and be willing to get hands dirty; if you don't know, you're too far away.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "And I have this saying that I like which is you want to know where their bodies are buried."
+    },
+    {
+     "ts": "76:00",
+     "text": "Because there's always bodies. There's always problems. And if you don't know what they are, you're being an ineffective leader."
+    }
+   ]
+  },
+  {
+   "name": "Remove toxic leaders immediately",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "A leader with a victim mindset who is there for status and a paycheck can sink a department; get them out as fast as possible.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "So number one, if you have those people in your business, just get them out as fast as possible. Like the best day to get rid of cancer is today."
+    }
+   ]
+  }
+ ]
+}

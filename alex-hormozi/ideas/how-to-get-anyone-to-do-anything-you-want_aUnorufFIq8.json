@@ -1,0 +1,251 @@
+{
+ "file": "how-to-get-anyone-to-do-anything-you-want_aUnorufFIq8.md",
+ "video_id": "aUnorufFIq8",
+ "title": "How to Get Anyone to Do Anything You Want",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "leadership",
+  "delegation"
+ ],
+ "one_line": "When someone doesn't do what you asked, walk through five questions (knew that, knew what, knew how, knew when, blocked) before assuming a motivation problem.",
+ "use_when": "Someone keeps missing deadlines or not delivering what you asked for, or you need to run a hard performance conversation with an employee.",
+ "ideas": [
+  {
+   "name": "STAR system (why people don't do what you ask)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "When someone fails to do what you asked, check in order whether they knew they should do it, what exactly, how, by when, and whether something blocked them, before blaming motivation.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Getting other people to do what you want is arguably the most important skill because if you have that one skill, it unlocks every other skill that every other person potentially has."
+    },
+    {
+     "ts": "24:00",
+     "text": "Why aren't you doing what you know you need to be doing? Do you not know that it needs to be done? Do you not know what it is? Do you not know how to do it?"
+    }
+   ]
+  },
+  {
+   "name": "If it isn't written, it never happened",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Put requests in writing so both sides share the same record of what was asked.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so one of the sayings that we have at internalacquisition.com is if it isn't written, it never happened."
+    },
+    {
+     "ts": "00:00",
+     "text": "If you just have a verbal conversation that exists IRL, just in the air. It doesn't ever matter because no one has proof of it, you don't have proof of it, they don't remember it, you remember it differently than them."
+    }
+   ]
+  },
+  {
+   "name": "Define the ask in behaviors or outcomes",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Spell out what you want as concrete behaviors or outcomes, because a few extra minutes of clarity saves the other person hours.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "You want to define what you're asking someone to do in terms of behavior or outcomes."
+    },
+    {
+     "ts": "02:00",
+     "text": "And the thing is is like you might hear this and be like, oh, that sounds like your pain but it's like it probably takes like two or three extra minutes for you to be like very clear and then someone's gonna take that two or three extra minutes and then save themselves like two or three extra hours."
+    },
+    {
+     "ts": "02:00",
+     "text": "Clarity is high leverage work. I would say that if this is something that makes you uncomfortable, you need to break that habit for real."
+    }
+   ]
+  },
+  {
+   "name": "Don't give vague labels like \"be less creepy\"",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Feedback like 'be nicer' fails because people don't know the behaviors behind the label; name the specific behavior instead.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "No one wakes up and says, I want to be creepy today. Creepy people act in ways that they don't think is creepy. And so by telling them to stop be creepy, they don't know what the f that means."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Write the steps down, do them in front of the person, then have them do them in front of you.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "With the TPS report, I say, hey, here are the steps for formatting. I'm gonna write them down and then I'm gonna do those steps in front of them and then I'm saying hey let's do a second TPS report for next week."
+    },
+    {
+     "ts": "08:00",
+     "text": "They do it in front of me following the exact same steps I wrote down. They did it, skill is transferred and now next time I ask for the TPS report it'll be on time."
+    }
+   ]
+  },
+  {
+   "name": "Everything is trainable, but not everything is worth training",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Any skill or attitude can be trained because it breaks into behaviors, but some basics should come included with the hire.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I will hear people say, these things aren't trainable. Everything is trainable. How do you think a baby learns how to do anything? How do you think humans learn things to begin with?"
+    }
+   ]
+  },
+  {
+   "name": "Match instruction detail to the person's skill",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "The more skilled the person, the vaguer the instruction can be; juniors need it chunked into specific steps.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The more skilled the person, The vaguer the instructions can be, the less skilled the person, the more specific it has to be."
+    }
+   ]
+  },
+  {
+   "name": "Find the exact step they can't do",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Break the task into sub-steps and ask which one they don't know; usually it's one step, not 'this person is an idiot'.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So now instead of being like, oh, this guy's an idiot, it's just like he knew how to do eight of the nine steps, he just couldn't do the last step."
+    }
+   ]
+  },
+  {
+   "name": "Ask when, how long, and what else is on their plate",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "When assigning work, ask for the date, the real effort, and what else they have, to learn their workload and prioritize.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I like to push on this and I say, cool, how long do you think it will take you in order to get the TPS report done?"
+    },
+    {
+     "ts": "10:00",
+     "text": "By consistently asking when they can do it, how long it will take and then what else they have going on allows you to have a way better idea of everyone else's workload in real time whenever you're asking people."
+    }
+   ]
+  },
+  {
+   "name": "End of day is the default deadline",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Organizations whose default is end of day move many times faster than ones defaulting to end of week or month.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "An end of month organization will literally work at 130th the pace of an end-of-day organization."
+    },
+    {
+     "ts": "10:00",
+     "text": "If it takes you 90 days to get something done and we get it done in two hours, we worked a thousand times faster than you."
+    }
+   ]
+  },
+  {
+   "name": "Circumstances: test whether the blocker was real",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "When someone cites an obstacle, probe how hard it was to solve; that reveals their agency and problem-solving.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "This is where I start to make judgments on someone's ability on someone's agency, their ability to solve problems on their own."
+    },
+    {
+     "ts": "16:00",
+     "text": "Now, with the, hey, I just need an omelet by next Monday on my desk, and the person gets to you next Monday and says, I didn't have any eggs, what are we talking about here?"
+    }
+   ]
+  },
+  {
+   "name": "Motivation is changing the relative value of an outcome",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Motivation, persuasion and sales are all temporarily raising the perceived value of an outcome so behavior changes.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "But Somebody who motivates other people is able to temporarily increase the value of an outcome."
+    },
+    {
+     "ts": "18:00",
+     "text": "If I motivate you to move, I motivate you to change your behavior, I, for a short period of time, change the relative value of an outcome, which then changes your behavior."
+    }
+   ]
+  },
+  {
+   "name": "Performance conversation: compliment plus the gap",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Frame an underperformance talk as 'below what I think you're capable of' and ask which of the five gaps applies, so you sit on the same side of the table.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "I asked because I haven't felt like I've seen a lot of production from you compared to what I think you're capable of."
+    },
+    {
+     "ts": "26:00",
+     "text": "Rather than saying, hey, you suck, I'm actually saying, hey, I think you're awesome and I think your performance, which is separate from you as a human being, is below what I believe you're capable of."
+    }
+   ]
+  },
+  {
+   "name": "Let go of people who lack motivation",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "If someone just isn't motivated, they don't need to work for you, even if they are family.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "There's tons of other companies that will that will employ mediocre people. It just doesn't have to be yours."
+    }
+   ]
+  },
+  {
+   "name": "Turn \"no one can\" statements into how questions",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Reframe supposed facts about your business as questions you don't yet have an answer to, since statements of fact can't be acted on.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And reframing the things that you know you need to do as questions that you don't know the answer to is so much more valuable than there's no one who can sell like me."
+    },
+    {
+     "ts": "22:00",
+     "text": "Be incredibly wary about the statements that you make that you believe are facts. Because those statements exist as truth only in your mind."
+    }
+   ]
+  },
+  {
+   "name": "If everyone is doing it, that's a reason not to",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Modeling other business owners produces commoditized, barely profitable businesses; differentiate instead.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "That's a game where if you choose to play like everyone else, you will lose. If everyone's doing something, it's a great reason not to do it."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "file": "how-to-get-rich-for-service-based-businesses-thank-me-later_mRlSb0O5QNU.md",
+ "video_id": "mRlSb0O5QNU",
+ "title": "How to Get Rich for Service-Based Businesses (Thank Me Later)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "sales",
+  "scaling-growth"
+ ],
+ "one_line": "For a service business with thin margins and a weak sales team, fix the offer and cost-based pricing first, then sales process, then pour on demand through the one channel that already works.",
+ "use_when": "When a service or event business has made-up pricing, thin margins, slow quotes, an underperforming sales team, or does not know which acquisition channel to push.",
+ "ideas": [
+  {
+   "name": "Cost-plus pricing (5-10x true cost)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Cost out each level of delivery with variable and fixed costs, then price at five to ten times that cost instead of inventing line-item numbers.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Okay, so the first thing that has to happen is you have to cost out what true costs are for different levels of delivery. And then whenever you have that price, I want you to five or 10x that cost. And then that's what your price is."
+    }
+   ]
+  },
+  {
+   "name": "Instant quote generator",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Build a dynamic pricing sheet so sales can quote live on the call without a long delay, and so the business knows its margin on every job.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so you'll probably have to create like a dynamic sheet, which you could either code with AI really easily or just have like an if-than type Excel sheet. Either way would work."
+    },
+    {
+     "ts": "06:00",
+     "text": "So that's number one is that we need to have standardized pricing so that you can actually get your sales guys to be able to quote without having this super long delay in the process."
+    },
+    {
+     "ts": "20:00",
+     "text": "Because there's also a speed element of like, if it takes you a week to get me a quote, I'm like, man, how long is it like? Is this what it's gonna be like working with these people?"
+    }
+   ]
+  },
+  {
+   "name": "Never send the invoice by email",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Present the price live on a call so you can answer questions and resolve concerns before they kill the deal.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "a rule of sales is never present an invoice via email. It should always be over the phone because they're going to have questions and you want to be the person who can answer those questions, aka resolve their concerns."
+    }
+   ]
+  },
+  {
+   "name": "Guarantees",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Add a price-lock guarantee: the quoted price holds as long as scope (headcount, venue, date) does not change, with padding built in.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Now to make this kind of offer better, so this gives us our cost basis, what I want to do is add basically a price lock guarantee, which is like, as long as you don't change anything about this, this is going to be the price. And we give a, you know, 10% discount if you pre-put all ahead. That way you can pull cash forward."
+    },
+    {
+     "ts": "28:00",
+     "text": "So there's two ways that this pricing works. So one way is you get nickel-nimed, the other is that we just pick a price, it's within your budget, and then as long as you don't do anything crazy, that's what the price is gonna be. Which one would you rather do?"
+    }
+   ]
+  },
+  {
+   "name": "Prepay discount (pull cash forward)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Offer a 10 to 20 percent discount for paying up front, because cash today earns more in a small business than it costs in discount and avoids chasing unpaid invoices.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And most businesses have higher returns on capital than the stock market does, especially small businesses. And so you're gonna get better returns on that. So it makes sense to at least give 10 or 20% to pull it up."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Fix the offer and its margins first, then price, then the sales motion, then add demand, so you do not push demand through a thin-margin offer.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so the pricing has to do with the offer. And so we kind of have to start with the offer and then fix price and then go sales motion and then go demand increase."
+    },
+    {
+     "ts": "32:00",
+     "text": "And we did have a pricing issue because we don't want to jam more demand through something that's thin margins. So let's fix the margins in the offer and then jam as much demand as we can."
+    }
+   ]
+  },
+  {
+   "name": "Sell the multi-year commitment up front",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Ask early how many events they run per year, then quote all of them at a small discount with a pay-the-difference exit to raise average ticket and lock in recurring work.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Because I want automatically, as soon as they can say, well, we do three events a year, now I just took our average ticket from 80K and made it 240K because now I'm trying to bid for all three."
+    },
+    {
+     "ts": "28:00",
+     "text": "I'll give you 10% off on all three if you commit to doing all three with us now. And if for some reason you want to break it because you think we suck, which is totally fine, just pay the difference on what you would have owed us."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Offering customers more of what they just bought almost always raises lifetime value.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Tripling LTV by just getting them to buy more of the thing they just bought tends to always work. Doesn't always triple LTV, but getting people to offering them to buy more of what they just bought almost always does."
+    }
+   ]
+  },
+  {
+   "name": "Video sales letter before every call",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Send a short video before each conversation that frames the call and answers the usual FAQs, so the call itself is used for closing instead of transferring information.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So before you like before you ever talk to a customer, you should have a video sales letter. Now if you have two conversations, there's two VSLs."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so then they watch it and then that way they're fresh and primed and the whole conversation's already been framed and you've been edified and all that kind of jazz."
+    },
+    {
+     "ts": "22:00",
+     "text": "And that way you can spend the whole call actually closing rather than just like transferring information and like yapping at them."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A narrow, clearly defined avatar lets you templatize delivery for higher margin and lowers acquisition cost because the messaging fits.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "When you get clear on the avatar, you can systematize and templatize the solution, which allows you to sell for higher margins and have more operational scale, which he is now experiencing. You also will reduce CAC because your messaging is now aligned with that avatar."
+    }
+   ]
+  },
+  {
+   "name": "Split setters from the closer",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When the owner closes far better than the reps, have the reps only prospect and book appointments for the owner, who closes and keeps feedback loops tight.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "If you had two guys just setting appointments for you, the likelihood that you'll close them is significantly higher. And you're also the business owner and you can kind of flex on some of these things a little bit better."
+    },
+    {
+     "ts": "14:00",
+     "text": "I mean, if you have four appointments a week, like that's not gonna really change anything, but all of a sudden you double your business. If you have eight appointments a week, you quadruple your business."
+    }
+   ]
+  },
+  {
+   "name": "Daily check-ins to drive the sales team",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "When sales is the constraint, meet reps every morning and evening about plan, touchpoints and pipeline instead of weekly.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Instead of weekly, like you should be meeting with them every single day to drive and then do end of day. Because right now this, like you need to drive this. Like first thing in the morning, what's your plan? How many touchpoints are you gonna do?"
+    },
+    {
+     "ts": "26:00",
+     "text": "And if you say this is what we're doing twice a day every day, I promise you the productivity of the team is gonna go up. And since it's the constraint, it's a good use of your time."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Train sales through role-play and weekly one-on-ones with a set progression, because feedback loops, not telling, are how people learn.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And in here, it's all role-playing, like forever. Just like you train sales through role playing. Yeah. Because you have to get, you have to get them to try and so that you can correct them and have more feedback loops."
+    },
+    {
+     "ts": "16:00",
+     "text": "Just think how many feedback loops do I have for these people, it's the only way they learn. Just like saying it at them will do literally nothing."
+    },
+    {
+     "ts": "16:00",
+     "text": "If they're crushing their KPIs, say, hey, long term, what are your goals here? Why don't we, why don't you you shadow some of my sales calls so that you can maybe pick up some of this other stuff? It's basically giving them growth opportunities. But that's the progression that we do with weekly 101s."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "When one channel works, do far more of it before adding others; for this business that meant maxing out LinkedIn outreach.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Do more of, you know, if a little bit works, more is usually better. And so it's just figuring out how to do more in an efficient way, given constrained resources."
+    },
+    {
+     "ts": "26:00",
+     "text": "You've already done that there. You already have a proven process. They're not following it, but you have a proven process. So it's like, how do we just do more of that for now?"
+    }
+   ]
+  },
+  {
+   "name": "Sell at events where the audience is your ideal customer",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "At B2B conferences the organizer has already paid to gather hundreds of your ideal customers, so get a booth, a speaking slot and a lead list.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Now, when you have those B2B conferences, I would do whatever it took to to get those ones because it's basically them fronting all the cost of getting 500 or 1,000 of your ICP in the stadium."
+    }
+   ]
+  },
+  {
+   "name": "Speak with a survey close",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Give a short talk on common mistakes buyers make, offer the slides via QR code, and use the opt-in form to ask whether they run events, which turns the room into a qualified lead list without pitching.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so I would just go through all of the mistakes that people make and with each of them proof of one person underneath of them saying that you're awesome at that thing and say, hey, if you want the slides, go grab them."
+    },
+    {
+     "ts": "10:00",
+     "text": "But the main sex appeal is that after they kind of opt in to grab them, the opt-in says, do you run events? Like do you host events and how many per year? And then that way that just becomes a lead list for you."
+    },
+    {
+     "ts": "30:00",
+     "text": "Because you being on stage will further edify you so that your LinkedIn responses go up, you'll get more inbounds, and then obviously at the events themselves, you're getting leads."
+    }
+   ]
+  },
+  {
+   "name": "Do more of fewer things",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Entrepreneurs are limited by trying to do too much, so find what makes the most money and ruthlessly cut everything else.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "And so we just have to look for what things make the most money and then ruthlessly limit it everything that is not those things."
+    },
+    {
+     "ts": "34:00",
+     "text": "And so usually most people think their business is is far more limited than it really is. And it's limited because they're trying to do too much rather than too little."
+    }
+   ]
+  },
+  {
+   "name": "Customer segmentation by profit",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "After a year of data, find the small group of customers producing most of the profit and retool messaging and sales toward them.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And what's crazy is that 25 of those events were 75% of our profit. And we're like, okay. So that's the customer segment that's actually driving the most profit for us."
+    }
+   ]
+  }
+ ]
+}

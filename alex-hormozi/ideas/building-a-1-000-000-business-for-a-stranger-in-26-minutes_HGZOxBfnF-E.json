@@ -1,0 +1,171 @@
+{
+ "file": "building-a-1-000-000-business-for-a-stranger-in-26-minutes_HGZOxBfnF-E.md",
+ "video_id": "HGZOxBfnF-E",
+ "title": "Building a $1,000,000 Business for a Stranger in 26 Minutes",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "sales",
+  "marketing-content"
+ ],
+ "one_line": "Fix attribution, focus on the least price-sensitive customer, add a booked-call sales process and a steady email nurture, and a $2.5M railing store grew 44% in a year.",
+ "use_when": "Send someone here who runs a profitable but ad-dependent business and needs a concrete, small plan: track data, pick the best customer, build a call-based sales flow and nurture the list.",
+ "ideas": [
+  {
+   "name": "Fix attribution before scaling ad spend",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "If your ad data contradicts reality you cannot optimize, so get clean attribution before you scale spend, especially as you reach colder audiences.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "We have to get the attribution because you're at a business where like you are spending money on ads, you're making money, but you have no idea. where it's really comfortable from besides your post purchase survey which says Google."
+    },
+    {
+     "ts": "04:00",
+     "text": "And you're at the point in the business that like you want to go from three to 10, 10 to 10 to 100. You have to know these data like the back of your hand."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Focus on the customer segment that is least price sensitive and that you already have the most of, instead of chasing commodity buyers.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so there's no real benefit to going to these highly price-sensitive people who are clearly shopping you between a bunch of different sources versus the people who are like, I think this stuff's dope."
+    },
+    {
+     "ts": "10:00",
+     "text": "And I think this process, we're just basically leaning into the people that are the least price sensitive, that you already have the most of, and they're actually just dialing in the sales process here."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "With the less price-sensitive segment you can raise the price on the same average order and gross margin goes up sharply.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Whereas DIY, we can drive more gross profit because we could easily take the 873 and probably bump it to a thousand and we'd have the same average order, but our gross margin would be so much higher."
+    }
+   ]
+  },
+  {
+   "name": "Give two or three recommendations, not twenty",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Hand people only the two or three highest-impact things so they actually do them, and resist overcomplicating the plan.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So I'm gonna do this a little differently than I normally do. I'm instead of giving you like a lot of different things, I would like to just give you like two or three things so that you have a high likelihood of actually doing it that have the highest impact on the business."
+    },
+    {
+     "ts": "22:00",
+     "text": "I honestly like This is all I want you to do. I don't think you need to do anything else."
+    }
+   ]
+  },
+  {
+   "name": "Booked-call sales flow (opt-in, video, text, call)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "For considered purchases, run an opt-in form into a calendar, a video sales letter, SMS follow-up and a call framed as the place where they buy.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And we're really framing it as like, you're gonna be buying on this call. So this isn't like a long sales process."
+    },
+    {
+     "ts": "10:00",
+     "text": "hey, I give a $200 discount for people who move forward on the call. And that's just because it saves us an administrative headache for taking more calls after that."
+    },
+    {
+     "ts": "08:00",
+     "text": "I would just do AB in terms of the clothes, which is like, hey, do you want to use a credit card? Do you want to finance?"
+    }
+   ]
+  },
+  {
+   "name": "Qualify before the call (budget, authority, need, timing)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Use text messages and the video to confirm budget, who else decides, need and timeline before the call so no one's time is wasted and urgency is set.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so that's just going to be like easy little text messages being like, hey, just making sure you're the person, like, does your wife need to be on the call? Who else needs to be on the call to make a decision?"
+    },
+    {
+     "ts": "14:00",
+     "text": "Authority, which is like, okay, if you have your wife or husband who needs to be on the call, I'd recommend you guys do it together because sometimes you got one person who has the taste, another person who handles the money."
+    },
+    {
+     "ts": "14:00",
+     "text": "I like thinking like how fast do you need it because that way we can try and push the urgency in the sale to get them to buy."
+    }
+   ]
+  },
+  {
+   "name": "Proof, promise, plan (video sales letter)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Structure a sales video like a YouTube video: hook, proof, promise, plan and a picture, then open a loop (pricing) that keeps people to the end.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So we go we we follow the same process for this as I do for like a YouTube video. So we're gonna have proof that we can help them. We have a promise and then a plan, which is like this is how what we're gonna cover in this video, right?"
+    },
+    {
+     "ts": "14:00",
+     "text": "So it's like we have our we have our hook at the beginning, we have our proof promise plan picture, and then we set our expectation to open loop to the end."
+    }
+   ]
+  },
+  {
+   "name": "Long-term email nurture to the existing list",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Without forcing continuity, email the whole list twice a week with before-and-after proof, cool content and rotating FAQs so you are first in mind at the next purchase.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "I think that what we can do is try and consistently market so that the next time they do an expansion, we're the first ones they look for. But the only way that we can do that is just through consistent long-term nurture."
+    },
+    {
+     "ts": "18:00",
+     "text": "Yeah just take all 20 questions and just rotate them yeah throughout the year just like kind of kinda rotate them consistently."
+    }
+   ]
+  },
+  {
+   "name": "Build the conversion system before driving traffic",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Set up the page and sales process first, then send traffic to it, then add nurture in parallel.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "In terms of doing this in order, I would set this up first. I put these on second because basically it's like we have to have the system in place. Then we drive traffic to it."
+    }
+   ]
+  },
+  {
+   "name": "Double down on what makes the most money",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "The business grew 44% in a year because they put more resources behind the orders with the highest profit and a differentiator competitors lack.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "we looked at the the orders that were making the most money. We put more resources towards those ones. One of his differentiators that he had this custom thing that a lot of other people in his space don't have that ability to do. We double down on those."
+    }
+   ]
+  }
+ ]
+}

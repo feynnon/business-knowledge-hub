@@ -1,0 +1,186 @@
+{
+ "file": "charlie-munger-changed-my-life-8-lessons_-NLqtk4F4oY.md",
+ "video_id": "-NLqtk4F4oY",
+ "title": "Charlie Munger Changed My Life [8 Lessons]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "decision-making",
+  "money"
+ ],
+ "one_line": "Munger's lessons: invert problems, favor simplicity and fundamentals, buy brands with moats, live below your means, learn from others' mistakes and know when enough is enough.",
+ "use_when": "Someone needs a mental model for hard decisions, wants to understand what makes a business or deal good, or asks about simplicity, spending and knowing when enough is enough.",
+ "ideas": [
+  {
+   "name": "Inversion (invert, always invert)",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Instead of asking how to succeed, list how you would destroy the thing in as few moves as possible, then flip each item.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So if you said, hey, I want to grow my business, trying to grow a business is in some ways more complex and difficult than saying, if I were to destroy my business in as few moves as possible, what would I do?"
+    },
+    {
+     "ts": "02:00",
+     "text": "And so if for me to destroy my business, I would make sure that I would never let anyone know about my stuff. Okay, well then what would I do to invert that? I would let as many people as humanly possible know about my stuff."
+    }
+   ]
+  },
+  {
+   "name": "Avoid the three L's: liquor, leverage, ladies",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "Most people's downfall is alcohol, excessive debt and infidelity, so avoiding them removes the main ways to ruin a life.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Charlie said the the death of most people is liquor is the three L's, liquor, leverage, and ladies."
+    }
+   ]
+  },
+  {
+   "name": "Choose simplicity: say too hard",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Prefer the simpler option because complexity at scale becomes impossible, and you choose how hard your life is.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Next thing I got from Charlie is his absolute obsession with simplicity and his abhorrence of complexity and things that seem too complicated. Charlie's most common response to deals was too hard."
+    },
+    {
+     "ts": "04:00",
+     "text": "Well, oftentimes, if it's simpler, at scale it becomes complex, and complexity at scale becomes impossible."
+    },
+    {
+     "ts": "04:00",
+     "text": "Because at the end of the day, we're the ones who choose how hard we want our lives to be."
+    }
+   ]
+  },
+  {
+   "name": "Perfect business: unique, expensive, sticky, air",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Munger and Buffett's ideal business is hard to copy, high margin, repeatedly purchased, low capex, and run by an owner-minded manager.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So unique in that it has a brand or something unique about it that makes it difficult for other people to copy."
+    },
+    {
+     "ts": "06:00",
+     "text": "Sticky is that you want people to love the product such that they want to keep buying it again and again."
+    }
+   ]
+  },
+  {
+   "name": "Hire people who act like owners",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Pick leaders who behave as if all their net worth were in the company and could never be sold, which drives long-term decisions.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "They want them to behave as though 100% of their net worth is in the business that they're invested in and they cannot sell a stock ever."
+    }
+   ]
+  },
+  {
+   "name": "Good and obvious deals, no Excel needed",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "A deal should be clearly good or clearly bad; if you need heavy modeling to see profit, pass.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "He said you shouldn't need an Excel sheet to figure out if you're going to make money. It should be clear that you're going to make money on the deal."
+    }
+   ]
+  },
+  {
+   "name": "Leave meat on the bone, be everyone's first call",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Not squeezing the last percentage from counterparties makes people want to do deals with you again.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so he was willing to leave meat on the bone or some room for other people at the table so that one, other people could make money, but I think the long-term thing is that those people would want to do deals with him again."
+    },
+    {
+     "ts": "08:00",
+     "text": "And the amount of benefit you get from being everyone's first call rather than their last call probably can't be accounted for."
+    }
+   ]
+  },
+  {
+   "name": "Brand as the moat",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Berkshire's biggest bets, like Apple, rest on brand loyalty that lets a company charge above-average prices for average products.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Why were they willing to buy a technology company when they normally didn't buy into technology overall? It was because they saw the brand of Apple as the big strategic mode."
+    }
+   ]
+  },
+  {
+   "name": "Rule zero: spend less than you earn",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Spending less than you earn comes before every other money rule, and people chase advanced tactics before balancing their budget.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so like rule zero is spend less than you earn."
+    },
+    {
+     "ts": "10:00",
+     "text": "And what's crazy is that so many people are trying to find advanced and complicated trading and investing tactics when they haven't even mastered balancing their budget."
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Acquisition.com adds revenue by simplifying and doing the fundamentals everywhere, all the time.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "We don't do anything complicated ever. All we do is continually try and simplify the business and do the fundamentals everywhere, all the time."
+    }
+   ]
+  },
+  {
+   "name": "Learn from the mistakes of others",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "A wise person takes the lesson without the scar by learning from other people's mistakes.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "A smart person learns from their mistakes. A wise person learns from the mistakes of others."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so you can live multiple lifetimes of lessons simply by allowing other people to share their lessons and their mistakes with you and then taking the lesson without the scar."
+    }
+   ]
+  },
+  {
+   "name": "Know when enough is enough",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Munger wanted independence, not money, and stopped chasing more once he had it.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "But he said over and over again that he never wanted to make money. He just desperately wanted to be independent."
+    }
+   ]
+  }
+ ]
+}

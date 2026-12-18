@@ -1,0 +1,247 @@
+{
+ "file": "how-to-use-ai-in-your-business-in-2026_fr78adfAnuA.md",
+ "video_id": "fr78adfAnuA",
+ "title": "How to Use AI in Your Business in 2026",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "productivity-focus",
+  "marketing-content"
+ ],
+ "one_line": "Use AI like the internet: as a tool across every department, led by the owner's business knowledge, trained like a new hire, and never advertised, because customers only care about outcomes.",
+ "use_when": "Send someone here who asks how to adopt AI in a non-tech business, why AI sales agents fail, or what to automate first in marketing, sales and support.",
+ "ideas": [
+  {
+   "name": "Use AI as a tool, don't become an AI business",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "AI is like the internet: you need to use it in your business, not turn into an AI company, and early adopters get disproportionate returns.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so the easiest analogy I can give is the internet, right? So almost every business is on the internet. You don't have to be an internet business."
+    },
+    {
+     "ts": "00:00",
+     "text": "are you tech forward for having a webpage? Not anymore, but you used to be. And the people who got there first got disproportionate returns."
+    },
+    {
+     "ts": "10:00",
+     "text": "And your business doesn't have to become an AI business, but you do need to use AI in your business."
+    }
+   ]
+  },
+  {
+   "name": "Sell the outcome, don't advertise the tools",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Customers only care about faster, cheaper, better and risk-free results, so do not advertise that you use AI.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I wouldn't advertise that you're using AI. No one cares. They just care that they get their stuff faster, that they get it cheaper, that they make it better, and that it's risk-free."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so we use the tools to get the outcomes. We don't advertise the tools we use."
+    }
+   ]
+  },
+  {
+   "name": "Owner leads AI adoption with business acumen",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Don't leave AI to the tech person: only the owner with vertical knowledge of the whole business sees what is possible, and big gains come from business acumen layered on technical acumen.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And the reason I think that cloud to dirt understanding of all systems within the business is valuable is because you're the only one who's going to understand what is possible."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so where you get the true alpha or the true kind of big improvements in the business are going to become come from your business acumen. getting overlaid on top of technical acumen."
+    }
+   ]
+  },
+  {
+   "name": "Learn automations by feeding tutorials to an AI",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "Take a YouTube tutorial's link and transcript, ask an AI to help you build it, follow the steps, and screenshot any stuck page back into the chat.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "What I would encourage you to do is take the link, take the transcript, and then say, hey, I want help building this thing and then plug that into whatever AI you want and then follow the directions. And when you get stuck, take a screenshot of the page and say, what do I do now?"
+    }
+   ]
+  },
+  {
+   "name": "Train AI like a new hire",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Compare AI apples to apples: a half-built AI function will lose to a process refined over years, and an AI salesperson dropped into your business will fail like a new rep would without training and SOPs.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "so so the the idea here is you have to do an apples to apples comparison. which is how long did you work on training and putting all the SOPs together?"
+    },
+    {
+     "ts": "04:00",
+     "text": "It would be like saying, hey, can I take one of your sales guys and put them in my business? The first shot, you think they're gonna be good? Of course not. They're gonna suck."
+    }
+   ]
+  },
+  {
+   "name": "Fix the process before automating it",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "AI makes your existing sales motion easier and faster but does not replace having a good one.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now it's even worse if you don't even have a very good sales process as is and then saying, oh, well, now that I have an AI salesperson or AI setter, I'm gonna run an ad and then have the AI setter, you know, call every single person who opts in."
+    },
+    {
+     "ts": "04:00",
+     "text": "there's a sales motion, there's a sales process like AI will make the things that you're doing right now easier and faster. It doesn't mean that you still don't have to do them."
+    }
+   ]
+  },
+  {
+   "name": "Persuasion and proof don't change with AI",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Human psychology stays the same, so B2B AI content still needs real proof of results behind it or it is just words.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So humans aren't going to change. Our ability to be persuaded, the things that we find interesting and important, those aren't going to change."
+    },
+    {
+     "ts": "10:00",
+     "text": "Well, if that AI bot has no proof about why it is good or what it's achieved or what or what what real world outcome it's had, it's just it's just words, it's just GPT words, right?"
+    }
+   ]
+  },
+  {
+   "name": "AI support agents resolve most tickets",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Examples of AI cutting cost and risk: PayPal fraud losses, Klarna's service agents, and Hormozi's five agents resolving about 90% of book-launch support tickets.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now, on a global level, right, I think PayPal reduced its fraud team by a gigantic amount. And more importantly, they reduced their fraud losses by $700 million in a single year just by having AI start recognizing patterns faster."
+    },
+    {
+     "ts": "06:00",
+     "text": "Well, Klarna replaced 700 customer service agents with AI and save 40 million bucks in a year. For us, when we did our book launch, this before people were talking about agents as much, we spun up five agents that handled, I think it was like somewhere in the neighborhood of like 120,000 support tickets."
+    },
+    {
+     "ts": "06:00",
+     "text": "And it was mostly just like, hey, can you tell me where I get the free stuff? right but we were able to resolve 90 of all tickets without us any human intervention"
+    }
+   ]
+  },
+  {
+   "name": "Automate one workflow soup to nuts",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Block dedicated time to fully automate one portion of your day end to end, because you are not too busy to do it.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "you have to find a time and maybe that's weekends maybe that's evenings maybe that's early mornings maybe that's middle of the day whatever that thing is for you or that time period is for you where you have to fully dedicate yourself and actually go soup to nuts click to close beginning to end on just automating one portion of your day that is my only ask"
+    },
+    {
+     "ts": "12:00",
+     "text": "And so my big encouragement is that you are not too busy to do this. You have other things that are less important and you need to start prioritizing this."
+    }
+   ]
+  },
+  {
+   "name": "Break your work into observable steps (pattern recognition)",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Drop the mystique around intuition: treat it as pattern recognition and list the observable behaviors that produce the outcome so AI can do them.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I just want you to think pattern recognition. Because that takes all of this magic away from it."
+    },
+    {
+     "ts": "08:00",
+     "text": "You still have to approach it with an observable lens, which is what are the actual behaviors that I do in order to get this outcome?"
+    }
+   ]
+  },
+  {
+   "name": "AI mines your week for content ideas",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Give a bot your calendar and transcribed calls and ask for the five most interesting moments of the week, which yields true stories to talk about.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Okay, so could a bot look at your calendar? Okay, step one. Step two, can you record all of the calls that you take and have those transcribed?"
+    },
+    {
+     "ts": "08:00",
+     "text": "Okay, can I then ask that bot to say, hey, Any interesting situation or decision that came up over the last week, I want you to put the top five most interesting ones into a document for me and then run it."
+    }
+   ]
+  },
+  {
+   "name": "AI trend research crossed with your brand",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Have AI collect trending formats and hooks, cross-reference them with your past content, and propose ten ideas to pick from.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Now, again, you can also include trend research there. What are the trending formats? What are the trending hooks? What are the trending visual hooks, not just verbal hooks? And then take all of that information and then cross-reference it with past content or subject matter that you would show your AI that you associate with, which means aka brand."
+    }
+   ]
+  },
+  {
+   "name": "AI content-to-ad loop",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Automate content getting a CTA and launching as an ad every day, and turn customer wins into static ads from proven templates.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "have the content immediately get overlaid with a CTA, which immediately gets put directly into an ad campaign that launches every single day with yesterday's content."
+    }
+   ]
+  },
+  {
+   "name": "AI for lead enrichment and speed to lead",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Use AI to enrich leads and respond immediately with personalized voice notes, images or DMs.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Sales you can apply all the way across the bat too, which is like how can I enrich the leads? How can I respond to them quickly in terms of can I send an automated voice note?"
+    }
+   ]
+  },
+  {
+   "name": "Army of AI agents, 18-month window",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Agents on autonomous tasks, such as legal first responses, let one person do the work of many, and the next ~18 months are a big opportunity.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "now the thing is is that we got 18 months we have about 18 months where there's just a huge amount of wealth that can be created by people who have nothing it's a very big opportunity"
+    },
+    {
+     "ts": "14:00",
+     "text": "if you had an army of these agents working on autonomous tasks for you You could get a lot more done than you currently are."
+    }
+   ]
+  }
+ ]
+}

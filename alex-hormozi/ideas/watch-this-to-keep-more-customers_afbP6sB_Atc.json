@@ -1,0 +1,487 @@
+{
+ "file": "watch-this-to-keep-more-customers_afbP6sB_Atc.md",
+ "video_id": "afbP6sB_Atc",
+ "title": "Watch this to keep more customers",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "sales",
+  "team-performance"
+ ],
+ "one_line": "A SaaS case study showing how one-on-one onboarding, honest expectations, aligned incentives and scripted customer success cut cancellations 61% and more than doubled ascensions.",
+ "use_when": "Someone has churn, refunds or chargebacks, a weak onboarding, low upsell uptake, or asks how to structure customer success and incentives.",
+ "ideas": [
+  {
+   "name": "Case: $2M saved in a SaaS portfolio company",
+   "kind": "story",
+   "topic": "retention-monetization",
+   "gist": "Fixing onboarding, expectations and incentives in one portfolio company saved about $2 million in profit within six months.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And in six months, I saved one of our portfolio companies $2 million in bottom line profit."
+    }
+   ]
+  },
+  {
+   "name": "Onboarding in the first 24-48 hours",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Customers form their impression in the first 24 to 48 hours after purchase, so a real onboarding raises upsell uptake and lifetime value.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And customers make their first impression of your business from the 24 to 48 hours post-purchase, meaning everything that happens until then frames the entire rest of their experience with you."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so nailing that next 24 or 48 hours will increase how many people take your upsells, how long they stay. So literally like adding onboarding can add two, three months to your LTV if you have any kind of recurring service."
+    }
+   ]
+  },
+  {
+   "name": "One-on-one onboarding with a quick win",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Replace one-to-many onboarding calls with a personal call that gets the customer a quick win, which lifted ascension from 20% to 48%.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So we would get them a quick win. So if this is you for your business, you want the quick win, which was getting their login set up properly and showing them around the software."
+    },
+    {
+     "ts": "06:00",
+     "text": "Is that we found that when we had this one-on-one experience that restated the goals and all this stuff, guess what happened? We went from 20% of people ascending from the old process to 48% of people taking the ascension offer."
+    }
+   ]
+  },
+  {
+   "name": "Closer framework",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "The last R of CLOSER, reinforce the decision, applies to onboarding: restate the customer's stated goal and tie next steps to it.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Once someone makes a purchase, the last R of closer is reinforce the decision. And so that actually applies to onboarding."
+    },
+    {
+     "ts": "04:00",
+     "text": "When we related them taking the next steps to the goal that they had stated, it doubled or tripled."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Delivering value before you ask for more raises perceived likelihood of achievement, and common customer complaints are the inverse of the value equation.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so the best way to get someone to expect that they're going to get value in the future is to provide value today."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so when we look at these three things, they actually are the inverse, they're the nightmare version of the unvalue equation."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "The two upsells that work almost anywhere are more of what they just bought or more help with it.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If you're not sure what to upsell on the back of anything, there are two upsells that work in almost any business that I buy and I've seen across the zillions that I look at. More of that thing you just bought or more help with that thing you just bought."
+    }
+   ]
+  },
+  {
+   "name": "Sell during the buying window (marathon example)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Right after someone commits, they buy almost everything related in a short window, and you have an ethical duty to offer the related products.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But if you believe in what you sell and someone has a problem, then it's my belief that you have an ethical duty to present them the offer."
+    },
+    {
+     "ts": "08:00",
+     "text": "What happens is someone has a problem and then in a very short period of time they make all their purchases and then they make almost none."
+    },
+    {
+     "ts": "10:00",
+     "text": "She's in a hyper buying frenzy and we need to capitalize on it in that moment."
+    }
+   ]
+  },
+  {
+   "name": "Sell the whole new identity (the marathon runner)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "A purchase shifts the buyer's identity, and the products that go with that identity are most congruent to offer at that moment.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Most businesses have some sort of shift that happens in someone's identity when they make a purchase."
+    },
+    {
+     "ts": "10:00",
+     "text": "You have these transitions where someone steps into a new identity and then there's all these other behaviors and other products that go along that identity."
+    }
+   ]
+  },
+  {
+   "name": "Send notes and tailored tutorials after the call",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Tell customers you will send the notes so they can be present, and add tutorial links matched to what they said they care about.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "We're taking notes for you and we're going to send them to you at the end of this call. That way you can be fully present and paying attention and that way you can think about the questions you could that you want to ask while I'm here rather than being worried of like, oh, I didn't get that."
+    },
+    {
+     "ts": "12:00",
+     "text": "So what I'm going to do on top of walking you through it right now is I'm actually going to give you a link to these three tutorials in those notes that I send you."
+    }
+   ]
+  },
+  {
+   "name": "BamFam (book a meeting from a meeting)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Never end a call without a booked next meeting so the customer always knows when you talk next.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Bam Fam is a way of life. No customer should ever not be BamFam. They should always know when the next time they're going to talk to you is."
+    },
+    {
+     "ts": "12:00",
+     "text": "Never get off a call being like, yeah, yeah, and then we'll coordinate the next thing. You're both there. Pull up your calendars, pick the time, get it done."
+    }
+   ]
+  },
+  {
+   "name": "Baton pass (one point of contact at a time)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Hand the customer from sales to onboarding to account rep with a live introduction so nobody falls into no man's land and there is always one named contact.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so if you think about this from a business, no one should ever fall into no man's land."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so at every point that person knows who they're going to talk to until that person hands the baton to the next person."
+    }
+   ]
+  },
+  {
+   "name": "Set honest expectations in the sales script",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Complaints about effort, support and speed came from sales promises; rescripting to set realistic expectations kept close rates the same and cut churn.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so a lot of times when you're a small business owner, you feel like you have to promise the moon. But the thing is, is that sometimes when you promise the moon, it actually makes people doubt you more because they're like, I don't even believe you."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so sometimes when you actually lower expectations, you increase their perceived likelihood of achievement. because they actually believe you now."
+    }
+   ]
+  },
+  {
+   "name": "Increase perceived support by making it reachable",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Customers complained of too little support although it existed; putting a chat bubble inside the software made it feel available.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "But what we did was we wanted to increase their perception of support. And the way we did that was we made it more available."
+    },
+    {
+     "ts": "16:00",
+     "text": "So we already had support. We had a support team. But the thing is is that they were difficult to reach."
+    }
+   ]
+  },
+  {
+   "name": "Use support chat data to find where customers get stuck",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Track which page customers open support from to learn where the product bottlenecks are and direct the roadmap there.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so this gave us huge insights in terms of our product roadmap to figure out, okay, these are the places we need to be putting more of our attention."
+    }
+   ]
+  },
+  {
+   "name": "Lower the reading grade level of your language",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Run emails, ads and scripts through a reading-level grader and simplify, which improves conversion, expectations and refunds.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And I'm telling you right now, if you're sending emails or you're writing ads, or you're scripting a sales process or an onboarding process, run the script through a reading level grader and it will tell you what grade the vocabulary you're using is based at."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so if you want to immediately get improved conversion, improved experience, better expectations, lower refunds, just lower the grade level of the language you speak at."
+    }
+   ]
+  },
+  {
+   "name": "Don't let sales handle support (protect conviction)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Having salespeople field angry customers destroys their morale and their conviction, which is a top predictor of close rate.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "If you want to destroy your sales team and annihilate any kind of goodwill and morale on that team. Have them talk to all the dissatisfied customers that they sold last week while they're trying to sell new customers on how great the product is today."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so if conviction is one of the strongest predictors of sales close rate because of how you say the words on the script, then destroying that is surely the way to destroy sales."
+    }
+   ]
+  },
+  {
+   "name": "Dedicated escalations team (triage)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Create a separate escalations team that triages unhappy customers so sales stays focused and morale stays high.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "So number one is instead of having no team and having the sales team field it, we created a dedicated escalations team. All right so think about this as triage."
+    }
+   ]
+  },
+  {
+   "name": "Commission for saving customers (aligned incentives)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Pay the retention team a 10 to 15% commission on saved sales, because it is far cheaper than a refund and CS reps only try when they are paid to.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So the problem is we had misaligned incentives. So we had tons of people incentivized to sell on the front end, but we had no one who was incentivized to keep people on the back end."
+    },
+    {
+     "ts": "26:00",
+     "text": "So what we did was we added a 10 to 15% commission, yes, real money on the back end for saving customers. Because if I have to pay $200 to save a $2,000 sale, then I would certainly rather have $1,800 than zero."
+    },
+    {
+     "ts": "26:00",
+     "text": "All of a sudden, because they had an incentive, they were texting, they were emailing, they were calling three to five times."
+    }
+   ]
+  },
+  {
+   "name": "Anti-referrals: rising CAC signals unhappy customers",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If acquisition cost rises faster than ad costs, unhappy customers may be telling prospects not to buy.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Your cost to a car customer should only go up with the increased cost of CPM, meaning the cost per impression."
+    },
+    {
+     "ts": "26:00",
+     "text": "Everyone wants to believe that they're so good to get referrals, but no one believes that they're bad enough to get anti-referrals."
+    }
+   ]
+  },
+  {
+   "name": "Script and practice customer success conversations",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Every customer conversation has a best path, and the common issues repeat, so script and rehearse support calls like sales calls.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Every conversation with a customer has a perfect way that that conversation could and should go."
+    },
+    {
+     "ts": "26:00",
+     "text": "You script it and you practice it. But now we have a dedicated team that has an incentive that's aligned and a scripted process that we know yields a consistent result and gets people unfucked in the situation."
+    }
+   ]
+  },
+  {
+   "name": "Escalating outreach to customers (inverse of lead nurture)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "With leads you contact less over time; with an unhappy customer you contact more each day across channels.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "If you work a lead a lot in the beginning and then less and less over time because they're less interested."
+    },
+    {
+     "ts": "28:00",
+     "text": "We actually increase the amount of reachout attempts we have for the customer because the issue is clearly more and more escalated. Whereas with a lead, you decrease the amount that you reach out to them as time goes on."
+    }
+   ]
+  },
+  {
+   "name": "Results: 61% less cancellation, 2.4x ascensions",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Combined fixes cut cancellations 61%, one in four escalation calls bought a higher tier, and ascensions rose 2.4x.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "So the result of all that work was three main things. This is the net change. One, we had a 61% reduction in cancellation."
+    },
+    {
+     "ts": "28:00",
+     "text": "The second is that 25%, so one in four of the people who got on a support call, an escalation call, chose to ascend and actually buy a higher level of service."
+    }
+   ]
+  },
+  {
+   "name": "Expect a cost of change; problems are known",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "When you launch something new, early bad numbers are an opportunity to improve, not a reason to quit.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And so whenever you're going to introduce something, don't get discouraged. from the initial stats. That's just opportunity to improve."
+    }
+   ]
+  },
+  {
+   "name": "Measurement is an intervention",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "If you don't track satisfaction metrics you can't care about them, and tracking alone helps improve them.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "But one of the most interesting things that I found across business and humans in general is that metrics can be an intervention into and of itself."
+    }
+   ]
+  },
+  {
+   "name": "Talk to unhappy customers",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Unhappy customers pick up the phone and hold the insights to fix sales, product and onboarding.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Number four, a lot of entrepreneurs are very afraid of talking to unhappy customers. But I promise you that is where the gold is."
+    },
+    {
+     "ts": "32:00",
+     "text": "He says You can solve almost every business problem by talking to your customers more."
+    }
+   ]
+  },
+  {
+   "name": "Turn refund calls into upsells",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "If one in four unhappy customers buys a product four times the price, the escalation calls cover all refund losses.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "If you have a $1,000 thing, and you sell a $4,000 thing as your upsell. If you get on the phone with four people and one of these people buys the $4,000 thing, that escalation to ascension covered the loss from the other three."
+    }
+   ]
+  },
+  {
+   "name": "Follow-up frequency depends on ticket size",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Low-ticket customers welcome frequent contact; wealthier customers of expensive products just want it to work.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "If you sell low-ticket, lots of units of stuff, those customers in general cannot be communicated with too much. People love when they're in the low end to be talked to all the time. The more affluent your customer, the wealthier, the more expensive the thing, oftentimes counterintuitively, they don't want you to reach out to them. They just want it to work."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Two businesses selling the same number of customers end up very different if one keeps them; the key investor metric is how many of last year's customers still pay.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Both of these companies are the same size at the end of year three. But which company would you rather have? This one."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so in this business, we get obsessed and me personally as an investor, the number one thing I look at is how many customers last year are still paying you because I can build on that base."
+    }
+   ]
+  },
+  {
+   "name": "Pilot a fix on a small slice first",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Test an expensive intervention on a small share of customers against pre-defined success numbers before rolling it out.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "When we test, we test with a very small slice to make sure that it's worth the investment."
+    },
+    {
+     "ts": "38:00",
+     "text": "But understanding the bet you're going to make and what is required, which you can define ahead of time, what do these stats need to look like for this to be a worth it deal? And if it is, then you roll it out."
+    }
+   ]
+  },
+  {
+   "name": "Allocate resources like an investor",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "As a business grows, put people and money where they return 5x or 10x, such as customer success hires who save far more than they cost.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "If I can employ somebody for $70,000 a year or $100,000 a year, and then they can save me $2 million a year or $500,000 a year, I'm still getting five to one back on the internal resource allocation."
+    },
+    {
+     "ts": "38:00",
+     "text": "And so if you have something that can get you a 5x or a 10x within the company, you make that bet every time."
+    }
+   ]
+  },
+  {
+   "name": "Proactive customer success (proactive downgrade)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Reach out to customers first; proactively downgrading customers who underuse the product created some of the highest-LTV customers.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And it turned out the second highest LTV avatar we had was customers that we saw were not using the full extent of the suite of services we had and we proactively downgraded them."
+    },
+    {
+     "ts": "40:00",
+     "text": "And so if you treat the customers as important as you do your leads, you'll probably be in really good shape."
+    }
+   ]
+  }
+ ]
+}

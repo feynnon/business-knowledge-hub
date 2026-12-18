@@ -1,0 +1,25 @@
+{
+ "file": "my-biggest-announcement-ever_zgYQT-fdLL4.md",
+ "video_id": "zgYQT-fdLL4",
+ "title": "My biggest announcement ever…",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization"
+ ],
+ "one_line": "A 56-second announcement of the $100 Million Money Models launch event, which promises to teach how to get customers to spend more with you in less time.",
+ "use_when": "Only as a pointer to the Money Models book launch; there is little teaching content here.",
+ "ideas": [
+  {
+   "name": "Money model",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "A money model gets more customers to spend more money with you in less time, repeatedly.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I'm launching my next book, $100 million Money Models, and I'll show you how to get more customers to spend more money with you in less time over and over again."
+    }
+   ]
+  }
+ ]
+}

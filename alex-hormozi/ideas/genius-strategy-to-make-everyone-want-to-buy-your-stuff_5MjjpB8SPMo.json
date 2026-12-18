@@ -1,0 +1,340 @@
+{
+ "file": "genius-strategy-to-make-everyone-want-to-buy-your-stuff_5MjjpB8SPMo.md",
+ "video_id": "5MjjpB8SPMo",
+ "title": "GENIUS Strategy To Make Everyone Want to Buy Your Stuff",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "offers",
+  "retention-monetization",
+  "pricing"
+ ],
+ "one_line": "Workshop Q&A on improving an offer: add access, content and events, make every bonus worth the price alone, attract better customers by turning away worse ones, promise only what is justifiable, and price for the customer's worst month.",
+ "use_when": "Send someone here when they're building a community or recurring offer, choosing bonuses, deciding when to add a high-ticket tier, or struggling with churn, scam perceptions or low-quality customers.",
+ "ideas": [
+  {
+   "name": "What people pay for in a community",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "A willingness-to-pay study found access, exclusive content, exclusive events and a newsletter were most valued in a recurring community, so build those into the offer.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So these are the things that people valued the most within the context of a recurring community. If I were to build a community, these were the things that I would include."
+    }
+   ]
+  },
+  {
+   "name": "Access to the founder (frequent calls)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Frequent, structured access to the founder (a daily Q&A call) is a strong selling point and boosts conversions, more so the higher the frequency and the lower the headcount.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "when I started Gym Launch, one of the things that we were able to get a huge boost in conversions was my sales guys were able to say like you can talk to Alex every day and so I hopped on a daily call every single day"
+    },
+    {
+     "ts": "02:00",
+     "text": "that if you increase call frequency, you will have more people and it makes it very sexy from a selling. It's like you can talk to me every day."
+    }
+   ]
+  },
+  {
+   "name": "Customers are bloodhounds for value",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Customers go to whoever gives the most value, so a team's calls only draw people if the team answers as well as the founder.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "customers are bloodhounds for value. And so like if they're going to you, it's because you're providing more value than your team is."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Remove yourself from founder-led calls slowly over about a year, with heavy edification and drilling the team on presentation through role-play.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And especially because the frequency they could interact with me was much lower. Like it took 12 months for me to completely remove myself."
+    },
+    {
+     "ts": "04:00",
+     "text": "Like that kind of drilling, but that's what it takes to get yourself out of it. And most people aren't willing to do that, which is why most things aren't sellable."
+    }
+   ]
+  },
+  {
+   "name": "Speed to result sells",
+   "kind": "tactic",
+   "topic": "offers",
+   "speaker": "Kenneth (workshop attendee)",
+   "gist": "Promising a fast result with an exact number of days (credit items removed in 24 to 72 hours) is the part of the offer that makes people buy.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Like the faster that they can get something done the quicker they want to get in."
+    },
+    {
+     "ts": "06:00",
+     "text": "Yeah, so I like one of my things is to get something removed in 24 to 72 hours. And once I say that, they don't even care about the rest of the stuff."
+    }
+   ]
+  },
+  {
+   "name": "Bonuses",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "People don't buy the aggregate value, they buy because one thing is worth the price, so every bonus must be worth more than the price on its own and aimed at a specific avatar.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "people don't buy because of the aggregate value. They buy because one thing is worth it to them. And so rather than trying to make this list that adds up to this thing, it's more about how do I have as many very legitimate value things that on their own are worth in excess of the price."
+    },
+    {
+     "ts": "06:00",
+     "text": "It's like taking mental rent. It's like every one of them has to pay rent to be there. Because they only need one reason to buy."
+    },
+    {
+     "ts": "06:00",
+     "text": "I think just asking yourself, what is what is something that if I removed everything else, if I just offered this one thing, people would still buy."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Upsells land at the point of greatest need, not greatest satisfaction, so offer the next thing when customers are hungry rather than right after a feast.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Upsells happen at the point of greatest need, not the not the point of greatest satisfaction. It's a big misnomer. Sometimes they happen at the same time, oftentimes they don't."
+    },
+    {
+     "ts": "08:00",
+     "text": "if I give you a steak dinner and then you eat your steak dinner and then I say, hey, do you want a steak? You're like, no, because the timing's wrong. And so we want to do, we want to offer them the steak when they're starving, not when they've just eaten."
+    }
+   ]
+  },
+  {
+   "name": "Events: always have the next one planned, then lock behind tenure",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Announce the next event at each event so churn doesn't spike afterward, and gate events behind six to twelve months of membership so people earn them.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Because then it goes from I'm missing out on this thing to I can't wait till I get this thing."
+    },
+    {
+     "ts": "08:00",
+     "text": "oh, you just always have one that they know that they can come to. And then I think put it past the 12 month and you'll be golden."
+    }
+   ]
+  },
+  {
+   "name": "Qualify the room before you sell at events",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Event conversion depends on who is in the room, so segment by revenue and look at the close rate of qualified attendees, which can be around 80%.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "It's just of the qualified people in the room, who am I converting? Like you can absolutely go into a room and close 80% if everyone's qualified."
+    }
+   ]
+  },
+  {
+   "name": "Success interviews (epiphany bridge testimonials)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Interview successful customers through before/after and internal/external questions, especially their biggest concerns, and reuse the interview as content, a bonus and a lifecycle ad.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I've looked at a zillion testimonial templates, but that's the one that I've been able to teach and my team can do it, which is what was life like before internally, before you saw this, did this? What were the external stats that other people would observe about you before you decided to do this thing?"
+    },
+    {
+     "ts": "12:00",
+     "text": "And then internally, what were the things that you were most concerned about? And this is like the key question and I'll explain why in a second."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so you can condense that into a 60 or 90 second ad with just the highlight points, and it also becomes an ad. And so when you're running these interviews, it's content, it's bonuses, and it's ads."
+    }
+   ]
+  },
+  {
+   "name": "Attract better customers: turn away the worse ones",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "To attract better customers you must be willing to turn worse ones away, which changes the offer, bonuses, marketing and funnel.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "If you want to attract better customers, you have to be able and willing to turn away worse customers."
+    },
+    {
+     "ts": "16:00",
+     "text": "We said, this is who it's for, this is who it's not for. If you're a trainer, if you just want to make money online, if you want to do all these things, this is not for you."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so also to that same degree, if you have bonuses and you know that these beginners love that bonus, cross it off."
+    },
+    {
+     "ts": "16:00",
+     "text": "Like your offer changes, your bonuses change, your marketing changes, your funnel changes, like you change the business entirely when you when you decide to attract better customers if you are serious about it. Otherwise it's just a complaint forever."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Hormozi found his top 20% of customers, qualified on those traits (gym owner, signed lease, employee, 30 members) and earned a customer worth $42,000 versus a competitor's $5,000.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "But the main difference is that his customers were worth $5,000 and my customers were worth $42,000."
+    },
+    {
+     "ts": "14:00",
+     "text": "And my ads were you have to be a gym owner, you have to have a signed lease, you have to have at least one employee, and you have to have at least 30 members at your gym."
+    },
+    {
+     "ts": "14:00",
+     "text": "And the way that we figured that out was that we looked at all of our customers, found the top 20%, said, what do these people have in common? And then we made that."
+    }
+   ]
+  },
+  {
+   "name": "Low ticket and high ticket coexist",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "High and low ticket can coexist if prices aren't too close, with higher prices reserved for implementation and anything not immediately scalable.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So as long as the price points aren't like too close, then I don't think you're going to have an issue of cannibalization."
+    },
+    {
+     "ts": "18:00",
+     "text": "That's how I would differentiate those things. The things that are not immediately scalable are the things that you charge more for."
+    }
+   ]
+  },
+  {
+   "name": "Make justifiable promises",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "The info market's bad reputation comes from what it promises, not what it teaches, so make only promises customers can't dispute, like Dave Ramsey does.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "The big reason the information market has the reputation it does is not because of what they teach, it's because of what they promise."
+    },
+    {
+     "ts": "18:00",
+     "text": "You get in trouble when you say you will make $10,000 a month in 30 days and they don't make $10,000 a month in 30 days."
+    },
+    {
+     "ts": "18:00",
+     "text": "Because the promises that he makes are absolutely justifiable. If you save $2,000 a month, you will have $2,000 more dollars a month. No one's gonna fight him on that."
+    }
+   ]
+  },
+  {
+   "name": "Give, give, give, ask (content)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Make your free content as good as your paid content, then draw a line and let people pay for more.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "I think if you think about how do I make my amazing free stuff just as good as my amazing paid stuff, at some point you just you draw a line and you say, if you want more of that, you can pay for it."
+    },
+    {
+     "ts": "20:00",
+     "text": "Like I spend a year on a book that I give away every year. And I just want that to be so exceptional that it spreads on its own."
+    }
+   ]
+  },
+  {
+   "name": "Drown out critics, never acknowledge them",
+   "kind": "tactic",
+   "topic": "confidence-fear",
+   "gist": "You can't change what strangers assume about your industry; instead be ten times louder so critics shrink to irrelevance and never give a hit piece free attention.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Point two is that the only way that you combat that is being 10 times louder. So think about it as like a percentage of mind space that exists."
+    },
+    {
+     "ts": "22:00",
+     "text": "Also, if someone like makes a big public blast or they do a hit piece, and I'm sure I will get one in the future at some point, I will never acknowledge it."
+    }
+   ]
+  },
+  {
+   "name": "Money model",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Ascend community members to a higher tier at an activation point (a hit metric or award) and only once demand exists, cherry-picking those who ask rather than pitching everyone.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "But if someone has now reached a certain level, like they hit a thousand subscribers or whatever the metric is for you, say, hey, guess what? You won this and then you have a call. And so that call, you provide value, and then you just ask them if they want to do next steps."
+    },
+    {
+     "ts": "24:00",
+     "text": "Yeah, you need a demand. You yeah, definitely don't put it in until there's a you can see a clear need because then all you do is when you see these people hit this level, a lot of them will ask for it and then you can just message those particular people."
+    },
+    {
+     "ts": "26:00",
+     "text": "the activation point by telling them that as soon as they hit the objective metrics they win an award. Like for us, we had a sword."
+    }
+   ]
+  },
+  {
+   "name": "Revenue is not profit",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Big monthly revenue claims in the info space often hide thin profit after sales team and ads, so judge businesses on profit.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "But I've met a m many people that make million a month that actually profit less than Hamza."
+    },
+    {
+     "ts": "28:00",
+     "text": "So always be more realistic about it. Well you hear these big numbers, but by the time you pay a sales team and ads, a lot of that money's gone."
+    }
+   ]
+  },
+  {
+   "name": "Price to the customer's worst month",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Customers cancel when a bad month makes the price unaffordable, so price below the value they get in their worst month to retain them (the lesson from Gym Launch's $4,000 a month).",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "was that we had to price to people's worst month. Because even though if we made on average, so the average gym for us added an extra 120,000 in profit per year just using the system that we had."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so I saw that these other people were able to maintain customers because they had, they were above their worst month. They still could afford the thing."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so there's a wild difference between what someone will pay at their searing hot pain point versus what they will pay after they had a steak dinner."
+    }
+   ]
+  }
+ ]
+}

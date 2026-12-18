@@ -1,0 +1,371 @@
+{
+ "file": "15-brutal-business-lessons-i-learned-in-2026_Lrew77330hc.md",
+ "video_id": "Lrew77330hc",
+ "title": "15 Brutal Business Lessons I Learned in 2026",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "hiring",
+  "leadership",
+  "team-performance"
+ ],
+ "one_line": "Fifteen hard lessons on talent and leadership: raise the bar by removing the weakest, pay for A-players, keep structure flat, delete rather than add, and nail a model before you scale it.",
+ "use_when": "When someone is deciding whom to hire, fire or pay, how to structure a team, whether to open a second location, or how to recruit like a marketer.",
+ "ideas": [
+  {
+   "name": "Eliminate from the bottom",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Your worst performer is the real standard; removing them lifts a team more than adding another strong person.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And what you'll find is that when you have a dumb person on a team, they actually communicate the minimum standard to everyone else on the team. And as uncomfortable as this is as an entrepreneur, the worst person on your team is your actual standard."
+    },
+    {
+     "ts": "02:00",
+     "text": "So the only way to improve the team is to actually eliminate from the bottom. So you have to raise the bar from the bottom, not by expanding from the top."
+    }
+   ]
+  },
+  {
+   "name": "Eliminate before you automate",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "If AI use is not making you more money, you are doing irrelevant things faster; elimination beats automation.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so this means that you have a strategy problem, not an execution problem. Because the only thing that is more efficient than automation. is elimination."
+    }
+   ]
+  },
+  {
+   "name": "Tie every task to more customers or higher LTV",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "To grow you either get more customers or make them worth more; every role and automation should link to one of these.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If you want to grow the business, you either need to get more customers or you need to make them worth more. Period."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so you have to be very clear about what actions create outcomes. We want to tie them to one of these two objectives, which is they're going to increase lifetime gross profit or they're going to get us more customers."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Pay above market for A-players: they cost 25 to 50% more but produce three to five times as much.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If you cut three B players to hire one A player and pay the A player what you'd pay two B players, you end up saving more money and making more."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so above Market pay will typically attract A players, and an A player will cost 25 to 50% more, but produces three to five times the B player."
+    }
+   ]
+  },
+  {
+   "name": "An empty seat is better than a bad fit",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Most of a weak hire's work does not matter and a smart colleague can absorb the useful 10%, so removing them barely costs output.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Number four. An empty seat is better than a bad fit. And this is one that I repeat to myself over and over again because the big fear that we have as entrepreneurs is, wait, if I get rid of this person, then I'm going to lose all the you know output that that person's creating."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so there might only be 10% of their work that is actually meaningful to contributing to the outcome in the business."
+    }
+   ]
+  },
+  {
+   "name": "Hire for rate of learning, not experience",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Hire the candidate with the highest return: intelligence (rate of learning), work ethic and your training speed shrink the skill gap; experience is overrated.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So number one is we have their intelligence, which is their rate of learning. So if somebody can learn faster, then all of a sudden this gap, even though this might be smaller than this one, if this person can learn faster, they might actually close the gap in a shorter period of time, which is lower cost to the business."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so this deficiency between here explains in the most simple terms, we want to hire for the person with the highest return to the business, which is going to be how little we have to put in compared to how much we can get."
+    },
+    {
+     "ts": "10:00",
+     "text": "And I would say on a personal note, I find the later in my career, the less I value experience. Specifically because I think it's overrated because circumstances never repeat."
+    }
+   ]
+  },
+  {
+   "name": "Define what good looks like for each role",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Learning what good looks like takes several failed hires per level; write it down in observable terms to cut wrong hires.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And the hard part is all the people that you do beforehand that don't work out until you say, that's what good looks like. And then from that point going forward, you know what this salesperson looks like and then you know what this sales manager looks like."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so what I would encourage you to do throughout your your career is that you want to define in observable terms what good looks like for each of these roles. And guess what that becomes? Those become the job requirements and the activities of the role."
+    }
+   ]
+  },
+  {
+   "name": "Opportunity cost of a wrong hire",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Most lost growth comes from the growth you should have had but did not because of a wrong hire.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so most of the growth that is lost in business comes from opportunity cost of growth that you should have had but didn't because you hired the wrong person, because you didn't know what good looks like."
+    }
+   ]
+  },
+  {
+   "name": "Tolerate spiky stars",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Broken-but-intelligent people with a chip on their shoulder are the entrepreneurial profile; allow eccentricity and judge on output.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so you want somebody who has a chip on their shoulder, something to prove."
+    },
+    {
+     "ts": "16:00",
+     "text": "There's a saying that Layla has which is stars have edges, which I really like."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so I want to create a space where that's not only allowable, but even possibly encouraged because what we're really measuring people is on output."
+    }
+   ]
+  },
+  {
+   "name": "Flat organization (collapse management layers)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Management is a coordination tax; with A-players who need no micromanaging, the structure should be flatter with more direct reports.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Like the perfect organization would only have individual contributors because management, if you really think about it, is a coordination tax that a company must pay in order to align the individual contributors to the total throughput for the businesses and more customers sold, more customers serviced, more marketing, whatever, right?"
+    },
+    {
+     "ts": "20:00",
+     "text": "And you're like, okay, so if that is an A player, someone I don't need to micromanage, then wouldn't it make sense that the organizational structure should reflect that?"
+    }
+   ]
+  },
+  {
+   "name": "What attracts A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Beyond table-stakes pay, smart people want winning teams and big, interesting problems.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "But beyond that, smart people are typically attracted to one, winning teams, two, big hairy problems that are interesting."
+    }
+   ]
+  },
+  {
+   "name": "Smart people over SOPs",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Fewer, smarter people beat processes written for dumb people; culture trumps process.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Fewer, smarter people always drives a better outcome. If you think about all these life-changing products, even from these gigantic companies, they're typically very small teams of very smart people."
+    },
+    {
+     "ts": "22:00",
+     "text": "Like has anyone here who's listening to this thought to themselves, man, I have a hundred SOPs and no one follows them. It's like, well, either things have changed or the SOPs weren't accurate, right?"
+    }
+   ]
+  },
+  {
+   "name": "The leader is the problem",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "An underperforming team is always the leader; test by asking what happens if they vanish, and beware busy but incompetent leaders.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "and you can't seem to put your finger on it, it's almost always the leader. Let me correct that. It's always the leader."
+    },
+    {
+     "ts": "24:00",
+     "text": "I have to ask myself, what if tomorrow they're hit by a unicorn, right? If they disappeared. And if the answer is, well, everything would kind of like more or less keep working, then they're probably doing nothing, which means that you probably shouldn't have them."
+    }
+   ]
+  },
+  {
+   "name": "Leadership is choosing between lose-lose options",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Win-wins and win-loses are easy; most of the founder's job is picking the least bad of lose-lose scenarios.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Win-loses are obvious. You don't even think about them. You just pick the win. Most of leadership is going through lose-lose scenarios. And that is the job."
+    }
+   ]
+  },
+  {
+   "name": "Uphold the standard",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The leader's job is setting what is good enough, from the bottom up, and the person with the highest standards should be in charge.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And honestly, it's like if I have to distill down the job of the leader into one kind of phrase, it is upholding the standard. Like above all else, what you determine as the founder or the entrepreneur is what is good enough."
+    },
+    {
+     "ts": "26:00",
+     "text": "My rule of thumb for anything is the person with the highest standards should always be in charge."
+    }
+   ]
+  },
+  {
+   "name": "Delete before you add",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Put limited resources into the single highest-return bucket instead of spreading; decide means to cut off.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "If you have a 20x, then why would you put it in the 10 and 5 and 3x if you have limited resources?"
+    },
+    {
+     "ts": "28:00",
+     "text": "Now decide comes from Latin, which means decader decadere, which just means to cut off. So it means that we have to be clear about what we're cutting off, what we're deleting from our potential options in life so that we can go all in on one thing."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so what we did, we said, hey, for the short term, what we're going to do is we're going to focus on two channels, Instagram and YouTube."
+    }
+   ]
+  },
+  {
+   "name": "Nail it before you scale it",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A second location dilutes standards and margins; scale only when the first runs without you and you have surplus talent.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And so one of the one of the terms that we use is nail it before you scale it. And so oftentimes people end up scaling before they nail and think that through scaling they will nail."
+    },
+    {
+     "ts": "32:00",
+     "text": "And so it's not to say that you can't expand, you absolutely can and should, but you should do it when you have an an abundance of talent."
+    }
+   ]
+  },
+  {
+   "name": "Duplicate roles for speed (decentralize customer-facing functions)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Duplicate teams are cheaper than the coordination tax; decentralize what touches the customer and centralize cash, recruiting, legal.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Paying two people to do the same job in separate business units is often cheaper than the tax of coordination."
+    },
+    {
+     "ts": "36:00",
+     "text": "But I think the functional units should be decentralized. And I would say that the things that touch the customer. So think, you know, paid ads, media, sales, product, those should be decentralized and not live centrally if you have multiple revenue lines."
+    }
+   ]
+  },
+  {
+   "name": "Know your talent acquisition numbers",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Track recruiting like a customer funnel and tie every role to the gross profit it adds to decide what to pay for recruiting.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "one of the most underutilized ratios in business is something called lifetime gross profit per employee compared to the cost of requiring talent."
+    },
+    {
+     "ts": "38:00",
+     "text": "And he said, so you're only willing to spend $500 to make $250,000?"
+    }
+   ]
+  },
+  {
+   "name": "Referral bonus at 90-day delay",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Pay big referral fees after 90 days so the referrer helps onboard the hire, and cap spend at 3-to-1 after discounting for churn.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Now, I'll give you a little 201 advanced hack on this. If you have a big, meaty referral benefit, just give it at a 90-day delay."
+    },
+    {
+     "ts": "40:00",
+     "text": "I'd say my rule of thumb is that I never go above three to one with the discount taken into into account here."
+    },
+    {
+     "ts": "40:00",
+     "text": "He's getting 10 to 1 on this money. And as soon as he did that, he went from like 10 million to like 400 million."
+    }
+   ]
+  },
+  {
+   "name": "Keep a talent bench warm",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Build a pool of interested candidates so everyone knows they are replaceable, like shark teeth.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "But as soon as you get very good at finding that job or role, then you can start creating almost like a mini farm system, a pool of people that are kind of interested candidates that you keep warm, and then you can poach and pull those people in."
+    }
+   ]
+  },
+  {
+   "name": "Attack the constraint with volume and violence",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Attack a demand or supply constraint with huge volume and several paths at once.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "If I have a constraint on either side, I want to attack that with brutal violence, right? Huge amounts of volume."
+    }
+   ]
+  },
+  {
+   "name": "Many attack vectors for one constraint",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Use several different paths (ads, referrals, headhunters) at once since you only need one to break through.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "I'm not going to just find one path to win. I want multiple paths to win so that the likelihood that one of them works, I only need one guy to get to the top of the mountain."
+    }
+   ]
+  }
+ ]
+}

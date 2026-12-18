@@ -1,0 +1,147 @@
+{
+ "file": "get-rich-in-the-a-i-revolution-2023_KYqEK_T_5M4.md",
+ "video_id": "KYqEK_T_5M4",
+ "title": "Get RICH in the A.I. Revolution (2023)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "learning-mastery",
+  "being-hired-career"
+ ],
+ "one_line": "AI is the biggest shift of our lifetime, so treat it as a tool that supercharges you and spend your time validating its output instead of fearing replacement.",
+ "use_when": "Someone worries that AI will take their job or asks how to use AI to be more productive and valuable in business or their career (2023 view).",
+ "ideas": [
+  {
+   "name": "AI is the biggest shift of our lifetime",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Unlike earlier technologies that reshuffled work, AI can eliminate the workforce itself.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Different than the internet, phone systems, television, because what those did was they reshuffled the workforce. This has the ability to remove or eliminate the workforce altogether."
+    }
+   ]
+  },
+  {
+   "name": "ChatGPT adoption speed",
+   "kind": "number",
+   "topic": "strategy-planning",
+   "gist": "ChatGPT reached a million users in five days, faster than any platform before.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And it went from zero to a million users in five days, which is the fastest any platform has gone to a million users. It took Facebook two years, it took Instagram two years, it took Pinterest four months, and it took Angry Birds 35 days."
+    }
+   ]
+  },
+  {
+   "name": "AI is limited by the questions you ask",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Iterate prompts (funnier, shorter, new format); results depend on asking the right questions.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I asked it the other day to write a cold email to a plumbing company for marketing SEO services and it spit it out. And then I said, cool, make it funnier and shorter."
+    },
+    {
+     "ts": "02:00",
+     "text": "It's difficult to comprehend the extent of it because it's only really limited by our ability to ask the right questions."
+    }
+   ]
+  },
+  {
+   "name": "Access to superintelligence is the most valuable resource",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A future AI could run an entire company from a single prompt, making access to it hugely valuable.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "This is where access to the superintelligence will become the most valuable resource on planet Earth."
+    },
+    {
+     "ts": "04:00",
+     "text": "For example, if I were to say, hey, build me a trillion dollar company, it could in real time write the code for the product, write the scripts for the ads, generate the videos for the ads, directly interface with the media buying, place the ads where it already knows where the targeted audience is"
+    }
+   ]
+  },
+  {
+   "name": "Embrace change; progress won't stop",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Fear is unproductive since technological progress can't be stopped; align goals and adapt instead.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "It's the only really productive thought process we can have because we can sit here and be afraid, but I don't think we're going to stop the technological progress."
+    }
+   ]
+  },
+  {
+   "name": "AI learns from volume humans can't match",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "An AI sales agent could learn from millions of calls and talk to prospects around the clock.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The AI can live a million lifetimes in terms of the amount of volume it can churn through and process and learn from compared to a human."
+    }
+   ]
+  },
+  {
+   "name": "Creative jobs are hit first",
+   "kind": "principle",
+   "topic": "being-hired-career",
+   "gist": "Contrary to expectations, AI is replacing creative and white-collar work before manual labor.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But what's interesting is that it actually happened in the reverse order. If you're a copywriter, this has serious implications for you."
+    }
+   ]
+  },
+  {
+   "name": "AI is here to supercharge me, not replace me",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Adopt the mindset that AI amplifies you, or you've given up before starting.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So the first thing that I would ask is that you adopt the mentality that AI isn't here to replace me, it's here to supercharge me."
+    }
+   ]
+  },
+  {
+   "name": "Use AI as a filter on input and output",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Have AI summarize email and Slack and draft your replies so you only validate, multiplying consumption and output.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If I say, hey, AI, go summarize all my email and all my Slack messages and predict what I'm going to say. And then all I need to do is validate it. I can do a day's worth of work in a few minutes."
+    },
+    {
+     "ts": "16:00",
+     "text": "We can consume 10 times the information and produce 10 times the output, which is a 100x increase."
+    }
+   ]
+  },
+  {
+   "name": "Experts become QA for AI",
+   "kind": "tactic",
+   "topic": "being-hired-career",
+   "gist": "Experts should let AI generate and spend their time validating and tweaking, which makes them more valuable.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If you're an expert, what used to take you 90% of your time, which is generating things, you now expand most of your time to using the machine to generate, and then you spend your time doing QA and validating the information, making tweaks."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "file": "why-you-aren-t-making-as-much-money-as-you-want_ZuJryiwxjDw.md",
+ "video_id": "ZuJryiwxjDw",
+ "title": "Why you aren't making as much money as you want",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "offers",
+  "sales"
+ ],
+ "one_line": "Wealth and profit are concentrated at the top, so sell to people who have money, price tiers 5 to 10x apart and charge much more than feels comfortable.",
+ "use_when": "Someone is underpriced, selling to broke customers, designing price tiers or upsells, or afraid to say a high price.",
+ "ideas": [
+  {
+   "name": "Starving crowd (market selection)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Wealth is hugely concentrated, so sell to the people who actually have money instead of competing for the bottom's scraps.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "You aren't making as much money as you want because you don't know how to get it from the people who've got it."
+    },
+    {
+     "ts": "02:00",
+     "text": "You're putting all the resources because you see all these people, they're the ones that you're brushing shoulders with, they're the ones that you see in the street every single day, and you're trying to compete and slice these $2 a hundred different ways, right? If you want to make money, go where the money is."
+    },
+    {
+     "ts": "36:00",
+     "text": "So with that being said, sell to the rich. They pay better. It's better to sell fewer expensive customers than many broke customers. And if you sell to rich people for long enough, they will make you one of them."
+    }
+   ]
+  },
+  {
+   "name": "Wealth concentration numbers",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "The top 10% earn 40% of US income, and the top 1% of net worth holds more than the bottom 90% combined.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The top 10% earn 40% of the income in the entire US. Now that's income, and that's pretty extreme, but it's not even close to the difference when you look at wealth."
+    },
+    {
+     "ts": "02:00",
+     "text": "The top one, just the one guy, would have $32. One guy. Now this means that this one guy has more. Then the bottom 90% combined."
+    }
+   ]
+  },
+  {
+   "name": "Pareto: 20% of customers drive 80% of profit",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Profit follows a power law: 20% of customers bring 80% of profit and the top 1% bring about half.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now, here's where this gets really interesting. So within business, it totally reigns true, where 20% of your customers will be responsible for 80% of your profits."
+    },
+    {
+     "ts": "04:00",
+     "text": "And then of this 64, 51% of the profit comes from just the top 1%. Now, doesn't that all of a sudden start to make sense when you look at how the wealth is distributed?"
+    }
+   ]
+  },
+  {
+   "name": "Don't sell a cheap offer to a rich buyer",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Underpricing for a big-budget buyer loses far more than overpricing for a small-budget one.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "the only thing worse than offering a $1,000 thing to somebody who's got a $100 budget. is offering a $100 thing to somebody who's got a $1,000 budget. In the first scenario, you lose $100. In the second, you lose $900."
+    }
+   ]
+  },
+  {
+   "name": "Build from the top down (start high-ticket)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Anchor high first, as Tesla did, then work down; it strengthens the brand and is easier to operate.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So what do I mean by that? Like think about like Tesla, right? We started with a $250,000 roadster and he had a very limited production, very few people, more profitability per."
+    },
+    {
+     "ts": "08:00",
+     "text": "that brand narrative works because you've anchored high now think about the reverse hey I'm a I'm a budget discounter and I'm gonna now sell a really expensive car it doesn't it doesn't hit the same, right?"
+    },
+    {
+     "ts": "14:00",
+     "text": "My tip though is to start as high up as you can on this ladder for a few reasons, right? So the Tesla example I gave earlier, the branding from top down versus bottom up is much stronger."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more): tiers 5 to 10x apart",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Each new tier should cost 5 to 10x the one below, expect about 20% to take it, and aim for each tier to roughly double revenue.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So my rule of thumb is that for every new tier is that you want a 5 to 10x your price. and expect 20% of people to take it."
+    },
+    {
+     "ts": "10:00",
+     "text": "I want each tier to bring me another double, like another full amount of revenue. Otherwise I'm like, I don't know if it's worth creating the actual extra constraint of operations, right?"
+    },
+    {
+     "ts": "10:00",
+     "text": "So let's say our profit before this was 10 a month. And then we added this in and we had $80 a month in profit from this $100, right? Look at the difference in profit. We go from 10 to 90 just by adding this tier."
+    }
+   ]
+  },
+  {
+   "name": "Don't price the next tier at 1.5x",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "A buyer for your next tier sits at 5x to 10x your core price, so a small bump to $1,500 from $1,000 misses them.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "They say, okay, I'm my, you know, my current core thing is $1,000, I'll make the next thing $1,500. It doesn't work that way. That's not how the buyer works. The buyer is at $5K, $10K from the $1K thing."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Make the upsell a crazy-priced anchor that few take but that makes the rest of your offers look like a good deal.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so with your upsell, make it crazy. And this is called an anchor for a reason, right? If no one buys it, no big deal. Or most don't, no big deal."
+    },
+    {
+     "ts": "22:00",
+     "text": "But the good news is that it'll still help you sell the rest of everyone else at a higher percentage and even at a higher rate because it'll look like a good deal in comparison."
+    }
+   ]
+  },
+  {
+   "name": "Value and price: move one",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "If a 5 to 10x tier feels like too much work, either do less or charge more, and prefer charging more.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And I'm like, cool, we have value and we have price. Move one of them. Either do less or charge more. I would encourage you to just charge more."
+    }
+   ]
+  },
+  {
+   "name": "Stop selling from your own wallet",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Imagine everyone is rich; your poor friends can't tell you how to get money from people who have it, and being too cheap can kill belief.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So here's the reality that will shock you. That top 10%, top 10% of Americans have a million dollar plus net worth. One in 10 people, one in 10 people, million dollar net worth."
+    },
+    {
+     "ts": "18:00",
+     "text": "But guess what happened? We raised the price by 50%. That's a lot. What do you think it did to the close rates? They went up. They were so cheap compared to the promise and what they were delivering that people didn't even believe that it worked."
+    },
+    {
+     "ts": "20:00",
+     "text": "that why would you listen to the people who don't have money on how to get money they don't know where it is they don't know how to get it"
+    }
+   ]
+  },
+  {
+   "name": "Expect one in five or one in ten to say yes",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "The sweet spot is the most money, not the most yeses, so expect many nos on high prices.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The third one is that you should expect only one in five or one in ten people to say yes. Expect more nos. And this is the sweet spot of making money, right? The sweet spot isn't the most yeses, it's the most money."
+    }
+   ]
+  },
+  {
+   "name": "Absolute profit beats relative profit",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "One buyer paying $10,000 for a $2,000 cost equals 400 buyers paying $50 for a $25 cost, so large prices in small quantities win.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "A single person, right, one, right, buying a $10,000 thing that costs $2,000 is the same as 400 people buying a $50 thing that costs $25. These are the same. So do not underestimate the power of large prices in small quantities."
+    }
+   ]
+  },
+  {
+   "name": "Serving the masses takes capital and automation",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Low-price mass markets need huge capital, time and automation, so service businesses should serve the best customer at the highest price.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "but to serve people with lower budgets is to have tons of money and then find a way to serve them in an automated manner at a low price. And if you do that, you can also make a lot of money, but via volume. But it takes a lot of money, it takes a lot of time."
+    }
+   ]
+  },
+  {
+   "name": "First high-ticket sale: say the number you expect a no to",
+   "kind": "story",
+   "topic": "sales",
+   "gist": "He quoted $6,000 to a gym owner (12x his usual price) expecting a no, got a yes and made $60,000 in a day.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "in the story of when I actually made my first high-ticket sale in my life was when I I actually set a number that I wanted the person to say no to. And then they said yes. That was how that actually that belief was broken for me."
+    },
+    {
+     "ts": "26:00",
+     "text": "I said $6,000. So for me, it was a 12x compared to the price that I was used to selling at. And I just said it."
+    },
+    {
+     "ts": "26:00",
+     "text": "I was like, I'm up $14,000 in a, I'm not even in a day, it's in a morning."
+    }
+   ]
+  },
+  {
+   "name": "Price point rules of thumb",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "Consumer impulse buys sit near $500 to $600 and high ticket runs $300 to $10,000, while small businesses see about $500 a month as cheap.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "I'd say that for for a consumer, an impulse purchase is $500 or $600. A higher ticket purchase is usually gonna be somewhere between $300 and $10,000, right? Typically."
+    }
+   ]
+  },
+  {
+   "name": "Poor people think cost, rich people think ratio",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Rich buyers judge cost against value and return and ask 'for what?' rather than 'that's expensive'.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "that poor people think about compared to rich people is that poor people will think in terms of cost. And I would say rich people will think in terms of the ratio, the return, cost versus value."
+    },
+    {
+     "ts": "30:00",
+     "text": "But if I said, a rich person, if I said, hey, my thing is $20,000, they wouldn't then say that's expensive. They would say, for what?"
+    }
+   ]
+  },
+  {
+   "name": "Say it's expensive before the price",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Telling the prospect it's expensive before naming the price creates an anchor that fits their buying power, and gives you a breath.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And so what's beautiful about telling someone it's expensive before you tell them the price is that if someone's rich, they're gonna immediately think what's expensive for them. And so they're gonna think a number and then you're gonna say the number and they're gonna, they're gonna literally be like, oh, fine."
+    },
+    {
+     "ts": "30:00",
+     "text": "So one is if you're in person, you can write down the price and then turn it and slide it to them."
+    }
+   ]
+  },
+  {
+   "name": "Close rate shows how underpriced you are",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "At an 80% close rate you likely have 3 to 4x pricing room; 30 to 40% is about right and below 30% means get better at selling.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "If you're closing 80%, you probably right now have it a 2 to 3x in pricing. Sorry, a 3 to 4x in pricing, excuse me. A 3 to 4x in pricing just sitting there."
+    },
+    {
+     "ts": "32:00",
+     "text": "You might drop to like 35%, but if 35% of people are paying four times more, you're making 120% of the revenue they were making before."
+    },
+    {
+     "ts": "32:00",
+     "text": "If you're closing 30 to 40%, you're priced about right. If you're below 30, I would say get better at selling."
+    }
+   ]
+  },
+  {
+   "name": "Lead qualification (talk to the right buyers)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Customers with more money are likelier to buy your expensive offer, so qualify leads and say you serve only them.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "So all of what I described is something called lead scoring or lead qualification. And so what that means is that there's a certain type of customer that's more likely to buy your thing, right? Somebody who has more money."
+    }
+   ]
+  },
+  {
+   "name": "Be in a clearly different category than commodities",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Price high and differentiate so buyers can't hold your offer next to a cheaper one and call them the same.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "The idea is that we want to price our things so high and be in such a clearly different category that people say these two things must be different. I have to analyze these independently."
+    }
+   ]
+  },
+  {
+   "name": "Rich buyers want fast, easy and guaranteed",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Wealthy customers pay for speed, ease and certainty, so pre-do the work for them.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "They want it to be fast, they want it to be easy and they want it to be guaranteed."
+    },
+    {
+     "ts": "34:00",
+     "text": "And so you pre-do some of that work for them, you pre-chew some of the food, you go ahead of time, you drive ahead, you scout the location, you drive it to the door, whatever it is."
+    }
+   ]
+  },
+  {
+   "name": "Raise price when demand exceeds supply (virtuous cycle)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "If you're good you have more demand than supply, so raise price; higher price funds better talent, service and reputation, which drives demand.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "If you have more demand than you have supply, what should you do? Raise price. That's how the supply-demand curve works."
+    },
+    {
+     "ts": "36:00",
+     "text": "when you have high gross margins you can hire better talent when you have better talent you can deliver better services when you have better services you get better reputation"
+    },
+    {
+     "ts": "36:00",
+     "text": "pricing is a two-way communication you tell them what you're about and then they will self-select as the correct customers for you"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1023 @@
+{
+ "file": "the-most-valuable-sales-training-you-ll-ever-watch-100m-sales-team_oVPXgRs0IdI.md",
+ "video_id": "oVPXgRs0IdI",
+ "title": "The Most Valuable Sales Training You’ll Ever Watch - $100M Sales Team",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "hiring",
+  "team-performance"
+ ],
+ "one_line": "A full blueprint for building a $100M sales team: script and VSL frame, objection loops, recruiting machine, boot camp training, and daily management routines.",
+ "use_when": "Send someone here when they need to build, hire, train or manage a sales team, write a sales script, handle objections, or design sales compensation.",
+ "ideas": [
+  {
+   "name": "Script and frame before you hire",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Before building a sales team you need a written script and an educational frame, because people cannot copy what they were never given.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "But if you don't have a script, it doesn't work. I tried to do it without a script to just be like, just do what I do, just say what I say. And it's just not, it doesn't work that way. Humans don't learn that way."
+    },
+    {
+     "ts": "16:00",
+     "text": "So TLDR, have a script. Otherwise there's no definition of good. Without a definition of good, it's like asking people to hit a target that they cannot see. It is lazy and stupid."
+    },
+    {
+     "ts": "12:00",
+     "text": "Every closed sale is the same. Every botched sale is different. Okay. Fundamentally, you're gonna go through the agenda, you're gonna figure out what their problem is, your solution, and then you're gonna ask for the sale."
+    },
+    {
+     "ts": "16:00",
+     "text": "If you have a sales system that has a frame that people consume beforehand, education, and then a script for the conversation, the best way to have the conversation to buy, then all we're doing is dropping the ball six inches from the hole and having them practice doing this."
+    },
+    {
+     "ts": "16:00",
+     "text": "That doesn't work. You need salespeople to sell, period. All the other pieces we should do beforehand."
+    }
+   ]
+  },
+  {
+   "name": "Secretary protecting the surgeon (sell with questions, not expertise)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "A rep does not need to be the expert; they ask questions to see whether the prospect is a fit, like a secretary screening for the surgeon.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so what we need to do is right now, you probably have an authoritative process or a consultative frame where you say, hey, I'm an expert. I'm going to teach this thing to you. That doesn't work."
+    },
+    {
+     "ts": "14:00",
+     "text": "And the frame that I like to present this with is that they are the secretary protecting the surgeon. And so when a secretary is interviewing you or a nurse is interviewing you for the, you know, the surgery that you're gonna do, they're just gonna ask questions to make sure that you're right for the surgery. They're not gonna do the surgery, right?"
+    }
+   ]
+  },
+  {
+   "name": "VSL sandwich (educate before every step)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Put a video sales letter at every step of the sales process, short before friction points and long after them, so prospects arrive educated.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so if you jam more information in the front end, it'll shorten the sales cycle and it'll shorten how long each conversation takes in order to close."
+    },
+    {
+     "ts": "28:00",
+     "text": "And so this is the VSL sandwich. If you're gonna put it at friction point, make it shorter. If it's after friction point, make it as long as you want."
+    },
+    {
+     "ts": "26:00",
+     "text": "Hey, go ahead and watch the video real quick. This is 10 minutes, it's going to save us 35 minutes on the call."
+    },
+    {
+     "ts": "26:00",
+     "text": "For the love of God, do not email quotes. While you're going out to your truck, give them a VSL, have them watch it, have an iPad ready to go, and then come back from your truck and close."
+    }
+   ]
+  },
+  {
+   "name": "VSL structure (promise, pain, proof, plan, old way vs new way)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "A sales video opens with promise, pain, proof, plan and picture, then contrasts old way versus new way, handles objections as FAQs, adds a call to action and ends in a proof gauntlet.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "You can literally just pull up your iPhone or your smartphone and just press record and then follow this framework. Like this is not hard to script. Do not overthink this. Most of this is a proof salad presented in 10 different ways."
+    },
+    {
+     "ts": "20:00",
+     "text": "The next thing is kind of the core, the core persuasion. And the simplest frame in the world is just old way versus new way."
+    },
+    {
+     "ts": "22:00",
+     "text": "All right, so the FAQ process works very simply, which is what they think. So this is the objections they say. Then we say why it's wrong, then we say what's right, and we give proof."
+    }
+   ]
+  },
+  {
+   "name": "Education and qualification (BANT)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Two levers build a sales motion: education gives the right information, qualification (budget, authority, need, timing) makes sure it is the right person.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Fundamentally, if you put more education before a prospect, you will sell more of them. Zero questions. All right. And so the two levers of building a sales motion are education and qualification. Education is given the right information. Qualification is make sure they're the right person."
+    },
+    {
+     "ts": "26:00",
+     "text": "So we have to add the correct friction. Now Bant, budget authority need timing is the type of friction that that gets the right people on the phone."
+    },
+    {
+     "ts": "170:00",
+     "text": "three is need so this is the strong desired state in the prospect's words plus a real obstacle blocking them so a desired state with no obstacle or when they're already solving is not a strong enough need"
+    },
+    {
+     "ts": "170:00",
+     "text": "If authority is missing, meaning they need another decision maker, the goal is to get all the decision makers onto one call."
+    }
+   ]
+  },
+  {
+   "name": "Word concision (cut the script)",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Scripts should be cut hard because reps learn the wrong lesson from random things that preceded a yes; shorter calls multiply rep capacity.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So let's say I sneeze and then I say, hey, do you want to buy? And then someone says yes, I then learn, oh, maybe I should sneeze every time I present the offer."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so the goal is word concision. We want to say as few words as seemingly possible to get the deal."
+    },
+    {
+     "ts": "30:00",
+     "text": "If you can make your sales happen in 30 minutes or 20 minutes rather than 45, you double the efficiency of the sales team, which means for you to do the same revenue, instead of having 40 guys, you can manage 20."
+    }
+   ]
+  },
+  {
+   "name": "Discovery: gap and pain (pulling teeth)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Discovery establishes the gap between current and desired state, then pulls out the pain with specifics; urgency is missing when you did not dig deep enough.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "This is the meat of the sale. This is the most important part of the sale. If you nail the disco, the pitch and the close are easy. If you mess this up, sometimes it's very hard to recover from it."
+    },
+    {
+     "ts": "32:00",
+     "text": "And the reason this is important is that if you lack urgency in sales, as in like, they have no reason to buy today, it's because you actually didn't dig deep enough into the pain. Pain creates motivation, deprivation creates motivation. Lack is what gets someone to move."
+    },
+    {
+     "ts": "32:00",
+     "text": "And then we pull teeth, which means we get specific, and that's the key word or specific details when the answers are vague, confusing, or incomplete. So you'd be like, tell me more about that. Can you give me an example?"
+    },
+    {
+     "ts": "118:00",
+     "text": "the pain is the pitch is one of the sayings that we have in our team and so you need a master discovery master pulling teeth in order to get them to be proficient"
+    }
+   ]
+  },
+  {
+   "name": "Pitch in threes: problem, solution, benefit",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Keep the pitch under two minutes as three problem-solution-benefit pairs mapped to what they said, and edify someone else as the expert.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "so I prefer always having three rule of threes people understand threes I don't know why but I just know that it works so we stick to threes all right so it's problem solution benefit"
+    },
+    {
+     "ts": "36:00",
+     "text": "So it's like we want to edify. Again, the closer is not the expert. He doesn't have to be. When you script it correctly, he's pushing all that edification on someone else, which actually sets the customer up for more success because this person's been edified by the salesperson, right?"
+    },
+    {
+     "ts": "190:00",
+     "text": "we only want to pitch what maps to what they told you and the rest stays in your back pocket."
+    },
+    {
+     "ts": "190:00",
+     "text": "Every extra thing is one more thing to disagree with. An objection you created by talking. You do not make statements."
+    }
+   ]
+  },
+  {
+   "name": "Ask for the sale, then shut up",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "After naming the price, stay silent; the first person to talk gives away leverage, and waiting eight seconds closes materially more.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "It is expensive. I found that when I give a sales rep that phrase, it kind of like gets them like, they can like exhale and be like, it is expensive."
+    },
+    {
+     "ts": "38:00",
+     "text": "So there's so much math behind this, but the average sales repute waits at least eight seconds, closes 30% more."
+    },
+    {
+     "ts": "192:00",
+     "text": "whoever talks first after they ask gets sold either you buy their excuse or they buy what you're selling but the person who breaks the silence gives a lot of leverage to the other person"
+    },
+    {
+     "ts": "194:00",
+     "text": "pause eight plus seconds after asking for the sale is 23 to 40% more closes. The ask deserves the most attention so force attention onto it. All right you will lose up to 40% of your deals if you don't shut up."
+    }
+   ]
+  },
+  {
+   "name": "Tonality: loud, slow, clear, pause and pitch",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Control tone with three constants (loud, slow, clear) and two variables (pause to emphasize, raise pitch to solicit a response), and script the pauses.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "There are five things to control with tonality and pauses. Always you want to be loud enough, slow enough, and clear enough."
+    },
+    {
+     "ts": "38:00",
+     "text": "The other two variables in terms of selling are conditional. These are the only things that change, which is that you pause to emphasize. and you raise your pitch when you want a response."
+    },
+    {
+     "ts": "194:00",
+     "text": "And so every word has a job on a script. If it doesn't have a job, it shouldn't be in the script. And so we know that the speaking cadence that most people can understand at is 150 to 170 words per minute."
+    }
+   ]
+  },
+  {
+   "name": "Analogies compress persuasion",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "An analogy borrows the prospect's whole past experience, so it communicates more per word and shortens the sale; keep a bank of them for common objections.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "I'm a big fan of using analogies, and the reason for that is because when you leverage an analogy, you actually leverage someone's entire past history with whatever the analogy is about."
+    },
+    {
+     "ts": "40:00",
+     "text": "And so it actually shortens the sale. It actually communicates more information per word than an explanation might be."
+    },
+    {
+     "ts": "42:00",
+     "text": "well, what's the most important part of a car? Is the wheels, the engine, or the gas? All of it. Like if you don't have any of it, the car doesn't work."
+    },
+    {
+     "ts": "44:00",
+     "text": "An analogy for like, well, we are the most expensive, but do you really want the cheapest surgeon? Do you want the cheapest tattoo artist? Do you want the cheapest parachute? No."
+    }
+   ]
+  },
+  {
+   "name": "No is the job: script your loops",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Selling starts when the prospect says no; write the response to any non-yes (a loop) and ask again.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "And to be clear here, the job is no. No is the job. This is what you prepare for. If everybody just immediately buys and your sales rep or your sales team doesn't know what to do at that point, you suck."
+    },
+    {
+     "ts": "44:00",
+     "text": "Now a loop is just what you say in response to when someone doesn't say yes. That's it."
+    },
+    {
+     "ts": "48:00",
+     "text": "The problem is if you ask a bunch of times, people get pissed off. And so the problem to solve then becomes, what do I say between asks that allows me to ask again without having the person get pissed off that I'm asking again?"
+    }
+   ]
+  },
+  {
+   "name": "Five universal closes",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Most objections are not real; confirm value, then loop through five universal closes (reason, hypothetical, zoom out, one to ten, best case worst case), asking again each time.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "Do you mind if I ask you a quick question? Do you think starting this thing, doing this thing, working with us, whatever is something that can help you get closer to your goal?"
+    },
+    {
+     "ts": "46:00",
+     "text": "Number two is we're not asking will it'll help them hit their goal. We're saying, do you think it'll get you closer? So it's a directional question, not an absolute question, which allows the yes to be significantly easier, right?"
+    },
+    {
+     "ts": "46:00",
+     "text": "I believe that the vast majority of objections aren't true objections. People just need to be asked again. and reassured."
+    },
+    {
+     "ts": "48:00",
+     "text": "Most of you guys, this is the only things you need to teach your sales teams. This is it. These five loops and applying them to all of the different objections that happen."
+    }
+   ]
+  },
+  {
+   "name": "Reason close and hypothetical close",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Turn the objection into the reason to buy, or isolate it by asking whether they would do it if that one thing were solved.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "Then we would just say, hey, the fact that timing has been a problem for you might be the very reason you should be doing this thing. So literally you just say the reason they just said for not doing it is probably the reason they should do it."
+    },
+    {
+     "ts": "48:00",
+     "text": "And so with the reason closed, you just take whatever they said and then you make it the reason."
+    },
+    {
+     "ts": "48:00",
+     "text": "And the reason we do this one is that we actually want to X off every other possible objection so we can isolate."
+    },
+    {
+     "ts": "48:00",
+     "text": "And if the answer is yes, then we can focus all of our attention just resolving this one obstacle."
+    }
+   ]
+  },
+  {
+   "name": "Zoom out and one to ten closes",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When the conversation turns into a dog fight, step back to the goal, or ask for a 1-10 rating and what would make it a 10.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "And so the idea is pull the parachute, trapdoor out, zoom out, hey, buy weight loss. You're trying to buy marketing. You're trying to buy X. We sell Y. What piece am I missing?"
+    },
+    {
+     "ts": "50:00",
+     "text": "It kind of trapdoor exits wherever the little dog fight you're in because there is no winning in a dog fight. Even if you're right, they don't buy. So you lose."
+    },
+    {
+     "ts": "50:00",
+     "text": "So variation one is scale from one to 10 what is it they say seven you say cool what would make this a 10? And they'll say you know this."
+    },
+    {
+     "ts": "50:00",
+     "text": "If for some reason you can't do that, you then flip it and say, hey, why not a one? And then they're gonna sell you in all the reasons."
+    }
+   ]
+  },
+  {
+   "name": "Triple A: agree, associate, ask",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Between closes, agree with the objection, associate it with what top customers say or compliment it, then ask again, so you can ask many times without annoying them.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "Agree with what they said, add an and associate with what they said with good outcomes. Totally get it. And honestly, the smartest people we have asked that same question. You compliment them."
+    },
+    {
+     "ts": "54:00",
+     "text": "And so we have these universal closes and between each close we triple A. That's the deal."
+    },
+    {
+     "ts": "54:00",
+     "text": "Like live to ask another day. That's the deal of the salesman. The person who asks the most times ends up closing the most deals. That's just math. And so we want to be able to ask as many times as possible."
+    }
+   ]
+  },
+  {
+   "name": "Ask questions, make no statements",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "People cannot disagree with questions but will disagree with statements; get them to say the buying argument themselves and give them face-saving exits.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "why do we make no statements one of the things we have is be like smoke right be like water because anything that's a statement someone can disagree with people can't disagree with questions"
+    },
+    {
+     "ts": "54:00",
+     "text": "And so they believe none of what you say. They believe everything that they say. And so the goal is to get them to say what we want them to say, which is agreeing to buy, right?"
+    },
+    {
+     "ts": "56:00",
+     "text": "If you prove them wrong, you will end up not closing them and being right. Congratulations. You want to give them trapdoors to maintain their ego and status and pride so that they can come to a new conclusion."
+    },
+    {
+     "ts": "56:00",
+     "text": "And one of my favorite ways of doing this, I use it in this example, is like, do you mind if I share with you something I share with a guy who crushed it with us last week or who had the same issue and then he signed up and loved it?"
+    }
+   ]
+  },
+  {
+   "name": "Time objection is a priorities issue",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When someone says they are busy, argue it is a prioritization and sequencing problem, and that starting while busy is the permanent fix.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "So when someone comes with a time objection, someone says, I don't have time or I'm busy, the key point here is that we want to argue that it's not about time, it's about priorities, right?"
+    },
+    {
+     "ts": "58:00",
+     "text": "Like another we could say here is, hey, of all the things that you have going on in your life, what's the least important thing that you have going on?"
+    },
+    {
+     "ts": "58:00",
+     "text": "It's not about you being busy. It's about how much time you're wasting by not taking action on this stuff that I already know is the right answer, right?"
+    }
+   ]
+  },
+  {
+   "name": "Money objection is a value objection",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "If they believe it is worth more than the price they find the money; reframe price as value, the cost of the alternative, or resourcefulness.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "If the person doesn't have 5,000, They will find a way to get $5,000 to buy the Ferrari. Why? Because they know it's worth more than that."
+    },
+    {
+     "ts": "60:00",
+     "text": "He was like, well if we were giving these away for free, would you take one? And the answer was yes. And he's like, well it's not not about the money."
+    },
+    {
+     "ts": "60:00",
+     "text": "They've already decided to buy, they're trying to get a deal. And so I flip that and we create deprivation around the price that we gave them. And so we say, I could do it for more."
+    },
+    {
+     "ts": "62:00",
+     "text": "it's really not about resources, it's about resourcefulness. Right? If you believe this thing was absolutely going to change your life, you'd probably find a way."
+    }
+   ]
+  },
+  {
+   "name": "Stall objection: cost of inaction",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When someone stalls, quantify that inaction has a cost: burn-you-twice, direction not perfection, information not time, and extrapolating the pain.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "the core element or core argument is that we have to quantify that inaction has a cost."
+    },
+    {
+     "ts": "66:00",
+     "text": "And if you let that bad situation burn you that time and prevent you from making a good decision today, you let that bad thing burn you twice."
+    },
+    {
+     "ts": "66:00",
+     "text": "Another frame for this is I think what you're looking for is a perfect solution when we're really looking for direction, not perfection."
+    },
+    {
+     "ts": "68:00",
+     "text": "time fundamentally isn't going to give you any more information about whether to make the decision right you want to make an informed decision so people usually nod at that like yeah I want to make an informed decision"
+    }
+   ]
+  },
+  {
+   "name": "Book a meeting from a meeting",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Never end a call without the next step: save two to three minutes to book the follow-up while still on the call, using time-saving framing and shrinking the commitment.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "And you want to book that call when you're on the call. So save two to three minutes at the end of your consult or phone call or Zoom call so that you have time to book the next one. Now, you never hang up without the next step."
+    },
+    {
+     "ts": "72:00",
+     "text": "So you said you were going to let me know. So when did you plan on letting me know? And whenever they tell you that time is, just make that the meeting time."
+    },
+    {
+     "ts": "74:00",
+     "text": "if you can't close the appointment you're not gonna close the sale. So you have to be comfortable just asking."
+    }
+   ]
+  },
+  {
+   "name": "Ask for referrals at the moment of a win",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Right after a close, compliment the customer, ask who else is like them, get a three-way intro and hand them the words to use.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "So the referral process is we close, we say, hey, who else do you know who's as awesome as you are? We put a compliment in there."
+    },
+    {
+     "ts": "72:00",
+     "text": "A lot of you guys get afraid to ask once you've closed. If you've already closed, you already got your process payment, you're in bonus rounds. So ask."
+    },
+    {
+     "ts": "72:00",
+     "text": "Referrals close at way higher rates. They have no price resistance. They buy again. Most valuable customers you can get."
+    },
+    {
+     "ts": "182:00",
+     "text": "No one is offended by asking for referral, especially if you compliment them when you do it. So the three steps are compliment them, get the intro, and then give them the words to use."
+    }
+   ]
+  },
+  {
+   "name": "Three Ps: prospect, process, product",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Hire reps who have sold this prospect, followed a similar process (volume, temperature) or sold a similar product, weighting prospect experience most.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "we want two out of these three and if I had to weight them I'd prefer the prospect over the other two"
+    },
+    {
+     "ts": "76:00",
+     "text": "we have just found that the more experience someone has with obviously same prospect same process same product the more likely they are to be successful in terms of experience"
+    }
+   ]
+  },
+  {
+   "name": "Hire for intelligence, work ethic and humility",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Traits of a successful rep are intelligence (rate of learning, tested by live coaching), work ethic (shown in how they follow up) and humility.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "So if we said like what are the traits of a successful salesperson? It's intelligence, work ethic, and humility."
+    },
+    {
+     "ts": "78:00",
+     "text": "All right, so intelligence, we define as rate of learning, which we measure by how fast it can incorporate feedback."
+    },
+    {
+     "ts": "78:00",
+     "text": "If someone's trying to get a job with you, you are the lead. So how they work you, how fast they follow up, do they email, do they text, they try and pull up the appointment, that's a good sales rep that has work ethic."
+    }
+   ]
+  },
+  {
+   "name": "Hire setters or closers first; build a farm system",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "With low inflow hire setters first, with high inflow hire closers first; at scale recruit only setters and promote closers from within.",
+   "quotes": [
+    {
+     "ts": "82:00",
+     "text": "On the flip side, if you have inflow, let's say you have organic traffic or audience or a lot of word of mouth and you're the one doing the closing, hire closers first."
+    },
+    {
+     "ts": "82:00",
+     "text": "we actually only recruit setters. So we have a farm system. So this is when you really want to scale up a sales org. And so today we source 100% of our closures internally and everyone starts as a setter."
+    },
+    {
+     "ts": "82:00",
+     "text": "So it's kind of like if you can dodge a wrench, you can dodge a ball. Like you can say whatever you want that you're able to close. If you can't set, you can't close."
+    }
+   ]
+  },
+  {
+   "name": "Hiring sales managers: promote the coach, not the killer",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "The best closer rarely makes the best manager; look for even-keeled, team-caring people who can explain which behaviors move which metrics.",
+   "quotes": [
+    {
+     "ts": "84:00",
+     "text": "It's typically a mistake to promote your best closer because usually the best closers do not make the best managers."
+    },
+    {
+     "ts": "86:00",
+     "text": "And I just like to remind you, like Phil Jackson was the best coach, not the best player. You don't want to lose your star because then you end up losing twice."
+    },
+    {
+     "ts": "86:00",
+     "text": "Then this is the killer question, you say, how does what you do change those numbers, which is behaviors?"
+    },
+    {
+     "ts": "86:00",
+     "text": "What's the biggest problem you've solved on a sales team? Please be specific. The people who actually solve the problem can usually describe it in depth and detail."
+    }
+   ]
+  },
+  {
+   "name": "It is cheaper to pay better",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Paying setters as much as closers raises per-person cost but lowers CAC, ramp time and churn, and brings more and better applicants.",
+   "quotes": [
+    {
+     "ts": "88:00",
+     "text": "And so what ends up happening is that you pay more per person, but your CAC goes down, so you more than save. you actually pay down the most expensive part of the business, which is the cost of getting customers."
+    },
+    {
+     "ts": "88:00",
+     "text": "This is very important to have pressure from behind. Otherwise, the sales team ends up having leverage on you, right?"
+    },
+    {
+     "ts": "90:00",
+     "text": "But if you have a high volume transactional, which is two calls or less, then you just want them to get incentivized off the close because otherwise they're just going to set too many appointments and they're they're not trying to set people and really handle as many objections to maximize the likelihood of closing."
+    }
+   ]
+  },
+  {
+   "name": "Commission design: 50/50 OTE reverse-engineered per sale",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Set on-target earnings by the skill needed, split half base and half variable, then back into a flat per-sale rate from expected closes and add accelerators later.",
+   "quotes": [
+    {
+     "ts": "90:00",
+     "text": "And so my kind of philosophy is OTE, which is on target earnings. This is how much you expect someone to make in a year. Half of that, 50%, this should be their base pay. And then 50%, I want it to be variable."
+    },
+    {
+     "ts": "92:00",
+     "text": "I think about how much do I believe a salesperson with this role selling our product with our brand and our sales process, how much skill is required for them to be successful? And how much do I need to pay to get somebody with that skill set?"
+    },
+    {
+     "ts": "92:00",
+     "text": "So if they're gonna make $1,000 a week, then we reverse into how many sales I think they should be able to make given the lead flow that I'm giving them."
+    },
+    {
+     "ts": "94:00",
+     "text": "sometimes, not always, but sometimes salespeople can get fat and happy. So they can make enough money that they kind of like ease off at the end of the month or whatever. And so what we want to do is kind of take it from being flat to being ramped."
+    }
+   ]
+  },
+  {
+   "name": "Recruiting funnel: ad-style application, group call, opt-out",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Run hiring like a customer funnel: a compelling application page with a selfie video, a group first call that sets brutal expectations so some opt out, then skills and culture calls.",
+   "quotes": [
+    {
+     "ts": "96:00",
+     "text": "So a pro tip here is do not let HR write this because they will make it suck. This is a sales letter, right? This is an ad. So it should be compelling."
+    },
+    {
+     "ts": "98:00",
+     "text": "But we switched from one-on-one first calls to group first calls and that deconstrained the business bottleneck for recruiting salespeople and then boom we hit our goal within the next six weeks and that had been a goal that had been there for like three quarters"
+    },
+    {
+     "ts": "100:00",
+     "text": "So if we don't get one to two people leaving the call, then the manager did not set the expectations hard enough because we want people to work six days a week, 12 hours a day."
+    },
+    {
+     "ts": "102:00",
+     "text": "Now, our goal here is to give them all the reasons to opt out up front rather than later. They are going to find out either way, and it costs more later than now. So try and get them to opt out."
+    }
+   ]
+  },
+  {
+   "name": "Employee LTV to CAC: what to spend to recruit",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Value a hire as one year of gross profit times the share who activate, and be willing to spend up to a third of that to acquire them.",
+   "quotes": [
+    {
+     "ts": "108:00",
+     "text": "But the employee equivalent is lifetime gross profit per employee to cost of acquiring talent."
+    },
+    {
+     "ts": "110:00",
+     "text": "And by the way, when that company went from $500 to $25,000, he went from $10 million to $400 million."
+    },
+    {
+     "ts": "110:00",
+     "text": "It should be three to one. One year rule is my rule of thumb. Factor in the churn."
+    }
+   ]
+  },
+  {
+   "name": "Recruiting sources: referrals, content, contingency recruiters",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Rank sources from employee referrals (paid after the 90-day activation point) to content, your list, contingency-only recruiters and ads, and always keep hiring.",
+   "quotes": [
+    {
+     "ts": "110:00",
+     "text": "If you know that somebody who's activated you're going to know by day 90, then put the incentive after the activation point. So don't put it up front when they get hired, put it at the activation point."
+    },
+    {
+     "ts": "112:00",
+     "text": "I only like to work with recruiters on contingency, meaning they get paid if we hire the person. I don't like the retainer model because it doesn't allow incentives."
+    },
+    {
+     "ts": "110:00",
+     "text": "Big perspective here is that I'm always hiring. So I never want the team to think that we can't get good salespeople, right? I like having pressure from behind flowing through the funnel so that there's no leverage, so that no one feels like they own me or they own the company"
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Mastery comes from repeating successful actions until boredom; ramp reps with violent volume so they cannot get it wrong.",
+   "quotes": [
+    {
+     "ts": "100:00",
+     "text": "One of the milestones that you have to learn how to overcome. overcome is the ability to do repetitive processes in order to achieve an outcome."
+    },
+    {
+     "ts": "102:00",
+     "text": "Like if you want to get here, the skill that you need to learn right now is how to embrace the violent volume that you have to go through."
+    },
+    {
+     "ts": "120:00",
+     "text": "And so we had one SDR that took this violently and doubled it, went to 50 reps a day. Every single one of them you recorded on Zoom, on Loom, and he was bored by rep seven on day one. And then he did the other 43. He learned the script faster than anyone in team history."
+    }
+   ]
+  },
+  {
+   "name": "Memorize the script: read aloud, blackout, speed rounds",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Reps read the script aloud many times daily, use blackout or speed rounds, so the words are automatic and they can listen to the prospect.",
+   "quotes": [
+    {
+     "ts": "120:00",
+     "text": "Every single day minimum, we have them read the script out loud 25 times, so it's about two hours, because we want the words to be ingrained in their brains."
+    },
+    {
+     "ts": "120:00",
+     "text": "I don't want them to have to think about the words. They should know the words to say so they can listen to the prospect. If they're thinking about what they're trying to say, they're not listening to what the prospect's saying."
+    },
+    {
+     "ts": "122:00",
+     "text": "So what you do is you print out two versions of the script. And you read the script and then you black out a word and then you read it again, you black out another word."
+    },
+    {
+     "ts": "122:00",
+     "text": "You only sound scripted because you don't know the words. If you knew the words, you wouldn't sound scripted."
+    }
+   ]
+  },
+  {
+   "name": "Role play: frame, model, copy, recap",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "There are only two ways to train, watching and doing; role play combines both through frame, model, copy and recap with patience for reps.",
+   "quotes": [
+    {
+     "ts": "104:00",
+     "text": "There's only two ways to train, modeling and roleplay. That's it. So only when people learn. Like they either watch you do something or they do it themselves. And so if your sales training is not any of those two things, you are wasting your time."
+    },
+    {
+     "ts": "120:00",
+     "text": "If I had only one tool in my manager or training toolbox, it would be role playing. The goal is to model real world experience and role play is the best training you can get."
+    },
+    {
+     "ts": "120:00",
+     "text": "Then we model it. Manager does it in front of them because there's two ways to learn. You watch someone do it or you do it yourself."
+    }
+   ]
+  },
+  {
+   "name": "Build the team by elimination",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Elite teams are built by who you remove: you get the team you tolerate, so cut fast on culture and ego, with a dated 60-day performance window.",
+   "quotes": [
+    {
+     "ts": "128:00",
+     "text": "So I'll give you this frame, which is that all elite teams are built through elimination, not addition."
+    },
+    {
+     "ts": "128:00",
+     "text": "And the only person who can say the standard is you. And so you get the team that you tolerate. If your sales team isn't good, that's your fault."
+    },
+    {
+     "ts": "130:00",
+     "text": "Now, in the frame setting up front, we explained this is a performance seat and they have 60 days to prove it, right? And so numbers are the job and there is a deadline for them."
+    },
+    {
+     "ts": "130:00",
+     "text": "The most predictive red flag of day one is that a rep starts trying to improve the script. They start trying to mess with the script. we've never had anybody who tries to do that who succeeds."
+    }
+   ]
+  },
+  {
+   "name": "Your standard is the worst person on the team",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The worst performer you tolerate is your real standard, the leader sets it, and no single salesperson is worth the team's culture.",
+   "quotes": [
+    {
+     "ts": "142:00",
+     "text": "The worst person on the team is your acceptable level. And if you think about that, that should totally change how you see your team. Like your actual standard is the worst person on the team."
+    },
+    {
+     "ts": "142:00",
+     "text": "But when it's ripping, it's unbelievable. But you have to protect it with your life. There is no single salesperson who is worth the culture of the team. Period."
+    },
+    {
+     "ts": "142:00",
+     "text": "Whenever you're not sure of what's going wrong with the team, if it's like you can't put your finger on it, always look at the leader."
+    }
+   ]
+  },
+  {
+   "name": "Career path with frequent small promotions and perks",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Split pay raises into many small milestones, add perks like better leads, and show a high ceiling so exceptional people stay.",
+   "quotes": [
+    {
+     "ts": "132:00",
+     "text": "So I would rather have 12 different milestones that they can hit more frequently than two that they hit much less frequently. So just take whatever the compensation increases and just divide it up into smaller chunks so they have more moments of progress."
+    },
+    {
+     "ts": "132:00",
+     "text": "But fundamentally as you get better you should get better leads. So the rich get richer and what ends up happening is that this is the most efficient way to run the team so that only the best leads go to the best closers"
+    },
+    {
+     "ts": "134:00",
+     "text": "And so the idea is you want to always create a way that if somebody is exceptional, they believe they can get exceptional outcome, which allows you to attract more exceptional people."
+    }
+   ]
+  },
+  {
+   "name": "Leaderboards and specific shout-outs",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Make leaderboards visible, accurate and real time with real outcomes, and shout out specific behaviors you want copied.",
+   "quotes": [
+    {
+     "ts": "146:00",
+     "text": "As an additional point of feedback for the culture, leaderboards are an absolute must. I'm surprised I even have to say this, but obviously you need a leaderboard. They must be visible, accurate, real time, and create real life outcomes."
+    },
+    {
+     "ts": "160:00",
+     "text": "So it'd be boom, specifically do the call out based on the behavior. And we name that because that's what we want copied from the rest of the team."
+    },
+    {
+     "ts": "154:00",
+     "text": "So it's like you want to catch them doing it right, not just doing it wrong. And so if someone does a great job on a call, it's like boom, we put fast feedback in the channel."
+    },
+    {
+     "ts": "196:00",
+     "text": "The belt ceremony and who gets promoted are the two biggest reinforcing events that you have as a sales team. So you want to make sure that when someone gets the belt or gets promoted, we tie what they did to the good outcome."
+    }
+   ]
+  },
+  {
+   "name": "Daily huddle themed by script part",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Hold the daily kickoff at the slowest call time with a theme per script section from Monday to Thursday, hot topic Friday, pipeline Saturday, because sales is perishable.",
+   "quotes": [
+    {
+     "ts": "156:00",
+     "text": "So we do the kickoff, the daily huddle, at the slowest time of the day, and that anchors the day. We do it that way because we don't want to waste their best call hours, right?"
+    },
+    {
+     "ts": "156:00",
+     "text": "Intro, disco, pitch, close. Monday is fully focused on intro. Tuesday is fully focused on discovery. Wednesday is fully focused on pitch. Thursday fully focused on close."
+    },
+    {
+     "ts": "156:00",
+     "text": "Sales is a perishable skill. So it needs to be practiced. It is a non-negotiable, it's not even a question."
+    }
+   ]
+  },
+  {
+   "name": "Weekly one-on-one: one metric, one behavior",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Open with a personal check-in, review last week's focus, compare data, then choose one KPI and the one behavior that moves it.",
+   "quotes": [
+    {
+     "ts": "162:00",
+     "text": "Then we pick this week's one focus, so the one KPI to move and the behavior that drives that, you'll notice a very clear thing. Metric behavior. This moves that."
+    },
+    {
+     "ts": "162:00",
+     "text": "And I just want to remind you we have to focus on one thing not 10. Even if 10 things are wrong we just focus on one behavior. and we fix it one at a time."
+    },
+    {
+     "ts": "162:00",
+     "text": "So if someone doesn't prepare ahead of time for their one on one, to me that's a big cultural red flag."
+    },
+    {
+     "ts": "130:00",
+     "text": "You have to say, hey, you talk too fast and you're not raising your voice when you ask questions. And when you respond, your volume is going too high and it sounds argumentative. So you have to be specific about things that you can observe with your eyes and hear."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose the funnel metric, find the root cause",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Map each metric (dials, connect, conversation, set, show) to a root cause and a behavior fix, and book same or next day to lift show rate.",
+   "quotes": [
+    {
+     "ts": "164:00",
+     "text": "So if you are a manager watching this or you like you're the entrepreneur, so you're the manager or you're hiring a manager, this is like the metric and the root causes and how we fix it."
+    },
+    {
+     "ts": "166:00",
+     "text": "So said differently, the problem is that the rep never gets the prospect to clearly say where they want to be."
+    },
+    {
+     "ts": "168:00",
+     "text": "General booking rules that we look buy is that we book within four days at most. Same day next day is ideal because those have the highest show rates and the highest close rates we push for that."
+    },
+    {
+     "ts": "164:00",
+     "text": "The best time to close a deal is right after you close the deal. The best time to set an appointment is right after you close an appointment. So get back on the phones."
+    }
+   ]
+  },
+  {
+   "name": "Pull booked appointments forward and never accept a no-show as a no",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Call booked leads immediately to do the call now, which lifts show and close rates; if they no-show, give them an out and rebook with two times.",
+   "quotes": [
+    {
+     "ts": "174:00",
+     "text": "A wildly underrated strategy. Like just because someone booked doesn't mean that you shouldn't call them. Call the hell out of them and see if you can pull the appointment forward."
+    },
+    {
+     "ts": "174:00",
+     "text": "show rate becomes 100% because if you can do the call now, do the call now. Number two, a same day, if they can't do the call now, a show up of the same day has a higher show rate than two or three days later."
+    },
+    {
+     "ts": "178:00",
+     "text": "Don't get pissed off. Don't get self-righteous. Don't be butthurt. Just give them an out for their ego."
+    },
+    {
+     "ts": "176:00",
+     "text": "Unconfirmed ones get canceled and rebooked, and we would rather reschedule than have a no-show because for us, a dead hour for a sales rep costs significantly more."
+    }
+   ]
+  },
+  {
+   "name": "Offer, readiness or sales skill: diagnose why they don't buy",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "If the right people are not buying it is the offer, they are not ready (add VSLs and proof), or the rep needs training.",
+   "quotes": [
+    {
+     "ts": "186:00",
+     "text": "So it's one of three problems. So number one, either your offer sucks, so fix the offer, not the rep."
+    },
+    {
+     "ts": "186:00",
+     "text": "The fix there is obviously VSL at every step and then set a multi-call agenda up front and then send specific proof between calls."
+    },
+    {
+     "ts": "186:00",
+     "text": "Or if the offer doesn't suck and the are ready to buy, then the only thing left is you suck at sales. And the good news is that's fixable."
+    }
+   ]
+  },
+  {
+   "name": "Objections are buying signals: stack and loop",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Objections show interest; handle one, ask again, expect fake ones before the real one, and never argue to be right.",
+   "quotes": [
+    {
+     "ts": "192:00",
+     "text": "The reality is that an objection is actually a buying signal because disinterested prospects just leave. All right. So you should take objections as it's interest. It's way better than apathy."
+    },
+    {
+     "ts": "192:00",
+     "text": "Sometimes you want to stack objections because oftentimes you have to loop more than one time because they'll give you fake ones before they get to the real one."
+    },
+    {
+     "ts": "192:00",
+     "text": "We want to make sales. We do not care about being right. We do not care about protecting our egos. Our job is to close."
+    }
+   ]
+  },
+  {
+   "name": "Work ethic and volume",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Success comes from getting better and never stopping, trying 10 to 100 times harder than others, and accepting that exceptional means different.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so I routinely get asked the secrets to success. And it just comes down to this. Number one, get better. Number two, never stop. If you only do those two things, you'll win."
+    },
+    {
+     "ts": "06:00",
+     "text": "The problem is people convince themselves they no longer want something once they experience how hard it is to get it."
+    },
+    {
+     "ts": "198:00",
+     "text": "You unlock everything you want in life by trying 10 or 100 times harder than other people. And what's interesting is that most people think about like, you know, one and a half times or 50% harder or twice as hard."
+    },
+    {
+     "ts": "06:00",
+     "text": "I say this because you cannot make yourself exceptional and live a normal life. To make yourself exceptional, you must live an exceptional life."
+    }
+   ]
+  },
+  {
+   "name": "Volume negates luck",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Almost any skill is acquired through sufficient volume, which is far more than people expect; a master salesperson needs about 10,000 conversations.",
+   "quotes": [
+    {
+     "ts": "146:00",
+     "text": "And you know a repeated theme throughout all of this is volume negates luck. Like almost all of the skills can be acquired through sufficient volume. It's just that sufficient volume is taken significantly more than most people expect"
+    },
+    {
+     "ts": "200:00",
+     "text": "And so like to become a master salesman, you're going to probably need like 10,000 conversations. And so the question is like how fast do you want to get those 10,000 conversations done."
+    }
+   ]
+  }
+ ]
+}

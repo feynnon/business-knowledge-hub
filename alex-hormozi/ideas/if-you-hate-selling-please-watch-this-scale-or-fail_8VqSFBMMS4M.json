@@ -1,0 +1,247 @@
+{
+ "file": "if-you-hate-selling-please-watch-this-scale-or-fail_8VqSFBMMS4M.md",
+ "video_id": "8VqSFBMMS4M",
+ "title": "If You Hate Selling, Please Watch This | Scale or Fail",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "scaling-growth",
+  "retention-monetization"
+ ],
+ "one_line": "A founder who hates selling and does everything herself scales by replacing a 4-hour marathon with a structured webinar, upselling mid-program, pricing her time, and turning FAQs into content.",
+ "use_when": "A founder resists selling or charging more, is stuck answering every DM, or needs to structure a webinar, upsell timing, guarantee or content engine.",
+ "ideas": [
+  {
+   "name": "Fix offer, then conversion, then traffic",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Work back to front: fix the offer first, then the conversion process, then traffic.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So we're gonna fix this in standard fashion and by standard fashion I like doing things back to front. So we'll fix offer and then we'll fix the conversion process and you're like, how's this back to front? Well this is the thing you deliver, right? And then we'll go to traffic."
+    }
+   ]
+  },
+  {
+   "name": "Good selling doesn't feel like selling",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "People only feel sold to when selling is bad, so the answer to hating selling is to sell well and structured.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "You only feel sold to if it's bad. Oh. Yeah, good selling. Yeah. Feels good."
+    },
+    {
+     "ts": "06:00",
+     "text": "And every one of those purchases, somebody for sure thought about how to get you to buy. Yeah. It was just they did a good job."
+    }
+   ]
+  },
+  {
+   "name": "Structured webinar (promise, story, three problems, proof, offer, FAQ)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Replace a long unstructured session with a 45-minute pitch: big promise, who I am, old way/new way story, three concerns each handled with what they think, why it's wrong, what's right and proof, then offer and FAQ.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "It's no, it's just, it's really clear communication. It's, let me tell my quick story so that I have some reason why you should listen to me. There's gonna be a big promise right before that."
+    },
+    {
+     "ts": "08:00",
+     "text": "And then you're going to say, why wrong? Why that's not true? Like I used to believe this, it's not true. What's right? And then proof. And proof can be anything. Proof can be stats, it can be stories, anything that just proves the point."
+    },
+    {
+     "ts": "06:00",
+     "text": "And if you're just structured about it, your value per second will go up for the for the the parent."
+    }
+   ]
+  },
+  {
+   "name": "Sell as if the audience is cold",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "If you pitch as if everyone already knows you, only warm people buy; to scale you must sell as though the audience is cold.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "You gotta sell like it's cold too warm and it converts everything. You sell like it's warm to everyone, you'll only convert warm."
+    }
+   ]
+  },
+  {
+   "name": "Upsell during the program, not at the end",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Offer the upsell at the halfway point, two-thirds and last chance, while people are mid-decision and hot, which roughly doubles take rate versus selling only at the end.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So we want to make the actual conversion to aftercare before aftercare comes up. So this is also a conversion thing, but sell upsell during intensive three months. And ideally, ideally, you want to sell it at the halfway point. And then at like the two thirds, and then you do a last chance at the end."
+    },
+    {
+     "ts": "10:00",
+     "text": "You want to sell them when they're hot. Yeah. Because every room cools off over time. So you want to sell when the pain is pain is still elevated and they're and ideally from a buying perspective, you want to sell when they're mid-decision, not making a new decision."
+    }
+   ]
+  },
+  {
+   "name": "Charge extra for one-on-one access",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Add a higher price for talking to the founder before buying, and price one-on-one support at about five times group support, so the business funds itself and fewer people need personal handling.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So if I have to talk to you one-on-one, it's it's $500 extra. And it's just because if I were to charge hourly for me consulting with you, it would be $500 an hour."
+    },
+    {
+     "ts": "18:00",
+     "text": "So if you're gonna do that, you need to make it like five times as expensive or get rid of it."
+    }
+   ]
+  },
+  {
+   "name": "Answer the top FAQs live in the pitch",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Categorize all DM questions into buckets and answer them at the end of the webinar in order of frequency, so people don't need one-on-one conversations.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "But answer the ones that you already know that represent the big like answer it in in order of greatest percentage of questions."
+    },
+    {
+     "ts": "14:00",
+     "text": "Just sell when you need to sell, deliver when you need to deliver. And all that delivery stuff, that becomes content"
+    }
+   ]
+  },
+  {
+   "name": "Guarantees",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Offer a no-sweat three-day refund so a spouse who isn't present can't block the purchase, and onboard immediately to lower refunds.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So I would just say give a three-day, no sweat. a guarantee."
+    },
+    {
+     "ts": "16:00",
+     "text": "So as soon as someone buys, do the onboarding like the next day because then the likelihood that they get called feed goes down."
+    }
+   ]
+  },
+  {
+   "name": "Scarcity and urgency",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Give a cheaper price and a bonus to those who buy during the live call, and none to those who buy later or one-on-one.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "No, I mean you can do have a price goes up and there's a bonus. So this is cheaper and you get more."
+    }
+   ]
+  },
+  {
+   "name": "AI-suggested answers for delivery team",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Build a dashboard that searches past answers and suggests replies so support staff only approve or edit, multiplying each person's leverage.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So what I would do is I'd vibecode an agent that searches the whole telegram and looks for past responses that are similar to the question and then suggests it to you or your team, and then you can check or exit and then it sends it."
+    }
+   ]
+  },
+  {
+   "name": "Turn Q&A into content",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Capture the 30 to 50 questions answered each week, cut them with an editor and use green-screen answers to produce 30 to 50 posts a week, then run the winners as ads.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so even though it's the same question for you, the audience will not perceive it as the same question."
+    },
+    {
+     "ts": "24:00",
+     "text": "So you pull the question behind you okay and you just talk about the question."
+    },
+    {
+     "ts": "24:00",
+     "text": "Just don't start with a lot of people have been asking me this question. That's a terrible hook."
+    }
+   ]
+  },
+  {
+   "name": "Weekly webinar to mop up DMs",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Invite everyone who DMs to one weekly structured webinar instead of repeating the same conversation a hundred times.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Once a week, hold a webinar for all the people who DM you and say, hey, I'm doing a live thing with other parents that way you won't feel alone."
+    }
+   ]
+  },
+  {
+   "name": "Funnel every platform to one conversion point",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Point all platforms to the one place where you convert, such as Instagram DMs, which then push to the webinar.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "That way we can just funnel everything to one conversion point. And then that pushes people to the webinar."
+    }
+   ]
+  },
+  {
+   "name": "Delay the CTA banner three seconds",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Show the call-to-action banner on a video after a three-second delay to get higher-quality traffic.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "What we found to work is having like a three-second delay on the banner."
+    }
+   ]
+  },
+  {
+   "name": "Charging is not bad: between starving artist and soulless corporation",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "A business must profit to grow and help more people, so a founder can help many for free while selling more help to those who want it.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "The business needs to make a profit in order to grow. And if you want to help more people, it will like you can help more people and make more money rather than or."
+    },
+    {
+     "ts": "28:00",
+     "text": "He says either you can be a starving artist or you can be a soulless corporation. And I think that the beauty's in the middle."
+    }
+   ]
+  },
+  {
+   "name": "Local cost for global benefit (stop answering every DM)",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "To scale, a founder must decide not to answer every individual message, accepting a local cost for a global benefit.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I'm not going to answer every individual DM because I'm going to take a local cost to have a global benefit."
+    }
+   ]
+  }
+ ]
+}

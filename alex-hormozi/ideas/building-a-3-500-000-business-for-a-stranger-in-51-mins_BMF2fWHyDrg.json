@@ -1,0 +1,411 @@
+{
+ "file": "building-a-3-500-000-business-for-a-stranger-in-51-mins_BMF2fWHyDrg.md",
+ "video_id": "BMF2fWHyDrg",
+ "title": "Building a $3,500,000 Business for a Stranger in 51 Mins",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "scaling-growth",
+  "retention-monetization"
+ ],
+ "one_line": "A live consulting session on a low-margin trophy e-commerce business: cut the losing location, test prices upward, max out what already works (SEO, TikTok), and monetize existing customers with offers and email.",
+ "use_when": "Send someone here when a profitable-but-thin small or physical-product business needs a prioritized plan: pricing tests, cutting costs, doubling down on a channel and getting repeat sales from past customers.",
+ "ideas": [
+  {
+   "name": "Pricing (charge more): value-based instead of cost-plus",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Cost-plus pricing keeps businesses poor; price on what customers are willing to pay, independent of your costs.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Basically, like as your vendors increase their costs to you, in some ways it shouldn't have any effect on the price of what you sell, because the price of what you sell is completely divorced of that and based on what somebody's willing to pay."
+    }
+   ]
+  },
+  {
+   "name": "Run price tests (price elasticity)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Keep raising the price on your best sellers and watch conversion; optimize gross profit times units sold, since profit usually rises before it falls.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "What what you're trying to optimize for is gross profit times unit sold. And so if you think about it, it's like, where's the sweet spot where I get the most amount of units sold at the highest gross profit?"
+    },
+    {
+     "ts": "26:00",
+     "text": "So for example, if I were to double the price of something and that might triple my margins or quadruple my margins and 25% fewer people buy, I should absolutely do that, even though fewer people ultimately say yes."
+    },
+    {
+     "ts": "28:00",
+     "text": "Not testing your price is the most expensive thing that you can do in a business from the profit that you should be making but aren't."
+    }
+   ]
+  },
+  {
+   "name": "Let the customer decide: test, don't guess",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Don't trust anyone's opinion, including your own; run a live test and let customers vote with their wallets.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "you shouldn't take anyone's advice including your own you should just take the customer's advice and the way the customer gives you advice is by running a test and just actually seeing will you buy it or not"
+    }
+   ]
+  },
+  {
+   "name": "Small price increases double thin profit",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "With thin margins a 5-6% price rise can double profit, so raise prices regularly, especially after inflation.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "I would consider, and this is sound crazy, but like monthly, like 5% price increases. Like just keep going and just keep going."
+    },
+    {
+     "ts": "26:00",
+     "text": "And the thing is, is that every time you raise the price by 5%, you double your profit, or I'll say 6%."
+    },
+    {
+     "ts": "40:00",
+     "text": "And the fact that you have such low margins excites me. Because when you make five or 10% improvements, you double or triple profit."
+    },
+    {
+     "ts": "50:00",
+     "text": "Especially with older businesses, they often don't change their prices as frequently enough."
+    }
+   ]
+  },
+  {
+   "name": "Pricing is the lowest-drag move and fear is the blocker",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Changing price costs almost no effort but changes profit hugely; entrepreneurs resist it out of fear, and a bad test can simply be reversed.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Whenever I see a business that's mispriced or extremely mispriced, I get really excited because I know it's one of the lowest operational drag moves that you can do."
+    },
+    {
+     "ts": "40:00",
+     "text": "Functionally, everything else you have to do in a business, if you've got to do something with pricing, you literally change a number or you say a different word at the end of a phone call."
+    },
+    {
+     "ts": "40:00",
+     "text": "And what's crazy about that is that entrepreneurs tend to be the most afraid of pricing changes."
+    }
+   ]
+  },
+  {
+   "name": "Pick the less price-sensitive customer",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Some customer groups (impulse gag-gift buyers) tolerate higher prices far more than recurring, bargain-minded ones; steer toward the segment with pricing power.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "I mean, it it makes me lean more towards the the gag gift side anyways because it's like we can get customers for free and we have far more pricing power because they're in the moment, they think it's funny."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose low margins: return customers as a limit test",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "If free repeat customers still don't make you profitable, the cause is high fixed costs or a pricing problem.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "It's like if we got rid of all of the new customers and we just sold the five hundred and something thousand from return customers. That should be free customer acquisition and then we should make money."
+    },
+    {
+     "ts": "08:00",
+     "text": "Because this is a great limit test because if you get free sales, which return customers are free sales, it costs you nothing, somebody else tells them about it, and then they come in, right? You should be the most profitable on those customers."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Made-to-order production avoids the inventory cash drag that long lead times create in physical-product businesses.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So when I asked, is it made to order? That was an important question because inventory can be one of the biggest costs in a business."
+    },
+    {
+     "ts": "04:00",
+     "text": "You know, you're you've got to be looking out, you know, eight weeks, 12 weeks, sometimes 16 weeks ahead of time to make your orders. And that can be a huge cash. drag on the business."
+    }
+   ]
+  },
+  {
+   "name": "Focus and consolidation (cut what loses money)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Close the break-even location, keep the best people at home base and focus; focus returns more than any other resource, and a few big moves beat ten small ones.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "The amount of return you get on focus as an entrepreneur is higher than any resource. And fundamentally, this is strategy. It's prioritization. And that means that if it's not a priority, you don't do it."
+    },
+    {
+     "ts": "24:00",
+     "text": "Cody cutting down that extra location is gonna cost basically no revenue because he's getting so little foot traffic that I'm not worried about the loss in sales because he's gonna more than make up with that in two ways."
+    },
+    {
+     "ts": "14:00",
+     "text": "You know, if sometimes you have like 10 things to do, it's better to have three that move the needle a lot."
+    }
+   ]
+  },
+  {
+   "name": "Pick a path and commit (decide means cut off)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Deciding means cutting off options; serving two different customer models at once means serving neither well.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And I think a lot of entrepreneurs get stuck in no man's land and they just can't decide."
+    },
+    {
+     "ts": "18:00",
+     "text": "So if you think about what the definition of decide is, it actually comes from Latin, which is di cadere, which means to cut off, and which means we have to figure out what path we're going to cut off by making a decision."
+    },
+    {
+     "ts": "20:00",
+     "text": "But what won't work is trying to pursue both masters and ultimately serve neither."
+    }
+   ]
+  },
+  {
+   "name": "Choose the problem you would rather solve",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "When picking a business model, compare the hard problems each path brings (finding cheap media vs building a slow sales team) and pick the life you want.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So if I'll state the way that I think Layla, Layla loves framing opportunities this way, because I always think about upside, she always thinks about downside. And so it's like, what what problem would you rather solve?"
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck): max out the 13-to-1 channel",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "When a channel returns $13 per $1, keep feeding it dollars until it stops working; ask how to do ten times more of it.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Think about it this way. If you have a machine that you could put a dollar in and get $13 out, what do you limit your dollars in with? You don't. You just put as many dollars in as you possibly can, which is why I asked the question, like how do we do 10 times more of this?"
+    }
+   ]
+  },
+  {
+   "name": "Own your own search terms (intent-based ads)",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Bid on your own brand names and long-tail keywords in Google; intent-based clicks are cheap, near-guaranteed profit.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Like at the very least you should own your own terms. Which is like all your names and derivative derivatives of your names."
+    },
+    {
+     "ts": "32:00",
+     "text": "Very low lift, almost guaranteed to make you more money moves."
+    }
+   ]
+  },
+  {
+   "name": "Go where the attention is and double down on early success",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Put effort on the platform that is hot and already showing a first win, and go all in when you smell blood.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "The reason I'm recommending he double down on TikTok is you want to go where the fish are, right? You want to go where where the getting is good."
+    },
+    {
+     "ts": "38:00",
+     "text": "And so as soon as I get that little inkling of success, there's that little blood in the water. That's when I want to just like go go ham on it."
+    }
+   ]
+  },
+  {
+   "name": "Volume negates luck",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Post far more than the myth allows; each extra post reaches different people, so volume of good content multiplies reach.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "You can post a hundred times a day. The platform is incentivized to distribute your content to as many people as possible to retain attention."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so right now, when you make a post, only one or two percent of your audience likely see it. And so if you make 10 more posts, they might just show to other people in your audience that aren't the first people who saw it."
+    }
+   ]
+  },
+  {
+   "name": "Hooks, retain, reward (content)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "On short-form platforms the hook is everything; once a hook wins, reuse it repeatedly.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And once you have a winning hook, I would like reuse reuse it over and over again."
+    }
+   ]
+  },
+  {
+   "name": "Organic content, paid boost and influencer loop",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Make lots of organic content, put ad money behind the winners, send those to influencers as briefs, and model their winners back into your own content.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "You make the ad, right? Or sorry, you make the content. You're making content, right? You're making TikTok content. That TikTok content, you know, 10% go viral, whatever, and then 90% flop, right?"
+    },
+    {
+     "ts": "38:00",
+     "text": "you put ad money behind it you send this to influencers and say make stuff like this because this is what's converting and then they'll make versions of this that'll also inform your content which you'll then try to make iterations of what they're doing"
+    }
+   ]
+  },
+  {
+   "name": "Hire young native creators for trend content",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Have someone younger who lives on the platform find trends and make native content, which gets more shares and conversion.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "You have to get people who are younger than you, who are in, you know, in the game of social media, who know what hot right now and can make contextually relevant or native media that ultimately gets way more shares, way more views, and then ultimately more conversion."
+    }
+   ]
+  },
+  {
+   "name": "Email your existing customers (closest thing to free money)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Mature e-commerce makes 30-50% of revenue from email; mailing a list with an offer yields immediate profit because acquisition cost is already paid.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "So let me tell you a stat that'll blow your mind. Most mature e-commerce businesses get between 30 and 50% of revenue from email."
+    },
+    {
+     "ts": "42:00",
+     "text": "Most e-commerce businesses basically break even or lose money on spending ads to get customers and they make it up with their email follow-up."
+    },
+    {
+     "ts": "44:00",
+     "text": "it's the closest thing to free money. You just send the email mail out with some sort of offer and you can get money immediately for basically no cost because you already incurred the cost."
+    }
+   ]
+  },
+  {
+   "name": "Email flows plus entertaining long-term nurture",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Run behavior-triggered flows (product views, abandoned carts) plus a regular nurture that gives value, here entertainment, while starting low in frequency and keeping emails text-based.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "there's gonna be two different types of email that you need to do so number one is gonna be flows so these are based on user behavior so when someone visits a pretty specific product they should get like a five email sequence of being like hey saw that you were looking at the goat whatever right"
+    },
+    {
+     "ts": "44:00",
+     "text": "If you have gag gifts, then it's probably going to be in the form of entertainment more than it is education."
+    }
+   ]
+  },
+  {
+   "name": "Sell what the product stands for, not the product",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "The trophy is only the vehicle for recognition, status and compensation; build email content around that outcome.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "No, trophy is what we sell. Right, but it's really just the vehicle for giving people recognition status and compensation."
+    }
+   ]
+  },
+  {
+   "name": "Put a second-purchase offer in every box",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Replace the weak 10% code in the package with a compelling buy-one-get-more offer plus the top sellers, since the buyer has just purchased.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Usually it's a little code that says like 10% or something to order here, order again. Why don't you give something much better than that?"
+    },
+    {
+     "ts": "42:00",
+     "text": "I would put a bugo offer in or a so buy one, get one to two free."
+    },
+    {
+     "ts": "42:00",
+     "text": "Because they just bought one. So it's like, let me tell you the other gag gifts that people buy the most of."
+    }
+   ]
+  },
+  {
+   "name": "Make sales to get customers",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "The first transaction is the start; do everything afterward (offers, email, remarketing) to turn the buyer into a repeat customer.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "And number four, and this is a big one, we make sales to get customers. We don't get customers to make sales."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so the point of the first transaction that I'd like to shift Cody's perspective on or anybody's perspective on is you get the gag gift sale, but then you do everything else to turn it into a lifelong or at least repeat customer."
+    }
+   ]
+  },
+  {
+   "name": "ICE prioritization (impact, confidence, ease)",
+   "kind": "framework",
+   "topic": "productivity-focus",
+   "gist": "Order the to-do list by impact, confidence and ease, and start with the likely, big and easy items.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "So how big of a difference is it going to make? How likely is it to occur? And how hard is it? And so if you have something that's really likely, big impact and easy, you start with those first and then you just work your way down."
+    }
+   ]
+  },
+  {
+   "name": "Buying a business: key man risk and customer concentration",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Before acquiring, check key-man dependency, 70%-of-revenue-from-one-customer risk, and whether the deal solves a real problem.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "but by far the biggest concern number two is that 70% of the revenue is coming from one customer so if that customer leaves because maybe the guy retires and he has a relationship with them then I'm so out right on this deal."
+    },
+    {
+     "ts": "14:00",
+     "text": "Now the third thing here is we have to answer the question why bother? Right? Like why are we even doing this? What problem are we solving?"
+    }
+   ]
+  }
+ ]
+}

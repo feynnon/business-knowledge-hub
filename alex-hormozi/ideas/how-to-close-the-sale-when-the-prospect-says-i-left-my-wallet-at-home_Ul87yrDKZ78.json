@@ -1,0 +1,113 @@
+{
+ "file": "how-to-close-the-sale-when-the-prospect-says-i-left-my-wallet-at-home_Ul87yrDKZ78.md",
+ "video_id": "Ul87yrDKZ78",
+ "title": "How to CLOSE THE SALE when the prospect says, \"I left my wallet at home..\"",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales"
+ ],
+ "one_line": "Set up the payment step so the wallet excuse rarely comes up (ask for ID first, then trade it for a card), and have fallbacks (bank ACH details, Apple Wallet, a delayed charge) ready if it does.",
+ "use_when": "Someone loses in-person or phone sales at the payment step because the prospect says they have no card, wallet or money with them.",
+ "ideas": [
+  {
+   "name": "Ask for their ID before asking for payment",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "At the end of the sale ask for their ID first, because it is easier to ask for, and it brings their wallet and cards into view.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so once they have given you the ID, because it's much easier to ask someone for their ID than it is to ask them for their payment method, you then say awesome."
+    }
+   ]
+  },
+  {
+   "name": "Trade the ID for the card",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Hold their ID, build rapport on it, then say you will trade it back for the card they want to use.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "You write it down and then you hold it back and you hold on to it and you look at them and you say, let me trade you for the card you want to use."
+    }
+   ]
+  },
+  {
+   "name": "Wallet excuse is a symptom of an earlier miss",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "People always have a way to pay, so the excuse usually means something earlier in the sale was not resolved.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now, notwithstanding, you probably messed something else up in the sale earlier, which would make them say that."
+    },
+    {
+     "ts": "06:00",
+     "text": "And you can usually tell based on the report of the person that sometimes they're hesitant because they actually don't know if they have money or they're hesitant because they don't want to do the program."
+    }
+   ]
+  },
+  {
+   "name": "Go back to why they came in",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "If rapport allows, drop the paperwork and re-ask what they came for and what would make this not a fit, to re-remind them of the sale.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Like you basically have to re-remind them of the sale."
+    }
+   ]
+  },
+  {
+   "name": "Take payment by ACH from the banking app",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Have them open their banking app on their phone, find statements and read out the account number so you can take an ACH payment; set up ACH processing so you can.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "it's an ACH transaction if you can't do ACH transactions you should get that set up with whoever processes your money because it opens up another way for you to make a sale"
+    }
+   ]
+  },
+  {
+   "name": "Put down a backup card and swap it later",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Frame it as policy to put down a card they do not want to use, delay the charge a day and set an alarm together so they swap it at home.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Why don't you put one of the cards you don't want to use down right now because I have to do that it's policy right so you put it outside of yourself like hey this is just how we've always done it right"
+    }
+   ]
+  },
+  {
+   "name": "Align the charge with payday",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "If the objection is not enough money, ask what day they get paid and schedule the charge for that day.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "cool what day do you get paid and a lot of times it's like whenever I'd have like Fridays coming up awesome so what today's Wednesday let's put it on Friday and that's when you get paid"
+    }
+   ]
+  },
+  {
+   "name": "Small tweaks from a zillion sales",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "His closing process came from doing many sales and adding small tweaks one at a time that raised the close rate.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And I learned this just from doing a zillion sales in my life and step by step adding these little tweaks that improve the likelihood that I was actually going to close the deal."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "file": "how-i-would-build-a-business-in-2026-if-i-had-to-start-over_i7bLRKwKSms.md",
+ "video_id": "i7bLRKwKSms",
+ "title": "How I Would Build a Business in 2026 (If I Had to Start Over)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "scaling-growth",
+  "strategy-planning"
+ ],
+ "one_line": "The business that earns more gross profit per customer than its competitors can outspend them to acquire customers, so learn your LTV to CAC ratio and your 30-day cash payback and fix the model, not the marketing method.",
+ "use_when": "Someone blames ad platforms or channels for weak growth, wants to know how much they can afford to spend on acquiring customers, or needs a rule for what LTV to CAC ratio is healthy.",
+ "ideas": [
+  {
+   "name": "Models endure, methods expire",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Marketing methods and hacks change constantly, the economics of the business (the model) is what lasts and gives the real edge.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Those are methods, those are tiny tactics, but those change all the time. The things that endure are the models. It's the economics of the business itself."
+    },
+    {
+     "ts": "08:00",
+     "text": "And the thing is, is if you don't understand your business math, you'll continue to blame other things, right? You'll continue to blame your methods."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "The first rule of business is not to go out of business, and a bootstrapped business stays alive by managing cash flow.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so everyone likes to talk about marketing, content, branding, et cetera, but none of it matters if you run out of money. And so let's think about the number one rule of business is don't go out of business."
+    },
+    {
+     "ts": "26:00",
+     "text": "And in order to have cash, you need to increase what you make versus what you spend to make it. And managing that ratio and the payback period of when you get that money back is going to be the lever on how quickly you can grow and reinvest the money back into your money-making machine."
+    }
+   ]
+  },
+  {
+   "name": "Outspend competitors with a better model",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The business that makes more money per customer can pay more to acquire customers and so wins the auction for attention.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So fundamentally, the business that can make more money from its customer than its competitors wins. And so because you make more money than your competitors off your customers, then it means you can spend more to acquire them."
+    },
+    {
+     "ts": "04:00",
+     "text": "Well, if it costs you a hundred bucks to make a thousand, what's your budget? You spend as many dollars as you possibly can and keep those numbers."
+    }
+   ]
+  },
+  {
+   "name": "Fund the launch with front-loaded customer cash",
+   "kind": "story",
+   "topic": "offers",
+   "gist": "Hormozi's gyms ran six-week challenges with upsells that returned about $1,000 per customer in 30 days versus $21 for competitors, which paid for each gym opening.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "What we came in to start doing is we ran six-week challenges. And with our six week challenges we would get $600 up front day one. And then we would sell another $200 of supplements within the next 48 hours. And then at week three, we would get them to prepay for the year."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so I was able to finance the opening of each of my gyms by putting $5,000 into the bank account, running through this black box, and then getting $100,000 on the other side in that first month."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Know what a customer is worth in gross profit over 30 days and over a lifetime versus what it costs to acquire them, and make the ratio as big as possible.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Now the reason I limit it to 30 days is because that's typically as long as most small businesses can handle from a cash flow perspective, as in like you're willing to pay money, wait 30 days to get it back."
+    },
+    {
+     "ts": "08:00",
+     "text": "And you have to know these two numbers, number one and number two. And ideally, number one is greater than number two, right? Like we want to make sure we're making more money from customers than it costs us to make it."
+    },
+    {
+     "ts": "10:00",
+     "text": "If you they pay you $100, it costs you $20 to deliver a sandwich, $80 is your gross profit. If they do that 10 times, $800 is the lifetime gross profit."
+    }
+   ]
+  },
+  {
+   "name": "Back-of-napkin LTV and CAC calculation",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Compute CAC as last year's total acquisition cost divided by new customers, and LTV as revenue per customer minus cost of delivery per customer, using a full year of data.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Maybe you got 100 customers and let's say it costs you $100,000. Okay. So that means it costs you $1,000 per customer. Okay, this should make sense. That gives you how much your CAC is."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC target depends on automation",
+   "kind": "number",
+   "topic": "money",
+   "gist": "The 3 to 1 rule only holds if lead generation, sales and fulfillment are all automated; each manual stage raises the needed ratio to 6, 9 or over 12 to 1.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Many of the people in the software world, the very smart Silicon Valley people, talk about a rule of thumb of 3 to 1, which is you want to make sure that you're making at least $3 in gross profit per customer for every dollar it costs to get them."
+    },
+    {
+     "ts": "16:00",
+     "text": "Now, if two of the three are automated, right, so let's say this one isn't automated, this one is, and this one is, then I think you change that to about six to one."
+    },
+    {
+     "ts": "16:00",
+     "text": "Now if Two of them are not automated and only one of them is, I think you change that to nine to one. That's that minimum. And then finally, if all three are not automated, meaning you have people at every one of these steps in the process, you need to be at over 12 to 1."
+    }
+   ]
+  },
+  {
+   "name": "Why the ratio must grow as you scale",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Acquisition costs rise in colder markets and new hires ramp slowly, so you need padding in your lifetime gross profit to survive lumpy scaling.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So number one is the cost of getting new customers. is actually gonna go up as you go to colder and colder markets. Cost of getting a customer, believe it or not, always goes up over time."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so we have to make sure our economics of the business support the fact that we're going to have inefficiencies as we scale."
+    }
+   ]
+  },
+  {
+   "name": "Raise LTV: price, upsell, downsell, cross-sell, financing",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Increase customer value by raising price, cutting cost, upselling, downselling, cross-selling, financing and changing payment terms to pull cash forward.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So off the off the top of my head, all right, some things that you can do to immediately make more money. Number one is you can raise the price. Number two is that you can decrease costs. Number three is that you can have upsells. Number four is that you can add downsells, which means that a higher percentage of customers who otherwise wouldn't have bought now do."
+    },
+    {
+     "ts": "20:00",
+     "text": "You can add in financing. All right, this is something that pulls cash forward. Again, this is from a cash flow perspective. You can change the terms of how you collect payment."
+    },
+    {
+     "ts": "20:00",
+     "text": "You can also have cross-sells, which means that you sell them something different. Rather than higher quality or more of something, you actually sell something different. You sell a burger with fries rather than a bigger burger or a better burger, right?"
+    }
+   ]
+  },
+  {
+   "name": "Lower CAC: offer, creative, conversion, cheaper reach",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Reduce acquisition cost by improving the offer, producing more and better ads, split testing pages, follow-up and scripts, and advertising where reach is cheaper.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Now, how do you decrease the cost of getting customers? All right. So you can improve your offer, right? How do we how do we make the thing that we have more compelling? We can improve our ad creatives. So this is better ads."
+    },
+    {
+     "ts": "22:00",
+     "text": "So think about this in terms of volume and quality. How do I set it up put out more ads? How do I have better hooks? How do I remake my winners?"
+    }
+   ]
+  },
+  {
+   "name": "Optimize the ratio, not the cheapest lead",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "A higher LTV to CAC ratio beats a lower CAC; chasing cheap leads or broad targeting brings trash, so be willing to pay more for better customers.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "So let's say scenario one, LTV is $5,000. And CAC is $500. And let's say scenario two, LTV is $1,000 and CAC is $200. Which business would you rather have?"
+    },
+    {
+     "ts": "24:00",
+     "text": "And so we want to optimize for our returns, not for one specific number of I want the cheapest leads or I want the cheapest customers. You want the customers that are worth the most relative to what you pay."
+    }
+   ]
+  },
+  {
+   "name": "You need a better model, not more leads",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Owners ask for more or cheaper leads when they need a better model that can afford expensive leads, because methods are copyable but a model is a moat.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And the reality is most business owners want more leads and it's usually the last thing they really need. They really need a better model so they can afford more expensive leads and that gives you a competitive advantage."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so the model is the competitive mode. A method is a one trick, right? And that will expire."
+    }
+   ]
+  }
+ ]
+}

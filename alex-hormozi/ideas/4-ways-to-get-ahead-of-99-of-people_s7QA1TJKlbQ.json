@@ -1,0 +1,251 @@
+{
+ "file": "4-ways-to-get-ahead-of-99-of-people_s7QA1TJKlbQ.md",
+ "video_id": "s7QA1TJKlbQ",
+ "title": "4 Ways To Get Ahead of 99% of People",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "offers",
+  "pricing"
+ ],
+ "one_line": "You can beat almost every competitor by winning clearly on one of four vectors (speed, risk, cost, ease), which are just the value equation in other words.",
+ "use_when": "Someone asks how to differentiate their business, what competitive advantage to build, or how to compete against cheaper or free alternatives.",
+ "ideas": [
+  {
+   "name": "Four vectors of competitive advantage",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "A business can win by being faster, less risky, cheaper or easier than competitors; winning on one is enough, and the strategy has to ladder up to one of them.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "You can beat 99% of other businesses if you only pick one thing to beat them on. But there's four that you can compete on."
+    },
+    {
+     "ts": "16:00",
+     "text": "Before I dive into ease, I want to make this point. If you just win on one of these, you can have an incredibly successful business. If you can do multiple vectors, then you'll crush everyone."
+    },
+    {
+     "ts": "18:00",
+     "text": "So people talk about strategy, but fundamentally it's gonna have to ladder up to one of these things."
+    }
+   ]
+  },
+  {
+   "name": "Win on speed",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Speed is the most important vector because people learn behavior from short latency, and delivering faster than everyone else gives a lasting edge and premium prices.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Of the four vectors, I'm starting with speed because I actually think it's the most important of the four. And I think the reason for that is that humans learn behaviors with decreased latency"
+    },
+    {
+     "ts": "02:00",
+     "text": "And I can promise you, if you just did that one thing compared to everyone else in in your marketplace, you just delivered faster, you will have a sustainable competitive advantage over them and be able to charge premium prices for it."
+    },
+    {
+     "ts": "02:00",
+     "text": "And what's really interesting about speed is that speed rarely actually costs more. It typically comes from idea alpha, meaning like idea over performance."
+    }
+   ]
+  },
+  {
+   "name": "Fast beats free",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Against cheap or free competitors, being faster wins, as Spotify beat free music piracy and a long Chipotle line shows people would pay to skip waiting.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And if you are competing in a space that has a lot of cheap or sometimes even free competitors, just remember this. Fast beats free."
+    },
+    {
+     "ts": "28:00",
+     "text": "And I just remember thinking to myself when I got there and I was like, I would pay $20 to just have the burrito that I want and not have to wait in this line even if it's free."
+    }
+   ]
+  },
+  {
+   "name": "Speed through templates, pre-made and availability",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Make a business faster by templating repeatable work so nobody has to decide, preparing product ahead of demand, and staffing more available hours.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If it's repeatable, they don't have to decide. Decision making is typically the slowest part in the organization. So how to remove all decisions to speed up the time of completion?"
+    },
+    {
+     "ts": "02:00",
+     "text": "fundamentally McDonald's changed the game in fast food because they started pre-making food. They already had burgers on the line. So when someone ordered a burger they just handed it to him."
+    },
+    {
+     "ts": "04:00",
+     "text": "I can almost always drive 20, 30, 40% more through business by simply better staffing the hours."
+    }
+   ]
+  },
+  {
+   "name": "Win on risk (reliability and reputation)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Reduce the customer's perceived risk through consistency, reliability and reputation, which also defends you against cheaper competitors.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So a way you can translate risk is reliability and consistency."
+    },
+    {
+     "ts": "06:00",
+     "text": "I've been with Roseford for 10 years and she's never missed a day. You're like, I just, I'm not willing to take the risk because she's already paid down so much."
+    },
+    {
+     "ts": "08:00",
+     "text": "Negative word of mouth is like 10 times as viral as positive. And somehow you think that doesn't affect your sales."
+    }
+   ]
+  },
+  {
+   "name": "Guarantees",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Guarantees are only one way to reverse risk; the four types are unconditional, conditional, implied (performance-based) and the anti-guarantee once reputation exists, and they only work with stakes.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Guarantees only work if you have stakes."
+    },
+    {
+     "ts": "10:00",
+     "text": "So implied guarantees is one of my favorite types to use which is just performance based if you're good at what you do winners always want to compete on performance"
+    },
+    {
+     "ts": "10:00",
+     "text": "you don't see McDonald's saying, we guarantee that the burger is going to be good. You just know it's going to be good."
+    }
+   ]
+  },
+  {
+   "name": "Control every variable for consistency",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Consistent outcomes come from listing as many variables as possible that affect the customer's result and controlling each of them, adding new ones as you learn.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "It's actually looking at as many variables that affect the condition or can affect the outcome for the customer as humanly possible. And then actually trying to control for all of them."
+    },
+    {
+     "ts": "10:00",
+     "text": "So BF Skinner, famous behavioral psychologist, said, If many variables exist, many variables must be studied."
+    }
+   ]
+  },
+  {
+   "name": "Win on cost (be the cheapest from day one)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Being cheapest only works if the whole business is built around it from day one, using AI, automation and offshoring, and you don't need to tell customers how.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "But the answer is not hearing this and saying, oh, I will now lower my price. That is certainly a terrible decision. But instead, it's Day one deciding our competitive advantage, the mode that we're going to build around is being cheaper than everyone else."
+    },
+    {
+     "ts": "14:00",
+     "text": "I'm talking $100 to $300 a month for services that most people charge $2,000 a month for."
+    },
+    {
+     "ts": "16:00",
+     "text": "You don't need to tell your customers. You can just have AI automation and offshoring into your business and you just sell a normal service."
+    }
+   ]
+  },
+  {
+   "name": "Pay your best people more because of AI leverage",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "AI makes your best employees ten times as effective, so paying them more is justified.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "AI is giving the best employees 10x the leverage they had before. And so if there's ever been a time to have to pay people better, it's been today because AI is now taking your best person and making it 10 times as effective."
+    }
+   ]
+  },
+  {
+   "name": "Win on ease (remove everything hard)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Ease is not added; you ask customers what is hard and remove those things one at a time until the product just works, including repeated questions in the sales process.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "You make something easier by removing everything that is no longer required. You make something easy by saying what is meant, what is hard about this, and then removing everything that's hard."
+    },
+    {
+     "ts": "20:00",
+     "text": "Take a thing, figure out what makes it hard, remove all those pieces, and then what you're left with is something that's easy. This is the work."
+    },
+    {
+     "ts": "20:00",
+     "text": "Your setters or your salespeople in general should take notes on the customers."
+    }
+   ]
+  },
+  {
+   "name": "Pick one vector the customer cares about most",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Customers don't absorb multiple benefits in marketing, so choose the single vector that matters most to your customer and dominate it; having all four usually requires tech.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Customers do not understand multiple benefits."
+    },
+    {
+     "ts": "24:00",
+     "text": "Just focus on the core vector. And if you're like, which one do I pick, pick the one that values the most to your customer."
+    },
+    {
+     "ts": "22:00",
+     "text": "Now, to have all four, it almost always has to be tech. Now, you can typically have three of the four if you have labor."
+    }
+   ]
+  },
+  {
+   "name": "Privatized DMV (speed and ease in a hated industry)",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "A woman built a big business privatizing ID issuance by winning on speed and ease against a miserable government standard.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "She had a DMV business where she just privatized getting people their IDs. That was it. That's all it was."
+    },
+    {
+     "ts": "24:00",
+     "text": "her $50 is like she was able to get people in and out in 15 minutes from the time they walked in the door to the time they left."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "The four vectors map onto the value equation: risk is perceived likelihood of achievement, ease is effort and sacrifice, speed is time delay, and cheaper relates to the dream outcome.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Because these four are the value equations. So your risk is your perceived liquid of achievement. Your ease is your effort and sacrifice. Your speed is your time delay."
+    },
+    {
+     "ts": "28:00",
+     "text": "those are the things you have to translate to your customer in your marketing as your one defining winning angle."
+    }
+   ]
+  }
+ ]
+}

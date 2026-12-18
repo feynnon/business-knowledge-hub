@@ -1,0 +1,82 @@
+{
+ "file": "a-magic-business-genie-grants-you-3-wishes__ArQlwPvGUA.md",
+ "video_id": "_ArQlwPvGUA",
+ "title": "A Magic Business Genie Grants You 3 Wishes...",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "retention-monetization"
+ ],
+ "one_line": "Of the three ways to double a business (more customers, higher price, longer retention), price has the biggest effect on profit, and it is the lever people forget to test.",
+ "use_when": "Someone is afraid to raise prices or is choosing between getting more customers, charging more and keeping customers longer.",
+ "ideas": [
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Raising the price multiplies profit far more than adding customers, and higher prices often raise perceived value.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So let's say we had the same hundred customers, but now instead of paying $100 a month, they're paying $200 a month. We still have the same cost of fulfilling them. It's $8,000. And our profit went from $2,000 a month to now we have literally the extra $100 a month that's pure profit. So we 6xed the profit of the business with one change."
+    },
+    {
+     "ts": "02:00",
+     "text": "Because when something becomes more expensive, people perceive its value in a higher way."
+    }
+   ]
+  },
+  {
+   "name": "Test your price like you test everything else",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "People split test pages, scripts and offers but forget price, which is the strongest lever of all.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "A lot of people test split test their pages, they split test their scripts, they split test their offers, but the thing that they forget to test is their price. And it's the strongest lever of all three levers."
+    }
+   ]
+  },
+  {
+   "name": "Price increase can still win when volume drops",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "Even if demand falls by a third after doubling the price, profit still rises a lot.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So if you double the price, sometimes you sell a third fewer. But if you double the price and you've 6x the profit potential on a customer, if I 6x my profit on a potential customer and I do it at two-thirds the price, then I tripled the profit of the business still."
+    }
+   ]
+  },
+  {
+   "name": "Lengthen customer lifetime to lift LTV",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Doubling how long customers stay lets you spend more on acquisition and gives more bottom line than doubling customer count.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If you can double the lifetime gross profit per customer, then your cost of acquisition can be bigger than it could in the first example. Here, I eventually get to the same top line, but I have more bottom line because I didn't have to spend as much on marketing."
+    }
+   ]
+  },
+  {
+   "name": "How to raise prices (survey, communicate, let it settle)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Survey customers with the Van Westendorp questions, communicate internally then to customers, create urgency, and let the lower volume settle before judging the math.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Second part is the four questions of the Van Westdor. What if it was super expensive? What if we were way too cheap? What if it were a stretch and then what if it were a bargain, right? Those are the four questions."
+    },
+    {
+     "ts": "06:00",
+     "text": "Once you have that, you have to let it shake out. You have to let it settle. And it's really trying. It's very difficult to do that because it takes guts. But once you make that and you let it settle, then you just do the math and let the math do the talking."
+    }
+   ]
+  }
+ ]
+}

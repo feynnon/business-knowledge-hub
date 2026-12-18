@@ -1,0 +1,279 @@
+{
+ "file": "i-doubled-a-business-in-60-days-to-show-it-s-not-luck-part-1_c_6BrF7jOGk.md",
+ "video_id": "c_6BrF7jOGk",
+ "title": "I Doubled A Business in 60 Days to Show It's Not Luck (Part 1)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "scaling-growth",
+  "team-performance"
+ ],
+ "one_line": "Measure the sales funnel (show rate, offer rate, close rate, cash collected), fix the constraint first, and the right person plus better scripts took one company from 56 to 93 sales a month in 60 days.",
+ "use_when": "Someone's appointment-based or sales-call business is stuck and they need to diagnose the funnel numbers, fix show rate and close rate, or decide whether the problem is a person rather than a process.",
+ "ideas": [
+  {
+   "name": "Sales funnel metrics (show, offer, close, cash collected)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Track show rate, offer rate, close rate and percent of cash collected up front, per team and per rep, so you can see which part of the funnel is broken.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And this is why having high quality data allows you to see what the problems are. If I didn't have this percentage, then I wouldn't know it's because we have low quality leads or because my salesmen suck."
+    },
+    {
+     "ts": "02:00",
+     "text": "Let's say I invest in your business today. The first thing I want to do is get the data so that we can see what baseline is, so we can see where the discrepancies are and where we think the biggest opportunities for improvement are."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Compare each funnel stage to a benchmark and put your effort into the stage furthest below it.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "now do we want to improve things? Absolutely but where are we gonna allocate our effort? At the constraint. This was a constraint."
+    }
+   ]
+  },
+  {
+   "name": "Optimize ads for cost per sale, not cheapest lead",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Tell the media buyer to optimize for who actually buys instead of the lowest cost lead or appointment, which fixes targeting and show rate.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "What we had to do was switch to optimize around cost per sale. If we can optimize around who we actually sell to, we'll shift where the sales come from."
+    }
+   ]
+  },
+  {
+   "name": "Raise show rate: double dial, speed to contact, morning-of reminder",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Show rate improves with a second dial, fast first contact, more time slots, and a reminder on the morning of the appointment.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "No double dial, slow speed to contact, and they didn't have any morning of nurture."
+    },
+    {
+     "ts": "06:00",
+     "text": "Meaning if you have an appointment today and you booked this appointment three days ago, if I don't remind you that day that you have an appointment, the likelihood that you show is lower."
+    },
+    {
+     "ts": "04:00",
+     "text": "the number one one that affects show rate is number of total time slots they've available."
+    }
+   ]
+  },
+  {
+   "name": "Don't make one role do two jobs (setting vs nurture)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Cold-calling and appointment reminders are different activities; split them and give nurture to a dedicated specialist.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "They had a setting team and a closing team. And the setters were both trying to call leads to get appointments and then also nurturing and doing the follow-up to remind them of the appointment. And as similar as that may sound in your mind, it's two completely different activities."
+    },
+    {
+     "ts": "18:00",
+     "text": "We took one of the setters who was really good and made that person the lead nurture specialist who basically acted as the bridge for both the setting team and the closing team to basically coordinate and remind the people of their appointments."
+    }
+   ]
+  },
+  {
+   "name": "Lead nurture checklist: three-way intro and personalized morning-of video",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Bridge setter and closer with a three-way intro and have the closer send a personalized voice memo or video on the morning of the appointment to build trust and boost show rate.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "One of them is doing a three-way intro once you have the set appointment between the setter and the closer and doing it via iPhone if you can."
+    },
+    {
+     "ts": "18:00",
+     "text": "The other thing is that the closers morning of would remind them with either a voice memo or a video text personalized to them being like, hey, John, really excited for our appointment today."
+    }
+   ]
+  },
+  {
+   "name": "Discovery: dig into intention below the surface",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Surface questions like 'how much do you want to make' lose the sale; ask why they want it and what changes for them, because that intention is the ammunition to close.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But the big thing that you always want to ask when you're selling is intention. Why do they want this?"
+    },
+    {
+     "ts": "08:00",
+     "text": "But this is where all the meat is, and that's where all the money is, is the questions that are below the surface, is understanding why someone's even doing this to begin with."
+    },
+    {
+     "ts": "08:00",
+     "text": "This gives you all the ammunition that you're going to use at the end of the sale to close it."
+    }
+   ]
+  },
+  {
+   "name": "Obstacles vs objections",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Obstacles come up before the price and must be confronted early; objections come after the number, and shallow discovery causes both to blow up in the close.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Objections happen after you talk about the number. Obstacles happen before you talk about the number."
+    }
+   ]
+  },
+  {
+   "name": "Kill zombies early (pre-empt objections)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Bring likely objections, like a missing decision maker, up before the close, when they are easy to resolve.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "It's much easier, and this is the this is the terminology that our team uses, which is killing zombies, right? It's a lot easier to kill a zombie when it's far away than when it's on top of you."
+    },
+    {
+     "ts": "20:00",
+     "text": "prior to the appointment, we say, hey, is there anyone else who would be required to make a decision about this thing? If they say yes, then you say, cool, well let's push back the appointment and let's get that person on."
+    }
+   ]
+  },
+  {
+   "name": "Looping: handle the objection, ask again",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Resolve the concern, then ask for the sale again, and repeat; sales are proportional to how many times you ask.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And looping is just a sales terminology for basically when you encounter an objection, handling the objection and then asking again."
+    },
+    {
+     "ts": "20:00",
+     "text": "And I can tell you this is that the number of sales you make is direct proportional to how many times you ask."
+    }
+   ]
+  },
+  {
+   "name": "Tone and curiosity in delivery",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "The same script lands differently depending on tone and emphasis; ask objection questions with genuine, childlike curiosity.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I sound like I just genuinely want to know. I call it childlike curiosity. I always cue it by tilting my head. I'm like, huh, what are the main things?"
+    },
+    {
+     "ts": "10:00",
+     "text": "And these are little details that actually can make a huge difference in ultimately how you close."
+    }
+   ]
+  },
+  {
+   "name": "Educate salespeople on the prospect, not just the product",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Knowing who you're talking to matters more than knowing what you sell, so train sales staff on the prospect.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "companies will over educate on the product and under educate on the prospect. The person that you should be educating your sales staff on is who we're talking to more than what we're selling."
+    }
+   ]
+  },
+  {
+   "name": "Who not how (hire the right person first)",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "A problem that keeps recurring under the same person in the same department is a who issue, not a what issue; fix the person before the process.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "This is like one of the most common errors that business owners and founders make is that they see the what and not the who or they focus on the how and not the who."
+    },
+    {
+     "ts": "14:00",
+     "text": "And if you have the same problem that has recurred multiple quarters in a row in the same department, underneath of the same who, it might not be a what issue, it might be a who issue."
+    }
+   ]
+  },
+  {
+   "name": "Best closer is not automatically a good sales manager",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Promoting the top closer to sales manager is a common mistake because closing and managing are different skills, and it shows up as team churn.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "By the way, that's one of the main issues that a lot of sales teams have is they promote their best closer as a sales manager. And oftentimes those are two very different skills."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Interview experts tactically: ask what data they would collect and how they would fix problems, since the vagueness of the answer reveals how nuanced their thinking is.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Some of the biggest costs in the business are hiring incorrectly. You waste the time trying to find them, you waste the time onboarding them and training them, and then you waste the time of all the time it takes you to figure out that they're not the right fit"
+    },
+    {
+     "ts": "16:00",
+     "text": "you can know that someone is good based on the quality and quantity of the data that they collect. I would ask somebody, what data do you plan on collecting and how would you plan on fixing those things?"
+    }
+   ]
+  },
+  {
+   "name": "Raise expectations and cut low performers",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Set the minimum bar higher, trim the lowest performers where utilization is low, and the remaining team gets more reps and closes more.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "But if you set the bar low, people will just naturally shrink down to that level."
+    },
+    {
+     "ts": "16:00",
+     "text": "what we looked at is sales team utilization if we know that guys can take 10 sales a day and they're actually only taking four then we have too many salespeople"
+    },
+    {
+     "ts": "18:00",
+     "text": "Because there's nothing that demotivates a high performer like a low performer who's still on the team."
+    }
+   ]
+  },
+  {
+   "name": "Sixty-day turnaround results",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "After fixing targeting, nurture, team size, scripts and leadership, show rate went 49% to 70%, close rate 27% to 41%, cash collected 47% to 82%, and sales 56 to 93 a month in 60 days.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "After we added all these four changes together and we waited 60 days, what happened? Survey says we went from 56 to 93 sales a month."
+    },
+    {
+     "ts": "22:00",
+     "text": "Because the deeper you get the discovery, the the more convicted the buyer will be about the solution and the more likely they are to pay up front as a measure of their conviction in the solution."
+    }
+   ]
+  }
+ ]
+}

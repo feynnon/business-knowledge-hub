@@ -1,0 +1,162 @@
+{
+ "file": "100m-ceo-teaches-the-quickest-way-to-increase-revenue-without-more-mar_FXzDLLdxsCk.md",
+ "video_id": "FXzDLLdxsCk",
+ "title": "$100M CEO teaches the quickest way to increase revenue [without more marketing(or sales)]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "Know what a customer is worth (LTV) by three back-of-napkin methods, then use LTV, price and churn math to see your revenue ceiling and fix churn before buying more customers.",
+ "use_when": "Someone doesn't know their LTV or churn, wonders why revenue has stalled, or has to choose between more sales, higher prices or lower churn to hit the next revenue goal.",
+ "ideas": [
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Every growth decision comes down to how much a customer is worth over their lifetime, because strong LTV lets you spend more on acquisition and scale.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "but all of it gets around to answer the simple question which is how much is a customer worth to us? And then from there, we can make better decisions."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so when we're looking at companies, we want to see companies with strong LTVs or the potential to have strong LTVs so that in the future we could spend more on the acquisition and scale the business, right?"
+    },
+    {
+     "ts": "06:00",
+     "text": "And a lot of times this is one of the weakest points in in companies, especially in that three to $10 million range is that they don't actually make enough per customer."
+    }
+   ]
+  },
+  {
+   "name": "Calculate LTV from lifetime sales",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Divide total lifetime revenue by total lifetime customers for a quick but conservative LTV.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So What you do here is you add these up, which means you have 6 million in total sales lifetime over 600 total customers lifetime."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so that would give you an underestimation because you will have customers who are still continuing to pay you."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Churn is the share of customers at the start of the month who are gone at the end; divide your average monthly price by churn to get LTV.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So you have 100 customers at the beginning you have 95 at the end it means you had five that left and you do five divided by 100 Right, which means you have 5% churn."
+    },
+    {
+     "ts": "02:00",
+     "text": "And we divide that, which is this thing, right? You divide that by your churn. So a thousand divided by 5% would be 20x1k, which equals 20K. So that is your LTV."
+    }
+   ]
+  },
+  {
+   "name": "Average recent churn before using it",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Churn jumps around, so average the most recent months and don't use old numbers once the business has changed.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So you're going to want to average out your churn because let's say you get 5% churn one month, but you had 20 the month before and 13 the month that, you know, before that."
+    },
+    {
+     "ts": "04:00",
+     "text": "And you want to do it the most recently, because if you all of a sudden start selling more, but then your churn goes up, that is the new, those are the new metrics of your business."
+    }
+   ]
+  },
+  {
+   "name": "Calculate LTV from sales velocity",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "If revenue has been flat, monthly revenue divided by new customers per month approximates LTV.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now, the reason the sales velocity one or the conditions under which this one works is if the revenue has remained relatively the same."
+    },
+    {
+     "ts": "04:00",
+     "text": "So let's say 100K a month is what they were averaging in their business and they're selling 10, 10 deals a month, you know where this is going, then I can tell them that the rough estimate for their LTVs. to be 10k"
+    }
+   ]
+  },
+  {
+   "name": "Back-of-napkin math",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Rough, directional numbers are enough to make major business decisions.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And I'll be real with you, just about every major business decision I make, I just make it on back of napkin because even the most precise calculations can still be done off of rough data sets."
+    }
+   ]
+  },
+  {
+   "name": "Revenue ceiling = new sales x LTV",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "With constant new sales, price and churn, revenue converges on a cap (10 sales a month at $5K and 20% churn caps at $250K), so you can tell whether you will grow, shrink or stall.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So if you're selling 10 a month at 5K with 20% churn, your business does 250,000. That is what I want you to take away with this, is that you will know and understand what your cap rate or your hypothetical max is for your business simply by doing the math."
+    },
+    {
+     "ts": "08:00",
+     "text": "which means that one of these things must change. We either have to sell more people, we've got to change the price, we've got to add, add, add some zeros to the price, or we have to fix the churn."
+    }
+   ]
+  },
+  {
+   "name": "Pick the biggest lever: volume, price or churn",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "To reach a revenue goal compare the levers (4x sales, 4x price, or cut churn) and pick the one most likely to work, rather than defaulting to more marketing.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Scenario number one, to get to a million a month, we could start selling 40 people a month, right? And change nothing else. We start selling 40 people a month equals 1 million per month."
+    },
+    {
+     "ts": "10:00",
+     "text": "the third scenario is that we would reduce churn to 5% and change nothing else which of these seems easiest?"
+    },
+    {
+     "ts": "10:00",
+     "text": "It's like, okay, what are the biggest levers that we can use to transform this business using the biggest rocks that we have available to us?"
+    }
+   ]
+  },
+  {
+   "name": "Fix churn before scaling acquisition",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Scaling sales on top of a leaky product forces you to hire fast, squeezes margins and keeps you selling just to stay afloat; fixing the back end first multiplies LTV and lets you spend freely on acquisition.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "You're going to build infrastructure, you're going to do all this other stuff, but the problem is you might have built infrastructure too quickly and the people that you hire suck, and then you can't get the turn down."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so this is how you can think strategically because if you fix the back end first, then guess what happens? Your LTV quadrupled. Now you can go and spend whatever you want in the acquisition and still be profitable."
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,8 @@ So: download audio with yt-dlp, cut it into 2-minute pieces with ffmpeg,
 transcribe each piece with a local speech model (`sokki transcribe`, Parakeet,
 ~50x real time on Apple Silicon), one paragraph per piece with its [mm:ss].
 
-Usage: python transcribe_local.py <repo_dir> <work_dir> [--channel URL] [--tabs videos,shorts]
+Usage: python transcribe_local.py <repo_dir> <work_dir> [--channel URL] [--tabs videos,shorts] [--max N]
+Heavy job: run it through ~/.local/bin/build-slot (see PycharmProjects/CLAUDE.md).
 Audio and pieces are deleted once a video is transcribed.
 """
 import json, re, shutil, subprocess, sys
@@ -18,6 +19,7 @@ def arg(name, default):
 
 CHANNEL = arg("--channel", "https://www.youtube.com/@EricPartaker1")
 TABS = arg("--tabs", "videos,shorts").split(",")
+MAX = int(arg("--max", "100000"))  # videos per run, so a build-slot job stays short
 CHUNK = 120
 repo, work = Path(sys.argv[1]), Path(sys.argv[2])
 out = repo / "transcripts"; out.mkdir(exist_ok=True)
@@ -54,13 +56,22 @@ def transcribe(item):
     cdir = work / vid; cdir.mkdir(exist_ok=True)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(audio), "-ac", "1", "-ar", "16000",
                     "-f", "segment", "-segment_time", str(CHUNK), str(cdir / "%04d.wav")], check=True)
+    def stt(chunk):
+        for attempt in range(3):  # parallel calls can hang now and then
+            try:
+                r = subprocess.run(["sokki", "transcribe", str(chunk), "--json"],
+                                   capture_output=True, text=True, timeout=90)
+                return json.loads(r.stdout).get("text", "").strip()
+            except (subprocess.TimeoutExpired, json.JSONDecodeError):
+                print("retry", chunk, flush=True)
+        return ""
+
     paras = []
-    for i, chunk in enumerate(sorted(cdir.glob("*.wav"))):
-        r = subprocess.run(["sokki", "transcribe", str(chunk), "--json"], capture_output=True, text=True)
-        text = json.loads(r.stdout).get("text", "").strip()
-        if text:
-            s = i * CHUNK
-            paras.append(f"[{s//60:02d}:{s%60:02d}] {text}")
+    with ThreadPoolExecutor(1) as pool:  # one at a time: heavy-jobs rule (PycharmProjects/CLAUDE.md)
+        for i, text in enumerate(pool.map(stt, sorted(cdir.glob("*.wav")))):
+            if text:
+                s = i * CHUNK
+                paras.append(f"[{s//60:02d}:{s%60:02d}] {text}")
     url = f"https://www.youtube.com/watch?v={vid}"
     fname = f"{slug(title)}_{vid}.md"
     head = (f"---\ntitle: \"{title}\"\nvideo_id: {vid}\nurl: {url}\n"
@@ -75,6 +86,7 @@ def transcribe(item):
 
 todo = [it for t in TABS for it in listing(t)
         if not (it[1] in meta and (out / meta[it[1]]["file"]).exists())]
+todo = todo[:MAX]
 print(len(todo), "to transcribe", flush=True)
 with ThreadPoolExecutor(4) as ex:  # downloads in parallel, transcription one at a time (GPU)
     for item in ex.map(download, todo):

@@ -1,0 +1,295 @@
+{
+ "file": "making-money-is-a-game-here-s-the-cheat-code_nSQdjim8CsE.md",
+ "video_id": "nSQdjim8CsE",
+ "title": "Making Money is a Game (Here's the Cheat Code)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "offers",
+  "scaling-growth"
+ ],
+ "one_line": "A money model is a deliberate sequence of attraction, upsell, downsell and continuity offers that earns back the cost of a customer within 30 days, so you can outspend every competitor on advertising.",
+ "use_when": "Send someone here when customer acquisition has become too expensive, when they sell a single product or membership, or when they need to see the gym-launch money model worked through with numbers.",
+ "ideas": [
+  {
+   "name": "Money model",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Flip the economics so a customer pays you more than they cost to acquire within the first 30 days, instead of hoping to earn it back over time.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Most businesses have it completely backwards, right? They spend money to get customers and then they hope to make it back over time. That's what makes business so hard. That's playing on hard mode."
+    },
+    {
+     "ts": "00:00",
+     "text": "Money models is flipping that. You make more money getting a customer than it costs you to get them within the first 30 days. That's the cheat code."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Accelerating cash flow lets you outspend competitors and future-proof the business against ever-rising ad costs; cash is what keeps a business alive.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "and we purposely also accelerate this cash flow so that we can get them to buy in less time and by doing that we can outspend our competition and future proof the business because the one thing that I can absolutely guarantee that will not change in the history of mankind is that the cost of advertising will only go one way, which is up."
+    },
+    {
+     "ts": "06:00",
+     "text": "If we think about what is required for a business to exist. You have to have cash. That's literally it."
+    },
+    {
+     "ts": "08:00",
+     "text": "business is an endurance game. It's a marathon. It's about staying alive and outlasting. And the way that you outlast is you continue to have ways to generate cash flow for the business."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Spending more to get a customer than the customer pays back is the biggest threat to a business; when gross profit covers acquisition upfront you can spend freely.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The only thing worse than lighting fake money on FHIR is letting real money on FHIR, which business owners do every single day when they try to get customers and the cost of getting customers costs them more than the customers make them."
+    },
+    {
+     "ts": "04:00",
+     "text": "But if you have a money model, if you have a way of getting customers to pay you more than it costs to get them up front, then figuratively you unlock your ability to get more customers."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "story",
+   "topic": "retention-monetization",
+   "gist": "Selling supplements to gym members right after they join paid for ads again and changed the gym's economics.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "That very small change of just saying, oh, I'm just gonna sell them supplements after they come to my gym, that change fundamentally changed the economics of my business. It changed my money model."
+    }
+   ]
+  },
+  {
+   "name": "Attraction offer",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "The first of four offer types: an offer that maximizes the chance a lead converts and often pulls cash forward.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So number one is you have attraction offers. So these are offers that maximize the likelihood of conversion. So think about getting the most leads to buy something."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Upsells raise the gross profit per customer after you have maximized how many walk through the door.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The next is upsells, which is okay, now that we've maximized the number of customers that are walking the door, how can we maximize the gross profit per customer?"
+    }
+   ]
+  },
+  {
+   "name": "Downsell",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "A downsell turns a no into a yes for those who will not pay the top price, but done badly it cannibalizes the expensive sale.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "We have customers who come in and aren't willing to pay for the most expensive thing, but they may be willing to buy something. And so by doing that, we turn no's into yeses."
+    },
+    {
+     "ts": "06:00",
+     "text": "Now the key part is that downsells are very risky if you don't know how to do them properly."
+    }
+   ]
+  },
+  {
+   "name": "Continuity offer",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "After the upfront cash, a continuity offer builds a relationship so the customer keeps buying again and again.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "We don't get customers to make sales. We make sales to get customers. And the point there is we create a relationship with the customer that increases the likely they continue to purchase from us again and again."
+    }
+   ]
+  },
+  {
+   "name": "Sell at the moment of greatest pain",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Motivation peaks the moment someone walks in the door, so that is when to sell a bigger offer rather than a $21 trial.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Now, important point. I had the perspective that when someone signs up for something like a gym, their highest point of motivation is the moment they walk in the door. That is when they're the most deprived of the outcome."
+    }
+   ]
+  },
+  {
+   "name": "Customers have different wallets",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Each need (membership, supplements, clothes, food) is a separate wallet, and the business that captures the most of them fastest outspends the rest.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Because people have different wallets. They have different needs that can get satisfied. And so just because you spent all your money on your membership doesn't mean you spent all of your supplement money."
+    }
+   ]
+  },
+  {
+   "name": "Rollover upsell (credit the first purchase forward)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Crediting a $500 first purchase toward a year of membership is real money and roughly doubled how many took the next offer.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "But if I said, hey, I'm going to take your $500 and put it towards a year, that's real money. And so all of a sudden I could get somewhere in the neighborhood of around 70% of people, so double the percentage here, to take the next offer."
+    }
+   ]
+  },
+  {
+   "name": "Pay-in-full discount",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Offer a discount such as 10 months for the price of 12 to get customers to prepay and pull more cash forward.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "a buyx to get y, which was the paid in full discount, buy 10 months, get two months free, as the offer at the end."
+    }
+   ]
+  },
+  {
+   "name": "Customers are fractal 80/20",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Roughly one in five customers will buy something significantly more expensive, so offer a premium tier.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "so one out of five will buy something that's significantly more expensive so customers tend to be fractal 80 20 right"
+    }
+   ]
+  },
+  {
+   "name": "Gym money model: $245 per lead vs $53",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "With the same 100 leads, his sequence made far more than the industry's $21 trial, so he could spend about five times more per lead.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Which means that my ability to spend is that I can spend $245 per lead. at max here, obviously I have other costs, et cetera, but I just want to make the math example simple compared to my competitor who could only spend $53 per lead. 5x. Not like 20% more or 50% more, but five times more."
+    }
+   ]
+  },
+  {
+   "name": "Same product, better money model",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Competitors selling the same product can be out-competed by a better money model, and a business may be able to earn 5 to 15 times what a peer earns.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so how was it that I could outcompete them so clearly? I had a better money model. And so right now there's probably a version of your business that can generate five, 10, 15 times more than somebody who's in identical space as you."
+    },
+    {
+     "ts": "18:00",
+     "text": "I couldn't ask someone to buy supplements two days after they bought, after they bought a membership. Why not? They're gonna buy them either way. Might as well buy them from you."
+    }
+   ]
+  },
+  {
+   "name": "Deliberate sequence of offers",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "The gym sequence chained a win-your-money-back attraction offer, a classic upsell, a rollover upsell and a pay-in-full discount.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So we had a win your money back as offer one, which is an attraction offer, which then rolled into a classic upsell, which is the supplement offer. You can't buy X without Y, which then rolled into a rollover upsell."
+    }
+   ]
+  },
+  {
+   "name": "Grand Slam Offer",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Without a differentiated offer you sell a commodity; a transformation lets you command a higher price, and offers come before leads and money models.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "I had to start there because if you don't have an offer to sell, there's nothing I can do."
+    },
+    {
+     "ts": "22:00",
+     "text": "You will sell a commodity. Memberships between two boot camps is the same thing. But if we have a transformation, now all of a sudden we have more stuff that's going to be more compelling and more differentiated, which will then allow us to command a higher price."
+    }
+   ]
+  },
+  {
+   "name": "Offers, leads, then money model as one system",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "The money model connects the offer and lead generation so advertising goes in one side and money comes out the other.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Well then the money model comes in is to connect all the dots, is it puts, it runs the water through the funnel, through the pipeline. And the idea is we put the advertising in on this side and money comes out the other side."
+    }
+   ]
+  },
+  {
+   "name": "Money model fits any business size",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Every business has a money model; the question is how good it is and how many components you use.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Well, it doesn't matter what industry or size you're in. A money model is core to every business. The question is just how good yours is and how many different components you've implemented so that you can maximize each of those objectives."
+    }
+   ]
+  },
+  {
+   "name": "Outspend competitors for attention",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "In the auction for a prospect's attention, whoever earns the most from that prospect can outspend everyone and effectively own the audience.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "In an auction of attention, the person who can outspend, let's say this one's the biggest, can have an ethical and legal monopoly of the attention of their prospect or their ideal avatar simply because of the economics of their business."
+    }
+   ]
+  },
+  {
+   "name": "Share your secrets",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Even when releasing his secrets feels risky, the more money he helps others make, the more he makes.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "But I've learned enough times that the more money I make other people, the more money I end up making."
+    }
+   ]
+  }
+ ]
+}

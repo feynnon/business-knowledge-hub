@@ -1,0 +1,54 @@
+{
+ "file": "behind-the-scenes-of-the-100m-leads-book-launch-official-trailer_cHXYi7MqP5c.md",
+ "video_id": "cHXYi7MqP5c",
+ "title": "Behind the Scenes of the $100M Leads Book Launch [OFFICIAL TRAILER]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "work-life-family",
+  "motivation-mindset"
+ ],
+ "one_line": "A 68-second teaser of the half-million-person book launch: heavy preparation, a mission to help one struggling reader, and tech failures at scale.",
+ "use_when": "Only as a short teaser; send people to the full launch behind-the-scenes episode instead.",
+ "ideas": [
+  {
+   "name": "Work ethic and volume",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "He put five times the work into the second book than the first, because the stakes of a big audience demand more preparation.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I put five times the amount of work in this book as I did compared to offers. I think offers is exceptional. I think this book is better."
+    }
+   ]
+  },
+  {
+   "name": "Write for the one person who needs it",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Picturing one struggling young reader who could change his life with the book is what pulls him through the hard work.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "There's a 17 year old who's gonna sleep with this book under his pillow to get out of his situation. You owe it to him."
+    }
+   ]
+  },
+  {
+   "name": "Scale breaks things you cannot test for",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "At half a million people, sheer click volume broke three systems at once on stage; the bad moment is what makes the event memorable.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Little did I know that as soon as I stepped on stage, like three massive tech issues break behind the scenes based on the sheer volume of clicks that were going at the same time. You gotta touch the bottom of the pool. That's what makes it memorable."
+    },
+    {
+     "ts": "00:00",
+     "text": "You know, you have half a million people. We'll have more than the city of Baltimore. So you could look in a skyscraper, look all the way around Baltimore and be like, more than everyone I can see with my eyes is registered for this event."
+    }
+   ]
+  }
+ ]
+}

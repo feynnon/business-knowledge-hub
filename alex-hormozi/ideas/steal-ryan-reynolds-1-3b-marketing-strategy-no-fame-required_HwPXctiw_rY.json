@@ -1,0 +1,495 @@
+{
+ "file": "steal-ryan-reynolds-1-3b-marketing-strategy-no-fame-required_HwPXctiw_rY.md",
+ "video_id": "HwPXctiw_rY",
+ "title": "STEAL Ryan Reynolds' $1.3B Marketing Strategy [NO FAME REQUIRED]",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "marketing-content",
+  "lead-generation",
+  "offers"
+ ],
+ "one_line": "Mint Mobile's ads, landing pages and emails show a repeatable structure: hook, value (more good, less bad), call to action, aimed at the right awareness level and wrapped in endless new reasons for the same winning offer.",
+ "use_when": "Someone is writing or reviewing paid ads, ad hooks, landing pages, sales pages or follow-up emails and wants a teardown of a working example.",
+ "ideas": [
+  {
+   "name": "Hook, value, call to action (ad structure)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Every ad has three parts: a hook that calls out the right person, the meat that delivers value, and a call to action or payoff at the end.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now every ad has has three parts to it. Right? You're gonna have the hook, which we covered right at the beginning, there's the meat of the ad, which is typically gonna be the value, and then at the end of the ad, there's usually gonna be either some sort of call to action or a payoff."
+    },
+    {
+     "ts": "30:00",
+     "text": "If we're thinking about this, we need them to think, oh, this is for me. That is the thought that you want someone to think or feel the moment they begin the ad, because then that means that you have paid, you've gotten them to pay attention."
+    }
+   ]
+  },
+  {
+   "name": "Us versus them positioning",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "An us-versus-them contrast works best for the underdog; the market leader should contrast against the alternative (doing nothing) instead of a rival.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So this is a clear setup for an us versus them strategy. All right, and so this strategy is best employed when you are not the market leader."
+    },
+    {
+     "ts": "02:00",
+     "text": "If you're number one, you don't want to do us versus them. If anything, if you want to use an us versus them structure, you would use us versus the alternative."
+    }
+   ]
+  },
+  {
+   "name": "Contrarian hook",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Opening by saying you do the opposite of the big players creates curiosity and contrast in the first seconds.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So right here, the hook is basically a contrarian hook. So there's a little bit of curiosity here because you're like, okay, well, one, you recognize Ryan Reynolds right off the bat"
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Ad value is more good stuff and less bad stuff: make benefits look big and costs small, using the value equation in reverse for the nightmare scenario.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So think about when you're thinking about value creation in an ad. There's at the most basic level, more good stuff, less bad stuff."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so the interest step is the best ads make benefits look as big as possible and the costs look as small as possible."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so from the benefits and cost perspective, what we're basically doing is a reverse value equation."
+    }
+   ]
+  },
+  {
+   "name": "Sell against the don't",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Most advertisers cover only the upside; also sell against the don't by showing the bad stuff and missing good stuff of not buying.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now, the thing that a lot of people don't do in their advertising is they don't cover what I call the don't, right? Which is like what's the negative side?"
+    },
+    {
+     "ts": "08:00",
+     "text": "Now on top of this, this is the real don't, this is the 201 version of ads, is that we say, okay, well, plus minus, so more bad stuff and less good stuff, right?"
+    }
+   ]
+  },
+  {
+   "name": "Levels of awareness: make the offer to the most aware",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Hooks depend on the awareness level of the audience; cold traffic needs curiosity, while a warm or most-aware audience just needs the offer.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so from an advertising perspective, Eugene Schwartz has something called the levels of awareness."
+    },
+    {
+     "ts": "14:00",
+     "text": "When you make your hooks for ads, you actually make your hooks depending on what part of this funnel you're actually finding people. And so the colder the traffic, the more different the ad will be."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so when you're targeting most aware consumers, you actually just make an offer. That's it."
+    }
+   ]
+  },
+  {
+   "name": "Buy X, get more free than you pay for",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "An offer structure where the free amount exceeds the paid amount (buy one get two) tends to convert better than a mirrored buy three get three.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "I would say that I found that by one get two or buy three get six. If you can contrast that you get more free than you pay for, it will typically convert better than a mirror structure."
+    }
+   ]
+  },
+  {
+   "name": "Copy long-running ads from the Ad Library",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Look up a competitor in the Facebook Ad Library and study the ads that have run the longest, since those are probably the profitable ones.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Well, the easy way to do it is just say which one of these ads has been running for a long time. And so the longer the ad's been running, the more likely that that ad has worked well."
+    }
+   ]
+  },
+  {
+   "name": "Retarget with the offer",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Retargeting reaches bottom-of-funnel people, so a plain offer recap works and the creative can stay the same, while top-of-funnel needs far more creative.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so basically, if you think about this levels of awareness that I was just talking about, retargeting ads are always going to be targeting people who are bottom of the funnel here, which is why it makes sense to retarget simply with the offer."
+    },
+    {
+     "ts": "18:00",
+     "text": "Whereas when you're hitting a mass market on a regular basis, everyone's seeing the ad, so you actually have to have far more creative top of funnel than you do bottom of funnel."
+    }
+   ]
+  },
+  {
+   "name": "Build the advertising machine with customer content (UGC)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Let customers create most of your ad creative through UGC so you only produce a small share yourself and can test endlessly.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Me, by and large, I tend to lean towards using UGC because it's like unlimited creative and you can just test it really easily."
+    },
+    {
+     "ts": "24:00",
+     "text": "That way you don't always have to generate 100% of your ads. You only have to generate 20% or 10% of your ads on a regular basis, and you let your community of customers generate the other 90."
+    }
+   ]
+  },
+  {
+   "name": "Same bundle, different wrapper",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Once an offer wins, keep it and only change the reason or occasion around it (holiday, birthday, season) to make it feel new.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so once you figure out what your offer is going to be, you then basically bundle it over and over and over again. And so same bundle, different wrapper."
+    },
+    {
+     "ts": "28:00",
+     "text": "And so you don't actually have to change the offer once the offer is winning. You just change the wrapper around the offer to make the offer feel new and different."
+    },
+    {
+     "ts": "28:00",
+     "text": "at the end of the day customers don't care what the reason is they care about the offer but the reason itself creates novelty"
+    }
+   ]
+  },
+  {
+   "name": "Don't brand in the negative",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Associations stick, so an ad spending its time on a disgusting analogy (chunky milk) ties your brand to that thing, and dropping your star hurt results.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "The way that branding works is that you don't actually brand in the negative."
+    },
+    {
+     "ts": "12:00",
+     "text": "that branding works, whether you like it or not, associations occur."
+    }
+   ]
+  },
+  {
+   "name": "Weave brand into direct response",
+   "kind": "principle",
+   "topic": "personal-brand",
+   "gist": "Ryan Reynolds' ads are direct response that also build his brand, with humor moving every beat forward.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "he does weave in direct response advertising, which is what this is, with what some people might consider branding."
+    },
+    {
+     "ts": "16:00",
+     "text": "it pretty much alternates humor moves the ad forward, humor moves the ad forward, humor moves the ad forward."
+    }
+   ]
+  },
+  {
+   "name": "Pull cash flow forward to afford acquisition",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Taking several months of payment up front lets a business fund the cost of acquiring the customer.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "what they're doing is pulling cash flow forward so they can afford to acquire the customer."
+    }
+   ]
+  },
+  {
+   "name": "Answer the biggest fear in the ad",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Name the customer's top fear (will the cheap service work?) directly in the ad, and read comments to find the objections prospects raise.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "And so he's hitting on the biggest fear that a customer is going to have."
+    },
+    {
+     "ts": "38:00",
+     "text": "If you want to know the things that you need to include in your ads in terms of what concerns prospects have, not customers, but prospects have, is actually just read the comments because people will tell you their objections for why they didn't sign up or why they what they don't like about your thing."
+    }
+   ]
+  },
+  {
+   "name": "Four pricing questions (Van Westendorp)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Ask four questions to find a price: too expensive to consider, too cheap to believe, expensive but acceptable, and a great deal.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So the four questions are, number one, what is a price that's so high that you wouldn't even consider buying it? The second question is the other extreme, which is what is a price that's so cheap you wouldn't believe that it would work, that it wouldn't actually function?"
+    }
+   ]
+  },
+  {
+   "name": "Make the price real with an everyday comparison",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Translate the price into something small the customer already spends on (two coffees a month) so it feels like a trivial cost.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And what's really clever about this is that they're just translating $15 into what the real cost is for somebody on an everyday expense that most people just don't really consider a real price or real actual cost."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so you'll see this in a lot of different companies, and I do think it's really clever advertising because I think it makes the price real for people."
+    }
+   ]
+  },
+  {
+   "name": "Mimic trending organic formats",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Copy the formats trending for creators so the ad looks native, because ads that don't look like ads convert better.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "something to consider if you are running ads is look at what organic formats are trending for creators."
+    },
+    {
+     "ts": "38:00",
+     "text": "and so the more it can look not like an ad then the better in general it'll convert"
+    }
+   ]
+  },
+  {
+   "name": "Restate the offer in different ways",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Restating the same offer in another frame ($45 until the end of winter instead of $15 a month) hits different audiences differently.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "So it's just a different way of restating it, which I think is worth doing because sometimes it just hits different for different audiences."
+    }
+   ]
+  },
+  {
+   "name": "Congruence between ad and landing page",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Landing pages must match what the ad promised; a mismatch is one of the easiest ways to lose conversions.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And one of the easiest ways to drop conversion is have someone click somewhere and then not get what they think they're getting."
+    }
+   ]
+  },
+  {
+   "name": "More than one call to action on a page",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Adding a second or third call-to-action button to a page usually raises conversion, until there are too many.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "if you only have one CTA on a site, if you add another, you will increase conversions. If you add a third, you'll also probably increase conversions."
+    }
+   ]
+  },
+  {
+   "name": "Scarcity and urgency",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Scarcity limits quantity and urgency limits time; they are separate levers, and Mint Mobile hammers urgency with countdowns and repeated deadlines.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "So big picture for those you don't know, scarcity is limiting quantity, urgency is limiting time. And so people talk about scarcity and urgency interchangeably and that's not how it actually works."
+    }
+   ]
+  },
+  {
+   "name": "Three-tier pricing: move the middle",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "With three tiers, don't split them evenly; price the middle option close to the top (or the bottom) to nudge buyers toward the tier you want.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "you almost never want the three tiers to be evenly split."
+    },
+    {
+     "ts": "44:00",
+     "text": "So if I want more people to take my 12-month offer, I will make my six month offer really close to the 12-month offer."
+    },
+    {
+     "ts": "48:00",
+     "text": "So what you're ultimately trying to do is maximize revenue per soda buyer."
+    }
+   ]
+  },
+  {
+   "name": "Add a step to sort traffic",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "When lots of traffic converts poorly, add an intermediate page or step: the friction filters for more qualified people.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "I can just tell you that it often does work when you have too much traffic going and not enough conversion, you add a step, you add friction, and then it sorts the right traffic."
+    }
+   ]
+  },
+  {
+   "name": "Above-the-fold structure: avatar, headline, subhead, bullets",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "A page's top section calls out the audience, then gives headline, subhead and three bullets, a timeless structure.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "you've got headline, subhead, and then three bullets, which is a really common structure that I talk about"
+    },
+    {
+     "ts": "50:00",
+     "text": "Like these are timeless advertising principles because they work."
+    }
+   ]
+  },
+  {
+   "name": "FAQ section on sales pages",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "An FAQ at the bottom resolves the leftover objections of a few percent of visitors; study Amazon pages for persuasion elements.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "So almost always Having an FAQ on a sales page will increase conversion."
+    },
+    {
+     "ts": "52:00",
+     "text": "And so if you, by the way, if you want a really great way to study like how to make sales pages, study Amazon."
+    }
+   ]
+  },
+  {
+   "name": "Email follow-up: one obstacle at a time",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "In a nurture sequence, handle one reason for not buying per email, ordered from most to least common concern.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "And instead of saying, here's 13 reasons, let's handle them all, you just hit one email at a time that hits each reason in order of prevalence, meaning the more common the concern is, the earlier on in the email sequence it should be."
+    }
+   ]
+  },
+  {
+   "name": "Email style by product type",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Visual emails suit physical or low-ticket products; complex or high-ticket services do better with plain text that looks like a real email.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "Pictures do really well with physical products and low-ticket items."
+    },
+    {
+     "ts": "54:00",
+     "text": "If you sell services or complex products or high-ticket products, oftentimes basically almost the exact opposite perspective of this, which is lots of text."
+    }
+   ]
+  },
+  {
+   "name": "Micro-steps before purchase",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Onboard people before they buy with small steps (like a coverage check) and personalize with cohorts, birthdays and anniversaries.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "Thinking about onboarding a customer before they're a customer is a great way to take people, get, get people to do those first steps."
+    },
+    {
+     "ts": "58:00",
+     "text": "having birthday and anniversary offers is just, it's wonderful reason why to extend personalized offers to people that will increase their specific urgency."
+    }
+   ]
+  },
+  {
+   "name": "Page load speed",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Test and shorten page load time, since each second saved lifts conversion.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "So if you haven't tested your page load speed, just do it and then most tools will tell you some of the things that images that need to be compressed so that you can decrease file size and ultimately load faster."
+    },
+    {
+     "ts": "60:00",
+     "text": "And so sometimes I've seen some of your pages, you have nine seconds, 13 seconds of load time."
+    }
+   ]
+  },
+  {
+   "name": "Side-by-side comparison for the underdog",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "If you compete on being the budget or underdog option, show a side-by-side with others; the top dog should not.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "I think if you are the underdog, then it's okay to do that. If you're the top dog, you don't show anybody else's."
+    },
+    {
+     "ts": "60:00",
+     "text": "But if you're make if you're if you're making a budget as your primary sales point, then using side by side makes sense because they can see the delta."
+    }
+   ]
+  },
+  {
+   "name": "Show how to cancel (risk reversal)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Showing prospects how to cancel before they buy reverses the risk and makes them more likely to buy.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "So believe it or not, if you actually just show someone how to cancel before they buy, sometimes they're just more likely to buy because they're like, oh, I understand how I can get out of this. It reverses the risk of the purchase."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "file": "if-you-re-not-unbelievably-rich-yet-this-is-why_h6y0nYVZgwE.md",
+ "video_id": "h6y0nYVZgwE",
+ "title": "If you're not unbelievably rich yet, this is why",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "productivity-focus",
+  "team-performance"
+ ],
+ "one_line": "A small business stalls because the owner isn't putting enough activity into advertising, conversion, price and retention, so spend four hours a day on the constraint, buy back your time, and fire the low performers.",
+ "use_when": "A small-business owner (especially local or service) asks why growth is stuck, what to work on first, how to diagnose the bottleneck, or why they won't fire a weak employee.",
+ "ideas": [
+  {
+   "name": "Get more customers or make them worth more",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Revenue grows only by more customers (traffic, conversion) or by making each worth more (price, churn).",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So if we think about what a business is, you get more customers or you make them worth more. It is the only way that you will make more money. Fundamentally, that is it."
+    },
+    {
+     "ts": "16:00",
+     "text": "If you need to make your customers worth more, the only thing you can do to make them worth more is you raise your prices, you decrease churn. That's what you have control over."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Walk the chain advertising, schedule/show/close, price, churn to find the single constraint, fix it, then move to the next.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "If you're getting all of that stuff, you've got lots of people and you're closing them all, but you're not making any money, you're mispriced. And if you're getting all of this and you have a high price, but everyone falls out the back door, you have to make your stuff better. And this is how you walk through it."
+    },
+    {
+     "ts": "32:00",
+     "text": "Because every business only has one constraint. And until you can deconstrain it, it will stay stuck. And then when you do that, it will grow until its next constraint. And that's how business works."
+    },
+    {
+     "ts": "32:00",
+     "text": "And so realistically, you have like a sticky note that has like three things on it that you're actually gonna do. Everything else, really great ideas, might not be what you need right now."
+    }
+   ]
+  },
+  {
+   "name": "Four hours a day on the constraint",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Spend the first four hours of every day on the biggest problem instead of firefighting; that block is the only thing that moves the business forward.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so there's probably a meta takeaway here, which is that whatever the big problem in my business is, that's what my first four hours every day are spent doing until I solve that problem. And then I change what that four hours is spent on."
+    },
+    {
+     "ts": "18:00",
+     "text": "The vast majority of people skip those four hours and go straight to firefighting all day. But the thing is is that if you look back on last month or two months or three months back, the only thing that you really will have to show for progress is what you did in those four hours."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so for each of these activities, I'll give you my rule of thumb, which is that it's four hours a day."
+    }
+   ]
+  },
+  {
+   "name": "Core Four (lead generation)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "People must know you exist, and the ways are outreach, content, paid ads or referral partners; most owners simply don't do enough of their main one.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Alright, step one, people have to know you exist. And so right now, part of some of your problems is that not enough people know that you exist."
+    },
+    {
+     "ts": "00:00",
+     "text": "So you can reach out to people that you know or don't know, you can make content, you can run ads, or realistically you can get an affiliate partner who does those things for you."
+    },
+    {
+     "ts": "06:00",
+     "text": "And for most small businesses, if you're under $100,000 a month, you just need to let people know that you exist."
+    }
+   ]
+  },
+  {
+   "name": "Advertising is how your business eats",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Spend the ad budget daily before anything else and treat making ads as a daily skill; you learn fixing delivery only once real customers arrive.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Because this is how you distribute your message. This is how people find out about your stuff. This is the input into the system that goes burr and then makes money."
+    },
+    {
+     "ts": "10:00",
+     "text": "Because you can spend all the time in the world trying to imagine how good your customer success you know is gonna be until you have like 20 new members and you're like, oh my god, everything's broken, I don't have any process for anything, and like I suck and my trainer was late and wow, what a terrible experience."
+    }
+   ]
+  },
+  {
+   "name": "Content for local businesses converts rather than acquires",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "For a local business, content mostly makes people who find you via ads, outreach or referral trust you; one piece a week is enough to look alive, more only if content is the primary channel.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I personally believe that for local businesses, the purpose of content is not to get customers, it is to convert a higher percentage of customers. Because most of the algorithms on these platforms are global."
+    },
+    {
+     "ts": "02:00",
+     "text": "So if you're currently making zero content, super lightlift, make some, like one a week, so you just look like you have a heartbeat online. Really high ROI for like one piece a week."
+    }
+   ]
+  },
+  {
+   "name": "Save winning ads and remake them",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Keep an album of ads you like, review your all-time best before making new ones, merge new elements in and re-run the winners.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "If I like an ad, I save it. I screenshot it, and I have an album that's all the ads that I like. Then, when I go to start making ads, which if it's you, you're gonna be doing this every day, I go back, I review my all-time greatest ads, and I like to drink them in."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so then I make a whole bunch of those and I take my winning ads and I just make them again. Like same words, same, I just do it again."
+    }
+   ]
+  },
+  {
+   "name": "Brand is built by say, others say, experience",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Brand comes from what you say, what others say and what customers experience; the product experience must deliver on the promise.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So brand can only be built in three ways. One is what you say. The second is what other people say. And the third is what people experience themselves."
+    },
+    {
+     "ts": "08:00",
+     "text": "and then you deliver it here and if you deliver based on the promise you make that reinforces the brand and then these people become these people and they say nice shit and that is how you build a brand in a local business that's it it's all about the delivery"
+    },
+    {
+     "ts": "08:00",
+     "text": "the amount of times that I heard, my gym's amazing, if people just came in to experience it, I'd be like, do you have customers? And they're like, yeah. And I'm like, and they're not getting you more customers? Not amazing."
+    }
+   ]
+  },
+  {
+   "name": "Rule of 100",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Outreach works as reliably as gravity; the problem is that most people don't do the work.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I'm going to say it again, but the rule of 100, it just it just works. It's consistent as gravity. It works. Problem is most people don't work. And so that's why they don't make money."
+    }
+   ]
+  },
+  {
+   "name": "Send business to get business (referral partners)",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "To get more referral partners, ask them, give gifts and above all send them business first.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "You ask them. You reach out to them, you give them gifts, you bribe them. Really? That's how it works. And you know how you bribe another business owner? You send them business. If you want someone to send you business, send them business first."
+    }
+   ]
+  },
+  {
+   "name": "Reverse engineer the goal into daily activities",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Measure how many activities produce one customer, then multiply to reach the goal and turn it into a daily quota.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "So if you make 30 posts, you get five customers, you can say for every six posts I get one customer. Okay, so I need to make more posts and I need better posts. And if you're like, okay, I want to get to 25 customers is my goal. This is the goal. Then I need to 25x this So I need to make 150, which means I need to do five a day."
+    },
+    {
+     "ts": "28:00",
+     "text": "This is literally what I do with the businesses that we buy. I just say, I just boil everything down to like, what do we do that makes us money? Not all the stuff after that. What do we do that makes us money?"
+    }
+   ]
+  },
+  {
+   "name": "Work ethic and volume",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "More volume makes you better through fast feedback, which is why the rich keep getting richer; the bar for winning is low.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And what's interesting is that when you do actually increase the volume that much, you also get better. So you actually get leverage on the time because your skill improves. If you do 100 shouts a day for a while, you get pretty good at it."
+    },
+    {
+     "ts": "30:00",
+     "text": "Like the amount that you work, the amount of volume you do. will directly feed into how good you are at it. And that's why the rich keep getting richer, is that they do more and by doing more, they get more from their more. They get better too."
+    },
+    {
+     "ts": "30:00",
+     "text": "no one makes money except for the guys who track their stuff, know their inputs, actually advertise, work their leads, price appropriately, and remind customers to actually use the gym. It's just that the bar for winning is not that high."
+    }
+   ]
+  },
+  {
+   "name": "Ignore competitors down the street",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Most local competitors don't advertise, are mispriced and break even, so what they do doesn't matter.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "Like the idea that any single person here gives a shit what the guy down the street is doing baffles me. It just doesn't matter at all."
+    }
+   ]
+  },
+  {
+   "name": "Fix the weak conversion step: schedule, show, close",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Track schedule, show and close rates and spend your four hours on whichever is below benchmark; practise sales by role play.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So you've got show rates, you've got schedule rates, and you've got close rates. So that's our conversion efficiency. And so whichever one of these is below benchmark is the one that you spend your hours on."
+    },
+    {
+     "ts": "18:00",
+     "text": "The way you practice sales is you role play. You do it with somebody else. Play with a friend. That's how it works. And you want fast feedback loops."
+    }
+   ]
+  },
+  {
+   "name": "Whoever asks the questions in the sale wins",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Don't make statements that can be opposed; ask questions, including asking what a prospect wants from the question they asked, to sidestep objections.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And The secret to making sure that you don't sound dumb in the sale is you make them sound dumb in the sale. And you do that by asking questions. So no one can oppose you, this is a little pro tip, no one can oppose you if you make no statements."
+    },
+    {
+     "ts": "20:00",
+     "text": "So whoever answers questions in the sale is the one who's losing. And so you can even address this with every single obstacle that you ever come in contact with."
+    },
+    {
+     "ts": "20:00",
+     "text": "there's always a way to sidestep objections by just asking what they're trying to get out of the question that they're asking you. And most of the time, they have no idea because you should know the answer to their question better than they do because you've had this conversation before."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "If you're full but not profitable you're mispriced; raise prices, tell customers, and deliver well.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "You're priced too low because at that price you will not make a profit. The amount of times that I had gym owners who were like, my gym's full and I'm not making money. And I was like, do you see a problem?"
+    },
+    {
+     "ts": "22:00",
+     "text": "And if you're already full, we just need to increase the price. You're mispriced, and that's okay."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Reduce churn with exit interviews that save half of leavers, regular pulse checks, attendance tracking, and heavy onboarding in the first 72 hours.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "You can save half of them by saying, oh, you're right, I didn't give you enough support. You should go into this higher thing. That's what actually gives you the support. You save half your customers."
+    },
+    {
+     "ts": "24:00",
+     "text": "You track attendance. When someone says that they're actually going to show up for a time, you make sure they show up. And if they don't show up, you say, hey, Marley, where were you? I missed you."
+    },
+    {
+     "ts": "24:00",
+     "text": "So when somebody comes in the door and you do sell them, the next 24 hours are absolutely crucial to making is setting all the expectations what their experience is going to be."
+    },
+    {
+     "ts": "24:00",
+     "text": "I promise you, you will get two, three, five more purchases from this person in terms of months by just making sure that they know when they're supposed to be there."
+    }
+   ]
+  },
+  {
+   "name": "Buy back your time (outsource human stuff)",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Pay about $1,500 a month for food, cleaning and laundry to recover 96 hours and spend them on the constraint; worth it if you earn over $15 an hour.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "You can get 96 hours a month back by paying 1500 bucks a month to get someone to make all your food for you, clean your house. and do your laundry."
+    },
+    {
+     "ts": "36:00",
+     "text": "You're at a point where you have to start valuing your time and being willing to trade dollars for time."
+    },
+    {
+     "ts": "38:00",
+     "text": "If you can make more than $15 an hour actively working, because that's what $1,500 divided by 96 is roughly, then it's worth it."
+    },
+    {
+     "ts": "40:00",
+     "text": "Because I was like, well, if I close a sale, that's $500, and that's all my Chipotle for like two weeks. And then I can not worry about food at all."
+    }
+   ]
+  },
+  {
+   "name": "Keep a to-don't list",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Speed comes from not spending time or mental energy on things you can buy your way out of.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "We just try not to spend time doing stuff that doesn't matter and trying to not spend time wasting mental energy on things that I can buy to replace."
+    }
+   ]
+  },
+  {
+   "name": "Don't ignore firefighting vs. real emergencies",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Most perceived emergencies aren't; the real emergency is not doing the growth work, and fires get put out or go away on their own.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so I say this to underline one point, which is that many of you become distracted by things that you perceive to be emergencies, but the real emergency is that you're not doing the shit you need to do to grow your business."
+    },
+    {
+     "ts": "18:00",
+     "text": "But what I can promise is that I don't remember any of the fires that I put out last month. The fires are going to happen and they will get put out."
+    }
+   ]
+  },
+  {
+   "name": "Go in to be the best student, not to prove it won't work",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Don't be the victim customer who buys help to prove it fails; aim to be the best student and out-execute the teacher.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "My goal of every time I get into anything that's education-based has always been to not be a success story, but to be the number one person they have ever had."
+    },
+    {
+     "ts": "44:00",
+     "text": "if you ever buy something with the intention of proving that it doesn't work shame on you it sucks what a terrible way to live like go into it try to be the person who gets so good that they that the the business asks you for advice"
+    }
+   ]
+  },
+  {
+   "name": "Discipline and consistency",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Toughness is doing the work you dislike (leads, follow-up, ads, sales practice), not the things you enjoy.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "But it doesn't make you tough because you like it. What makes you tough is doing shit you don't like. And right now you don't work your leads. You don't follow up with customers."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Higher standards bring better teams and better candidates; tolerating mediocre people makes the business mediocre.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "And so you need to raise your standards. And right now, I'll bet that the vast majority of the people that work in your business are mediocre. And that's why your gym's mediocre."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so the better, the higher my standards have become, the better my teams have become, the easier business has gotten, because solving the business problems aren't complicated."
+    }
+   ]
+  },
+  {
+   "name": "Fire the underperformer (get rid of Susan)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "A chronic underperformer won't turn around, repels good people, hurts customers and drains the owner; owners avoid the hard conversation and stay small.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "She's not gonna turn around. She's not gonna make your business better. What you see is her best behavior. Her best behavior. And the moment you FHIR her, you're gonna hear horror stories from all the customers."
+    },
+    {
+     "ts": "52:00",
+     "text": "And so Susan's cost isn't just the fact that she sucks at her job. She also repels anyone who's good. She also is bad with customers. And she drains the single most important resource from the most valuable employee in the business, which is you."
+    },
+    {
+     "ts": "56:00",
+     "text": "And so the reason the vast majority of business owners stay mediocre, stay small, is because they can't make the hard call."
+    },
+    {
+     "ts": "62:00",
+     "text": "Easy if you hate the guy, hard if you like the person. But like this is what being a grown-up is. It's like you gotta be able to have these hard conversations. You gotta be able to say, it's not working out."
+    }
+   ]
+  },
+  {
+   "name": "Reallocation of resources (time, money, energy)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Business is allocating time, money and energy; coaching a seven to a ten costs less than endlessly propping up a poor performer.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "And so when you're spending all this time on Susan, you could just take a seven and make them a 10. And it would take you less time."
+    }
+   ]
+  },
+  {
+   "name": "Work tomorrow's job and today's job (double time)",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Spend half the day on today's job and half on the next role up, which compounds into twice the speed.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "which is that I spend half my day working tomorrow's job and the other half of the day working my day job. And by thinking about my time this way, I can move on double time, I can move at twice the speed."
+    }
+   ]
+  },
+  {
+   "name": "Give praise when the plane lands on time",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Managers only speak up on failures; reinforce what's done right or people stop doing it.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "So one of the big problems with management overall is that it's basically if I don't say anything, you're doing great, and when you mess up, I hammer you. What you want to be able to do is give people a cookie when a plane lands on time, rather than only when plane crashes happen."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Scaling service chains requires an operator with a profit share, and the test is whether the business grows when you leave for six months.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "As a side note, I haven't seen anybody scale brick and mortar chain service businesses without having an operator that has a profit share. I'm just letting you guys know, this is what I've seen. It's usually 10 to 20%."
+    },
+    {
+     "ts": "58:00",
+     "text": "Get it so that you are bored out of your mind. for months on end and you keep hitting KPI, you keep growing, you keep becoming more profitable, if you can't leave the business for six months and it still grow, you are not ready"
+    }
+   ]
+  }
+ ]
+}

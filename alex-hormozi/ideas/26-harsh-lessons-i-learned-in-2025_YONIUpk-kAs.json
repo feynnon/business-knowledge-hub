@@ -1,0 +1,803 @@
+{
+ "file": "26-harsh-lessons-i-learned-in-2025_YONIUpk-kAs.md",
+ "video_id": "YONIUpk-kAs",
+ "title": "26 Harsh Lessons I Learned in 2025",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "motivation-mindset",
+  "scaling-growth",
+  "hiring"
+ ],
+ "one_line": "Hormozi's year-end lessons: fear and mental toughness, record-breaking work, contracts up front, doing more of what works, a simple offer, A-player teams with leaders who own revenue lines, and keeping the founder's will alive.",
+ "use_when": "Send someone here when they face fear of failure, a setback, a partnership without a contract, the urge to try something new instead of scaling what works, team or leader problems, or founder burnout.",
+ "ideas": [
+  {
+   "name": "Fear exists in the vague",
+   "kind": "tactic",
+   "topic": "confidence-fear",
+   "gist": "Write down in step-by-step detail what you fear will happen; spelled out, the fear shrinks because it only lives when it is hazy.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so if you're afraid to take the risk, write it down in excruciating detail where you're actually afraid of having happen. Like really step by step, what happens next when you fail? You'll often find it's not that bad when you spell it out because it only exists when it's hazy. not when it's crisp."
+    }
+   ]
+  },
+  {
+   "name": "Commit to the effort, not the outcome",
+   "kind": "principle",
+   "topic": "confidence-fear",
+   "gist": "Dare greatly: put full effort into what you control, stay detached from the result, and nobody faults you for aiming big.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Because people will take you as serious as you take yourself. And if you are serious about your goals and your commitment to those goals, people can visibly observe. There is no one that will fault you for daring greatly, period."
+    },
+    {
+     "ts": "04:00",
+     "text": "And I think that your commitment has to be to the effort that you're willing to put forth and completely divorced of the outcome."
+    }
+   ]
+  },
+  {
+   "name": "Mental toughness in four measurable parts",
+   "kind": "framework",
+   "topic": "resilience-setbacks",
+   "gist": "Mental toughness means taking longer to be changed by a bad event, changing less, rebounding faster, and rebounding above baseline.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The second one is that I feel like the longer that I've been in this game, the more I feel like mental toughness matters more than motivation."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so when someone says, hey, man, toughen up or get mentally tougher, now at least you have four variables that you can think of in your mind. I want to take longer for something to change the way I act. If it does change the way I act, I want it to change it as little as possible."
+    }
+   ]
+  },
+  {
+   "name": "Your power follows where you point blame",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Blaming others hands them control of your life; owning your own lack of resilience gives you something you can act on.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Your power follows the direction of where you point blame. So if you say, I'm this way because my mom didn't hug me enough, I'm this way because my dad didn't hug me enough, then guess who actually has complete control over your life?"
+    }
+   ]
+  },
+  {
+   "name": "Hard times build a stack of undeniable proof",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "How you act in hard times becomes evidence you can get through the next one; something you survived earlier was always harder.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And then it becomes the stack of undeniable proof that you're not just saying you are this way, you can prove that you are this way."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so no matter what you go through now as an adult, I always think to myself, there is something for sure that I went through when I was younger that was harder than this."
+    }
+   ]
+  },
+  {
+   "name": "Record-breaking outcomes take record-breaking work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Nobody had done the launch before, so it took work nobody had done; he prepared every word, slide and flow with obsessive repetition.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So the third thing that I wrote down for myself was record-breaking outcomes take record-breaking work."
+    },
+    {
+     "ts": "14:00",
+     "text": "And then as I was creating the slides, right, for for the webinar, I wrote out every single word first and then went through multiple passes of editing."
+    }
+   ]
+  },
+  {
+   "name": "Winning happens when no one is watching",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "No one sees or credits the work; you must cheer for yourself and tell yourself the story you'll one day tell.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so I think like, I like telling yourself in your mind the story that you're going to be able to someday tell when you're going through the rocky cutscene allows you to take the licks that you're going to take during that period where no one is watching. Because the winning always happens when you're alone."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so no one will ever know how hard you worked and no one will ever care. And so you have to create another game or another story that allows you to succeed even when no one else cares, which is why. you have to be the one who cheers for you when no one else is watching."
+    }
+   ]
+  },
+  {
+   "name": "Don't shoot too low",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Being the best in a small pond is a low bar; you only earn your own respect by aiming bigger and risking failure.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I think he said something to the degree of like the curse of the winner is not that he he aims too high and misses, but that he shoots too low and he achieves his goal, his goal."
+    },
+    {
+     "ts": "18:00",
+     "text": "I think that you can't have your own respect if you know that you left some in the tank, which is why going bigger and asking yourself, am I capable of this? is the only way that you can ever truly see."
+    }
+   ]
+  },
+  {
+   "name": "Support employees' personal lives",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "People without a supportive spouse at home pull their punches at work, so help staff's home front and tell hard workers when to rest.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The biggest one is if someone's spouse or a significant other is not a fan or supportive of the job or the work that they have, they will never achieve their potential."
+    },
+    {
+     "ts": "22:00",
+     "text": "And I will say that making sure that if you do have super hard workers in your team, hard workers will run themselves into the ground when the goal is big enough. And so they will usually look to you to see when to rest."
+    }
+   ]
+  },
+  {
+   "name": "High agency (think for yourself)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Don't take beliefs and identities off the shelf; ask what you want and whether a thing helps you get it.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "As silly as that may sound, you choose every single component of your life and you either choose to live it by default or live it deliberately."
+    },
+    {
+     "ts": "26:00",
+     "text": "asking yourself, what do I want? And does this thing help me get it? Are the questions that begin to lead down the path of agency."
+    },
+    {
+     "ts": "26:00",
+     "text": "You got here because you never questioned your decisions and just went with the flow. You went with what everyone else was doing, but everyone else is unhappy, mediocre, overweight, in debt, and divorced."
+    }
+   ]
+  },
+  {
+   "name": "Personal brand",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Build the brand bottom-up from your own reasoned beliefs and life experience, which makes it unique and defensible.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "You have to reason from that perspective. What do I want? Does this help me get it? And when you think that way, you'll actually be able to build a unique brand because no one will have the same exact life experience as you."
+    },
+    {
+     "ts": "28:00",
+     "text": "Because if you cannot explain why you believe what you believe, you believe what someone else told you to believe."
+    }
+   ]
+  },
+  {
+   "name": "Have the hard contract conversation up front",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Handshake deals with friends led to eight lawsuits; put partnership terms in writing while stakes are low.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "We didn't want to, we didn't want to mess up the friendship. It's like, bro, if you think you can't have a hard conversation when there's no money on the line, just just assume that you will be in a lawsuit for many years."
+    },
+    {
+     "ts": "32:00",
+     "text": "What happens if you don't want to be a partner with me anymore? What happens if I don't want to be a partner with you anymore? What happens if you die? What happens if I die?"
+    },
+    {
+     "ts": "34:00",
+     "text": "Those are my big takeaways is that know what level of friend you're with, make sure that you put everything in writing and you want to frontload the discomfort."
+    }
+   ]
+  },
+  {
+   "name": "Trust is earned by track record",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Trust in a business partner means they act consistently with their past behavior, so require a track record before handshake deals.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And so for me trust is believing that the person will act in ways that are that are similar to the way they have continued to act in the past, right?"
+    }
+   ]
+  },
+  {
+   "name": "Five levels of friends",
+   "kind": "framework",
+   "topic": "entrepreneurship",
+   "gist": "Friends range from only-the-past, to gossip, to ideas, to doing things, to making and losing money together; money shows who someone really is.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "The lowest level of friend is someone that you can only talk about the past with. Oh, the good times you used to have, oh, remember high school, past, right? The next level friend is someone you just talk about other people with."
+    },
+    {
+     "ts": "32:00",
+     "text": "The fourth level of friend is how you can somebody you can do stuff with. You can talk those ideas and actually execute."
+    }
+   ]
+  },
+  {
+   "name": "Know the rules of the game (legal compliance)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "As you grow you become a bigger target; learn the laws and re-read your contracts so lawsuits cost you less bandwidth.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Ignorance is not defense real. If you don't know a law exists, it does not exclude you from the consequences of it."
+    },
+    {
+     "ts": "36:00",
+     "text": "But you got to know the rules of the game that you're playing and the law as far as we're talking about business, those are the rules of the game."
+    }
+   ]
+  },
+  {
+   "name": "Model the rise, not the peak",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Don't copy what rich people do once rich (fly private); copy what got them there.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "Don't fly private to get rich. It's something that people do once they are rich, right? If you want to get tall, don't play basketball. It's just that tall people play basketball."
+    }
+   ]
+  },
+  {
+   "name": "Know when enough is enough",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "He has big goals but not a permanently moving goalpost; having hit his financial goals, he plans personal life first.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "I have always had bigger goals than most people, but I also feel like I know when enough is enough for me."
+    }
+   ]
+  },
+  {
+   "name": "At scale, judgment beats hours",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "At the top you're paid for the quality of your bets, so protect sleep, free time and perspective to make better decisions; the founder's time is the most valuable asset.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And when I observe the people who are going from, you know, a billion to 10 billion or 10 billion and beyond, you get past a point where you will be compensated for the quality of your judgment, not the quantity of your work."
+    },
+    {
+     "ts": "40:00",
+     "text": "And I believe that the time of the CEO or the time of the founder is the most valuable asset or resource in the business."
+    }
+   ]
+  },
+  {
+   "name": "What do I want to happen, and what increases the odds?",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Before reacting, ask what outcome you want and what raises its odds; the gut reaction (punish, yell) usually lowers them.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "Oftentimes your initial reaction to what you want to do is almost antithetical to what you want to occur and what increases the chances of that happening."
+    },
+    {
+     "ts": "44:00",
+     "text": "Hey, this employee is doing a bad job. I want to yell at them. What do I want to have happen? I want them to do a good job. Do I think yelling at them will increase the likelihood of that happening? No, I think they'll have more anxiety and they'll probably decrease their performance."
+    }
+   ]
+  },
+  {
+   "name": "Do nothing is the heavyweight champion",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Often the best response to a provocation is to do nothing and keep doing good work.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And so it has now taken on this inside joke of the heavyweight champion in the world, which is that there's all these different potential actions and the heavyweight champion in the world is do nothing. And that one almost always wins."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "A working business is a rare stack; new moves risk knocking it over, so do more of what works before better or new, and ask why you can't do more.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "And so if you think about your business as it currently stands, is there's many different ways to align these variables. Almost all of them are not profitable businesses. You happen to have one that actually works."
+    },
+    {
+     "ts": "50:00",
+     "text": "oftentimes the highest return question is Why can't I do more of the thing that's working?"
+    }
+   ]
+  },
+  {
+   "name": "One new thing a year",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Because new things drain resources, he allows himself one big new initiative per year (this year the book launch).",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "But I get one. And it's because I know what the tremendous drain of resource it is. One big thing. One new thing."
+    }
+   ]
+  },
+  {
+   "name": "Don't fix problems that haven't happened",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Owners wreck working businesses over imagined future problems; real problems give warning and you'll adapt as before.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "In fact, I would say many business owners will destroy their businesses in reality for problems that they have manufactured artificially, problems that have not even yet occurred because they are afraid of them happening."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The real risk is spending time on the second, third and fourth best moves instead of the hardest, most valuable problem; remove distractions to solve it.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "The real risk to your business is the second, third, and fourth most profitable things that you could do rather than the most valuable thing that you can do."
+    }
+   ]
+  },
+  {
+   "name": "Give the solution time (finish the bridge)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The correct fix can feel worse for months; don't switch course before it bears fruit, and accept the painful, slow order-of-magnitude changes.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "Because sometimes the most productive thing you can do in the business is give time time. Let the solution actually work."
+    },
+    {
+     "ts": "52:00",
+     "text": "Six months into that, the culture is worse and we haven't turned the whole leadership team. Was it the wrong course of action? No. Should we change course? No."
+    },
+    {
+     "ts": "54:00",
+     "text": "And so I think you have to be willing to stomach that period of time or you will never be able to do the real solutions that are really going to move the needle because most business owners will do the second, third, fourth thing, the incremental improvements rather than the order of magnitude changes that typically take order of magnitudes in terms of time and effort."
+    }
+   ]
+  },
+  {
+   "name": "Turning all 11 directors at Gym Launch",
+   "kind": "story",
+   "topic": "leadership",
+   "gist": "Directors weren't competent, so over 12 months they replaced all 11, which hurt morale and culture before it helped.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "And so over the next 12 months, we had to turn 11 out of 11 directors. Very painful."
+    }
+   ]
+  },
+  {
+   "name": "Third marshmallow fallacy (know when to reap)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "After learning to delay gratification, learn when to reap: invest forever and consume nothing is also wrong, and it's okay to just make money.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "Once you have learned to delay gratification, you then have to learn the even harder task of the appropriate time to accept gratification."
+    },
+    {
+     "ts": "56:00",
+     "text": "But that guy giving me that cash every single month, even though it was not scalable, it was not something that I could sell someday, that money paid for me to eat."
+    },
+    {
+     "ts": "58:00",
+     "text": "And I was like, okay, why did you build this brand to begin with? He said, well, I wanted to make money. And I said, okay, how do you expect to make money if you never ask for it?"
+    }
+   ]
+  },
+  {
+   "name": "Clear beats clever",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Tiny percentages see and act on your message, so be as simple and clear as possible.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "And I would say that the longer I've been in business, the more I I emphasize clarity over cleverness. I take, I emphasize simplicity over complexity."
+    },
+    {
+     "ts": "60:00",
+     "text": "If I if I have 100 people who register for something, less than half will show up. If I have a thousand people who find out of something on an ad. Less than 2% of them will even click."
+    }
+   ]
+  },
+  {
+   "name": "One big idea with ten reasons",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Instead of selling ten things, sell one thing and give ten reasons for it; a friend's simplified campaign converted best ever.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "I think instead of having 10 things you're selling, I think you should have one thing and give 10 reasons for it."
+    }
+   ]
+  },
+  {
+   "name": "Grand Slam Offer",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "The offer still matters more than everything; a three-books-for-shipping funnel beat all his past metrics, and the pitch should be stating the offer and pointing to how to pay.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "Like, how do you make an offer so good people feel stupid saying no? It's in the fucking subheadline, right?"
+    },
+    {
+     "ts": "64:00",
+     "text": "But there's nothing that you can do that can make your business have a have a bigger step change in your business's revenue and profit than really making the offer better."
+    },
+    {
+     "ts": "66:00",
+     "text": "you should be able to make the pitch by just stating the offer and shutting the fuck up and pointing to how to pay and people should buy."
+    }
+   ]
+  },
+  {
+   "name": "Bonuses",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Each bonus should be worth more than the whole product, because buyers are single-issue and need one key reason.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "Each bonus should be worth more than the entire value of the thing you sell. I believe that most buyers are single issue buyers, like single issue voters, is that they keep listening until they have that one light, that one key, that one unlock, that one reason why that say that was worth it."
+    }
+   ]
+  },
+  {
+   "name": "The offer should be textable",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "If you can't state the essence of the offer in one short text message the buyer could answer 'I'm in', it's too long or not good enough.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "I like to use this as my kind of my like razor for making a good offer, is that the offer should be textable. Can I text to someone and then then say, yeah, I'm in?"
+    }
+   ]
+  },
+  {
+   "name": "Creative volume and hyper-personalization",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Thousands of ad creatives, AI-driven personalization at scale, and a machine where customers produce creative that brings more customers.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "And the way that advertising is moving in general, it's going to be about hyper-personalization. So with AI, you can create way more permutations much faster."
+    },
+    {
+     "ts": "66:00",
+     "text": "And what's more important is you need to be able to create the machine that consistently self proliferates the creative. So it's like, how do I get the customers to make creative that gets us more customers that make more creative?"
+    }
+   ]
+  },
+  {
+   "name": "Side quests that feed the main quest",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "A restless founder of a big business needs side projects (his books) that never drain resources from the main business.",
+   "quotes": [
+    {
+     "ts": "68:00",
+     "text": "Sometimes you have to find things for yourself to keep distracted, to not break your main business."
+    },
+    {
+     "ts": "68:00",
+     "text": "The side quest only helps if it allows the main quest to succeed even more, not if it distracts from the main quest or pulls any resources from it."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Entrepreneurship is a steady relinquishing of control; hard workers try to outwork problems, so he now applies 'if it requires me, it doesn't work' and scales himself to zero.",
+   "quotes": [
+    {
+     "ts": "68:00",
+     "text": "And so I believe that the, the, the spiritual path of entrepreneurship is a consistent relinquishing of control."
+    },
+    {
+     "ts": "70:00",
+     "text": "And so hardworking people, and this is what's really interesting about this, hardworking people have a hard time coming up with non-hardworking solutions."
+    },
+    {
+     "ts": "70:00",
+     "text": "Like we have to scale me down to zero so we can scale it up to infinity. Otherwise, I will always be the limiter."
+    }
+   ]
+  },
+  {
+   "name": "At equilibrium, increase supply before demand",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "When supply and demand are both fixed, hire capacity first; pushing demand costs reputation, and four hires 90 days earlier made the book launch possible.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "When you're at equilibrium, whatever your next step is, you're going to have to bear a cost. And the cost will either be your reputation or your profit. And so if I increase demand, the cost of that increase will be my reputation because my team will probably not be able to deliver at the same quality they otherwise would have because they are overextended."
+    },
+    {
+     "ts": "72:00",
+     "text": "And then we're able to do it in August because 90 days prior, we hired four directors and leaders in the business, which expanded the capacity of the business so that we could do the launch."
+    }
+   ]
+  },
+  {
+   "name": "Return on talent",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Talent is the best ROI: a specialist who adds $700k gross profit justifies a large recruiter fee, and growth is about assembling talent.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "if I had an investment that I said would cash flow $700,000 a year, what would you be willing to pay one time to buy into that investment?"
+    },
+    {
+     "ts": "76:00",
+     "text": "And so I still to this day believe that especially in the age of AI, where every star employee who can use technology gets even more leverage, the return on talent is is even better than it's ever been."
+    },
+    {
+     "ts": "76:00",
+     "text": "And so fundamentally, the the bigger the business gets, the more it's about assembling the talent that then builds the business than it is about building the business."
+    }
+   ]
+  },
+  {
+   "name": "Excellence attracts excellence",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Growth is limited by your ability to learn; to attract A-players you have to be a deeper A-player yourself.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "And your rate of business growth will be limited by your ability to learn because no one will come work for you who is better than you."
+    },
+    {
+     "ts": "78:00",
+     "text": "And so excellence attracts excellence. And so if you want more a players, you need to become an even deeper a player."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "B-players drag A-players down, so removing the sixes lifts the eights to nines; fewer, better people outperform a bigger team.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "If you had five eights and five sixes on a team, What really happens is that the sixes pull down the eights and now you just have a bunch of six sevens. Anyways, the smart move is to FHIR all five sixes and what happens is your eights become nines and you never needed the sixes to begin with."
+    },
+    {
+     "ts": "78:00",
+     "text": "we ended up cutting, I think, from 14 to 6. And those six guys closed more deals than the 14."
+    }
+   ]
+  },
+  {
+   "name": "Spot an A-player within 14 days",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Character and work ethic show up immediately, so cut tolerance for non-A players instead of giving them endless chances.",
+   "quotes": [
+    {
+     "ts": "80:00",
+     "text": "I have yet to find an A player that I don't immediately know is an A player within the first 14 days. It just hasn't happened."
+    }
+   ]
+  },
+  {
+   "name": "Money attracts talent, culture keeps talent",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Pay enough to get A-players in the door, but winning culture and immediate non-financial reinforcement are what keep and drive them.",
+   "quotes": [
+    {
+     "ts": "82:00",
+     "text": "You need to be able to pay enough that a players will will ride the ride, right? You must be this tall to ride this ride. But whether they'll want to keep riding the ride will depend on how good the ride is, right?"
+    },
+    {
+     "ts": "84:00",
+     "text": "Money is what will get them in the door, but winning is what keeps them there."
+    }
+   ]
+  },
+  {
+   "name": "Latency beats intensity",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Behavior is reinforced by how quickly the reward comes, so build real-time, non-financial reinforcers into the business.",
+   "quotes": [
+    {
+     "ts": "82:00",
+     "text": "So if we think about how behavior works, behavior is reinforced in the moment. Latency beats intensity every day and twice on Sunday."
+    }
+   ]
+  },
+  {
+   "name": "A business of businesses (decentralize)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "To go from hundreds of millions to a billion, run a team of teams with independent revenue lines each owning its own P&L, not a centralized shared-resource company.",
+   "quotes": [
+    {
+     "ts": "84:00",
+     "text": "I do not like centralization. I want, I want independent leaders who own their own PLs so that they can stay completely focused on making that thing win."
+    },
+    {
+     "ts": "84:00",
+     "text": "this is the big unlock, is that you have to think a business of businesses. You have to think a team of teams."
+    }
+   ]
+  },
+  {
+   "name": "Leaders who own a revenue line",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Pick exceptional leaders, incentivize them on the bottom line, and get out of their way; if they need you to drive revenue, they are not the driver.",
+   "quotes": [
+    {
+     "ts": "86:00",
+     "text": "You need leaders who can, who can drive the revenue lines and are incentivized on bottom line. And if they need you, They don't deserve the incentive. If they need you to drive the revenue, then they are not the driver. You are still the driver."
+    }
+   ]
+  },
+  {
+   "name": "Hire people who could do it on their own",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Your business is the sum of its players' skill, so hire those who could run it alone and give them uncapped earning capacity.",
+   "quotes": [
+    {
+     "ts": "88:00",
+     "text": "And so it's almost like the aggregate of the, the aggregate revenue in the business is the added up potential of all the skill of all the players within it."
+    },
+    {
+     "ts": "88:00",
+     "text": "And so that's that's kind of the thinking process is like if none of the people that you have could go do it on their own, then you probably don't have good enough people."
+    },
+    {
+     "ts": "88:00",
+     "text": "But what's more key is that someone has unlimited earning capacity. And I think that's the key. That's how you can get the A players."
+    }
+   ]
+  },
+  {
+   "name": "Executive assistant: speed and intelligence",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "After 12 failed EAs, he found one by screening for 60-second response speed and high general intelligence, while keeping time-allocation decisions himself.",
+   "quotes": [
+    {
+     "ts": "90:00",
+     "text": "I needed someone who will always respond to me within 60 seconds, no matter when I message. And I will go for hours and hours and hours with nothing. And then the moment I message you, I need full resources, full attention, because in that moment, you are my constraint."
+    },
+    {
+     "ts": "92:00",
+     "text": "And so I'm sharing this so that for those of you who are like, man, I really need an executive assistant, pay more than you expect. Look for someone who's more intelligent and say speed is non-negotiable and have them watch the maker-manager video because I think that will give a huge amount of context to how you work your life."
+    }
+   ]
+  },
+  {
+   "name": "The leader is always the problem",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "When a function underperforms, look at its leader first; a mediocre leader makes a mediocre team, a great leader can turn one around.",
+   "quotes": [
+    {
+     "ts": "92:00",
+     "text": "The leader is always the problem. Not sometimes. The leader is always the problem. So if a function is mediocre, it's because the leader is mediocre, period, full stop, no questions."
+    },
+    {
+     "ts": "94:00",
+     "text": "So I I think I spent too much time early on in my career trying to find pinpoint problems. Straight up, there's a problem with a function, leader's the issue. Just solves it."
+    }
+   ]
+  },
+  {
+   "name": "Personal brand",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "In an AI world where content and services commoditize, your brand is who and what you associate with; demonstrate a rare skill relentlessly.",
+   "quotes": [
+    {
+     "ts": "96:00",
+     "text": "So branding, the act of it is who and what you associate with. That is what will matter."
+    },
+    {
+     "ts": "96:00",
+     "text": "What's something that very few people can do in your market that you can demonstrate better than anyone else? Do that. Do as much of it as you possibly can. Do it until your eyes bleed because the market won't even know you exist by the time you're getting tired of it."
+    }
+   ]
+  },
+  {
+   "name": "Give away the secrets, sell the implementation",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "People don't want to do the work or do it alone, so teach freely and sell doing it for them.",
+   "quotes": [
+    {
+     "ts": "96:00",
+     "text": "And so this is just the, the, the most to the point version of this that I can give you, which is, as always, give away the secrets, sell the implementation. People do not want to do the work for whatever it is that you're showing."
+    }
+   ]
+  },
+  {
+   "name": "Brands must be constantly reinforced",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Most of his audience didn't know about the launch; you must keep defending the title with bigger moves because holding the top is harder than climbing.",
+   "quotes": [
+    {
+     "ts": "98:00",
+     "text": "Something is only a big deal if you make it one. No one knew about the launch. No one."
+    },
+    {
+     "ts": "98:00",
+     "text": "It's like, no, man, holding the top's way harder than climbing. Right. And there's always levels to the game."
+    }
+   ]
+  },
+  {
+   "name": "The founder runs out of will, not money",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Businesses die when the founder stops wanting to do them; you need a purpose outside yourself, and plateaus and shrinking are the most painful stages.",
+   "quotes": [
+    {
+     "ts": "98:00",
+     "text": "Next one, the greatest risk to the business is that you don't feel like doing it anymore."
+    },
+    {
+     "ts": "100:00",
+     "text": "The plateaus, people can just stay in them for years because It's just like not painful enough to quit, but still very painful."
+    },
+    {
+     "ts": "100:00",
+     "text": "Having something, and I think that the most powerful thing that has helped me is having something outside of yourself that the business acts as a vehicle that you drive towards."
+    },
+    {
+     "ts": "102:00",
+     "text": "once you make all the money that you want to make you have to have another reason to do it."
+    }
+   ]
+  }
+ ]
+}

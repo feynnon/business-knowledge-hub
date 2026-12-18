@@ -1,0 +1,114 @@
+{
+ "file": "the-new-way-of-making-content-in-the-age-of-ai_XsWSvz-aewA.md",
+ "video_id": "XsWSvz-aewA",
+ "title": "The New Way of Making Content In The Age of AI",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "marketing-content",
+  "entrepreneurship"
+ ],
+ "one_line": "AI disrupts low-risk content first, so build a personal brand on proof and live demonstration, captured as a by-product of delivering to customers.",
+ "use_when": "Someone wants to build a personal brand or create content in the age of AI, or worries AI will replace their content or credibility.",
+ "ideas": [
+  {
+   "name": "Creator risk continuum",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Content ranges from entertainers (low risk) through B2C educators and prosumer advice to B2B creators (high risk), and AI will disrupt the lowest-risk end first.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so I think the big thing that has to be understood in AI is that AI will not equally disrupt all creators."
+    },
+    {
+     "ts": "10:00",
+     "text": "AI is going to disrupt disproportionately the lowest risk to the higher risk people in that order."
+    }
+   ]
+  },
+  {
+   "name": "Proof lowers the audience's risk",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "People treat proof and demonstration as a signal that reduces their own risk, so the creator with real credibility wins even when the information is identical.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Well, we take it as a signal to decrease our own personal risk."
+    },
+    {
+     "ts": "06:00",
+     "text": "But assuming the information was literally identical, the person who has the most credibility wins, and not just by a little bit, by a lot of it."
+    }
+   ]
+  },
+  {
+   "name": "Demonstrate in real time",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "To compete with AI, provide proof and demonstration at scale in real time, which is incredibly difficult to fake.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Well, it's going to come down to how can I do demonstration at scale? How can I provide proof at scale in real time?"
+    },
+    {
+     "ts": "08:00",
+     "text": "But demonstrating in real time is something that is incredibly difficult to fake."
+    }
+   ]
+  },
+  {
+   "name": "Mine your meetings for stories",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Transcribe your meetings and ask AI for the interesting moments, so you tell real examples rather than made-up stories.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So it's like you look at your calendar, you look at all your meetings, you put a plug-in for each of the meetings because you do them virtually, so you transcribe them, then you say, hey, AI, tell me the interesting moments from these meetings, and then you can talk about them."
+    }
+   ]
+  },
+  {
+   "name": "Self-licking ice cream cone (bake proof into delivery)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Engineer your service motion so delivering to customers generates marketing, which brings more customers, in a loop.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "that is a self-licking ice cream cone. And you want to install it in every business you have."
+    }
+   ]
+  },
+  {
+   "name": "Do free work and document it",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "If you have few customers, do audits or work for free and document it, which creates proof and a marketing motion at the same time.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "start doing these these audits for people for free and document them that's the trade hey let me do a f a whole bunch of work for free i'll document it and i'll just give it away who says no to that"
+    }
+   ]
+  },
+  {
+   "name": "Capture content instead of making it",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Document while delivering what you already enjoy (Q&As, events, calls), so volume of content costs no extra time.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I'm usually not making content, we're just capturing it, right? That's what allows me to do so much more volume."
+    },
+    {
+     "ts": "12:00",
+     "text": "Proof is both the third party, these things have happened. That's the big exits, the revenue, all that, like headcount, whatever. I have this many companies. And then there's the demonstration side of it, which is can I see this person use their expertise in real life?"
+    }
+   ]
+  }
+ ]
+}

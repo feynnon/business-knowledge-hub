@@ -1,0 +1,443 @@
+{
+ "file": "building-a-3-000-000-business-for-a-stranger-in-57-mins_n6SHLmKcY0E.md",
+ "video_id": "n6SHLmKcY0E",
+ "title": "Building a $3,000,000 Business for a Stranger in 57 Mins",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "offers",
+  "lead-generation",
+  "sales"
+ ],
+ "one_line": "A live teardown of a cocktail consultancy: fix the ad call-out, add a lead magnet, sell a small fast win first, then upsell into the big offer and fix churn.",
+ "use_when": "Someone sells a high-ticket service to cold traffic, has a high CAC or weak funnel, or needs to restructure an offer into a front-end win plus upsell and continuity.",
+ "ideas": [
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Businesses get stuck in predictable patterns, so a 10-stage roadmap tells an owner where they are and what to fix next.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Businesses behave in patterns. We broke out after studying our portfolio companies, seeing where they got stuck and how we broke through and put in at 10 stages."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Go upmarket to bigger customers who think like a business instead of passion-project owners, who resist obvious good decisions.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So I have an inkling that Ben needs to go upmarket. Restaurants that make over a certain amount of money, they're going to think about like a business, not just like their passion project. Passion project business owners are kind of tough to deal with when you come from a business perspective."
+    }
+   ]
+  },
+  {
+   "name": "Low upsell rate signals an offer problem",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "If only about 20 percent move from the core offer to the upsell, the offer or how the offers fit together is likely broken.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "When I hear, you know, barely 20%, that's an indication for me that there's probably an offer issue on the back end, maybe even the front end, or a combination of the both of how they work together."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "A CAC near $12,000 with LTV to CAC of 1.7 to 1 shows an offer mismatch or a bad sales process; the target CAC for this customer is a fraction of that.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So there's definitely an offer mismatch between what is being advertised and what they're selling if CAC is so high, or they just have atrocious sales processes."
+    },
+    {
+     "ts": "04:00",
+     "text": "Let's do the the quick recap of all the numbers you got so far. 2024 revenue 1.1 million profit 123,000 or CAC 11,800, very high, LTV to CAC of 1.7 to 1."
+    }
+   ]
+  },
+  {
+   "name": "Grand Slam Offer",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "The offer touches advertising, conversion, pricing and delivery, so a bad offer ruins everything and a Grand Slam Offer produces outsized profit.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And the offer is a strategic thing that you do in that it affects the entire business. If you change your offer, it changes the advertising, it changes conversion process, it changes your pricing, it changes your deliverables, so it changes everything."
+    },
+    {
+     "ts": "26:00",
+     "text": "No offer, no business, no life. Bad offer, negative profit, no business, miserable life. Decent offer, no profit, stagnating business, stagnating life."
+    },
+    {
+     "ts": "26:00",
+     "text": "Good offer, some profit, okay business, okay life. And then what we want to build is a grand slam offer, fantastic profit, insane business, and freedom."
+    }
+   ]
+  },
+  {
+   "name": "Ad call-out (name the avatar in the first line)",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Compress your ideal customer into one opening line so the right people notice the ad; that single step does most of the work of advertising.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So we have to get the right people to notice the ad. And it is by far the most important. And so I'm trying to compress the things that he's looking for in his ideal avatar into just one line."
+    },
+    {
+     "ts": "10:00",
+     "text": "And once I do that, 80% of the work of advertising is actually done, as crazy as that sounds."
+    }
+   ]
+  },
+  {
+   "name": "Pain-based hooks (what-who-when)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Describe the prospect's pain more precisely than they can themselves and they will trust you can solve it; the what-who-when framework turns the value equation into many copy angles.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Now, once we get a little further into the copy, I like using the what-who-when framework."
+    },
+    {
+     "ts": "12:00",
+     "text": "All of a sudden like, God, this guy knows exactly where I'm at. And now I'm far more likely to take the next step."
+    }
+   ]
+  },
+  {
+   "name": "Describe success in varied ways for different drivers",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Different people are motivated by profit, recognition or being cool, so show the experience of success in many ways to attract varied qualified buyers.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "We want to describe what it's like, the experience of success in as many varied ways as possible to attract the most varied avatars as long as they meet our requisites."
+    }
+   ]
+  },
+  {
+   "name": "Sell moments, not features",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Write copy as the concrete moments a customer experiences, since abstract process words take mental effort and make people drop off.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "I like to speak in terms of moments because people don't really like they have to translate or unpack a word of like a process or some specific improvement. It just takes mental effort."
+    },
+    {
+     "ts": "42:00",
+     "text": "I want to pre-digest the food, I want to pre-digest the pain and explain the moments that they probably recently experienced that will then make them believe that I have complete context on their problem and therefore a high likelihood to be able to solve it."
+    }
+   ]
+  },
+  {
+   "name": "Lead magnet",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "A lead magnet moves cold prospects from low trust to high trust by revealing a problem, sampling a solution, or giving one step of a multi-step process.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "What we want to do ideally with a lead magnet is demonstrate authority and expertise with something that they didn't know that they should know. Right. Because either you reveal a problem, you give a sample of a solution, or you give a one-step of a multi-step process. Those are the three types of lead magnets you can give."
+    },
+    {
+     "ts": "14:00",
+     "text": "He's trying to go from low trust straight to a sale, right? And in that scenario, he might sell a couple people, which he is."
+    }
+   ]
+  },
+  {
+   "name": "Test all the way through to LTV",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Judge tests by downstream sales and lifetime value, not just opt-ins or upfront volume, because a higher price can convert equally and attract better buyers.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So if we were to just test 97 versus 47, you might think, okay, well, maybe, you know, just from the front end, $97 in the test that we've run. Actually, it converted almost the exact same amount, but it was twice the money."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so this is why we test all the way through LTV, not just which one gets more opt-ins or which one gets more sales in terms of volume up front."
+    }
+   ]
+  },
+  {
+   "name": "Landing page above the fold (no logo on cold traffic)",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Cold visitors don't know your brand, so the top of the page should hold a clear reason to move forward, a subheadline that handles the main doubt, and no logo or branding.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Nix it. Doesn't matter. No one knows who you are yet. They're coming from cold ads and like this isn't the branding opportunity."
+    },
+    {
+     "ts": "44:00",
+     "text": "And so then the headline itself, it's like we want it to be some sort of very clear like reason for them to move forward. And then I usually have subheadlines that clarify or add context to the headline."
+    }
+   ]
+  },
+  {
+   "name": "Walk through your own funnel regularly",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Many owners never click through their own funnel; repeated opt-ins and slow loads are bad friction that goes unnoticed while traffic is running.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "This is a really classic business owner mistake, which is that a lot of business owners haven't even gone through their own sales process. They set it up two years ago and they haven't like gone through it."
+    }
+   ]
+  },
+  {
+   "name": "Friction sweet spot (the bigger the plane, the longer the runway)",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Add good friction like qualification, remove bad friction like repeat forms; the more expensive the offer, the more friction it needs.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Good friction is you add qualifications, you make sure the right people are coming in, the bad people are going out. But this friction of just having people like repeat opting in for stuff or like very slow load times, that's bad friction that gets both good and bad people to stop opting in."
+    },
+    {
+     "ts": "20:00",
+     "text": "And in general, the more expensive the product or service, the more friction you'll generally need to add. And so my little moniker for this is the bigger the plane, the longer the runway in order to get it to take off."
+    }
+   ]
+  },
+  {
+   "name": "Pre-sell with video before the sales call",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Put the repeated pitch and visuals into an automated video watched before the call so the conversation can focus on the prospect's decision.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "I'm a huge advocate of having videos or kind of sales materials prior to a human intervention."
+    },
+    {
+     "ts": "22:00",
+     "text": "I would rather have the perfect pitch delivered every time in an automated format and then one the have the customization be what the conversation is after the fact to get them to decide to buy or not."
+    },
+    {
+     "ts": "24:00",
+     "text": "Think about all the things that people present with on the call early that are their biggest concerns. Okay. That's what you put there."
+    }
+   ]
+  },
+  {
+   "name": "Attraction offer",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Don't sell a $30,000 service cold; sell a fast, easy, profitable $5,000-6,000 win first that turns prospects into customers, then upsell into the big offer.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "The problem is how he's selling it and when he's selling it. The right offer at the wrong time is still the wrong offer. That's the problem he has."
+    },
+    {
+     "ts": "26:00",
+     "text": "Rather than try and go for that, I'd rather go for a much easier sale that with that first product or service we can give them the information so that now our entire business is about upselling customers into our $30,000, $60,000, $90,000 thing rather than spending six phone calls to close somebody on a $30,000 thing and having people drop off at each of those steps."
+    },
+    {
+     "ts": "28:00",
+     "text": "But it's built in purposefully just to get the quick sale, transition from prospect to customer, one call close, not three call closes, which I'm sure you're having to do right now just to close right."
+    },
+    {
+     "ts": "30:00",
+     "text": "And the reason I want this one is because this is fast and easy, which I like selling those things first. You have to do this in order to do this, so you might as well sell this first."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A front-end offer exists mainly to pull cash forward and shorten the payback period, and cold traffic needs a lower bar to take the first small jump.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "The idea of sometimes having a front-end and backend offer is mostly just to pull cash forward, offset the, the cash, the, the cash outlay, which is another way of saying decrease the payback period or increase the cash conversion cycle."
+    },
+    {
+     "ts": "34:00",
+     "text": "But since he's almost entirely based on cold traffic ads, we have to lower the bar to get people to just take that small jump so that he can then prove himself to then take the big jump."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Sell step one of a multi-step process and credit its price toward the next, bigger step, seeding the plan up front.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I would probably end up doing a rollover upsell. So we're selling step one of a multi-step process. That's what this is. And I would seed that up front."
+    }
+   ]
+  },
+  {
+   "name": "Spread the discount over the commitment",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Credit an upsell discount across several payments instead of the first one so customers can't take an easy yes and cancel.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "I prefer spreading discounts because I don't want an easy yes and then go from 4K to 9K and then them say, oh, actually, I'll just get the quarter and then I'll cancel. I'd rather spread the discount out and get the commitment over the long term."
+    }
+   ]
+  },
+  {
+   "name": "Never ask for money you haven't made them",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Make the customer money with the first offer so the next, pricier offer costs a fraction of the gain and is an easy sale.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And I would say the way that I operate is that I never want to ask you for money I haven't already made you."
+    },
+    {
+     "ts": "46:00",
+     "text": "I've already made room for you to afford me. Right. So it's much easier sale."
+    }
+   ]
+  },
+  {
+   "name": "Ask for the upsell at the moment of a win",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Make the next offer at milestone moments inside the first 30 days, with several chances rather than one.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And you want to make sure that you make that offer before the end of that 30-day period. So it's like you want to offer it at week two, three, again at four if you need to."
+    }
+   ]
+  },
+  {
+   "name": "Continuity offer",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "A waived-fee structure lets you eat the upfront fee if the customer commits to a year, and cancelling early means paying it, giving an either-or close.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "I charge $30,000 for. Yep. If you commit for the year, I'll waive it. Yep. But you're committing for it. Now, if you want to cancel two quarters in, you have to pay me this."
+    },
+    {
+     "ts": "40:00",
+     "text": "So it's like I'll eat the cost. If I take the risk on, you make the commitment. That's the risk you take."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Fix churn before pouring more into acquisition; show value with scorecards and give a recurring offer something that keeps changing.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "So I like to figure out ways that we can have some sort of consumables or something that is always changing the business that is required for you to keep providing value."
+    },
+    {
+     "ts": "38:00",
+     "text": "Because if you don't if if you can't fix churn, there's no point in doing any of this. Because otherwise you have people falling off the back. It's like we have to start with people staying and then we can fix all the front end stuff. Because why would we pour more to a leaky bucket?"
+    }
+   ]
+  },
+  {
+   "name": "Not every service should be recurring",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Some products graduate customers by nature; one-time services can still make a lot of money, they just have less enterprise value.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Well, some people try to create recurring revenue for recurring revenue's sake, but some products and services are not really meant to be recurring."
+    },
+    {
+     "ts": "36:00",
+     "text": "But it doesn't mean that you can't make a ton of money in businesses that you do just one-time services on. So I don't think there's anything wrong with that. There's just less enterprise value."
+    }
+   ]
+  },
+  {
+   "name": "Anchor with an ultra-high-ticket tier",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Offer a version where the founder delivers it personally at about 5x the price, present it first, and let the team-delivered version be the alternative.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "So what I want to do is add an ultra high ticket with you. Yeah. So just 5x the price. Yeah. And you can present that first. Yeah, get the gasp and then be like, or I can just have my team do it."
+    }
+   ]
+  },
+  {
+   "name": "Founder-led sales",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Founders should sell early because it keeps them close to customer feedback, isolates problems, and they close better than salespeople without commission cost.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "So I'm a big believer in founders selling the product in the beginning. And I think there's a number of reasons for that. One is it keeps you close to the customer."
+    },
+    {
+     "ts": "50:00",
+     "text": "The big thing is though, I like founder selling the beginning as well because when you're the founder, you're the most convicted. And so you will typically be able to outperform any salesperson."
+    },
+    {
+     "ts": "52:00",
+     "text": "There's so few leads that are coming in that I think he should be taking these calls basically until he can't take these calls anymore."
+    }
+   ]
+  },
+  {
+   "name": "Ad test budget: 2x the cash collected in 30 days",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "When testing new ads, allow spend up to twice the cash collected from a customer in the first 30 days, stomaching bad ads to find the winners, then scale.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "So what I'm referencing here is that I budget two times the cash I collect from the from a customer in 30 days when I'm testing new ads. For example, if I make $100 in profit from a customer in the first 30 days, I will let an ad go to $200 in spend before shutting it off as long as I'm getting leads."
+    },
+    {
+     "ts": "52:00",
+     "text": "One last thing is that I understand why you're not spending that much money, but you are spending too little money."
+    }
+   ]
+  },
+  {
+   "name": "Lead magnet landing page benchmark (30% opt-in)",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "A 7 percent landing page conversion should move toward his 30 percent benchmark for a lead magnet page once the callout and magnet are fixed.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "Okay, so so 7% could probably go closer to 30%, which is my benchmark for a lead mag landing page, which should be like a nice little chill 4x year."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "file": "how-to-make-so-much-money-it-makes-you-sick_I64gYLBrics.md",
+ "video_id": "I64gYLBrics",
+ "title": "How to make SO much money it makes you sick",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "scaling-growth",
+  "lead-generation"
+ ],
+ "one_line": "Find the one constraint, filter everything through more customers, higher LTV and lower risk, do more and better before new, fix the product and back end before chasing leads, and build a business that runs without you.",
+ "use_when": "Send someone here when a gym or small-business owner keeps chasing new marketing tricks, can't prioritize, has a mediocre team member they avoid, or wants to know how to scale locations and enterprise value.",
+ "ideas": [
+  {
+   "name": "Volume times leverage",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Output equals volume times leverage, and since your own hours cap out, big results need other people's hours working for you.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "is volume times leverage equals output, which means the more times you do something and the more the more you get for each time you do it, the more you get ultimately."
+    },
+    {
+     "ts": "06:00",
+     "text": "if you want to do big shit you need a lot of other people's hours to work for you which is a form of leverage."
+    }
+   ]
+  },
+  {
+   "name": "Roll-up exit machine (dentists example)",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Instead of selling one 500-dentist association, bundle ten at a time and sell them yearly so the roll-up machine itself is worth a 10x multiple.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I was like, wild idea. What if we take 10 every year, bundle them up, and sell them from 100 million every year? Get 20%, give 80% to them. That'd be chill, right?"
+    },
+    {
+     "ts": "06:00",
+     "text": "Because then that you have roll-up machine does 20 or 30 million a year in profit and we get 10x on that, now you have a $300 million year exit."
+    }
+   ]
+  },
+  {
+   "name": "Strategy (most bang for the buck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Strategy is choosing the move that returns the most for the effort and allocating finite resources among endless options.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I was like, I'm with you. I agree. Strategy. Prioritizing. What move will get me the most for the effort I put in?"
+    },
+    {
+     "ts": "38:00",
+     "text": "Strategy is getting the most bang for the buck. It is allocating finite resources against infinite options. And some of the biggest strategic moves are outside the board."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Every business has one constraint limiting growth; if growth is flat despite long hours you are working on the wrong thing, like the 40-million-subscriber media company that lacked something to sell.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So everything that we do at acquisition.com and the approach that we have with growing any business is spending a lot of effort to try and identify the constraint of the business because every single business is constrained. There is one thing that is limiting its growth."
+    },
+    {
+     "ts": "08:00",
+     "text": "If your business is not growing as fast as you want it to, you are working on the wrong stuff."
+    },
+    {
+     "ts": "10:00",
+     "text": "And you're trying to talk about how to get to a 99 rather than like if we just went from 0 to 20, we would probably make you 10 times more money than you're currently making."
+    },
+    {
+     "ts": "38:00",
+     "text": "Right now there's a constraint in your business. If you do not know what the constraint of your business is, you will not solve it."
+    }
+   ]
+  },
+  {
+   "name": "Three objectives filter: more customers, worth more, less risk",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Every candidate initiative must either bring more customers, raise lifetime gross profit, or lower the risk those stop happening; otherwise cut it.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So when we're thinking about all the objectives, all the things we could potentially do, it has to map to one of these three objectives, which is, one, how is this thing that we're going to spend time, money, effort on going to get us more customers?"
+    },
+    {
+     "ts": "20:00",
+     "text": "And the first framework that I wanted to give you around strategy is how does this get us more customers? How does this make them worth more? And how does this increase the likelihood that those two first things don't stop happening? If it doesn't map to that, forget about it."
+    }
+   ]
+  },
+  {
+   "name": "Impact/ease prioritization",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Number your list by impact and ease, do the high-impact easy items first, and stop consuming new information until they are done.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so then you got to pick, okay, of all of these things, which of these has the highest likelihood of working with the least amount of effort? You do that one first."
+    },
+    {
+     "ts": "28:00",
+     "text": "So when you have your big list of shit, just put it as one, two, three, four. Just put a number next to it. Really easy. Lots of impact. Really easy. Do these first."
+    }
+   ]
+  },
+  {
+   "name": "Build an asset, not a job (enterprise value)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A business that runs without the owner is worth many times more than the same income that depends on him, so wealth comes from what you own, not what you do.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "This guy has a team that runs the whole thing and he makes $2 million in income from the business, but it doesn't require him. Who's richer? This guy."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so when this guy, here's where the leverage comes in, big L, if you go from $2 million a year to $3 million a year in income, he just added $10 million to his net worth."
+    },
+    {
+     "ts": "12:00",
+     "text": "When it's really like you become wealthy from the shit you own, not the shit you do."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Big businesses differ from small ones in how many A players they have, because owners keep searching rather than tolerate mediocrity.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "The difference between small businesses and big businesses is how many A players they have."
+    },
+    {
+     "ts": "14:00",
+     "text": "The thing is is that big business owners maintain a higher level or a lower tolerance for mediocrity."
+    }
+   ]
+  },
+  {
+   "name": "Performance improvement plan (have the hard conversation)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Name the underperformer, say to their face what you say behind their back, give 14 days to fix it, and exit them if they don't.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So if you have that person in mind, that person is taking up 25% of your bandwidth. What a cost. Right? And probably many of you, the biggest lever of growth is on the other side of a few hard conversations."
+    },
+    {
+     "ts": "16:00",
+     "text": "So right now, do me a favor, write down the name of the person that you know you need to get back to and start what we call a performance improvement plan. Which is you've got 14 days to fix your shit or get out."
+    },
+    {
+     "ts": "16:00",
+     "text": "Just think about what you'd shit talk and just say it to them. It's just the truth. Just say it to them."
+    },
+    {
+     "ts": "18:00",
+     "text": "Four out of five times you say these are the things that you have to do. They either say I won't do that or they say sure I'll try and we both know they're not going to. And then you elegantly exit them from the business."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Bigger owners ask how their team can do each task; if the same person fails to finish the same task for a quarter, the person is the problem.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The difference between the guys who become bigger business owners and the ones who don't is they have to think, how can I get my team to do this for me?"
+    },
+    {
+     "ts": "22:00",
+     "text": "If you've given the same who the same thing 12 weeks in a row, like each quarter, and the what's not done, the who's the problem."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Once you have the highest-leverage activity, do more of it, then do it better, and only then try something new.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Next framework for you. More better new. So as soon as we figure out that we have the highest strategic leverage activity that we can in a business, We then ask ourselves, can we just do more?"
+    },
+    {
+     "ts": "24:00",
+     "text": "Once we do all the mores and all the betters, then and only then do we do new."
+    },
+    {
+     "ts": "24:00",
+     "text": "What's the likelihood that if we double our cold call team, we'll make more sales? High. We already have a trodden path there. Let's just do more of that."
+    }
+   ]
+  },
+  {
+   "name": "Golden BBs, no silver bullet",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Big results come from improving many little things repeatedly, not one trick, and the desire to 10x in 90 days with a silver bullet kills most owners.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "It's just, it's a hundred golden BBs. Like the big businesses, it's just golden BBs. It's just improving lots of little things over and over again."
+    },
+    {
+     "ts": "28:00",
+     "text": "It's the rush that kills everyone. It's the hope that this new thing is somehow going to shortcut the work that needs to be done."
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Writing down and ticking off everything you already know you should do for about two years builds an exceptional business.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "The should do's, if you actually just wrote all the things that you need to do down. and then you tick them off and you realize that it takes two years to build an exceptional business and you did nothing but just actually do all the shit you know you should be doing, you usually build a pretty exceptional business."
+    }
+   ]
+  },
+  {
+   "name": "Fix the product before buying traffic (the sandwich)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If your product is mediocre, marketing just tells more people; get customers to stay and refer first, then pour in leads.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "The sandwich sucks. They're like, dude, what's the new marketing thing for like gyms? I'm like, have you tried your sandwiches? They are terrible. Why would you want more people to know?"
+    },
+    {
+     "ts": "34:00",
+     "text": "And until people were not leaving, I would not be worried about bringing more customers in. Once you get that right, then when you're pouring all this gas in, you can catch it."
+    },
+    {
+     "ts": "52:00",
+     "text": "And I think if you spent a year eating your own sandwich, you would immediately see all the things that are wrong with it, you'd fix that, and then the rest of your life, you'd be able to scale this thing."
+    }
+   ]
+  },
+  {
+   "name": "Build a compounding vehicle (referrals)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Spend the extra time making something exceptional so customers market it for you; the book that sells more every month by word of mouth is his example.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "But in your heart of hearts, You probably know that if you were actually fucking exceptional, you would not be asking questions about how to get more leads. Because you'd have people referring their friends."
+    },
+    {
+     "ts": "30:00",
+     "text": "And that book to this day sells more copies every month than it did the month before."
+    },
+    {
+     "ts": "32:00",
+     "text": "And so every business needs to have some sort of compounding vehicle within it, otherwise you're going to spend the rest of your life trying to promote it."
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Willingness to delay gratification, with more work up front and less later, is the single greatest skill, and owners who preach discipline often lack it with money.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "It's just that being willing to delay satisfaction or gratification is, in my opinion, the single greatest skill that you can develop."
+    },
+    {
+     "ts": "32:00",
+     "text": "If I spend two months writing a book And I publish it, and then I have to spend the rest of my life trying to promote it to get people to buy it, it's a tough life."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "The companies that can spend the most on marketing are those with the highest lifetime value, so fix the back end and you can outspend everyone on the front.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "The guys who can spend the most money on marketing are the ones who make the most money from ads. So when you see these massive marketing companies or these massive campaigns that are out there, it's not because they're better at marketing. It's because their LTV enables them to spend as much as humanly possible on the marketing."
+    },
+    {
+     "ts": "34:00",
+     "text": "If you print cash on the back end, you can get silly on the front end."
+    }
+   ]
+  },
+  {
+   "name": "Identity",
+   "kind": "principle",
+   "topic": "confidence-fear",
+   "gist": "Owners can't see their business's flaws because their identity is attached to it, so separate 'my gym sucks' from 'I suck'.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Because you think that if your gym sucks, it means you suck. And that's not true. So you have to break that."
+    }
+   ]
+  },
+  {
+   "name": "Brand is association",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "A brand is the consistent act of linking the unknown with things people already know and like, and nameless businesses should fix bigger things before rebranding.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "They created a brand because branding is the consistent action of associating the unknown with the known, right?"
+    },
+    {
+     "ts": "36:00",
+     "text": "One. Brand is making associations between things that are intangible with things that are tangible and unknown."
+    }
+   ]
+  },
+  {
+   "name": "Sadness is a lack of options, anxiety a lack of priorities",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Translate sadness into 'I don't know what to do next' and solve it by getting informed; anxiety means too many options, so prioritize.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Magic wand. If you feel sad, immediately translate that into, I do not know what to do next. It massively simplifies this very like hard, painful experience."
+    },
+    {
+     "ts": "38:00",
+     "text": "On the flip side, if you have lots of options and you feel anxiety, it's because you don't know how to pick, which means you have to prioritize. It means you have a lack of strategy."
+    }
+   ]
+  },
+  {
+   "name": "Learning is same condition, new behavior",
+   "kind": "framework",
+   "topic": "learning-mastery",
+   "gist": "Intelligence is rate of learning, and learning only counts when behavior changes under the same conditions.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "So the definition of intelligence as I define it is rate of learning."
+    },
+    {
+     "ts": "38:00",
+     "text": "Okay, what does learning mean? This is how you can remember it. Same condition, new behavior."
+    },
+    {
+     "ts": "40:00",
+     "text": "If you come to this event and you do things, and then you leave this event and you do the same things, you have learned nothing."
+    }
+   ]
+  },
+  {
+   "name": "Inputs to outputs equation",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "Boil goals down to inputs that map to outputs, like doing practice problems for the GMAT and charting that more problems give a higher score.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "So, most of the success that I've had is my effort to try and boil everything down into an inputs to outputs equation."
+    },
+    {
+     "ts": "42:00",
+     "text": "I didn't start there, but I had the graph. I was like, the more problems I do, the higher my score is."
+    }
+   ]
+  },
+  {
+   "name": "Core Four (lead generation)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "There are only four ways to tell people about you: warm outreach, cold outreach, paid ads, and content.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "There's only eight ways to get customers. You've got warm outreach. You've got cold outreach. You got paid ads. Got content."
+    },
+    {
+     "ts": "44:00",
+     "text": "This is how you let other people know about stuff. That's it. That's all there is."
+    }
+   ]
+  },
+  {
+   "name": "Rule of 100",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Every day spend $100 on ads, or do 100 cold outreaches, 100 warm outreaches or 100 minutes of content, and do more to get there faster.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "I like to quantify this by the rule of 100. Which means you either spend 100 bucks a day on ads, you do 100 cold outreaches, you do 100 warm outreaches, or you do 100 minutes of content."
+    },
+    {
+     "ts": "44:00",
+     "text": "And the amount that you get will be directly proportional to how much of this stuff you do."
+    }
+   ]
+  },
+  {
+   "name": "Get other people to get you leads (customers, affiliates, employees, agencies)",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Customers, affiliates, employees and agencies can do the Core Four on your behalf, which is leverage, and you start by using the Core Four to recruit them.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "Now OP is other people. You've got your customers. who can refer you people, you've got affiliates who can send you people, you've got employees who work for you, and then you've got agencies."
+    },
+    {
+     "ts": "44:00",
+     "text": "If I can get affiliates, all the chiropractor places in a five-mile radius from my gym and all the massage studios in a five-mile radius from my gym to just give a free month with any new customer they have because they know that I will treat them right, then I can just have 200 different businesses that come to me."
+    }
+   ]
+  },
+  {
+   "name": "Cash-on-cash return and simplifying the location model",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Compare cost to open a facility with its profit, and scale by stripping the model down to little square footage, few staff and low operational drag.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "The ratio between these things, let's say it's cost me 100k to open a facility, and let's say I make 100k per year, then I have a 100% cash-on-cash return."
+    },
+    {
+     "ts": "48:00",
+     "text": "The franchise, the franchises that are the most successful, simplify it."
+    },
+    {
+     "ts": "48:00",
+     "text": "Because I'm not using this to fulfill my ego, I'm using it to fill my bank account, big difference."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Don't depend on a single acquisition channel; fix the back end until the business would be fine even with no new customers for months.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "If you know that if you don't sell any new customers, you're still going to be fine next month and you do that for three or four more months and you'll still be fine, that's the perfect business to then go market."
+    }
+   ]
+  },
+  {
+   "name": "Win back 1% of profit each month",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "For a franchisor with thin margins, he had them find 1% of profit back every month for 12 months by cutting a 500-item menu to the top 15 and negotiating vendors.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "You've got this menu that has 500 items on it, boil it down to the top 15 that everyone usually does, look at all the ingredients, buy type, see if we can negotiate better deals with vendors because we're going to consolidate all of our demand, we'll get more volume, etc., etc."
+    },
+    {
+     "ts": "50:00",
+     "text": "I want you to spend one month, 12 months in a row to get 1% profit back."
+    },
+    {
+     "ts": "50:00",
+     "text": "But he had spent 10 years, 10, trying to scale the franchise. When it was the big obvious thing, the sandwich just wasn't that good."
+    }
+   ]
+  }
+ ]
+}

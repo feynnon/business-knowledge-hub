@@ -1,0 +1,349 @@
+{
+ "file": "watch-these-51-minutes-if-you-want-to-grow-your-business-in-2026-dave-_-HJg4TYBgtI.md",
+ "video_id": "-HJg4TYBgtI",
+ "title": "Watch These 51 Minutes if You Want to Grow Your Business in 2026 (Dave Ramsey Interview)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "leadership",
+  "strategy-planning"
+ ],
+ "one_line": "Dave Ramsey explains how he runs 14 profit centers (test fast, kill losers, pay leaders off the bottom line, work in person) and walks through his five stages of business growth.",
+ "use_when": "Send someone here when they ask how to launch new profit centers without distraction, whether to work in person or remote, how to pay business-unit leaders, or what stage of growth their business is in.",
+ "ideas": [
+  {
+   "name": "Test new profit centers and kill what doesn't hit",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Run new ideas through a beta judged on ROAS, conversion and margin, iterate a few times, then kill what can't earn its opportunity cost.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "if it's not gonna have a great ROAS, if it's not gonna have a great conversion, and if it's not gonna have a great margin when we're done, we can't afford to do it because of opportunity cost."
+    },
+    {
+     "ts": "06:00",
+     "text": "I don't buy we don't kill everything instantaneously, but I mean if we're going to invest even enough to get it into the test tube, we're gonna we're gonna iterate, iterate, iterate before we kill it."
+    }
+   ]
+  },
+  {
+   "name": "Platform agnostic: follow the mission, not the medium",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Treat each format (books, events, podcast, app) as just another way to deliver the mission; try new platforms while keeping the existing ones.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So we're platform agnostic and anytime we see a and a new on or emerging platform, analog or digital, we're gonna put our toe in the water and keep doing the ones we're already doing. We're not gonna abandon them."
+    }
+   ]
+  },
+  {
+   "name": "Ideas are cheap: make people defend them",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Anyone may pitch an idea, but they must make a case and defend the resource usage, because implementation is the scarce thing.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "what we have created is this collaboration freedom for anybody to throw an idea on the table, and then you gotta defend it."
+    },
+    {
+     "ts": "08:00",
+     "text": "Because ideas are a dime of a dozen. People who can implement them are the problem."
+    }
+   ]
+  },
+  {
+   "name": "Special projects incubator for orphan ideas",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "A senior cross-functional group takes ideas without a home and broken areas, and promotes an idea to a profit center once it passes beta with social proof.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "If we can get the thing to where it's past beta and it's actually the business has actually got some social proof, we'll make it a new profit center."
+    }
+   ]
+  },
+  {
+   "name": "Give new ventures to in-house champions",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Mostly promote someone from the bench who birthed the idea, since they will fight for it; better to rein in a champion than light wet wood.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Probably 80%, maybe even 90% of the time, it's in-house and we're constantly working on bench depth around here."
+    },
+    {
+     "ts": "12:00",
+     "text": "if the person, if it was born in their heart, They will they will fight all the enemies internally and externally for the survival of their baby."
+    },
+    {
+     "ts": "12:00",
+     "text": "I would a lot rather try to take somebody like that and pull them back and polish them a little bit than trying to light wet wood."
+    }
+   ]
+  },
+  {
+   "name": "Shiny new things distract the core business",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "More resources tempt you to launch more, but it can cause team whiplash and let the core business falter.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "but oftentimes you also distract the team, they feel whiplash, and then sometimes the core business starts to falter because everyone's looking at the new shiny toy rather than the main game."
+    }
+   ]
+  },
+  {
+   "name": "Business units with their own P&L, paid off the bottom line",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Each business-unit leader owns a P&L, is billed overhead like a standalone business and is paid from its profit, which aligns incentives and accountability.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So the guy or gal running that profit center wants some freaking accountability."
+    },
+    {
+     "ts": "14:00",
+     "text": "So if they, if their bottom line goes zoom, zoom, their personal income goes zoom zoom. I want them to be very wealthy because that means they made me a lot of money."
+    }
+   ]
+  },
+  {
+   "name": "No equity, but pay leaders like partners",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "With no exit planned, Ramsey gives no equity but pays leaders extremely well off the bottom line.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "you make unbelievably good money when you move into leadership and you're paid off the bottom line here, like lights out scary good money."
+    }
+   ]
+  },
+  {
+   "name": "Infinite game: perpetual ownership instead of an exit",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Decide early that the end game is generational operation, not an IPO or sale; that choice shapes compensation and structure.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Okay, so our end game. We decided a long time ago, Endgame is not going public. Endgame is perpetual operation generationally."
+    }
+   ]
+  },
+  {
+   "name": "In-person work raises trust, productivity and speed",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Everyone works on site because in-person communication quality is higher, which builds trust and speed.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "What that does is it increases two things. It increases trust and it increases productivity. And it and then those two things increase speed because organizations move at the speed of trust."
+    },
+    {
+     "ts": "20:00",
+     "text": "Our quality of communication, in-person communication quality, goes way up."
+    }
+   ]
+  },
+  {
+   "name": "Management by walking around: drive-by communications",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Walk the floor to feel the energy, spot problems and make short personal connections that don't happen remotely.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "I call 'em drive-by communications. I can just drive I can walk past and I read through the weekly reports and so and so's mother's got cancer and I walk past just touch them on the shoulder and say hey man I'm praying for your mom."
+    }
+   ]
+  },
+  {
+   "name": "Work in person early in your career",
+   "kind": "principle",
+   "topic": "being-hired-career",
+   "gist": "Roughly ages 18 to 35, people gain disproportionately from unstructured learning by sitting near other functions.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "is where those people get a disproportionate upside for being in person because of all of the unstructured learning that occurs That's not on your quote career path."
+    },
+    {
+     "ts": "24:00",
+     "text": "but if you were in an only Zoom environment, you lose out on all of that."
+    }
+   ]
+  },
+  {
+   "name": "Break bread together: subsidized cafeteria",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Subsidizing food so people eat together creates cross-team relationships and learning that build trust.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Why do we do that? Because when people eat together, oh, that adds a whole nother level. When you break bread with someone else, it changes everything."
+    }
+   ]
+  },
+  {
+   "name": "Speed of decisions is the speed of the company",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Trust enables fast decisions; without it you need approval processes and bureaucracy.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "the speed of decisions is the speed of the company, which can only be based on the trust that people have."
+    },
+    {
+     "ts": "28:00",
+     "text": "If you have to double check every single thing, then all of a sudden an approval process has to get put in place and then bureaucracy kills everything."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Delegation rests on trust in people's competence; letting ideas bubble up works because they get filtered and vetted.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so when I can let something bubble up from the bottom, it's because I trust the people that they're that the idea is gonna get filtered and vetted."
+    }
+   ]
+  },
+  {
+   "name": "Kill a project when the downside is uncapped (debit card story)",
+   "kind": "story",
+   "topic": "decision-making",
+   "gist": "After millions invested in a debit card, unforeseen fraud and overdraft exposure made losses potentially infinite, so he killed it despite the sunk cost.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "I'm so many millions into this thing. I really don't want to kill this thing, but I I we're looking at the risk and the upside and and we just we blew it up and we killed it."
+    },
+    {
+     "ts": "32:00",
+     "text": "We weren't stupid really. We we did everything correctly, but what we we were ignorant. We did not know what we didn't know about what our exposures were."
+    },
+    {
+     "ts": "32:00",
+     "text": "If we lose the several million we've got in it, that's that pales in comparison to how bad this could be if we don't stop. So we're going to stop now."
+    }
+   ]
+  },
+  {
+   "name": "Hold investments and assets in separate legal entities",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Keep investing outside the operating company and put large properties in standalone LLCs or trusts to contain risk and reduce estate tax.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "we have done all other investing outside of Ramsey solutions and in separate legal entities as well for for risk management purposes That's simple. And also for estate planning purposes."
+    },
+    {
+     "ts": "36:00",
+     "text": "I just buy that and drop it into an LLC. And if it's anything over 10 million, I drop it into a sing single standalone LLC so that all risk associated with that property is contained within that property."
+    },
+    {
+     "ts": "40:00",
+     "text": "I had no idea that when you did something like build this building and put it on the interstate, that you basically should have put right under the sign the words sue me."
+    }
+   ]
+  },
+  {
+   "name": "A clear path reduces anxiety",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Baby Steps showed that a clear map gives hope and removes paralysis, and Ramsey went slower in business because he lacked one.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "when people have a clear path it gives them hope and they don't have paralysis of the analysis"
+    }
+   ]
+  },
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Five stages: Treadmill, Trailblazer, a planning stage, Pathfinder and Legacy, each with its own way to level up.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "all production is based on you. You don't even really own a business, you just own your job, because if you don't work, nothing happens."
+    },
+    {
+     "ts": "44:00",
+     "text": "The Trailblazer is just chaotic. It's crazy. I mean, you're trying to herd cats. You got 10, 15 people and they're running in 16 directions."
+    },
+    {
+     "ts": "46:00",
+     "text": "They're like, look, you don't have to run into the wall. If you turn right and then turn left, you go around the wall. It's a lot less energy."
+    },
+    {
+     "ts": "48:00",
+     "text": "that's the legacy stage where you talk a lot about succession, what's your end game, how you're going to hand off, and you've got a bench depth, it's the ultimate bench depth is how you're going to replace yourself"
+    }
+   ]
+  },
+  {
+   "name": "Escape the treadmill: block time and make first hires",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "A solo operator levels up by working on the business, blocking time, and hiring so production and revenue don't depend only on them.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "You gotta do what our friend Berger at emith says and and that is to work on the business, not just in the business."
+    },
+    {
+     "ts": "44:00",
+     "text": "And the second thing is I gotta learn how to hire people and I gotta bring all my first folks. and I can delegate to them so that someone is creating production and someone is creating revenue both that is not just me so that if I'm hurt or I'm on vacation or one of my kids is sick and I need to attend to them, the whole thing doesn't stop."
+    }
+   ]
+  },
+  {
+   "name": "I am the problem and the solution",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The owner's personal growth is the first driver and the limit on the business at every stage.",
+   "speaker": "Dave Ramsey",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "I am the problem and I'm the solution. I'm the thing holding the business back at every stage. And so I've got to get better at every stage, right?"
+    }
+   ]
+  }
+ ]
+}

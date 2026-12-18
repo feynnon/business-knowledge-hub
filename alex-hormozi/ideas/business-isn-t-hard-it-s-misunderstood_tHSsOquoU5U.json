@@ -1,0 +1,403 @@
+{
+ "file": "business-isn-t-hard-it-s-misunderstood_tHSsOquoU5U.md",
+ "video_id": "tHSsOquoU5U",
+ "title": "Business Isn't Hard. It's Misunderstood.",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "entrepreneurship"
+ ],
+ "one_line": "Growth is about finding the one real constraint, doing more of what already works, and working through the Mosey 6 (more, metrics, market, model, money, manpower) with brutal volume.",
+ "use_when": "When a business owner feels stuck, wants to know why they cannot do more, is tempted to switch models or add new things, or needs to diagnose a growth bottleneck.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "The business grows only until its single weakest link, and most owners work on the wrong one.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so your business will always grow until it has, you know, until it encounters its weakest link and then it will grow no further. This is the whole point of the theory of constraints, right? The weakest link is your constraint. And there's always only one."
+    },
+    {
+     "ts": "00:00",
+     "text": "In other words, two-thirds of them are misdiagnosing the constraint of the business and as a result are misallocating the resources that they have in order to grow it."
+    }
+   ]
+  },
+  {
+   "name": "Mosey 6 (more, metrics, market, model, money, manpower)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Six checks for why you cannot do more of what works; each M is an off-ramp and you attack the first one you find, then repeat.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so after those 10,000 conversations, I blit it down into what I believe is six parts of actually growing a business."
+    },
+    {
+     "ts": "16:00",
+     "text": "Each of these M's is an off-ramp. As soon as you find it, that is what you attack first."
+    },
+    {
+     "ts": "32:00",
+     "text": "And so More, metrics, market, model, money, manpower. And so when you fix one, you keep going around and around."
+    }
+   ]
+  },
+  {
+   "name": "Ask: why can't we do more?",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "The first question for any owner is what stops them doing more of what works, and often the answer is nothing.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And they say, great, so what stops you from spending $200 a day on ads? Nothing. And I'm like, great, you should go do that. Call me in the morning."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so here's how to win in 2027. Number one, ask yourself, why can't we do more? If you can, do that."
+    }
+   ]
+  },
+  {
+   "name": "Second most important thing is the trap",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Doing the second, third and fourth most important things feels fine but costs the highest-leverage move.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So the biggest risk to the business usually is not your competition. It's the second, third, and fourth most important things."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Doing more of what worked has the best risk-adjusted return; new things are low-probability bets (bricks analogy).",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So more is the highest risk adjusted return move that you can make in a business. And that's just a lot of fancy words for you do more of what worked."
+    },
+    {
+     "ts": "04:00",
+     "text": "And this is why new is so dangerous for entrepreneurs because we like it so much and because we're rewarded so much for doing it in the very beginning of our career."
+    }
+   ]
+  },
+  {
+   "name": "Cost of change (20% productivity dip)",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Every change involving people costs about 20% productivity, so only make changes worth more than that; stacked changes hurt a lot.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If it's humans that are involved, to be clear, if you change a headline, different. But if humans are changing a process for customer service or onboarding or success, whatever, I write in a 20% loss of productivity, even if the thing I think is going to improve us."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so if you know you have a 20% guaranteed cost, are you going to make a change that you think is going to give you a 5% improvement? Why? Why? It's not worth it."
+    }
+   ]
+  },
+  {
+   "name": "Four changes at once cut conversion to 7%",
+   "kind": "story",
+   "topic": "decision-making",
+   "gist": "Four reasonable changes at the same time dropped sales conversion to 7% of normal for three weeks.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "We had four different changes that happened at the same time. Our conversion of leads dropped by It's hard to even say the percentage. We went if 100% is what we were doing before, it dropped to 7%."
+    }
+   ]
+  },
+  {
+   "name": "One big thing a year",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Pick one thing per year that would transform the business and use it as the filter for every bet.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I try to do one big thing a year and I still have all the things I've ever done since 2011 as like I have a list of just like what is my one big thing this year."
+    },
+    {
+     "ts": "08:00",
+     "text": "And if you're like, I have five objectives for the year, then it means that you were not selective enough and you were not skilled enough in your ability to prioritize."
+    }
+   ]
+  },
+  {
+   "name": "Maximize, don't optimize",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "When trying to win, take the higher absolute return even at a lower relative return.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "A maximizer asks how do I get as much as I possibly can. And so when you're trying to win, maximize. When you're trying to live, optimize."
+    },
+    {
+     "ts": "10:00",
+     "text": "Yes, the second one. Even though you have a lower return, relative return, but you have a higher absolute return. You go from making $900 to $4,000."
+    }
+   ]
+  },
+  {
+   "name": "Work ethic and volume",
+   "kind": "story",
+   "topic": "habits-discipline",
+   "gist": "Sharon grew a company from $200M to $1.2B by running 260 events a year for three years; one thing that works, done sick-making amounts.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I just figured out that every time I did an event, I would add like 4 million in ARR or 2 million in ARR or whatever whatever the number was. And he's like, so I just did 260 of those a year for three years."
+    },
+    {
+     "ts": "12:00",
+     "text": "you figure out one thing that works and you do so much of it that you get sick to your stomach thinking about how much you did that people are like, are you sure this is healthy?"
+    }
+   ]
+  },
+  {
+   "name": "Top 1% means winning the room",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Being top 0.01% means leaving first in a room of 10,000, which takes actions not aspirations.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So many people say that they want to be in the top 1% or 0.1% or even 0.01%, but saying that has zero bearing on whether it actually happens. Achievement comes from actions, not aspirations."
+    },
+    {
+     "ts": "14:00",
+     "text": "To be the top 1%, you have to enter a room of 100 people and leave number 1. To be the top 0.1%, you need to enter a room of 1,000 people and leave number 1."
+    }
+   ]
+  },
+  {
+   "name": "Exceptional means a different life",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "You cannot become exceptional while living a normal life, and explaining yourself to non-supporters is a waste.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And I say this because you cannot make yourself exceptional and live a normal life. To make yourself exceptional, you must live an exceptional life, and an exceptional life does not always mean better."
+    }
+   ]
+  },
+  {
+   "name": "Attack the constraint with volume and violence",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Constraints usually persist because they were never attacked with enough intensity.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "But the thing is, is that that constraint had been there for a very long time. It's just she did not approach it with the level of violence that was required to get to the next level."
+    },
+    {
+     "ts": "34:00",
+     "text": "And so you can have one constraint, but you can have a hundred different attack vectors. And that's probably my, if I can give you one takeaway here, is like as soon as you identify this, it's be unbelievably brutally violent about how you attack it."
+    }
+   ]
+  },
+  {
+   "name": "Many attack vectors for one constraint",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Measure an entrepreneur by how many ways they attack a problem before giving up; larger firms change vectors more than constraints.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "I would say that having met a lot of entrepreneurs, you can measure how good of an entrepreneur you are by the number of ways you'll attack a problem before giving up."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so the bigger the business gets, The less often the constraint changes, but the more often you have to change your attack vector."
+    }
+   ]
+  },
+  {
+   "name": "Metrics: measure inputs to outputs",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "You cannot do more of something you have not measured, so first baseline what goes in and what comes out.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so how can I do something more of something I haven't measured yet? And so your constraint at that point would be metrics. You need to get the metrics to figure out what the hell you're doing so that we can do more of it."
+    }
+   ]
+  },
+  {
+   "name": "Act on directional data",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Data infrastructure lags operations by about a year; waiting for complete data means the window has closed.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Like data infrastructure is always about a year behind ops, especially if you're going quickly. And so if you have complete data and you know it will work, the opportunity is typically gone."
+    }
+   ]
+  },
+  {
+   "name": "Market is rarely too small",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "99 times out of 100 the claim that the market is saturated is an excuse; there are many more ways to reach people.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "99 times out of 100, this is just patently false. This is purely in your head."
+    },
+    {
+     "ts": "20:00",
+     "text": "And I was like, oh, the $10 billion industry with your $2 million agency, you've saturated it?"
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "story",
+   "topic": "motivation-mindset",
+   "gist": "Mr. Panda built $3.7B of annual sales from a 4-out-of-10 vehicle by sticking with it for 48 years and improving every year.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And last year he did $3.7 billion in chicken sales. with 27% net margins."
+    },
+    {
+     "ts": "24:00",
+     "text": "For 48 years, you can still be a DECA billionaire. You just gotta do it for 48 years and get better every single year."
+    }
+   ]
+  },
+  {
+   "name": "Switching resets the clock",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Switching models restarts your success clock, so a slower vehicle you stick with can win; compounding must not be interrupted.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "And so one of the important things is that switching has very real costs because it resets your clock on success."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so the key with compounding is to not interrupt it from the late great Charlie Munger."
+    }
+   ]
+  },
+  {
+   "name": "Every business has a hard part you get paid to solve",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "The hard part of your business is the problem you get paid to solve, not a reason to switch; it is a feature, not a bug.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Oh, I I'm gonna stop doing cleaning because it's hard to find cleaners. It's like that's that is the that is the $10 million problem that you get paid to solve."
+    },
+    {
+     "ts": "26:00",
+     "text": "And so also one of my other favorite quotes from myself, entrepreneurship is walking into a dark room bracing to get hit and you think that there's some light at the end and it's actually just a flashlight and somebody's going to beat you over the head with it."
+    },
+    {
+     "ts": "24:00",
+     "text": "And 75% of the time, people just need to be reminded that it's going to be difficult."
+    }
+   ]
+  },
+  {
+   "name": "Looks easy means you don't know enough yet",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "FOMO comes from imagining another business's upside without its downside; easy-looking things are just unfamiliar.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so regret comes from imagining you captured 100% of an upside without paying for a downside that you haven't experienced yet."
+    },
+    {
+     "ts": "28:00",
+     "text": "Like I always say, if if something looks easy, it's because you don't know enough about it yet. You don't know where the bodies are buried."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Money problems come in four flavors: leads cost too much, poor sales, too little profit per customer, or slow cash collection.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "So number one is leads cost too much. Number two is that you suck at sales. Number three is you're not making enough profit per customer. Or number four, you're doing all of those things, but the cash isn't coming back into the business fast enough. And so all four of those are different versions of your LTV to CAC is off in some way."
+    }
+   ]
+  },
+  {
+   "name": "Front end without a back end",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "A business that leads with a low-ticket service and has nothing to sell next is unprofitable; add the next product.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So some businesses have a front end without a back end. There was a guy who did duct repair, so like HVAC ducts, but he didn't sell HVACs."
+    }
+   ]
+  },
+  {
+   "name": "Speed to lead",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "Leads that sit for two days are mostly lost.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "You know, if leads are sitting for two days, okay, well, you've already missed 80% of them."
+    }
+   ]
+  },
+  {
+   "name": "Root cause is two or three degrees removed",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "The stated problem (can't hire) is often a symptom; trace it back to the root cause such as sales motion and pricing.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "One of the interesting things about the Mosey 6 is that, and really the theory of constraints, is that I think the reason that two-thirds of the businesses that walk in the doors have misdiagnosed their constraint is that it's typically two or three degrees removed."
+    },
+    {
+     "ts": "34:00",
+     "text": "When you don't price like a commodity, you can have premium pricing. With premium pricing, you fix your margins. When you fix your margins, you can then pay people better."
+    }
+   ]
+  },
+  {
+   "name": "Founder as the wild card",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "The entrepreneur's job is to morph into whatever the business needs to win the current hand.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "And so I think the job of the entrepreneur is to be the wild card in the deck of cards that is your business and the one that can morph to become the card that you need to win the hand, whatever the hand is that you're playing right now."
+    }
+   ]
+  }
+ ]
+}

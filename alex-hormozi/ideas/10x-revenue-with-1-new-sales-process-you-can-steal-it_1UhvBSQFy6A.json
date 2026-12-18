@@ -1,0 +1,307 @@
+{
+ "file": "10x-revenue-with-1-new-sales-process-you-can-steal-it_1UhvBSQFy6A.md",
+ "video_id": "1UhvBSQFy6A",
+ "title": "10x Revenue with 1 New Sales Process (You Can Steal It)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "retention-monetization",
+  "offers"
+ ],
+ "one_line": "Replace the one-off pitch with a diagnostic sale (questionnaire, card on file, current vs desired vs obstacle, price tied to the goal, prepay incentive and step-downs) and the same service produces many times the recurring revenue.",
+ "use_when": "Someone sells a service or membership with a plain price list, gets one-off purchases or high churn, and needs a concrete sales script and payment structure to raise revenue per customer.",
+ "ideas": [
+  {
+   "name": "Diagnostic sale",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Run the sale as a diagnosis: pre-sale questionnaire, card on file, current state, desired state, obstacle, then present a price tied to getting them there, with an incentive to prepay.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "First is we like to have some sort of pre-sale questionnaire, which the purpose of that is to get more information that arms the salesperson so they know who they're talking to, what their pains are."
+    },
+    {
+     "ts": "00:00",
+     "text": "And then finally, once we have these big three, we present the desired state in our vehicle to overcome the obstacle and we tie our price to the way that we're going to get them there."
+    }
+   ]
+  },
+  {
+   "name": "Sell the goal, not the product (price tied to the outcome)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Have the customer state where they are and where they want to be, then price the time it takes to get there instead of selling a membership or a service.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So you say, awesome. So we currently charge 99 bucks a week. We can get you there in 45 weeks, which means it's $4,500."
+    },
+    {
+     "ts": "12:00",
+     "text": "But by positioning it this way, I'm not selling a membership anymore. I'm selling exactly what they want and putting a price tag on it and saying, you want to get to 140, it's going to take this long"
+    },
+    {
+     "ts": "18:00",
+     "text": "were, where they want to go, and then you as the expert explain the path to getting there."
+    }
+   ]
+  },
+  {
+   "name": "Let the customer set the goal (the yogurt scale)",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "When customers pick their own starting point and target, the price comes from them and they own the decision, like filling your own yogurt cup.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "When they pick how pretty they want to be, they're the one who set the goal, and that means that the price came from them."
+    },
+    {
+     "ts": "16:00",
+     "text": "But because I had control over what I picked, I'm the one who's responsible for the decision."
+    }
+   ]
+  },
+  {
+   "name": "Repackage without changing the delivery",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Changing how the same service is presented and packaged can multiply what customers pay without changing what is delivered.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And we the crazy thing about this is that we didn't change what we delivered. We only changed how we presented it."
+    },
+    {
+     "ts": "02:00",
+     "text": "And as soon as we implemented that sales process, we 4X'LTV progression, meaning how much people paid us. It went from 200 to 800."
+    }
+   ]
+  },
+  {
+   "name": "Secret shop your own business",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Buy from your own business or sales team undercover to see what the sales process really looks like.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "By the way, you should secret shop your own business. Highly recommend doing it. You'll be horrified by what you hear your sales guy say."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so we secret shop them, number one, which, by the way, if you have a team of people who are currently selling your stuff, secret shop them."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Look at a business as its own consultant and find the obvious constraint, here an offer and packaging problem causing too few rebookings.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now you should think about yourself as your own business consultant. If you could buy your business today and look at your business, what would be the no-duh thing that you would do?"
+    },
+    {
+     "ts": "02:00",
+     "text": "We gathered the data, we figured out the constraint was that they should get way more rebookings, which I thought was an offer and packaging issue"
+    }
+   ]
+  },
+  {
+   "name": "Pre-sale questionnaire to agitate the problem",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Before the sale, ask the same question about their problem in several ways so they see its cost and importance.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so the whole point is we're trying to agitate tame. We're trying to bring attention to this problem and elevate its importance."
+    },
+    {
+     "ts": "06:00",
+     "text": "Now the pre-sale questionnaire simply walks them through all the reasons they walked in today and it asks them the same question in multiple different ways."
+    }
+   ]
+  },
+  {
+   "name": "Take the credit card before the sale",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Collect card details as part of setting up a customer profile so you never have to ask for payment later.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "You get their credit card. Now you're like, wait a second, I'm getting a credit card, but I haven't sold anything. Exactly. And you do that so that when you do sell something later, you don't have to ask for it."
+    }
+   ]
+  },
+  {
+   "name": "Current, desired, obstacle: use their words",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Ask where they are, where they want to be and what is in between, then play it back in their language, since the perceived obstacle is often not the real one.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Now, in weight loss and in most businesses, the thing the person thinks is in the way is often not the real thing in the way. And that's because they've never had this conversation before."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so you want to just get their words more so so that you can explain it back to them using the language they gave you."
+    }
+   ]
+  },
+  {
+   "name": "Kill zombies (anticipate objections before the price)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Handle objections before presenting the price and stay a curious trusted expert, because winning the argument loses the sale.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "it's way harder to get someone to buy after you presented the price because now they're like he's trying to sell me so we have to counter that before we become salespeople in their mind"
+    },
+    {
+     "ts": "02:00",
+     "text": "If you win the argument in a sale, you lose the sale. The only way that you win the sale is being willing to lose being right."
+    },
+    {
+     "ts": "02:00",
+     "text": "And I like to use the frame of childlike curiosity. I always tilt my head, I probably even did it subconsciously just now. You tilt your head when you ask the question because it's non-threatening."
+    }
+   ]
+  },
+  {
+   "name": "Transactional sale made to feel custom",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Keep the product standardized for operational efficiency but sell it in a way that feels personalized, moving a transactional sale toward a custom one.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so the magic happens when you can actually bridge the product component of transactional, which you say, okay, we only sell these types of widgets, this is the only thing we deliver. But I can do it in a way that feels custom, feels personalized."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Price an upsell at about five times the core price so a 20% take rate doubles average ticket value; a cheap upsell barely matters.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so because of that, if you get 20% of people to buy something that's five times as expensive, so let's say my current thing is $1,000, if I'm gonna have an upsell, I want my upsell to be $5,000."
+    },
+    {
+     "ts": "20:00",
+     "text": "Because if 20% take it, then it's 20% times 5,000, which means I add $1,000 to my average ticket."
+    }
+   ]
+  },
+  {
+   "name": "Force script adherence with the process",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Build required steps into the point of sale and drill the script repeatedly so low-skill staff deliver the sales process automatically.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so that comes down to like, can I automate parts of the PO the the point of sale so that they can't move forward without doing this checkbox, right? And by doing this checkbox, they have to ask the question. So it forces script adherence."
+    },
+    {
+     "ts": "22:00",
+     "text": "you want to basically repeat the process over and over and over again until they're sick of it"
+    }
+   ]
+  },
+  {
+   "name": "Continuity offer",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Sell a big program on a payment plan, optionally rolling into the same recurring price, instead of month-to-month, to cut churn without changing the product.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So this is what he did. He stopped selling it at $300 a month, month to month, and started selling as a $10,000 program with 36 months of interest-free financing."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so he didn't change anything about what he sold. But that took his average customer from three months to eight months."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so when someone buys this big thing and you make a payment plan and then it recurs into the exact same price as the payment plan, you just move the pieces around, but the likely they stick is way higher."
+    }
+   ]
+  },
+  {
+   "name": "Anchor at the full price, discount for prepaying",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Present the highest payment-plan price first and offer discounts for prepaying, so you anchor high and play the good guy rather than adding interest afterwards.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "And here's the key part, is that when we present the price, you present it at the highest rate."
+    },
+    {
+     "ts": "26:00",
+     "text": "And you get to be the good guy for getting them to pay up front rather than the bad guy for them not being able to."
+    }
+   ]
+  },
+  {
+   "name": "Sales step-downs (prepay, partial, financing, payment plan, rebook)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "If the customer says no, step down in order: prepay discount, half down, third-party financing, payment plan, then at least book the next visit, because everyone buys something.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so I prefer, can I get the prepayment because it's easiest and fastest? If not, I usually have a third party that I set up so that my customers can get financing."
+    },
+    {
+     "ts": "28:00",
+     "text": "And if they still say no, then I go for continuity, which is, why don't we just make a payment plan on the thing?"
+    },
+    {
+     "ts": "30:00",
+     "text": "Like I like having mantras within sales teams, which is like everyone buys something. Like everyone buys something. There's no reason someone should not buy something."
+    }
+   ]
+  },
+  {
+   "name": "Say prepay, not paid in full",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Use customer-benefit language such as a prepayment discount instead of salesman jargon like paid in full.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "By the way, you've probably noticed from any of my content, I don't say paid in fulls. And that's because that's a that's a salesman term, not a customer benefit. If you prepay, you get a benefit."
+    }
+   ]
+  },
+  {
+   "name": "Diagnostic sale results: 9% to 60% recurring, $20k to $250k a month",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "After the new process, recurring share rose from 9% to 60%, memberships from 0 to 30%, visits from one to four to six, and monthly revenue from $20k to $250k.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And so we went from 9 to 60, 0 to 30% on memberships, from one visit to 4 to 6 visits, and from 20 to 250,000."
+    },
+    {
+     "ts": "32:00",
+     "text": "So we more than 10x'd the recurring revenue of this business by following a diagnostic process rather than just selling some traditional one-off thing."
+    }
+   ]
+  }
+ ]
+}

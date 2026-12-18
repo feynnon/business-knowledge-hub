@@ -1,0 +1,90 @@
+{
+ "file": "the-alex-hormozi-diet-revealed_fxyhIXZ6Yog.md",
+ "video_id": "fxyhIXZ6Yog",
+ "title": "The Alex Hormozi Diet (REVEALED)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "health-energy",
+  "habits-discipline"
+ ],
+ "one_line": "Set calories as body weight times a goal-based number, eat one gram of protein per pound first, and spend the remaining calories on whatever you like.",
+ "use_when": "Send someone here when they want a simple, flexible way to lose, maintain or gain weight that fits business dinners, drinks and dessert.",
+ "ideas": [
+  {
+   "name": "Sustainable flexible diet beats a perfect one",
+   "kind": "principle",
+   "topic": "health-energy",
+   "gist": "A diet you can keep for years, including dinners, drinks and dessert, matters more than the most researched one; keep doing what works for you.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I've eaten dessert virtually every night for 20 years. I have never skipped dessert and I've been able to maintain a six-pack for that entire period of time."
+    },
+    {
+     "ts": "00:00",
+     "text": "What I'm not saying is this is the most scientifically researched whatever. sharing what worked for me. If something works for you, just keep doing that."
+    }
+   ]
+  },
+  {
+   "name": "Calories = body weight times a goal multiplier",
+   "kind": "framework",
+   "topic": "health-energy",
+   "gist": "Pick a multiplier from 7 to 21 for your goal (extreme loss to extreme gain, in steps of three) and multiply by body weight to get daily calories.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And every three, you go from extreme weight loss to moderate weight loss to maintenance to moderate weight gain to extreme weight gain. All you have to do is multiply your body weight."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so I'm gonna multiply 200, which is my weight, times 10, which is this coefficient, which gives me, drummill please, 2,000 calories."
+    }
+   ]
+  },
+  {
+   "name": "One gram of protein per pound of body weight",
+   "kind": "tactic",
+   "topic": "health-energy",
+   "gist": "Hit about one gram of protein per pound of body weight first; it keeps you full and leaves the rest of your calories flexible.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "You multiply your weight 200 pounds again. You multiply it by one. Really hard math. Means 200 grams of protein."
+    },
+    {
+     "ts": "04:00",
+     "text": "And I do this also because then I'm full. If I just eat cookies, I'm usually not full."
+    }
+   ]
+  },
+  {
+   "name": "Spend the leftover calories on whatever you want",
+   "kind": "tactic",
+   "topic": "health-energy",
+   "gist": "After calories for protein are subtracted, the remainder can go on anything, such as drinks, dinner out, ice cream or cookies.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Those 880 calories, here is the magic. of how this works. You can do whatever you want with them."
+    },
+    {
+     "ts": "02:00",
+     "text": "Have two of those and have a 500 calorie meal of whatever you want. Because again, you've already got your protein in. You could just stay at home and have an entire pint of ice cream that's 880 calories."
+    }
+   ]
+  },
+  {
+   "name": "Same breakfast and lunch every day",
+   "kind": "tactic",
+   "topic": "habits-discipline",
+   "gist": "Eating the same simple breakfast and lunch removes decisions and banks protein early, leaving dinner as the flexible meal.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I eat the same breakfast and lunch every day. I start my day with, let's call it a 200 calorie bar, you call it a brownie, it doesn't matter."
+    }
+   ]
+  }
+ ]
+}

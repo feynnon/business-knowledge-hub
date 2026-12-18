@@ -1,0 +1,94 @@
+{
+ "file": "a-youtuber-asked-me-how-to-business-here-s-my-answer_4pZwlE86A5Y.md",
+ "video_id": "4pZwlE86A5Y",
+ "title": "A YouTuber Asked Me \"How To Business\". Here's My Answer",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "scaling-growth"
+ ],
+ "one_line": "For a creator with a huge audience, double down on the media business that already works instead of launching risky new product lines.",
+ "use_when": "A creator or founder with an existing audience or core business is tempted by new ventures like drinks, games or marketplaces.",
+ "ideas": [
+  {
+   "name": "Opportunity score formula",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Judge an opportunity by units sold times gross profit per unit divided by competitive moat.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "If we're analyzing opportunity, it's number of units sold times gross profit potential per unit divided by competitive mode. Number of people times amount of money made."
+    }
+   ]
+  },
+  {
+   "name": "Double down on what already works",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Pick the option with the fewest unknowns in your wheelhouse rather than a new hard business.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "How can we do more of what we're currently doing? Cause like of the plays, like I like that one a lot. High likelihood of success right within your wheelhouse."
+    },
+    {
+     "ts": "12:00",
+     "text": "This is the main thing. This is the baby. This is what you're the best at. Everybody we're the best in the world at. Do more of that."
+    }
+   ]
+  },
+  {
+   "name": "Cash eaters vs high-margin media",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Physical consumable products tie up cash, while sponsorship income goes straight to the bottom line.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I like the energy drink angle. The only issue with these though is that they're cash eaters."
+    },
+    {
+     "ts": "10:00",
+     "text": "When someone pays you a million bucks or whatever to do a year of sponsorships, it's like that goes straight to your bottom line."
+    }
+   ]
+  },
+  {
+   "name": "Scale a founder-brand business with co-hosts",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Rotate in co-hosts so output is not capped by one person's time and the brand outlives the founder.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I have to figure out who my co-hosts are and start sprinkling them in, seeing how the audience reacts to them, finding one or two people that are three people that they really like and then rotating them in"
+    }
+   ]
+  },
+  {
+   "name": "Marketing is the fulfillment in media",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "In media, how you market is also how you deliver, which makes it uniquely profitable.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "It's one of the unique things about the media business is that how you market the thing that you have. is also how you fulfill that thing. That's only a media thing."
+    }
+   ]
+  },
+  {
+   "name": "Use the existing audience as a launch pad",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "An existing audience only seeds a product; it needs new distribution and a genuinely good product.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I see the original distribution base as just like the launch pad and the only thing that keeps it going is new distribution and the product itself being good enough that people who are in the first ring tell their friends."
+    }
+   ]
+  }
+ ]
+}

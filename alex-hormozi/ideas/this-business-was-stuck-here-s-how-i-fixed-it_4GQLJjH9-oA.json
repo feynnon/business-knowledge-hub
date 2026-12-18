@@ -1,0 +1,435 @@
+{
+ "file": "this-business-was-stuck-here-s-how-i-fixed-it_4GQLJjH9-oA.md",
+ "video_id": "4GQLJjH9-oA",
+ "title": "This Business Was Stuck. Here's How I Fixed It.",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "scaling-growth",
+  "lead-generation"
+ ],
+ "one_line": "A plateaued webinar business went from $570K to $860K a month by improving every funnel step (show rate, webinar, booking, sales call) with reminders, scarcity, a takeaway frame, a three-pillar pitch and tighter sales management.",
+ "use_when": "A funnel (webinar, booked calls, sales calls) has plateaued and someone needs concrete tactics to raise show rate, bookings and close rate.",
+ "ideas": [
+  {
+   "name": "Stuck webinar business: from $570K to $860K a month",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Case study of a portfolio company that plateaued at about $570K a month and passed a $10M run rate by fixing the funnel step by step.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "One of our portfolio companies went from stuck to $10 million per year in four months. And in this video, I'm going to walk you through the actual marketing and sales tactics we use so that you can apply those things to your business too."
+    },
+    {
+     "ts": "26:00",
+     "text": "And we took our revenue from $569,000 to $860K per month. So we passed our $10 million run rate and we have sustained that since these improvements have occurred."
+    }
+   ]
+  },
+  {
+   "name": "Funnel results: bookings, close rate, CAC and ROAS",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Show rate 18% to 24%, booked calls 58 to 102, close rate 14% to 35%, CAC cut about in half and ROAS from 1.62 to 3.96.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so our total book calls went from 58 to, survey says, 102. So nearly a double. This was 77% increase in total book calls from the same ad spec."
+    },
+    {
+     "ts": "26:00",
+     "text": "So the result of all that work is we took our CAC from $5,763 to $2,868. So more than or about cut in half what it costs us to get a customer."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Identify the constraint (here acquisition), then look at every step in the pipeline with real data about where people drop off.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Big picture here, all the way chunked up. The constraint was acquisition. We weren't getting enough customers. Now underneath of getting enough customers, you'll notice that there's just a pipeline of things that all could be improved."
+    },
+    {
+     "ts": "28:00",
+     "text": "And the key point here is that we actually looked. And so when we tried to improve the webinar, we weren't just like shooting from the hip. We were like, where are people dropping off? Let's fix it."
+    }
+   ]
+  },
+  {
+   "name": "Raise show rates with multichannel reminders",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Remind registrants by email, SMS, voicemail and video, with the key reminders the day before, that morning and one hour before.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The big reason that we have to do all this stuff is because no one remembers what they signed up for this morning, let alone five days ago. And so we do this because you have to remind them and don't worry about, quote, bothering people."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so the most important part of the sequence, I'll tell you right now, is 24 hours before. So you're thinking the night before, you have the morning of, which is a.m, and then one hour prior. These are the three most important reminders that you want to send out. These are the ones that you definitely want to have as SMS."
+    },
+    {
+     "ts": "02:00",
+     "text": "So instead, it's like making sure that we have these multiple ways, like text, for example, has a 95 to 99% open rate. So people will get the message."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Reminder emails sell attendance by raising dream and proof and lowering time and effort, hitting pain, speed, ease and being stuck.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So we tried to hit it from pain, we try to hit it from speed, we try to hit it from ease, we try to hit it from being stuck and plateaued because the big thing that you always have to remember is that pain is what drives motivation."
+    },
+    {
+     "ts": "02:00",
+     "text": "But big picture is that you always want to use the value equation, which you've got dream, which is what's the big thing that they want to have happen. You've got risk. So you want to decrease the risk. This is where proof comes in."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so we want to show how easy it is, how fast it is, how risk-free it is with proof, and we want to make sure that we're very accurately describing what they want to have happen."
+    }
+   ]
+  },
+  {
+   "name": "Fix the step that is easiest to lift",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A 33% lift in show rate gives the same result as a 33% lift in close rate but is usually easier and can be automated once.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "But you can get a 33% increase in show up rates and have the same result as having a 33% increase in close rates. But getting 33% more people to show up is usually way easier and you're able to automate a lot of that to a great degree."
+    }
+   ]
+  },
+  {
+   "name": "Review drop-off points and fix the opening",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Study attendance, drop-off points and engagement spikes of the webinar; the first five minutes and the first 60 seconds usually deserve the most work.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "This is the real work is you look at the webinar, you look at the attendance rates, you look at the drop-off points, you look at where there's spikes in engagement."
+    },
+    {
+     "ts": "06:00",
+     "text": "Even in a different company we have in our portfolio, which does a tremendous amount greater volume than this particular company, we rescripted the first five minutes of presentation and got a 20% increase in close rates."
+    }
+   ]
+  },
+  {
+   "name": "Proof, promise, plan opening",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Open a presentation with proof someone like the viewer got results, the promise of what they get, then the plan for the session, and skip the meandering.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So proof is, hey, I helped someone just like you and you want them to identify with the proof that you are showing so they can approximate, oh, this is just like me. The promise is clearly defining exactly what they're going to get both from the webinar and potentially after the webinar. And then the plan is to set expectations for how the next 60, 90, however many minutes your presentation is so they know where they're going."
+    },
+    {
+     "ts": "08:00",
+     "text": "Oftentimes people spend a minute, two minutes just like meandering, like trying to figure out what they're saying, and they don't know that they're losing like 40% of their audience in the first two minutes before they figure out what they're going to start saying. So get to the point."
+    }
+   ]
+  },
+  {
+   "name": "Say it is live",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Live events convert better; mention the date, time and current events, and go live for a while if an automated webinar underperforms.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But in general, if you are struggling to make something automated convert better, I would recommend going live for a while and doing it more frequently live so you get the reps in, get it tighter, and get the benefit of just the magic of liveness."
+    },
+    {
+     "ts": "32:00",
+     "text": "If you are live, but you don't tell people you're live, you're gonna have the same effect as a recorded webinar or as a recorded event, which eliminates the competitive advantage that you did this to begin with."
+    }
+   ]
+  },
+  {
+   "name": "Qualify openly: the takeaway close",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "State clearly who the offer is for and not for, so the wrong people drop out and the right ones feel it is just for them.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so by clearly stating those things, we got to ward off the wrong people and magnetize the right people to being like, oh, this is actually just for me."
+    }
+   ]
+  },
+  {
+   "name": "Scarcity and urgency",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Honestly state your real capacity limits and first-come first-served, and communicate every deadline or limit, because unstated scarcity does nothing.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "If you're an agency and you can only take on five customers because you couldn't take on 100 anyways, then say you can only take on five customers. If you can only take 20 phone calls, then say you can only take 20."
+    },
+    {
+     "ts": "30:00",
+     "text": "And you get zero benefits from doing something that you do not communicate. Everything. in business is about perceived benefits, perceived scarcity, perceived urgency. So if you have a deadline but don't let people know, there is no deadline."
+    }
+   ]
+  },
+  {
+   "name": "Call out bookings and sold-out slots",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "During the webinar, ask people to say in the chat when they book, call out their names and announce which days and times are sold out.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And the last thing that we did is that you actually want to call out the sold-out times. Now This is a little bit of language use here, but we say the word sold out because it again, it creates more buying behavior and pre-frames the sale."
+    },
+    {
+     "ts": "12:00",
+     "text": "And it's completely compliant because you're just stating the facts and telling the truth."
+    }
+   ]
+  },
+  {
+   "name": "Frame the sales call as a qualification",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Skip small talk and open the call by recalling what resonated, then say its purpose is to see whether they qualify for the guarantee or bonus, so they lean in.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "The real purpose of this call is to see if you qualify for our guarantee. Not everyone does, and it's really based on these three factors."
+    },
+    {
+     "ts": "16:00",
+     "text": "I'm not here to sell. I'm here to first make sure that I can even give you something. And automatically they're leaning in and they're like, ooh, I want something that I'm not immediately having."
+    },
+    {
+     "ts": "14:00",
+     "text": "What you say at the very beginning has a massive impact on what people end up doing at the end."
+    }
+   ]
+  },
+  {
+   "name": "Congruence across the whole funnel",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Ad, webinar headline, sales call and onboarding should hand a consistent message baton to baton.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "All right, is you want to have you want to basically have the customer feel like you have this baton pass between every single step in the business."
+    }
+   ]
+  },
+  {
+   "name": "Stay chunked up in discovery",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "In discovery stay at the highest level, ask the questions and avoid detail traps and getting cute, so you keep control of the call.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Stop getting cute in sales calls. And so a lot of salespeople will start doing this as they get a little bit more experience and this is a mistake."
+    },
+    {
+     "ts": "18:00",
+     "text": "So during discovery, you ask the questions, they give the answers, and you stay high level to make sure that you're staying on the line to get to the end."
+    }
+   ]
+  },
+  {
+   "name": "Three-pillar pitch",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Pitch the solution in about three pillars; more done-for-you offers can show many steps, DIY and done-with-you should stay simple, and ask permission before pitching.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So the more do-it-yourself, done with you the product is, the more you want it to be simple. You want it to be one, two, three, A, B, C, whatever. The more implementation you have, the more done for you it is, the more you want to show, here's 11 steps, 27 steps that we follow."
+    },
+    {
+     "ts": "20:00",
+     "text": "Three-pillar pitch, if you're not sure, stick with that, usually crushes. And if you're like, wait, I have six steps to my process, you just chunk up. It means that you just gather two of them together and just make it a larger bucket."
+    },
+    {
+     "ts": "20:00",
+     "text": "And one tiny tweak that we added before the pitch was basically getting them to invite us to sell them."
+    }
+   ]
+  },
+  {
+   "name": "Role-play and granular sales KPIs",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Have the sales team role-play discovery and track KPIs per step so coaching can be personalized for each closer.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so what we did, and this is going to be mind-blowing to you, is number one is we role-played. We actually had the team practiced it."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so we want to see, okay, what percentage of people are you getting to show? What percentage of people when you're on the phone are you actually making the offer to?"
+    }
+   ]
+  },
+  {
+   "name": "Best leads to best closers",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Give the best leads and calendar slots to the top closers and cut the calendar of those below KPI.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so the next thing that we did is that we routed the best leads to the best closers. So best to best. And this is one of my favorite ways to increase sales overall."
+    },
+    {
+     "ts": "22:00",
+     "text": "Do I believe that you can train anyone to sell? Yes. Do I think it's worth it to train everyone to sell? No."
+    }
+   ]
+  },
+  {
+   "name": "Pay closers on cash collected",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Commission on cash collected rather than closes, so closers push for paid in full and push for committed customers.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "But I prefer to close off cash collected, all right, which means that the closures have the same incentive as you."
+    },
+    {
+     "ts": "24:00",
+     "text": "And if they get the paid in full, then they get $1,000 for that sale. So they get paid five times more."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "If stats drop when you hand something off you abdicated; stay close to sales and revenue so you know where the bodies are buried.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "If when you hand stuff off, stats go down, you have abdicated, not delegated. When you delegate, stats stay the same or go up."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so I like to say you want to know where the bodies are buried. Like you want to know in every department what is going wrong as a founder."
+    }
+   ]
+  },
+  {
+   "name": "Revenue falls through to profit",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "At thin margins a modest revenue increase disproportionately raises profit, so grow the top line rather than only trimming costs.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And so let's say you've got a business that has 10% margins. If you can increase revenue by 50%, you can in a very real way disproportionately increase profit."
+    }
+   ]
+  },
+  {
+   "name": "Frame early (pre-frame)",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Preload the start of the webinar, the call and the pitch because the frame sets expectations for what comes next.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "In the beginning of the webinar, we preloaded it. In the beginning of the call, we preloaded it. Right before we did the pitch, we pre-frame it. And so a lot of times people don't understand how powerful the frame is for setting the expectation about what's about to happen next."
+    }
+   ]
+  },
+  {
+   "name": "Execution over plan",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "A mediocre script with excellent execution beats a great script nobody follows.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "If you have, call it a mediocre script and you have exceptional execution, you will still outperform somebody who has an amazing script and no one reads it, right?"
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Watch game tape, role-play, practice and redo things, getting 5% better repeatedly because it compounds.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "They're not willing to watch game tape. They're not willing to role play with the team."
+    },
+    {
+     "ts": "28:00",
+     "text": "And so you have to be willing to repeat successful actions and just get 5% better over and over and over again because that betterness across this whole thing compounds."
+    }
+   ]
+  },
+  {
+   "name": "Measurement as intervention",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Simply measuring and reporting a number regularly changes behavior; if you hate a stat, look at it twice.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so one of the big things that I've learned around improving anything is that you can actually have measurement as intervention."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so one of the easiest things that you can do to improve any business is start measuring the stuff that matters. And if you hate looking at the stat, you should look at it twice because it means I want you to feel the pain so that it causes you to change."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Doing more or doing the same thing better is lower risk than something new because the current system is already proven.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And one of the big things is that Better is oftentimes one of the lower risk ways versus new."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so simply doing more or doing the same thing better is a better risk adjusted move because you already know this works."
+    }
+   ]
+  },
+  {
+   "name": "Use what you've got",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "They changed no team, process or calendar, only truthfully communicated existing slots, live format and limits.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And one of the first rules of entrepreneurship that I have is use what you've Got. Now, if we look at the team that they had and the process they had, we didn't change them from a webinar. We didn't change them from a phone sale."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "file": "how-to-build-large-sales-teams-starting-from-0_2lA_A8BGRRs.md",
+ "video_id": "2lA_A8BGRRs",
+ "title": "How To Build Large Sales Teams (Starting from 0)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "team-performance",
+  "hiring"
+ ],
+ "one_line": "Build a sales team by hiring for speed and coachability, onboarding with call listening and role play, and managing with written call reviews, drills, a leaderboard and high standards.",
+ "use_when": "Someone is hiring, training or managing salespeople or setting up a sales team's cadence and culture.",
+ "ideas": [
+  {
+   "name": "Sales hiring screen",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Test applicants for response speed, intelligence, listening and coachability.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The interview process, what we're testing for is the speed of response. You can test work ethic by how quickly they get back to you because you are a lead to them."
+    }
+   ]
+  },
+  {
+   "name": "Test coachability with role play",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Give feedback in a role play and ask them to try again; take it without ego and improve means coachable.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now if someone can take the feedback without an ego, then you have somebody who is coachable. And if they make improvement on the second try, then you know that they can improve."
+    }
+   ]
+  },
+  {
+   "name": "Know the prospect more than the product",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Train reps on who they sell to and their problems, because explaining someone's problem exactly makes them buy.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "What we should be focusing on is who are we selling to more than what are we selling? Because who matters more in the sale? The person or the product? The person."
+    }
+   ]
+  },
+  {
+   "name": "14-day onboarding",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "New reps listen to about 40 good calls, study a question-based script, role play daily, then start on a half schedule.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Once we've decided to hire this person, I like to have a 14 day onboarding period."
+    },
+    {
+     "ts": "02:00",
+     "text": "Once they sell you on them being able to have this sales conversation, then you put them on the floor on a half schedule."
+    }
+   ]
+  },
+  {
+   "name": "Closer framework",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Clarify, label the problem, overview past experiences, get invited to sell, explain, ask, handle concerns and reinforce the decision.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Clarify why they're there, label them with a problem, overview their past experiences and pains. Once you have that, you've gathered enough info, you say, cool, I think you'd be a good fit. Can I tell you about it?"
+    }
+   ]
+  },
+  {
+   "name": "Boil the sale down to one decision",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Define the single decision the prospect must make by the end of the call and structure the script around it.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "You want to give them the decision that they have to make by the end of the call."
+    }
+   ]
+  },
+  {
+   "name": "Review calls with written notes and drill",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Listen to calls at 2x, pick one or two highest-impact fixes, communicate them briefly, then role play them.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "You need to be reviewing sales calls with written notes, prioritizing where they can improve the most and then communicating and drilling them on those things."
+    }
+   ]
+  },
+  {
+   "name": "Sales team culture",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Keep a visible leaderboard, clear KPIs with bonuses and competitions, and cut the bottom 10% each quarter.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "One is having a leaderboard that is visual and up to date at all times."
+    },
+    {
+     "ts": "04:00",
+     "text": "And then three is that you have to cut the bottom 10% on a quarterly basis. If you're not cutting, you're communicating with the team that it's okay to suck and it will drag down the culture of the team."
+    }
+   ]
+  },
+  {
+   "name": "Management is a skill of tolerance",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The manager who tolerates the most has the weakest team; set high standards and enforce them, even for top closers.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so fundamentally, sales management is a skill of tolerance, is the person who tolerates the most is the one who has the weakest team."
+    }
+   ]
+  },
+  {
+   "name": "Lead by example",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "No one respects a manager who doesn't do what he demands; managers should be stable and exemplify work ethic.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "No one respects a sales manager who says do all these things and doesn't do it themselves."
+    }
+   ]
+  },
+  {
+   "name": "Performance plan cadence",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Below KPI for two weeks puts a rep back to trainee status; if no improvement after two more weeks, they go.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Everyone understands that if you drop below KPI for two weeks you go on a PIP which is a performance improvement plan which means you go basically regress back to being a trainee"
+    }
+   ]
+  },
+  {
+   "name": "Keep conviction with testimonials",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Reps stay motivated by reading or watching client testimonials, which supports selling from empathy rather than ego.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "You have to have somebody who who's willing to push through the no because they believe in the product and the transformation the other person is going to experience not because they have their ego tied into it"
+    }
+   ]
+  }
+ ]
+}

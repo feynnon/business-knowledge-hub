@@ -1,0 +1,571 @@
+{
+ "file": "i-reverse-engineered-the-perfect-business_HKbFUWJwEG0.md",
+ "video_id": "HKbFUWJwEG0",
+ "title": "I Reverse Engineered the Perfect Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "money"
+ ],
+ "one_line": "A business is worth customers times lifetime gross profit divided by risk, and ten pieces (leadership team, founder-free marketing and delivery, multiple channels, recurring revenue, diverse customers, metrics, cash flow, audited financials, $5M EBITDA) make it a valuable asset instead of a job.",
+ "use_when": "Someone wants to make their business more valuable or sellable, remove themselves from it, diversify channels or customers, build recurring revenue, or understand what buyers and investors look for.",
+ "ideas": [
+  {
+   "name": "Value acceleration method (enterprise value)",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Business value is the number of customers times lifetime gross profit per customer, divided by the risk that it stops.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "The next is something I call lifetime gross profit. which means the amount of profit that you generate from these customers over the lifetime of their stay with your business."
+    },
+    {
+     "ts": "02:00",
+     "text": "You divide that by risk. How likely is it that this will continue in the future? Those are the three variables that you have to increase or decrease the value of a company."
+    },
+    {
+     "ts": "62:00",
+     "text": "If you have a company and you want to make it more valuable, You need to sell more customers, you need to make them worth more, and you need to make it more likely that it continues to happen without you."
+    }
+   ]
+  },
+  {
+   "name": "Build an asset, not a job",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "If the business stops when the owner leaves it is a well-paid job, not an asset; wealth comes from owning things that run without you.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So always remember the saying, you get paid for what you do, you get returns on what you own. If you want to become rich, you increase your paycheck."
+    },
+    {
+     "ts": "02:00",
+     "text": "I mean that not as an insult, but more so because what they did was they created a job that pays well, that they have other people who help them and they pay those people to help them, but they haven't created an asset."
+    },
+    {
+     "ts": "18:00",
+     "text": "I will pay you for all the value that your company will provide to customers in the future if it doesn't require you."
+    }
+   ]
+  },
+  {
+   "name": "Leadership team that runs without you",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Test whether the company keeps growing for six months without you, covering both getting customers and keeping them paying.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So you can actually think about that in terms of leadership. So you say, okay, if I were to leave, would we be able to get more customers next month and the month after if I weren't here?"
+    },
+    {
+     "ts": "10:00",
+     "text": "And for us, at Gym Launch, for example, my litmus test is always, if I step away, does the company continue to grow for six straight months without me jumping back in?"
+    }
+   ]
+  },
+  {
+   "name": "Hire a seasoned operator",
+   "kind": "story",
+   "topic": "hiring",
+   "gist": "Two portfolio companies brought in operators: a friend with no experience stalled profit for nine months, a proven chain operator grew profit faster.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The business plateaued, costs continued to rise because this operator didn't understand how to manage cash flow, manage profitability, basically got more people into the business without increasing any kind of revenue, which then basically ate up all of the profit in the business."
+    },
+    {
+     "ts": "04:00",
+     "text": "In this scenario, with the more seasoned operator, this business continued to grow at the same pace, but the profitability increase expanded at a dramatically faster rate with this new person in there."
+    }
+   ]
+  },
+  {
+   "name": "Litmus test for a good operator",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "A good operator gives the owner more time and uses few systems that reduce work company-wide; a bad one adds tasks without removing any.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And let me give you the litmus test for knowing if an operator is good or not. If you feel like you have more time now and you have way more bandwidth, they have helped you. If they try to tell you to do all of these new things that you weren't doing before They are arguably hurting you."
+    },
+    {
+     "ts": "06:00",
+     "text": "And a good operator tries to use as few systems as possible to decrease work across the entire company."
+    }
+   ]
+  },
+  {
+   "name": "Don't over-title early hires",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Start with lower titles because over-credentialed early people get egotistical and block room for stronger leaders, and the team at 1x rarely survives to 10x.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Most people over-title. It's one of the biggest problems that small business owners have. They over-credentialize people and then people beat their chests and then get their ego involved."
+    },
+    {
+     "ts": "08:00",
+     "text": "And one of the sad truths, and this is just data, is that if you 10x in size, The likelihood that you have the leadership team you had at 1x when you were at 10x is virtually non-existent."
+    }
+   ]
+  },
+  {
+   "name": "Have the hard conversations",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Put the business first, even when it means hard talks about people who no longer fit.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "You have to always prioritize the business because the business is what feeds everyone. All the wealth that you want in your entire life is on the other side of a few hard conversations."
+    }
+   ]
+  },
+  {
+   "name": "Hire for a purpose",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Hire for a specific problem, interview by asking how they'd attack it, and weight relevant track record over likeability.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Number two is hire for a purpose. All right. So you should have a clear idea of why this person is coming in. You want someone to come in with a clear goal or a clear problem to solve."
+    },
+    {
+     "ts": "08:00",
+     "text": "You don't have to give hypotheticals. You can just say, hey, this is my business, these are the stats, this is the problem, how would you attack it?"
+    },
+    {
+     "ts": "08:00",
+     "text": "A lot of times entrepreneurs just hire people that they think they would be friends with, but then you hire a lot of people like you."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "number",
+   "topic": "hiring",
+   "gist": "An A player costs about 25% more than a B player but produces five times as much, and A players will negotiate.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "An A player costs 25% more than a B player. but A players produce five times more than B players. And so being willing to pay a little bit more to get way more value is one of the single best investments you can make in business."
+    }
+   ]
+  },
+  {
+   "name": "Share equity: the size of the pie",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Founders who give up slices to incentivized people grow a much bigger pie, and people who feel like owners give extra effort.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So those founders understood something that maybe you didn't and definitely something that I didn't when I was earlier on, which is that it's about how big you can make the pie. And the more people who are incentivized to grow the pie, the bigger the pie gets."
+    },
+    {
+     "ts": "12:00",
+     "text": "It's amazing how much more discretionary effort you can unlock when people feel like owners."
+    }
+   ]
+  },
+  {
+   "name": "Transfer the founder's brand association",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Move marketing off the founder by filming ads together, then running founder plus successor, then the successor alone, over about 12 months.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I started filming ads with my general manager. So we'd film ads together."
+    },
+    {
+     "ts": "14:00",
+     "text": "And then he would follow me and do the exact same ones. And when we started running them, surprise, surprise, mine still did better. But we still ran the ads and he still came with me to do the ads in every session. And guess what happened next? He got better."
+    },
+    {
+     "ts": "14:00",
+     "text": "Think about this from a branding perspective. Brand is about associations. And so if people associate me with this brand, what I need to do is transfer that association to someone else."
+    }
+   ]
+  },
+  {
+   "name": "Personal brand",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Keep your personal brand separate from the business that is your main income if you ever want to sell it.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "You're always gonna be you. And so your personal brand is always gonna stay with you for the rest of your life. You should want to make sure that it's not intertwined with your primary source of making money."
+    }
+   ]
+  },
+  {
+   "name": "Replace yourself with several experts",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "No single person can replace you, so spread your role across several subject matter experts, edify each to customers, transition them in and give small equity slices.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "A lot of people think that when they're gonna replace themselves, they need to find one person to replace them. But finding another human being who has lived your exact life is impossible."
+    },
+    {
+     "ts": "16:00",
+     "text": "So I found people really good at one component of what I did. I might say this guy is my subject matter expert of sales."
+    },
+    {
+     "ts": "18:00",
+     "text": "So point number one is that it might not be one person, but many people who end up fulfilling your role within the company. Number two is that you want to edify each of those people to the customers in their respective places."
+    }
+   ]
+  },
+  {
+   "name": "Multiple reliable acquisition channels",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Relying on one channel risks a ban or collapse; having several steady channels raises customers and lowers risk, as outbound did for Gym Launch.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The idea here is that you want to know that you are not going to have your line snap because you get a ban on some platform."
+    },
+    {
+     "ts": "22:00",
+     "text": "I'll give you the job offer, but you're going to start your own department and it'll just just be you. And you're going to have to start everything from the ground up. And so the long story short is that 12 months later, it was 50% of our revenue."
+    },
+    {
+     "ts": "22:00",
+     "text": "So this having multiple acquisition channels both increases number of customers and decreases risk, which is why it can be incredibly valuable."
+    }
+   ]
+  },
+  {
+   "name": "One offer, one avatar, one channel",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Until about $1 million a year, stay on a single offer, avatar and channel; add channels only after.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And if you're thinking about timing, so I'm gonna give you tactic number one is that one, one, one, one offer, one avatar, one channel. And that's until you hit $1 million per year. If you're not there, don't worry about this."
+    }
+   ]
+  },
+  {
+   "name": "More, Better, New",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Before adding a new channel, do more and better of what already works, the lowest-risk growth.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Better is improving the scripts, improving the training, improving the offer we give them on the phone. This is the lowest risk way of growing the business. We already know it works. Let's do it more, let's do it better."
+    }
+   ]
+  },
+  {
+   "name": "Adding a second channel without killing the first",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "A new channel takes long and costs money, so protect the main channel, judge progress step by step rather than outcome, and have someone else own it.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Let's say it costs you $10,000 a month to invest in a new way to get customers. And it takes you six months to make your first sale. Let's say a sale is worth $1,000. Well, that costs $60,000. But when you do get that first sale, you got a 10 to 1 return on that once you got all the tweaks done."
+    }
+   ]
+  },
+  {
+   "name": "Pick the next channel by copying your industry",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Choose the next channel by looking at where similar-sized companies in your space already acquire customers profitably.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "But if you're looking at other people who run local gyms, then you could say, okay, well, companies of my size in this space are able to acquire customers here profitably. So if they can do it, so can I."
+    }
+   ]
+  },
+  {
+   "name": "Recurring revenue",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Businesses selling the same amount each month plateau, while recurring revenue stacks and compounds.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so when you see a business that's plateaued, it's because they sell the same amount of customers every month and those customers are worth the same amount to them and they do not grow. They've hit a point of homeostasis. Recurring revenue businesses, if designed properly, will continue to compound."
+    }
+   ]
+  },
+  {
+   "name": "Net negative churn",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Design revenue so existing customers grow more than they cancel, so you earn more each month even with no new customers.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "What you really want is something called net negative churn. That's a fancy word, but it basically means that every single month, if you acquired no new customers, you would still make more money."
+    },
+    {
+     "ts": "30:00",
+     "text": "And the better designed a business model is, the more aligned your customers' outcomes are with your own outcomes."
+    }
+   ]
+  },
+  {
+   "name": "Valuation multiples",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Multiples of earnings reflect how reliable and growing future revenue looks; small businesses under $10M revenue typically sell at one to four times earnings.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And that multiple is purely based on how reliable they think the future revenue of the company is and how likely it is to continue to grow."
+    },
+    {
+     "ts": "32:00",
+     "text": "Realistically, you're probably looking at one to four times earnings if you're a small business owner that's doing less than 10 million a year."
+    }
+   ]
+  },
+  {
+   "name": "Nine Cs of recurring revenue",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Make revenue sticky through consumption, collateral, cost of switching, choice, control of money flow, cause, community, contracts and communication.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Number one is consumption. Are they actually using the thing that they are paying for? Right? One of the interesting things I found out in the gym world is that almost everyone is willing to pay for a gym membership that they use. And almost no one is willing to pay anything for gym membership that they don't."
+    },
+    {
+     "ts": "34:00",
+     "text": "Don't think how do I make my customers' life harder? More think how do I make my things so much better that they would lose all of these benefits if they left."
+    },
+    {
+     "ts": "36:00",
+     "text": "So in the gym world, we figured out that when we said we're gonna run events on a regular basis, belly blast or big booty boot camp or whatever it is, our churn would decrease leading up to the event because they had something to look forward to."
+    }
+   ]
+  },
+  {
+   "name": "Customer concentration (diverse customer base)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Keep any one customer under 20% of revenue, ideally under 5%, and decide deliberately whether to take on a whale.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And so the idea is that you want to have no one customer be greater than 20% of your revenue. Ideally for me, I don't like anyone more than 5% of my revenue."
+    },
+    {
+     "ts": "38:00",
+     "text": "Now if Mr. Whale leaves, so does your profit. And then all of a sudden, you're breaking even. So even though the customer was only 20% of your business, it might be 100% of your profit."
+    },
+    {
+     "ts": "40:00",
+     "text": "I think there's two big decisions you have to make when you're thinking about diversifying customer base. One is do you take the whale on to begin with?"
+    }
+   ]
+  },
+  {
+   "name": "Track metrics automatically",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Without real-time data you guess; the harder data is to collect, the less you report, so integrate a CRM and dashboards.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "Every business needs to have metrics because if you don't have data, you can't make good decisions."
+    },
+    {
+     "ts": "42:00",
+     "text": "And the thing is is that the more difficult it is to collect data and report on data, the less data you end up reporting on, which means that you have fewer and fewer pieces to make decisions off of."
+    }
+   ]
+  },
+  {
+   "name": "Judge people by the metrics they track",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "The number and depth of metrics someone tracks signals their skill; ask candidates which metrics they'd track.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "You can tell how skilled someone is at anything based on the number and quality of the metrics they track."
+    },
+    {
+     "ts": "44:00",
+     "text": "And that is my biggest indicator, if I'm interviewing for roles, by the way, of knowing if somebody's good or not."
+    }
+   ]
+  },
+  {
+   "name": "No silver bullets, many golden BBs",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Improvement is many incremental fixes, like lifting show rate 50% to 70% and close rate 27% to 31%, which compound into big gains.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "Now you might think, oh, that's a 20% improvement. That's not a 20% improvement. That's a 40% improvement on the original number."
+    },
+    {
+     "ts": "46:00",
+     "text": "So from an improvement perspective, this was 14%, but 14% of 27 is a 50% improvement in sales."
+    }
+   ]
+  },
+  {
+   "name": "Set up metric tracking in four steps",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Pick the platform, pick the data, assign one owner, then build a game plan using the constraint.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "So number one, pick the platform that you want to start tracking the data. Number two, pick the data. Like what data do you want to actually track? Some people call it KPIs, I don't really care."
+    },
+    {
+     "ts": "46:00",
+     "text": "Number three, person. So you're usually gonna have somebody who's gonna be implementing this platform in your business. Someone needs to own it."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Add a fixed percentage to each metric and attack the one that moves the outcome most, usually the lowest number; don't work on non-bottlenecks.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And the way that you see what the constraint is, you can add 5% or a fixed percentage to any of them and see which one of those will actually yield the most throughput."
+    },
+    {
+     "ts": "48:00",
+     "text": "Which one of these is the smallest? That's the one where if I if I make an incremental change it'll actually yield the most outcome."
+    },
+    {
+     "ts": "62:00",
+     "text": "all that to say if you know what to do then it just comes down to doing it a lot of people spend a lot of effort on things that are not the bottleneck"
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Valuable businesses are already in motion: growing, profitable and throwing off cash beyond what reinvestment needs.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "And so it's much the same with businesses. You want one that's already in motion because you know that it's more likely that a growing business will continue to grow than a business that's not growing will start growing."
+    },
+    {
+     "ts": "48:00",
+     "text": "A business that has high cash flow means that it kicks off cash in excess of what it needs to reinvest in the business to remain competitive and grow."
+    }
+   ]
+  },
+  {
+   "name": "Take cash out of the business",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Even with strong returns on reinvestment, founders should pull out a fixed monthly amount to de-risk themselves.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "And even in those situations with an insane return on capital, I would still usually recommend that the founder take a fixed amount out of the business on a monthly basis. to de-risk them."
+    }
+   ]
+  },
+  {
+   "name": "Tie the company story to a trend",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Investors buy stories, so show how a trend such as AI gives your business tailwinds.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "So when you're building a story for a company, you usually want to track the story to a trend. Meaning like AI is a trend right now."
+    }
+   ]
+  },
+  {
+   "name": "Sell the highest gross profit products most",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Compute gross profit and margin for each product and share of sales, then reorganize selling to emphasize the best ones.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "If you don't know what your gross profit is and your gross margin is on every product you sell and what percentage of your sales come from each, do that. And then reorganize your sales process to emphasize the ones that give you the most gross profit and gross margin and maybe consider downregulating some of the ones that don't."
+    }
+   ]
+  },
+  {
+   "name": "Audit-ready financials",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Buyers need third-party-validated profit; owners usually overstate it, and not knowing your numbers signals a missing finance function.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "A lot of times, founders think that their profit is a lot higher than it really is. Their banker or their accountant oftentimes works for them."
+    },
+    {
+     "ts": "56:00",
+     "text": "Having a third party or making books that are third party ready for audit and getting something called a quality of earnings allows you to say to an investor, these have been validated."
+    },
+    {
+     "ts": "58:00",
+     "text": "which is the feeling you have right now is a lack of finance. Like you don't have the finance function built out and you don't have the support of finance leaders because if you did, then you would know what percentage of cash flow you could put towards it and how many locations you could have given the growth rate that you want."
+    }
+   ]
+  },
+  {
+   "name": "$5M EBITDA threshold",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Institutional investors rarely buy below about $5M EBITDA, and growing a $1M business takes as much effort as a $20M one.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "The reason that this particular number is important is that most institutional investors do not want to buy companies that are smaller than this."
+    },
+    {
+     "ts": "60:00",
+     "text": "It takes about as much effort to help grow a $1 million business as it does to help grow a $20 million business. Same effort, arguably less, because you have more of an infrastructure, which is why people buy bigger stuff."
+    }
+   ]
+  },
+  {
+   "name": "Acquisition.com portfolio results",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Portfolio companies average 1.8x revenue and 3x profit in 12 months, and 2.8x revenue and 4.7x profit in 24 months.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "So our portfolio company on average, within the first 12 months, we increase revenue by 1.8 So if you're making 10 million, by the end of 12 months, you're making 18 million. Not bad. Profit increases by 3.01x on average."
+    },
+    {
+     "ts": "62:00",
+     "text": "it looks like within the first 24 months, so two years, the average revenue increase goes to 2.8x on average, and the average profit increase is 4.7x on average."
+    }
+   ]
+  }
+ ]
+}

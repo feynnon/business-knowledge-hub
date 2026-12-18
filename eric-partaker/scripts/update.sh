@@ -11,7 +11,9 @@ VENV="${VENV:-$HOME/.cache/eric-partaker-venv}"
 [ -x "$VENV/bin/yt-dlp" ] || { python3 -m venv "$VENV" && "$VENV/bin/pip" -q install yt-dlp youtube-transcript-api; }
 export PATH="$VENV/bin:$PATH"
 python -I scripts/fetch_transcripts.py .                 # YouTube captions (fast, gets rate-limited)
-python -I scripts/transcribe_local.py . "$HOME/.cache/eric-partaker-audio"   # rest: local speech-to-text
+# rest: local speech-to-text; a heavy job, so through the build queue (PycharmProjects/CLAUDE.md)
+~/.local/bin/build-slot run --priority low --name "eric-partaker: transcribe" -- \
+  "$VENV/bin/python" -I scripts/transcribe_local.py . "$HOME/.cache/eric-partaker-audio"
 python -I scripts/add_dates.py .
 echo "Transcripts without a note:"
 for f in transcripts/*.md; do [ -f "notes/${f:t}" ] || echo "  ${f:t}"; done

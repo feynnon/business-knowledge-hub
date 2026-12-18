@@ -1,0 +1,271 @@
+{
+ "file": "i-just-learned-this-after-14-years-of-business_uYds0zcAFWM.md",
+ "video_id": "uYds0zcAFWM",
+ "title": "I Just Learned This After 14 Years of Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "retention-monetization"
+ ],
+ "one_line": "Five recent lessons: changes cost about 20%, retention beats virality, set LTV to CAC by how manual the business is, the 1-3 million swamp is a cash and time problem, and rush is imaginary.",
+ "use_when": "Someone is deciding whether a change is worth making, setting an LTV to CAC target, stuck at 1-3 million in revenue, or chasing multiple businesses at once.",
+ "ideas": [
+  {
+   "name": "Cost of change",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Changing anything people are involved in costs about 20% performance up front, so only changes with a much larger upside are worth it, and leaving things alone yields a small gain on its own.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I've estimated just for my kind of like this again, there's no science behind this, just my estimate, that I get about a 20% decrease in effectiveness across any function that I'm going to change, especially if it's manual."
+    },
+    {
+     "ts": "00:00",
+     "text": "do I want to take a 20% guaranteed loss to have a potential for a 5% gain? Probably not."
+    },
+    {
+     "ts": "02:00",
+     "text": "If you change nothing, you get about a 5% guaranteed improvement."
+    }
+   ]
+  },
+  {
+   "name": "Do not chase perfection",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Constantly changing things keeps you permanently below your potential, so accept an imperfect business and let it breathe.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "you just have to accept that the business will not be perfect but your chase of perfection will actually make your current business worse because you're constantly changing things"
+    },
+    {
+     "ts": "02:00",
+     "text": "So you're always 20% below where you should be in the business."
+    }
+   ]
+  },
+  {
+   "name": "ICE prioritization (impact, confidence, ease)",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Keep one big list of ideas and score each on impact, confidence and ease to pick the next bet.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Impact, confidence, ease."
+    },
+    {
+     "ts": "04:00",
+     "text": "I have every big idea that I want to try and I have to like get it out and spell it out and say all the things that I want to do and I just put it somewhere because the team can't handle the amount of ideas that I have"
+    },
+    {
+     "ts": "04:00",
+     "text": "Which one has the highest impact? Which one do we think is going to work? Which one's going to be the easiest? We tabulate those together"
+    }
+   ]
+  },
+  {
+   "name": "Retention over virality",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Not every product is viral because of disincentives to share and low communication density, so revenue retention is the gold standard in any business.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The gold standard should absolutely be revenue retention. Bar none, full stop, and I can say that with absolute confidence, no matter what business you're in if you're B2B or B2C"
+    },
+    {
+     "ts": "06:00",
+     "text": "some companies, like especially B2B, there's sometimes disincentives for a customer to bring in a competitor of theirs"
+    },
+    {
+     "ts": "10:00",
+     "text": "Number two is making sure that the highest priority for the business is going to be revenue retention, not necessarily virality because not all products are meant to be viral."
+    }
+   ]
+  },
+  {
+   "name": "Revenue retention versus logo retention",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Measure what share of the revenue from customers at the start of the year is still paid 12 months later, rather than just counting logos.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "what percentage of customers that I have at the beginning of this year that 12 months later are still buying for me. That's the metric that we look at."
+    },
+    {
+     "ts": "08:00",
+     "text": "For me, we look at revenue retention because that's what we care about."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Calculate lifetime value on gross profit, not revenue, and set the required LTV to CAC ratio by how leveraged attraction, conversion and delivery are: 3 to 1 if fully automated, 20 to 1 or more if all manual.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "how much does it cost to you to customer versus how much money you get from that customer over the lifespan, specifically in gross profit, not lifetime revenue."
+    },
+    {
+     "ts": "12:00",
+     "text": "the extent to which you need to have high LCV to CAC is predicated on how manual each of these processes is."
+    },
+    {
+     "ts": "14:00",
+     "text": "I would say I've made the material, the vast majority of the material wealth in my life at 30 to 1. or a higher and I've done it multiple times"
+    },
+    {
+     "ts": "18:00",
+     "text": "But if we're Low leverage, we want to be at 20 plus, you know, 21 or higher."
+    }
+   ]
+  },
+  {
+   "name": "Why manual businesses need a high LTV to CAC (lumpiness)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Hiring unproven SDRs, salespeople and delivery staff loses money several ways at once, so a large LTV to CAC gap acts as padding while scaling.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So you lose twice. And then also sometimes you spend all this money and time to get them hopefully to be proficient and then they aren't. So they just lost you money three different ways."
+    },
+    {
+     "ts": "18:00",
+     "text": "And the faster you're scaling, the more inefficient it's going to be. So that's why you need to have as much as you can in terms of LTV to CAC. It's padding."
+    }
+   ]
+  },
+  {
+   "name": "Keep tinkering until the economics scale",
+   "kind": "tactic",
+   "topic": "patience-and-long-game",
+   "gist": "Instead of scaling a model with weak economics, stay small and keep tuning the offer until the LTV to CAC gap is large enough.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "instead of trying to scale something that's at, you know, five to one or eight to one, I'm just gonna continue to tinker."
+    },
+    {
+     "ts": "18:00",
+     "text": "I promise you it's possible. You just have to work on it longer than you expect."
+    }
+   ]
+  },
+  {
+   "name": "The 1 to 3 million swamp",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "At 1-3 million revenue you need help and infrastructure but lack the profit to afford a star hire, forcing overtime, a big bet on one person, or both.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "You have to choose one of two things and sometimes the option is both, which is path one, instead of getting more help, I'm just gonna work even more."
+    },
+    {
+     "ts": "22:00",
+     "text": "You're looking at risking more than half of your income on one person with the hopes that it's gonna work out."
+    },
+    {
+     "ts": "24:00",
+     "text": "And the main thing is is cash flow. and time. You don't have the time and you don't have the cash flow to do more work, but you have to in order to grow."
+    }
+   ]
+  },
+  {
+   "name": "Overdrive and take multiple shots at the hire",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "In the swamp, do unscalable things that raise profit so you can afford two or three attempts at a key hire, winning either with more profit faster or less profit slower.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "the idea is, what if I just do things that are more unscalable but still generate higher profits for the business so that I can afford to take two or three shots with somebody else who's coming into the business knowing that I'm not going to get it out of the park on the first shot."
+    }
+   ]
+  },
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Acquisition.com's scaling roadmap places a business by headcount rather than revenue, with specific steps to reach the next stage.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "when we put it all together on a map, what we realized is that it actually isn't by revenue. It's by headcount."
+    }
+   ]
+  },
+  {
+   "name": "Rush is imaginary",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Fear of missing out comes from arbitrary timelines you invent; unless you have a winner-take-all network effect, you don't need to rush.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "the idea of rush is where the fear of missing out comes from. It's the arbitrary timeline that I set for myself that I just grab from thin air and then I measure myself against this thing that I made up to make myself miserable"
+    },
+    {
+     "ts": "24:00",
+     "text": "I've coined the term for myself which is that rush is imaginary. It's made up."
+    }
+   ]
+  },
+  {
+   "name": "Look at the ultimate version of your business",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "To counter rush, look at people 20 years ahead; most have one massive business, not several started at once, and agencies for small customers rarely get huge.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Who are the people who are 20 years ahead of me? What do their businesses look like? And what's interesting about this is that the vast majority of them have one massive business."
+    },
+    {
+     "ts": "28:00",
+     "text": "Because if you have volatile customers, you'll have a volatile business. If you have a volatile business, you're not going to be able to weather the storms."
+    }
+   ]
+  },
+  {
+   "name": "Focus: pick one and say no",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Business is built on hard choices; deciding means cutting off alternatives, and starting several businesses at once guarantees none goes to the extreme.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "Business is built on the amount of no's they're able to make."
+    },
+    {
+     "ts": "30:00",
+     "text": "One of my favorite little definitions of dick deciding comes from the Latin dicadere, which means to cut off. Like if you want to decide, you have to cut off."
+    }
+   ]
+  },
+  {
+   "name": "Hard morphs, it never goes away",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "The difficulty of business is constant but changes form, and people get stuck when they learn to beat one kind of hard but not the next.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "the reality is hard morphs that's what makes people get stuck is because they learned how to conquer one heart but not the next kind of hard"
+    },
+    {
+     "ts": "32:00",
+     "text": "A lot of the hardness is is sometimes learning to say no. It's learning to focus. That's the hard part."
+    }
+   ]
+  }
+ ]
+}

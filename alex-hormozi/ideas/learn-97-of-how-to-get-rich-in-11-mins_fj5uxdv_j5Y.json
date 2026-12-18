@@ -1,0 +1,131 @@
+{
+ "file": "learn-97-of-how-to-get-rich-in-11-mins_fj5uxdv_j5Y.md",
+ "video_id": "fj5uxdv_j5Y",
+ "title": "Learn 97% of How to Get Rich in 11 Mins",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "decision-making",
+  "productivity-focus",
+  "team-performance"
+ ],
+ "one_line": "Make better bets by asking what problem you are solving, what would it take, and what do you want to have happen, then stress-test proposals with what does that mean, how do you know, and so what; doing nothing often wins.",
+ "use_when": "When someone must evaluate a proposed initiative, push a team to move faster, test the depth of someone's thinking, or stop chasing distracting side projects.",
+ "ideas": [
+  {
+   "name": "What problem are you trying to solve?",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When someone proposes an action, ask what problem it solves before approving, since many proposals come from emotional discomfort rather than a real problem.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "When someone wants me to do something or they want me to approve of an action, I will almost always respond with, what problem are you trying to solve?"
+    },
+    {
+     "ts": "00:00",
+     "text": "They're like, hey, I think we should do this employee engagement program. I'm like, okay, what problem are you trying to solve? Like, well, I just thought it'd be good for the employees. I'm like, well, do we have a retention issue? Do we have an attraction issue? Are we unable to attract talent?"
+    }
+   ]
+  },
+  {
+   "name": "Lack of focus is intellectual laziness",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "People who do not know how to solve the real problem pick something they can solve to feel competent, so distraction is a refusal to stay incompetent long enough.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "But because they don't know how to solve that thing, they then just find something they can solve because that makes them feel better and more competent, even though it makes no difference."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so like I would encourage you to think if I am being distracted, it means I'm being intellectually lazy because I can't stay on this task that I don't know how to accomplish and be incompetent for an extended period in order to get what I want."
+    }
+   ]
+  },
+  {
+   "name": "What would it take?",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Wrap requests in the question what would it take, which assumes success and gets the real constraints, instead of asking can we and receiving an uninformed no.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If I'm asking someone to do something, so I want something now, I ask the question instead of giving the statement, I'll say, what would it take? And so I almost always wrap my questions with what would it take? Because it assumes success."
+    },
+    {
+     "ts": "02:00",
+     "text": "And what happens is when I used to ask, and this is something I did earlier in my career, can we, could we, I would get nos from people. And they would do a calculus in their mind of what they thought something was worth without complete context on my business like I have or complete context for the plans that I have long term for the business."
+    },
+    {
+     "ts": "02:00",
+     "text": "If I asked what would it take, someone can then just tell me what it would take, and then I can make the decision of whether I think it's worth it."
+    },
+    {
+     "ts": "04:00",
+     "text": "What would it take for us to do this in half the time? What would it take for us to deliver this in 24 hours instead of 30 days? What would it take for us to buy this company?"
+    }
+   ]
+  },
+  {
+   "name": "What do you want to have happen?",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "As a follow-up to any proposal, ask what outcome the person wants to see, which cuts through emotion to the real objective.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "when people ask me, you know, like, hey, I think we should do this thing, I would say my first follow-up to whatever their response is, because sometimes people don't know the problem they're trying to solve, is I just ask, so this is question three, what do you want to have happen?"
+    }
+   ]
+  },
+  {
+   "name": "What does that mean, how do you know, so what",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Probe a proposal with three questions in order, then ask what else the time and energy could earn, to expose how deeply it was thought through.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so when I'm questioning this these lines of thinking, I will typically ask three in succession, which is, what does that mean? How do you know that? And so what?"
+    },
+    {
+     "ts": "08:00",
+     "text": "Now, the final question for me would be like, what else could we do with this time and energy that would yield a higher return to the business?"
+    },
+    {
+     "ts": "08:00",
+     "text": "like these questions though they appear difficult allow you to suss out or determine the quality or depth of someone's thinking around a problem or solution set"
+    }
+   ]
+  },
+  {
+   "name": "Do nothing is the undefeated champion",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Usually the right answer is to keep allocating resources to what already returns the most, and proposals often come from discomfort rather than from something that will work.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so one of my internal jokes that I have is the undefeated heavyweight champion of the world is do nothing. Like when I have like three doors of action, do it, you know, you know, do A, do B, and then do nothing. Do nothing, so commonly is the correct answer."
+    },
+    {
+     "ts": "10:00",
+     "text": "you might have suggested it because you are emotionally uncomfortable with your existing moment and just want something to do rather than the thing that you know is going to work."
+    }
+   ]
+  },
+  {
+   "name": "Culture: reward high effort, remove low performers",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "One-off engagement events do not make people happy; a work environment that rewards effort and removes people who do not pull their weight does.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I don't think that these one-off things are actually what make people happy. I think that having an ongoing work environment that rewards high effort and removes people who suck is a much more effective way of getting people to enjoy their work than kind of you know kumbaya bullshit."
+    }
+   ]
+  }
+ ]
+}

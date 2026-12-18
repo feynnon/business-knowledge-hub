@@ -1,0 +1,147 @@
+{
+ "file": "biggest-mistake-that-stopped-me-from-getting-past-30m_EUW3rMp-Uvg.md",
+ "video_id": "EUW3rMp-Uvg",
+ "title": "Biggest mistake that stopped me from getting past $30M",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "retention-monetization",
+  "strategy-planning"
+ ],
+ "one_line": "Mass-market businesses plateau because CPMs, colder audiences and infrastructure costs squeeze margins, so around $1-5M you must pause and build word of mouth through customer experience.",
+ "use_when": "A consumer or mass-market business is growing revenue but margins are shrinking, or someone asks how to scale past a plateau.",
+ "ideas": [
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Zero to 100K is unreliable sales, 100K to 1M is one channel, one product, one avatar, and that reliability gives product-market fit.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "100K to 1 million, you create a reliable and usually a single reliable acquisition channel, which means you pick one channel, one product, one avatar."
+    }
+   ]
+  },
+  {
+   "name": "Three eventualities that eat mass-market margins",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "As you scale, CPMs rise, audiences get colder so conversion falls, and infrastructure costs climb.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "number one is that cpms go up over time all right they go up over time that should make sense advertising today is more expensive than it was yesterday"
+    },
+    {
+     "ts": "02:00",
+     "text": "as you scale a business, costs of infrastructure go up, all right, which means that you have higher fixed costs in the business"
+    }
+   ]
+  },
+  {
+   "name": "Pause to fix the experience at $1-5M",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "At roughly one to five million a year, stop doing only what got you there and fix the model, or you will have revenue and no margin.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "you have to pause when you're in that one, three, maybe five million dollar per year range. You have to pause to do something entirely different."
+    },
+    {
+     "ts": "06:00",
+     "text": "you have to go slow to go fast sometimes"
+    }
+   ]
+  },
+  {
+   "name": "Word of mouth is the invisible hand",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Word of mouth compounds quadratically and lowers acquisition cost, countering the three eventualities.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Word of mouth is quadratic in nature, meaning one person tells two, two people tell four, four people tell eight."
+    }
+   ]
+  },
+  {
+   "name": "Detecting negative word of mouth",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "If acquisition cost rises faster than cost per impression, bad word of mouth is hurting you.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Negative word of mouth is when your cost of acquisition increases at a faster rate than the cost per impression increases."
+    },
+    {
+     "ts": "06:00",
+     "text": "the negative ones tell 10 times more people than the positive experienced one"
+    }
+   ]
+  },
+  {
+   "name": "Customer success and time to value",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Build a customer success function tracking time to value, NPS and health scores to drive referrals.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "how can we create a a customer success team or director who can start tracking things like time to value like how quickly can someone you know achieve this value what are our MPS scores what are our customer health scores"
+    }
+   ]
+  },
+  {
+   "name": "Set modest expectations and over-deliver",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Short-term sellers raise expectations to close and then create a negative gap; the winning move is a positive gap that earns referrals.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "we want to increase the discrepancy between expectations and delivery."
+    },
+    {
+     "ts": "10:00",
+     "text": "we want to set modest expectations and then create room for us to overdeliver so that we can get this word of mouth"
+    }
+   ]
+  },
+  {
+   "name": "A brand is what people say behind your back",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Brand is reputation, built by keeping or exceeding promises, and it brings pricing power.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "a brand is simply what people say about your product behind your back that's what a brand is it's a reputation"
+    },
+    {
+     "ts": "10:00",
+     "text": "if you do a 10% or a 20% bump in price, and for those of you who sell mass market B2C products, these things, if you don't have a change in demand, all of a sudden double, triple, quadruple the profit of your business"
+    }
+   ]
+  },
+  {
+   "name": "Don't trade the long-term brand for a short-term sale",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Think ten years, not ten days; media arbitrage without a brand eventually hits the three margin killers.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "we don't trade the short term sale at the expense of the long term brand"
+    },
+    {
+     "ts": "06:00",
+     "text": "we're thinking about 10 years, not 10 days from now"
+    }
+   ]
+  }
+ ]
+}

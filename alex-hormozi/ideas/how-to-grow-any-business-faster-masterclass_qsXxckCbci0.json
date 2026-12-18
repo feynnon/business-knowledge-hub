@@ -1,0 +1,363 @@
+{
+ "file": "how-to-grow-any-business-faster-masterclass_qsXxckCbci0.md",
+ "video_id": "qsXxckCbci0",
+ "title": "How To Grow ANY Business FASTER (Masterclass)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "entrepreneurship"
+ ],
+ "one_line": "Every business is one of four shapes (e-commerce, service, education, software), each has a built-in hairy problem that is a feature not a bug, and solving it is where the value is created.",
+ "use_when": "Someone feels something is wrong with their business, is choosing which type of business to start, or needs to know the core constraint of their model.",
+ "ideas": [
+  {
+   "name": "Four business shapes",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Every business is e-commerce, service, education/infomedia or software, and knowing your shape tells you your growth curve and your core problem.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "There are only four main types of businesses. So your business is one of these four. And understanding what shape my business was has allowed me to develop a portfolio of companies that generate over $250 million a year at acquisition.com."
+    }
+   ]
+  },
+  {
+   "name": "Your business's problems are features, not bugs",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The big hairy problem of your model is inherent to it; whoever solves it best beats competitors and unlocks large enterprise value.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "most people think that there is something inherently wrong with their business when it is in reality a feature of this business, not a bug."
+    },
+    {
+     "ts": "68:00",
+     "text": "And so as soon as you can identify one, there's nothing wrong with your business. This is the core struggle that creates the model that you chose to get into. And so if you know that, the flip side is that the what's hard for you is hard for somebody else, which means that if you conquer that problem, you unlock huge amounts of enterprise value."
+    }
+   ]
+  },
+  {
+   "name": "Value the hairy problem by the enterprise value it unlocks",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Estimate the enterprise value solving the core problem would add, then commit resources proportionally and solve it thoroughly.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "Well, if I got two people up to speed per month, I might add $10 million in enterprise value or $50 million in enterprise value to my business."
+    },
+    {
+     "ts": "70:00",
+     "text": "And so once once you can appropriately appreciate the value of the hairy problem that you're trying to solve, you can then put the right resources towards solving it rather than constantly questioning yourself and thinking, oh, there must be something wrong with my business."
+    }
+   ]
+  },
+  {
+   "name": "E-commerce: cash flow, distribution and supply chain",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "E-commerce scales fast but is capital-intensive and breaks on cash, traffic/distribution and supply chain; manage cash flow, distribution and supply first.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so your growth rate will be dictated by the amount of free cash."
+    },
+    {
+     "ts": "08:00",
+     "text": "Number one is managing cash flow. So you have to be able to forecast cash flow."
+    },
+    {
+     "ts": "08:00",
+     "text": "Number two, your distribution. You're going to live and die by your distribution."
+    }
+   ]
+  },
+  {
+   "name": "Brand is the moat in e-commerce",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Physical products are easy to copy, so brand delivers higher click-through, higher repurchase and premium prices; spend 70% on brand awareness and 30% on direct purchase.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So that means lower cost of acquisition, higher LTV because they're buying more, and higher gross profits because they're buying at premium prices."
+    },
+    {
+     "ts": "12:00",
+     "text": "The most successful companies that persist over a long period of time in e-commerce tend to have a 70-30 split in terms of how they spend their money. 70 going towards top of funnel and brand awareness and associations and only 30% going to direct a purchase."
+    }
+   ]
+  },
+  {
+   "name": "Referral and repeat purchase compound against rising acquisition cost",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "As acquisition costs rise, repeat customers and word of mouth are the compounding vehicle; 60-70% repurchase signals a strong product.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If you can get 60%, 70% to buy again after the first purchase, you likely have a product that's pretty strong."
+    }
+   ]
+  },
+  {
+   "name": "Service business: talent is the bottleneck",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "Service businesses are slow and steady because good people are hard to find; make recruiting, onboarding and training core to the business.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And so you will almost always be supply constrained in this business model."
+    },
+    {
+     "ts": "26:00",
+     "text": "then one of the core components of your business must become your attraction as in your recruiting process. how you onboard those people and how you train them."
+    }
+   ]
+  },
+  {
+   "name": "Service businesses are teaching businesses",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Reduce dependence on the founder's technical expertise by productizing knowledge and training robustly; training is front-loaded but makes people ramp faster and stay longer.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Fundamentally, like if you're in a service business, you're actually in a teaching business. You have to teach your talent how to do what they do."
+    },
+    {
+     "ts": "28:00",
+     "text": "But if you do that well, those people ramp up faster, they stick longer, you're able to charge longer premiums, and your reputation continues to compound over time."
+    }
+   ]
+  },
+  {
+   "name": "Niche to one customer and one to three deliverables",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Around $1-3M, choose a consistent customer and only one to three deliverables so delivery can be systematized and made efficient.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "But in order to do that, we have to decide on what customer we're going to really serve. And then as a result, because we have one consistent customer, we should only have one, two, three max consistent deliverables that we're giving."
+    }
+   ]
+  },
+  {
+   "name": "Service gross margin padding",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "New hires are worse than the first, so service businesses need higher gross margins as cushion for volatility.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so service businesses in general, you want to run significantly higher gross margins than the other three. They typically don't run high gross margins. And you want to design them in a way that do run higher gross margins because you need the padding for the inevitable volatility that exists within the business."
+    }
+   ]
+  },
+  {
+   "name": "Price charged as the progress metric for service businesses",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "If you're good you'll be supply constrained, so raise prices, margins and customer quality continuously; what you charge shows how far along you are.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Now, the way that I can see how scaled up or how progressed an entrepreneur is in the service business is actually with one metric, which is what they charge."
+    },
+    {
+     "ts": "32:00",
+     "text": "And so it should be a process of consistently being able to raise price over time."
+    }
+   ]
+  },
+  {
+   "name": "Reinvest service cash in talent and brand",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Service businesses throw off cash; put it into recruiting better talent and into brand, which attracts both premium customers and premium talent.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "So you want to invest your cash in two core places. Number one is going to be talent, meaning you want better, smarter people who are coming in."
+    },
+    {
+     "ts": "32:00",
+     "text": "Now brand is going to benefit in both places. One, it's going to be a it's going to allow you to charge premium prices over time and it's also going to allow you to attract premium level talent"
+    }
+   ]
+  },
+  {
+   "name": "Premium or low-cost: decide on day one",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A low-cost provider must be designed that way from day one; Hormozi recommends premium because headcount makes service hard to scale.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "You have to decide day one when you build this business that you're building it as the low-cost provider."
+    },
+    {
+     "ts": "34:00",
+     "text": "I'd rather make a million dollars per person because then it'll be worth the headache that comes with the head count."
+    }
+   ]
+  },
+  {
+   "name": "Education: fast cash, low retention, easy competition",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Education is fast, easy and cheap to start but graduates leave, students become competitors, and scaling past $1-3M is hard.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "This shape scales faster than any other of the four shapes."
+    },
+    {
+     "ts": "40:00",
+     "text": "It's difficult to scale typically past one to three million dollars a year."
+    }
+   ]
+  },
+  {
+   "name": "Create stickiness in an unsticky model: big head, long tail",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Charge high price for the one-time education and a lower price for consumable recurring parts such as community, weekly updates, discounts or continued education.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "The appropriate billing structure is very high, high price, price to value for the one-time thing that is inherently valuable but has no recurring. And then make sure the recurring elements of the business are also appropriately priced, which might be significantly lower. And this is what gave birth to the little ism that I have which is big head long tail."
+    },
+    {
+     "ts": "46:00",
+     "text": "The day after I know how to do math, the value of a math course is approximately zero."
+    }
+   ]
+  },
+  {
+   "name": "Real-world proof is the best branding in education",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "People want to learn from the best (overkill bias), so be really good first; proven results are the brand and remove risk.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "So one of the best branding strategies that you can have is real world proof right"
+    },
+    {
+     "ts": "52:00",
+     "text": "The real way to win is to take the much longer time path of proving that you're very good or one of the best at the thing. And then when you do decide to start educating people, they will listen to you immediately and they will not question why you're more expensive."
+    }
+   ]
+  },
+  {
+   "name": "Don't dilute quality to scale delivery (milk analogy)",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Training people for a weekend and selling at your price dilutes quality and reputation; better a smaller amount of the real thing, one-to-many.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "In my opinion, most people would rather have a smaller amount of a good thing than a larger amount of a bad thing."
+    }
+   ]
+  },
+  {
+   "name": "Software: survive to product-market fit, then retention is everything",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Software starts slowest and burns capital, but once product-market fit exists it is the most scalable; revenue retention and low churn drive valuation.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "So software starts the slowest because you have to put a lot of capital in, you have to put people together, and you have to have people code for extended periods of time"
+    },
+    {
+     "ts": "62:00",
+     "text": "He means that users start, they get activated, and then they never churn. That is what growth looks like because if you can retain a certain percentage of customers forever, then it means all you do is you can just keep filling in the front end"
+    }
+   ]
+  },
+  {
+   "name": "Revenue retention over logo retention",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Aim for over 60% logo retention by year end and 100%+ revenue retention, by building ways for customers to spend more.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "if you're keeping over 60%, by the end of the year from logos perspective, ideally over 100% from a revenue perspective, that becomes an incredibly valuable business."
+    }
+   ]
+  },
+  {
+   "name": "Software: be customer obsessed but don't build everything requested",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Listen to customers but ruthlessly guard against feature bloat; complexity is the opposite of elegance.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "And so if you just keep feature adding, feature adding, feature adding, you end up building a Frankenstein that no one can make their way through, right?"
+    }
+   ]
+  },
+  {
+   "name": "Viral loop lowers acquisition cost",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Low-priced software needs a viral coefficient so each customer brings more, compounding down acquisition cost.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "We want to have a loop. to this so that when we bring one customer, they bring 1.1, right?"
+    }
+   ]
+  },
+  {
+   "name": "Great product = remove friction to a wanted outcome",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "You can't directly make something good: find an outcome everyone wants and remove all friction between the person and that outcome.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "you find a good outcome that everybody wants, that's the easy part. And then you remove all friction between where someone is and them getting that outcome. That is what good software does."
+    }
+   ]
+  },
+  {
+   "name": "Match business shape to personality",
+   "kind": "tactic",
+   "topic": "entrepreneurship",
+   "gist": "Promoters suit e-commerce and education, people-lovers and good teachers suit service, detail-oriented long-suffering builders suit software; you can switch later.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "Good promoters do really well in e-commerce, good promoters do really well in education."
+    },
+    {
+     "ts": "74:00",
+     "text": "Because the reality is that if you've never started a business before, the likelihood the first business you start is the last business you own is almost zero."
+    }
+   ]
+  },
+  {
+   "name": "Care about the tenth sale, not the first",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "The best marketers find the best products; deliver exceptional value so the next launch is bigger than the last.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "Because they know like I feel confident that I can sell a lot of stuff. But because I don't care about the first sale, I want to care about the tenth sale. I want to make sure the thing that I deliver is exceptional so that my second sale is bigger than my first one."
+    }
+   ]
+  }
+ ]
+}

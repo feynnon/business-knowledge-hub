@@ -1,0 +1,168 @@
+{
+ "file": "we-broke-the-guinness-world-record-in-24-hours_u3H7CfpfwHQ.md",
+ "video_id": "u3H7CfpfwHQ",
+ "title": "We Broke The Guinness World Record In 24 Hours",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "motivation-mindset",
+  "marketing-content"
+ ],
+ "one_line": "A behind-the-scenes look at the $100M Money Models launch shows how proof, rehearsal, a premortem of choke points and an unreasonable goal broke the Guinness record for fastest-selling nonfiction book.",
+ "use_when": "Send someone here to see how Hormozi plans and runs a big one-shot launch (rehearsal, choke-point planning, backup channels) or why he sets huge goals and builds proof.",
+ "ideas": [
+  {
+   "name": "Proof above everything",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "People don't believe claims, so the best way to get belief is to have already done it publicly, which is why he made the launch itself a demonstration.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I wanted the entire event and the lead up to the event to exist as proof. The best way to get someone to believe is to have already done it. Proof above everything."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so I thought if I can document these skills, then I can have a visual demonstration of proof in real time that these skills, when used properly, can result in a $100 million thing."
+    }
+   ]
+  },
+  {
+   "name": "Premortem: list the choke points",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Instead of asking how to win, list every way the event could fail, rank the choke points in order, and prevent or back up each one (ads, email and text sends, links, payment processing).",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Rather than like, how do we win? It's like, well, how would we fail? And okay, there's six ways that this could fail. How do we prevent every single way from failing?"
+    },
+    {
+     "ts": "10:00",
+     "text": "Here are the choke points as I see them in order and we'll find out after we're watching this if I missed one."
+    },
+    {
+     "ts": "10:00",
+     "text": "So the plan now is to pivot and just reroute the budget towards Meta. And if that doesn't work, we'll reground it towards TikTok."
+    }
+   ]
+  },
+  {
+   "name": "Rehearse the flow until it's automatic",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "He ran the live flow over and over so his body handled the mechanics and he could focus on delivering.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So it's like I had to practice what that flow was going to be and do it over and over and over and over again so that when I'm actually live, I'm not thinking"
+    }
+   ]
+  },
+  {
+   "name": "Set an unreasonable goal",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "To do something no one has done, expect to do things no one has done, and make the goal big enough to excite people.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "we are trying to do something that literally no one has done before. And so We should expect to do things that literally no one has done before in order to do it."
+    },
+    {
+     "ts": "26:00",
+     "text": "I think sometimes people lack motivation not because their goals are too big, but because they're too small. It has to be big enough to excite us. Or why bother?"
+    }
+   ]
+  },
+  {
+   "name": "Work ethic and volume",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "A short burst of all-out effort can change what's possible, and no one should fear hard work because of what it unlocks.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If for three days we work harder than we've worked in years, we can break the world record."
+    },
+    {
+     "ts": "16:00",
+     "text": "I think Nobody should feel afraid to work hard because of what's possible when you do."
+    }
+   ]
+  },
+  {
+   "name": "Culture exists before the event",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "A team built around core values like competitive greatness before the event delivers real care; you can't spin up that commitment just for a launch.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "We have built a team around the core values, like competitive greatness. You see in those moments like who's actually made of the real shit, like who leans into the challenge."
+    },
+    {
+     "ts": "04:00",
+     "text": "Most people will just spin these teams up just to support an event, but you're not gonna get the love, the care, the compassion to want to serve at that highest level."
+    }
+   ],
+   "speaker": "ACQ team member"
+  },
+  {
+   "name": "Offer, leads, money model (the order)",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Build the offer first, then advertise it, then monetize it; even with an offer and leads you still need a money model to get customers to pay.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So first you have your offer, then you advertise your offer, then you monetize the offer."
+    },
+    {
+     "ts": "22:00",
+     "text": "Even if you have the thing to sell, offers, and the people to sell it to, leads, you still have another question to answer. How do you get them to give you money?"
+    }
+   ]
+  },
+  {
+   "name": "Give, give, give, ask (content)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "He published every detail of what he knows rather than hiding it, and built the brand on that, because everything he has came from people who wrote things down.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And I thought man if I bought a if I built a brand that was like everything instead of instead of trying to hide it just like just put everything out there. all the details and just build a brand based on that."
+    },
+    {
+     "ts": "20:00",
+     "text": "The idea of putting a book in the in every entrepreneur's hands in America was something that was really dear to me because this was like everything I have is because of of things I've learned and because of other people who decided to write it down."
+    }
+   ]
+  },
+  {
+   "name": "Remove friction at checkout with phone support",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "He hired and trained hundreds of phone reps so anyone who had trouble checking out could be helped to buy.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And I made donating super easy by hiring and training 300 plus phone reps to help anyone out who has issues checking out."
+    }
+   ]
+  },
+  {
+   "name": "Trade the least important for what you want most",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Ask what the least important thing you spend time and money on is, and trade it for something you want more.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "What is the least important thing that I'm spending time and money on? Am I willing to trade that for this other thing that I want more? If the answer is S, I make the trade."
+    }
+   ]
+  }
+ ]
+}

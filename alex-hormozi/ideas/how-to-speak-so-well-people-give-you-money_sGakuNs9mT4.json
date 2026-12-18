@@ -1,0 +1,215 @@
+{
+ "file": "how-to-speak-so-well-people-give-you-money_sGakuNs9mT4.md",
+ "video_id": "sGakuNs9mT4",
+ "title": "How to Speak So Well People Give You Money",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "sales",
+  "learning-mastery",
+  "team-performance"
+ ],
+ "one_line": "Sales converts when you use a memorized script and a simple tone system: three constants (volume, speed, articulation) and two variables (pauses and rising pitch), then ask and stay quiet.",
+ "use_when": "Someone wants to improve their sales calls or pitch delivery, train salespeople, handle objections, or run better discovery.",
+ "ideas": [
+  {
+   "name": "Script as gold",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Every seller must use a script, and the whole team must say the same proven words, otherwise you cannot coach or improve.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so number one is that in order to do any of this, you must have a script. Duh. If you don't have a script, get a script."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so for us at our team and for you, you have to keep script as gold. It has to be paramount. It has to be no one is above the script because people fought and died to figure out these words which we know close prospects."
+    }
+   ]
+  },
+  {
+   "name": "Closer framework",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "A sales script follows clarify, label the problem, overview past experience, sell the vacation, explain away concerns, reinforce the decision.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I have whole videos on this, closure, framework, and you can walk through that, clarify whether they're, label them with the problem, overview past experience, sell the vacation with a three-step pitch, then transition into explain away their concerns, reinforce the decision. That's what a script looks like."
+    }
+   ]
+  },
+  {
+   "name": "Sales tone: three constants and two variables",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Speak loud enough, at the right speed and with clear articulation, and only vary pauses and rising pitch.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And if you use the tone guide that I just outlined, you'll have the three constants, which is you speak loud enough, you speak at the right speed, and you enunciate every word so they can understand you. And then the two things that will only be a variable in your script will be when you pause and when you raise your voice."
+    }
+   ]
+  },
+  {
+   "name": "Speak 135 to 185 words per minute",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "Speaking too fast lowers trust and too slow sounds dumb, so aim between 135 and 185 words per minute and stay consistent.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If you talk too fast, trust goes down. If you talk too slow, they think you're an idiot. And so you have to hit the sweet spot, which is typically under 185 words per minute and above 135."
+    }
+   ]
+  },
+  {
+   "name": "Breathe the script (blackout memorization)",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "Memorize a script by reading it aloud repeatedly while blacking out one more word each pass, so you know it cold and can listen instead of think about what to say.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so you will no longer be saying it, you will be breathing the script, which is the terminology that I use."
+    },
+    {
+     "ts": "04:00",
+     "text": "You should be thinking about what the prospect is saying because a lot of sales is in your ears, not from your mouth. The person who speaks the most in the sale loses."
+    }
+   ]
+  },
+  {
+   "name": "Notate scripts with period, dot dot dot and question mark",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Mark pauses and pitch in a script using just three punctuation marks: a short pause, a full stop, and a rising question.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The actual words that you'll dictate inside of how you'll notate it on the script so the salesperson knows what to say and how to say it will literally just be these three punctuations, a period, a dot, dot dot, and a question mark."
+    }
+   ]
+  },
+  {
+   "name": "Ask for the sale, then shut up",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "At the close use a long pause and rising voice, then stay silent; waiting up to eight seconds is linked to 30 percent more closes.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "We would have a long pause and we'd raise our voice, aka, you ask them to buy and you shut the fuck up. That's how it works."
+    },
+    {
+     "ts": "12:00",
+     "text": "Columbia is one of them, where they showed that people who wait up to eight seconds after asking someone to buy closed 30% more sales."
+    }
+   ]
+  },
+  {
+   "name": "Let the prospect talk and sell themselves",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "People believe what they say much more than what you say, so ask questions that make them talk themselves into buying.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "If you had to pick between you talking and them talking, which one do you think sells them better? them talking. Why? Because people believe what they say, they very believe very little of what you say."
+    }
+   ]
+  },
+  {
+   "name": "Coach tone in concrete terms",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Give salespeople observable feedback like speak louder or slower instead of vague labels like be more confident.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "hey you sound nervous you're speaking too fast just say that stop sounding nervous is not helpful speak at a slower cadence is helpful"
+    }
+   ]
+  },
+  {
+   "name": "Ask more times: overcomes are an excuse to re-ask",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "The best closers ask the most times, and objection scripts exist to give a reasonable reason to ask again, without becoming annoying.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "The salespeople who close the most sales are the salespeople who ask the most times."
+    },
+    {
+     "ts": "14:00",
+     "text": "The reason that I believe all of these overcomes exist is literally just to give you an excuse to ask again."
+    }
+   ]
+  },
+  {
+   "name": "Universal close: the reason is why you need it",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When a prospect gives a non-logistical objection like no time or no money, reframe it as the very reason they need your solution, then ask again; never try to win the argument.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So I don't have time right now to do X, Y, Z. It's like Well, I think the fact that you don't have time is probably the reason you need this more than anyone else."
+    },
+    {
+     "ts": "16:00",
+     "text": "you're never gonna sell someone by being right. ever. It's kind of like winning an argument. No one wins an argument."
+    }
+   ]
+  },
+  {
+   "name": "Most selling happens before the ask",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "Objection handling only recovers 20 to 30 percent of sales; the bulk is decided before the ask, and most reps lose the sale in discovery.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "you're really only gonna pick up 20, maybe 30% of your sales after the no. The vast majority of the selling happens prior to the ask."
+    },
+    {
+     "ts": "16:00",
+     "text": "And typically you'll lose them in discovery. I would say of the places where most people mess up the sale, it's going to be discovery."
+    }
+   ]
+  },
+  {
+   "name": "Pulling teeth: ask for examples and specifics",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "With quiet prospects, repeatedly ask for an example and for specifics until you get meaty detail.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "The way that you overcome that is something that I call pulling teeth, which is you say, can you give me an example of that? And the beautiful thing is that you can continue to repeat that."
+    }
+   ]
+  },
+  {
+   "name": "Chunk up discovery to what you sell",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Recap their specifics into two or three problems that map to your products, get agreement that solving them would help, then pitch.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And here's the point where discovery turns valuable. You say, once you've got that meaty thing, you have to recap or chunk up."
+    },
+    {
+     "ts": "18:00",
+     "text": "You keep doing that until you have two to three key points that you have chunked up. And what do we do when we chunk up to, oh, it sounds like you have a marketing problem? Oh, you have a packaging problem. We're gonna chunk up to the things that we sell."
+    },
+    {
+     "ts": "18:00",
+     "text": "Then we've they've already accepted the sale. Now we say, great, now that you've already agreed that whatever I'm about to sell you, you've already would help you grow. Can I tell you about our thing?"
+    }
+   ]
+  }
+ ]
+}

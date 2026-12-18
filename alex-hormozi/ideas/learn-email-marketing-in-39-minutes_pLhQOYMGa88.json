@@ -1,0 +1,435 @@
+{
+ "file": "learn-email-marketing-in-39-minutes_pLhQOYMGa88.md",
+ "video_id": "pLhQOYMGa88",
+ "title": "Learn Email Marketing in 39 Minutes!",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "marketing-content",
+  "lead-generation",
+  "pricing"
+ ],
+ "one_line": "Email is the highest-ROI follow-up channel: send short, valuable, plain-text emails on a consistent format that reward every action, and keep your list healthy.",
+ "use_when": "Send someone here when they want to start or improve email marketing, a newsletter, opt-in flows, or email deliverability.",
+ "ideas": [
+  {
+   "name": "Start emailing: the return is huge",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Email returns 35-45x because you've already paid to acquire the contact, and delaying it was one of his biggest mistakes.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "so the average ROI for email depending on the source you look at is between 35 and 45 return so that means that for every dollar you spend on software or putting time into your email you can get like 45 dollars back"
+    },
+    {
+     "ts": "00:00",
+     "text": "And so in a lot of ways, email is just follow-up. And so you spent the cost to acquire the lead. Now you're just reminding them that you exist."
+    },
+    {
+     "ts": "22:00",
+     "text": "one of the biggest mistakes I've made in my career was I waited so long to email and actually almost all my businesses, like Jim Launch, I didn't email until like two or three years in, which is insane."
+    },
+    {
+     "ts": "22:00",
+     "text": "And then as soon as we started doing email follow-up, we got a 40% lift in conversion. So it's like, dear God. Like, what else is gonna get you that kind of lift?"
+    }
+   ]
+  },
+  {
+   "name": "Email gives guaranteed delivery to your own list",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Unlike a social post where the algorithm decides reach, an email goes directly to the list and past performance determines inbox placement.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Whereas when you make a post, the algorithm decides who gets to see it. When you send an email, basically your past performance determines whether or not they get to see it."
+    }
+   ]
+  },
+  {
+   "name": "Make unsubscribing easy and expect pulled-forward churn",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Unsubscribes are normal; keeping uninterested people captive hurts deliverability, and the first send after a long gap pulls forward churn.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I don't want to keep sending emails to an uninterested segment of my list because it'll actually make my domain deliverability go down long term. By sending it for vanity metrics of look I sent more emails I actually decrease the likelihood that the people who do want to read my emails actually get them."
+    },
+    {
+     "ts": "06:00",
+     "text": "If you haven't sent email or you you really don't send often like once every six months or something, the first time you send an email, you're gonna have a higher unsubscribe rate than normal. And that's okay. I call it shaking the trade. It's basically like pulling forward churn."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so I just see the process of advertising as letting people know about your stuff. And so if someone unsubscribes, they absolutely know about you and your stuff."
+    }
+   ]
+  },
+  {
+   "name": "Segment your email list",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Sending the right email to the right segment, using opt-in qualifiers like revenue, lifts returns far more than email quality does.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So Hobspot ran a really cool research study where they saw that they had an increase, so already insane ROI for email, they had a 791% increase in ROI from email from one thing, which is people who segmented their lists."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so it's way less about how good the email is and so much more about who's getting it."
+    }
+   ]
+  },
+  {
+   "name": "Reward every step in the funnel",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Behavior repeats because of what happens after it, so reward the open, the read and the click each time.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So right off the bat, I think about everything in terms of feedback cycles and reward. And so I want to reward every action that someone takes."
+    },
+    {
+     "ts": "10:00",
+     "text": "The way behavior works is that you did that thing because you did it another time in the past and rewarded for it. So if you want to see why someone does something, look at what happens after they do it."
+    },
+    {
+     "ts": "38:00",
+     "text": "big picture same format boom reward them for opening boom reward them for reading add your CTA in the middle make it contextual and if you do that even once a month you won't make less money."
+    }
+   ]
+  },
+  {
+   "name": "Brand the email like a show",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Give the newsletter a consistent named subject format so readers learn it always delivers value and click on trust.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "my thought, I'll explain, was if I can basically develop the brand of Mosey Money Minute to be very strong, then eventually we'll get to the point where independent of what I have after Mosey Money Minute, when people know that they always get value in the past when they read it, they'll just click."
+    }
+   ]
+  },
+  {
+   "name": "One concept per email, under 200 words",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Keep the body to one clear idea and a problem that makes the solution viable, readable in about a minute.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Now for me, my meat of the email, I keep under, I think, 200 words, because it's roughly a minute."
+    },
+    {
+     "ts": "10:00",
+     "text": "One concept. Just keep it on one thing. Because as soon as you start intro you're not writing a book here. It's just what is one very clear thing and I just keep cutting it down until it's like This is what's happening."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so you want to basically introduce a a problem or condition that makes the solution viable. So no matter how good your product is, a stranger won't believe you because you're biased."
+    }
+   ]
+  },
+  {
+   "name": "Always add a PS",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "The PS is the most-read part after the headline, so use it for the CTA or a fun hook in every email.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So PS. I always have a PS statement in every email because beyond the headline, it's the most read part of the email. So not having a PS statement is PS stupid. So have one."
+    }
+   ]
+  },
+  {
+   "name": "Train readers to click",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Put a teaser nugget in the email instead of the full blog so readers click, and reward that click with good content.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so if you have a blog that you send out, don't put the blog in the email. Put a really interesting nugget from the blog in the email and then click there so that they can read it. And so you're just you're training the audience and rewarding them."
+    }
+   ]
+  },
+  {
+   "name": "Consistent template and mobile design",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Find the format that works and repeat it so readers know what to expect, and check every email on mobile.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Number four, consistent layout slash format. I tend to love templates. I love to just figure out what works. and then do it over and over and over again."
+    },
+    {
+     "ts": "14:00",
+     "text": "I want people to know what they're going to get. Think about McDonald's. It's like I don't want any surprises. I'm expecting Big Mac. I want fries. I want my Coke."
+    },
+    {
+     "ts": "14:00",
+     "text": "And what's crazy is that a lot of people's emails are not optimized for mobile viewership. And that's where a lot of people are actually gonna be reading your thing."
+    }
+   ]
+  },
+  {
+   "name": "Speed to lead",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Calling leads within 60 seconds of opt-in raised sales 391% in a Harvard Business Review study, so make it the top priority.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So you call leads within 60 seconds of opting in. So Harvard Business Review published a study that demonstrated an average of 391% increase in sales."
+    },
+    {
+     "ts": "16:00",
+     "text": "Because if there's nothing else that can do it, then that should be the priority of the business. And if you're like, man, I don't have the sales staff to be able to have that kind of coverage, well, you can afford that sales staff with the 391% increase in sales that you're going to get as a result."
+    }
+   ]
+  },
+  {
+   "name": "Optimize the preview text",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Write the preview text yourself with curiosity-inducing nuggets, since otherwise it shows the first 150 characters of the email.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so that preview has a big impact on how many people choose to open the email. And so right now it has for us had an increase of 24%."
+    },
+    {
+     "ts": "18:00",
+     "text": "It takes 10 seconds to do this and is so worth it because if you don't, then it'll just take the first 150 characters of your email, which might have just been like, hey, John, blah, blah, blah."
+    }
+   ]
+  },
+  {
+   "name": "One CTA per audience or objective",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "One or two CTAs is fine if each has a clear reason and audience; five is too many.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I'm not one of these people who's like only have one link, only have one CTA. I think you can have more than one, but it's more that you only want to have one per audience or per objective."
+    }
+   ]
+  },
+  {
+   "name": "Annual renewal fee",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Add a one-time fee after a year of membership worth one to three months, which lifts revenue 8-24% without hurting front-end conversion.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So it's a one time annual fee on top of your monthly. So it doesn't interfere with front end sales because it happens a year later. So it's not immediate. So people don't not sell sign up because of this fee. And if someone stays a year, they're also very unlikely to leave."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so the fee is usually the price of about one to three months. And by adding it in, you add 8 to 24% to your revenue without incurring any costs."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so for example, if I charge $39 a month, I might make my annual renewal 99. So that's two months. This takes my annual revenue per customer from 468 to 567. That's a 21% increase."
+    }
+   ]
+  },
+  {
+   "name": "Give, give, give, ask (content)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Make every email valuable instead of promotional and just offer a link for those who want to take the next step.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so that's why I I'm a big fan of like I don't really have promotional emails per se. I'd rather just have every email be valuable and then just say like, hey, if you found this valuable, you can go here."
+    },
+    {
+     "ts": "20:00",
+     "text": "If you send someone stuff that always makes them money, then how much would they like you to send them? Tons."
+    }
+   ]
+  },
+  {
+   "name": "Email cadence: quality threshold over schedule",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Frequency of about three a week works for many, but start monthly, batch-write ahead, and send only what meets the quality bar.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Big picture after talking to the best email marketers I knew before deciding to start my newsletter, number one is the perfect cadence seems to be around three times a week."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so I actually sat down and wrote 20 24 emails and it took me like half a day. And then I thought, well, shoot, I could have been doing this off a half day's work, I could have been emailing my whole list for a year."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so I'd rather just have a quality threshold that if I've got two good ones in me, then two is what's gonna go out. If I've got four in me, four is what's gonna go out. But if I've got zero, it's zero."
+    }
+   ]
+  },
+  {
+   "name": "Make emails look like normal emails",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Use plain text, few or no images, one or two links and little money language so the email avoids the promotions tab.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "We want our emails to approximate that as closely as possible because the equal opposite of that is that it looks like the Vegas strip inside of the email, right?"
+    },
+    {
+     "ts": "24:00",
+     "text": "For us, we don't send images. And if you do have the link, it's you've got one, maybe two links in there max. And we've also noticed that if we put more money stuff in an email, it tends to get a higher percentage in the promo tab."
+    }
+   ]
+  },
+  {
+   "name": "Deliverability comes from engagement, not hacks",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Sender reputation is built by consistently sending emails people open, click and read, so align with the provider's goal instead of looking for hacks.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "And so basically you want to have you have a reputation with the email servers on how good or how high quality the emails that you send are. And so by doing these steps it's it's kind of like a hundred golden babies."
+    },
+    {
+     "ts": "26:00",
+     "text": "And so just like every other platform, I'll I will make this very strong statement, which is don't try and figure out hacks. Try and simply align what you do with the objective of the platform."
+    }
+   ]
+  },
+  {
+   "name": "A/B test subject lines",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Split-test the subject on a small share of the list, then send the winner to the rest.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And so having an A-B split test for your headline or your subject will test for a small percentage on A B and then once it has the winner, will then send the rest of the list the the winning combination."
+    }
+   ]
+  },
+  {
+   "name": "Lead magnet",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Give a bonus chapter as opt-in gift, make them reply yes to engage, and use the moment to sell regular communication.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so one of the things that I do is I like to peel like when I write my books, I always inevitably write a couple chapters that are really valuable chapters, but don't like really, they don't flow with the whole book's kind of theme, but they're still really good."
+    },
+    {
+     "ts": "28:00",
+     "text": "If someone opts into your list just to get the lead magnet, then they just want the lead magnet. They don't want regular communication from you."
+    },
+    {
+     "ts": "30:00",
+     "text": "Because even though they said they wanted, it's like I really need them to reply yes so that I can seg myself to not the promo tab."
+    },
+    {
+     "ts": "30:00",
+     "text": "It's like you have this tiny, tiny moment where they have huge motivation. And so it's like you just want to capitalize on it. And think about everything as reinforcement loops."
+    }
+   ]
+  },
+  {
+   "name": "Always give positive return on their time",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "The worst outcome is someone doing the steps and feeling it wasn't worth it, so content must always repay the time.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And that is like the single thing that I it keeps me up at night. And so I just want to make sure that I always give a positive return on time relative to anything else someone could consume."
+    }
+   ]
+  },
+  {
+   "name": "Track click-through rate over opens",
+   "kind": "number",
+   "topic": "marketing-content",
+   "gist": "Apple privacy blurs open rates so optimize click-through rate; his benchmarks are about 36% opens and 8.5% CTR.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "CTR over open rates. And I think the biggest reason for that was because Apple privacy laws have made it very difficult to track open rates."
+    },
+    {
+     "ts": "32:00",
+     "text": "So for us, over the last three months, our average open rate is just under 36%, so it's 35.7, and our average CTR is 8.5. So we have a very strong CTR."
+    }
+   ]
+  },
+  {
+   "name": "Best days and times to send email",
+   "kind": "number",
+   "topic": "marketing-content",
+   "gist": "B2C opens peak Monday-Tuesday, B2B on Wednesday, and late morning or early afternoon beats first thing.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "if you're B2C, it seems like Mondays and Tuesdays tend to be better days overall. And so there's an average increase in open rate of about 18% for B2C."
+    },
+    {
+     "ts": "32:00",
+     "text": "Now if you're B2B, this is kind of interesting, it's Wednesday. That's actually the bigger lift day."
+    },
+    {
+     "ts": "34:00",
+     "text": "So it's like 10 to noon and then one to three are the kind of like these sweet spots where where they open."
+    }
+   ]
+  },
+  {
+   "name": "Testimonial hooks: ask for the worst moment",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "The best testimonial ads open with a pain-based hook, so ask for the customer's worst moment with vivid details.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "After reviewing all the testimonials and what separated the best from the rest, there was one thing the top four all had in common, which was a pain-based hook."
+    },
+    {
+     "ts": "36:00",
+     "text": "So instead, just ask them for their worst moment. Just say, what was the worst moment? Because that's what all of these were is a moment. And so the moments are what makes hooks. The details are what make them powerful."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so it wasn't just like, oh, we were struggling. It says we were barely making enough to survive. We were two months away from shutting our doors. Like that's much more visceral then stuff was hard."
+    }
+   ]
+  },
+  {
+   "name": "Make the CTA contextual",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Don't paste the same CTA everywhere; tie it and the bridge into it to the content and audience.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "one of the things that I've learned with CTAs across content, including email, is a lot of people do the same copy paste CTA or I even see YouTubers like take their mini ads and just like slice them in and they're wearing a different shirt or it's a different energy or whatever. I think that's a huge mistake."
+    },
+    {
+     "ts": "36:00",
+     "text": "And so making the CTA itself obviously related to the content, but also how you bridge into the CTA."
+    }
+   ]
+  }
+ ]
+}

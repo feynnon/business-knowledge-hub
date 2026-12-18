@@ -1,0 +1,118 @@
+{
+ "file": "how-i-set-goals-that-actually-make-money_zBZHWrvjD8Y.md",
+ "video_id": "zBZHWrvjD8Y",
+ "title": "How I Set Goals That ACTUALLY MAKE MONEY",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "productivity-focus"
+ ],
+ "one_line": "Set goals as tested hypotheses: name the problem, state input and expected output, then review whether you did it and whether it worked.",
+ "use_when": "Someone sets team or personal goals, or an employee wants to connect their work to what makes the business money.",
+ "ideas": [
+  {
+   "name": "Goal-setting loop: problem, hypothesis, input and output, review",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Four steps before the quarter and two reviews after: what problem, what hypothesis, what we do, what we expect, did we do it, did it happen.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "What problem are we solving? What's our hypothesis? What are we gonna do? What do we think is gonna happen? Did we do it? Did it happen? That's it."
+    },
+    {
+     "ts": "00:00",
+     "text": "What I'm going to walk you through is our four-step goal setting process and I promise you it's probably not what you have seen in the past from basically any other company because I actually didn't take how we set goals from any business books, I actually took it from a science book."
+    }
+   ]
+  },
+  {
+   "name": "Tie every goal to more customers, worth more, or enterprise value",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A goal must chunk up to getting more customers, making customers worth more, or raising enterprise value; if you can't say how, don't do it.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Most goals have to be chunked up to one of three things. Number one, they're going to help us get more customers. Number two is that it's going to help us make customers worth more. And number three, it's going to increase the enterprise value of the company."
+    },
+    {
+     "ts": "00:00",
+     "text": "If you can't articulate why the goal is going to do that, then you shouldn't do it."
+    }
+   ]
+  },
+  {
+   "name": "State goals as hypotheses with input and output",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "You can't guarantee an outcome, so define the activity you control and the result you expect, with baselines.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "When you set a goal usually it's like we want to do this thing right well you're not actually trying to do the thing you're hoping that something's going to happen if you do the thing"
+    },
+    {
+     "ts": "02:00",
+     "text": "The output change is going to be we go from 50% scheduled to 70% scheduled. That's the output change. That is a goal."
+    }
+   ]
+  },
+  {
+   "name": "Review: did you do it, and did it work",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "After the period, check separately whether the input happened and whether the output moved, then iterate.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "We may have decreased the call time to under five minutes, but we may not have increased the scheduling at all. That's why it's a hypothesis."
+    }
+   ]
+  },
+  {
+   "name": "Grow through many 1% improvements",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Mature businesses grow by stacking small gains across the funnel, and competitors can't copy your internal metrics and procedures.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Big businesses often grow by a series of 1% improvements. 1%, 1%, 1%."
+    },
+    {
+     "ts": "04:00",
+     "text": "I think gym launch grew 40% last year and we did nothing new. All we did was do we did everything we were currently doing a little bit better."
+    }
+   ]
+  },
+  {
+   "name": "Everyone in the org sets goals tied to the top",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Have people down the org use the same framework so they see how their daily work ties to company growth, which keeps them motivated and makes them more valuable.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "A lot of times employees lose motivation because they don't know how what they do every day ties into the bigger picture of how the company grows and makes more money."
+    }
+   ]
+  },
+  {
+   "name": "Goal setting should make you think",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "If goals are quick to write, you haven't thought about why you're doing them; early on, measuring the metric can itself be the goal.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If this process actually makes you think, then it means you're doing it right. Because if you can just knock out your goals really, really fast, it probably means you haven't thought through them well enough."
+    },
+    {
+     "ts": "04:00",
+     "text": "A lot of times in the early business, just measuring metrics may be the important goal for the quarter so that you can then improve it."
+    }
+   ]
+  }
+ ]
+}

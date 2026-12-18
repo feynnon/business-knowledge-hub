@@ -1,0 +1,267 @@
+{
+ "file": "if-i-could-start-over-in-business-i-d-do-this-sooner_H8QfAfCbOXs.md",
+ "video_id": "H8QfAfCbOXs",
+ "title": "If I could start over in business, I’d do this sooner",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "leadership",
+  "hiring"
+ ],
+ "one_line": "Build a high-performance culture by defining it as what you reward and punish and by cutting the bottom of the team faster, because the worst person you tolerate sets your bar.",
+ "use_when": "A leader who tolerates mediocre performers, avoids firing, or wants to raise the standard of their team.",
+ "ideas": [
+  {
+   "name": "Culture is the rules of reward and punishment",
+   "kind": "framework",
+   "topic": "leadership",
+   "gist": "Culture is the spoken and unspoken rules about what gets reinforced or punished, learned through observation.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So Culture is the rules that govern reinforcement, aka reward and punishment in a business."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so if someone shows up to a meeting late and it is someone's first week and no one says anything, they learn, through observation, that showing up is okay. If I show up, nothing happens. That is a rule."
+    },
+    {
+     "ts": "00:00",
+     "text": "These are the spoken and unspoken rules of what gets rewarded and what gets punished in the business."
+    }
+   ]
+  },
+  {
+   "name": "Chief reinforcement officer: model and cascade the behavior",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "The owner models, rewards and punishes behavior and cascades the same standards through leaders.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "chief reinforcement officers, if you're the person who owns the business, the behavior we want and punish the behavior that we don't want. Seems pretty straightforward. The issue is that it happens 24-7, 365, and it's happening in teams where that you are not involved in, which is why you have to start cascading down through leadership the same behaviors to the leaders who then cascade it down."
+    }
+   ]
+  },
+  {
+   "name": "Raise the bar horizontally, within each function",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Apply the same standard to everyone at the same level in a department, not the same standard across all levels.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "We want to raise the bar horizontally within each department or function."
+    },
+    {
+     "ts": "02:00",
+     "text": "If we have a customer service team and we want to improve the culture, one of the easiest things that you can do is remove the people who suck because the culture is built from the bottom up, meaning the the worst person on the team is what you have signed off on as acceptable. And that becomes your bar."
+    }
+   ]
+  },
+  {
+   "name": "Cut the bottom to build a high-performance team",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Firing is the biggest signal for high performance; a team gets better by cutting the weakest more than by finding stars.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If you want to have a high performance team, the biggest signal that you can give, even more than promotions, and promotions are very big, is who you FHIR."
+    },
+    {
+     "ts": "14:00",
+     "text": "if you want to build a high performance team, it comes from cutting the bottom more than it comes from finding the people on the top. And the more concentrated the high performers are on the top, the more you will be able to attract them because they will also bring other high performers."
+    }
+   ]
+  },
+  {
+   "name": "Elite teams are built through elimination",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Special ops units get elite by cutting people; use the first 90 days of onboarding as the cut.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "But special ops in the most elite teams, they get there through elimination. They take it, they take this gigantic amount of people, and then they remove or they deny people."
+    },
+    {
+     "ts": "04:00",
+     "text": "Now you can make the argument that the first 90 days of onboarding can function that way, which I think is a good way to think about it. But we have to be willing to make cuts."
+    }
+   ]
+  },
+  {
+   "name": "Slow firing demotivates winners",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Keeping low performers too long destroys the team's trust and motivation.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If the team feels like you wait forever to let people go, it's very disheartening. Like there's nothing more demotivating to a winner than being forced to work with a loser."
+    }
+   ]
+  },
+  {
+   "name": "The mediocre middle is the real drag",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Clear losers leave on their own; the slow, clock-in clock-out middle clogs the business.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The people who are limiting your business, though, are the mediocre middle that are clogging all the pipes by just being slow, having mediocre work that has to get reworked by somebody who's a winner and who actually cares."
+    },
+    {
+     "ts": "04:00",
+     "text": "And it's the clock-in, clock-out behavior that is, is is what is what creates mediocre organizations."
+    }
+   ]
+  },
+  {
+   "name": "Reward managers for letting go of mediocre people",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Make it easy and rewarded for managers to remove weak performers.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so it's like we need to lubricate within the organization the ability for managers and leaders to let go of mediocre people."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so we have to create lubrication. We have to create rewards for people for letting go of bad people."
+    }
+   ]
+  },
+  {
+   "name": "Lower your tolerance: few chances",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Raising the bar means giving a few chances, not nine.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "the actual action of raising the bar is lowering your tolerance for people doing mediocre work. And that means that it does you don't give nine chances, right? You give a few. And then after that, that's it, right?"
+    }
+   ]
+  },
+  {
+   "name": "Judge output, not excuses",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Interviews are a weak signal; judge people by output and don't accept sold excuses.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I think that our ability to judge other humans from one or two conversations and maybe you know a document is limited but our ability to judge their output by what they do much much better"
+    },
+    {
+     "ts": "06:00",
+     "text": "and I would also encourage you to shy away from allowing someone to explain away a lack of output because like anybody who's good at selling which some of the most mediocre people are is they're able to sell their excuses"
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "You can tell an A player within 14 days, so cut the B players if you want only A's.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I have yet to have an exceptional salesperson, every A I've ever had, I know within 14 days. Seven really. 14 is being generous. And so if we're saying we only want A's, not B's, then you have to get rid of B's."
+    },
+    {
+     "ts": "08:00",
+     "text": "let's say you've got a 10-person sales team and four of them are like not doing that well and they're kind of petering along."
+    }
+   ]
+  },
+  {
+   "name": "Tolerance for mediocrity predicts company growth",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The entrepreneur's tolerance for mediocrity correlates directly with team quality and growth.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "to a man, there is one single direction that is 100% correlated with the directional growth of the company, which is the tolerance of the entrepreneur for mediocrity and the quality of the team they surround themselves with."
+    },
+    {
+     "ts": "08:00",
+     "text": "meaning you will have very high quality people if you do not tolerate mediocre people. Because nothing turns off high quality people like low-quality people."
+    }
+   ]
+  },
+  {
+   "name": "Recalibrate your bar as you grow",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "As you win you attract better people, so what was good enough becomes mediocre; pull future standards into the present.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "But as you win more and you have a better track record, you can attract better people, which means that you need to recalibrate, you need to adjust."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so I would ask myself the question, has the quality of my team improved since I started? And if the answer is yes and your business has grown, then we think to ourselves, how high will my bar be in five years?"
+    }
+   ]
+  },
+  {
+   "name": "Remove the weakest before adding stars (IQ average)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Removing a low performer raises the team average more than adding another star.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Like if you want to increase the IQ per square foot, remove everything that is not high IQ."
+    },
+    {
+     "ts": "10:00",
+     "text": "So let's say you've got three 140s and an 80. If you hire another 140, it will do less for the business, the average IQ, than removing the 80."
+    },
+    {
+     "ts": "12:00",
+     "text": "Like, your bar will raise so much faster by eliminating the duds."
+    }
+   ]
+  },
+  {
+   "name": "Local versus global empathy",
+   "kind": "framework",
+   "topic": "leadership",
+   "gist": "Take the local pain of firing one person to protect everyone else on the team.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so the question is, do I want to have local or global empathy? Do I want to have empathy for the person or do I want to have empathy for the business? Do I want empathy for everyone else on the team?"
+    },
+    {
+     "ts": "12:00",
+     "text": "is that I'm going to take on this guilt, I'm going to take on this pain so that everyone else here doesn't have to suffer."
+    }
+   ]
+  },
+  {
+   "name": "Shrink the gap between knowing and doing",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "The best entrepreneurs act almost immediately on hard people decisions they already know are right.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "You know what to do. The delay between you knowing it and doing it, shrinking that is what makes you a better entrepreneur. And I would say like me looking at the best entrepreneurs that I have seen in my career, it's almost immediate."
+    },
+    {
+     "ts": "14:00",
+     "text": "But you also have to honor the rest of the team and make those hard calls because no one else is going to do it."
+    }
+   ]
+  }
+ ]
+}

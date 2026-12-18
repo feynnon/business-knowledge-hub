@@ -1,0 +1,915 @@
+{
+ "file": "no-bs-business-advice-to-get-rich-in-2026_cnbHgYYHzyE.md",
+ "video_id": "cnbHgYYHzyE",
+ "title": "No BS Business Advice to Get Rich in 2026",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "team-performance"
+ ],
+ "one_line": "A year-end review of what grew his portfolio (key talent, one focus, conversion testing, pay for performance) and what stalled businesses (underpricing, overextension, no data, chasing opportunities instead of solving problems).",
+ "use_when": "Send someone here when they are stuck or stagnating in a business, need to prioritize to one thing, fix pricing or pay, build a high-performance team culture, or want a year-in-review of Hormozi's operating lessons.",
+ "ideas": [
+  {
+   "name": "Plan only the next 12 weeks",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Long-term planning is mostly wasted because conditions change, so plan in detail only about 12 weeks and set one or two yearly targets.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so over time, I've consistently trimmed and trimmed and trimmed our planning processes such that at this point, I pretty much only care what we're going to do in the next 12 weeks."
+    },
+    {
+     "ts": "00:00",
+     "text": "And beyond that, we might have one target or two targets by the end of the year, but we're not going to dedicate a lot of resources to this."
+    }
+   ]
+  },
+  {
+   "name": "Pick the biggest domino and put all resources on it",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Instead of spreading tasks across people, choose the single most important priority and concentrate the whole team on it so the others follow faster.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "One of these things is the most important. And if you can't decide what that is, then you are not doing your job and you certainly can't expect your team to make that decision for you."
+    },
+    {
+     "ts": "02:00",
+     "text": "And then I will take 1 plus 2 plus 3 plus 4 plus 5 and get all of these resources concentrated on solving A."
+    }
+   ]
+  },
+  {
+   "name": "Leverage: the one move that solves many problems",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A good strategist asks which single action, given current resources, would make several problems disappear at once.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Now, if this was your objective, a good strategist says, given the resources I currently have, what one thing could I do that would make all of these problems disappear?"
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "First decide whether your business is supply constrained or demand constrained, then build leverage over that side.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now The first piece here is understanding whether your business is supply or demand constrained."
+    },
+    {
+     "ts": "10:00",
+     "text": "Of course, you have to do the basics, but the real issue is going to be on the back end, not the front end."
+    }
+   ]
+  },
+  {
+   "name": "Pay up for the talent that is your constraint",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "If talent is the bottleneck, pay far more than usual (large referral bonuses) because one hire unlocks hundreds of thousands in yearly gross profit.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "But I think that one of the big misconceptions that business owners have is they're not willing to pay enough for talent that is the constraint of their business."
+    },
+    {
+     "ts": "12:00",
+     "text": "Too many business owners will give like a $1,000 referral bonus on something that makes $400,000 a year and grows profit."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "The biggest shift of the year: the CEO must personally recruit key players, align incentives, and get out of their way.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so my understanding of talent has been probably the single largest shift that I've had this year in terms of my understanding in business and why I think that we're disproportionately growing across the portfolio."
+    },
+    {
+     "ts": "28:00",
+     "text": "Because at the most basic level, what you need to do as a CEO is attract the absolute best people and align incentives ruthlessly for them to work and then get out of their way."
+    }
+   ]
+  },
+  {
+   "name": "Work ethic and volume",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Entrepreneurs obsessed with their work, who put discretionary time into it, tend to make the most money.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "I'm just saying that when I see the entrepreneurs who are obsessed with their work, they do better than people who aren't."
+    },
+    {
+     "ts": "16:00",
+     "text": "If you have an outcome that you're optimizing towards, which would be financial wealth, which is kind of the point of my channel, the people who work the most tend to make the most money."
+    }
+   ]
+  },
+  {
+   "name": "Do the boring work",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Big financial growth comes from long stretches of just doing reps, and knowing it is a season removes the anxiety.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And I can tell you this is that the periods where I've had tremendous financial growth across different companies that I've founded have almost always had these very long periods where I just have to do reps."
+    }
+   ]
+  },
+  {
+   "name": "Fear of judgment",
+   "kind": "story",
+   "topic": "confidence-fear",
+   "gist": "Even norms like vacations are inherited expectations; question whose approval you are chasing before you follow them.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "The big conclusion that I've had from this whole thing was maybe vacations aren't for me or maybe they're not for me right now. And that's totally okay."
+    }
+   ]
+  },
+  {
+   "name": "Better friends are busy friends",
+   "kind": "principle",
+   "topic": "work-life-family",
+   "gist": "Choose ambitious, busy friends and accept seeing them less, because the people around you rub off on you.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Well, if you want better friends, then expect to see them less because better friends are busy friends. Better friends are doing things with their lives."
+    }
+   ]
+  },
+  {
+   "name": "Spouse support decides whether entrepreneurs keep growing",
+   "kind": "principle",
+   "topic": "work-life-family",
+   "gist": "In his portfolio, the founders who kept crushing had actively supportive spouses, and unsupportive partners were a major hidden detractor, so check a key hire's spouse too.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "They were the ones who had absolute spousal support, who were like, if they need to work late, they need to work the weekends, I'll pack them with a lunch, I'm, you know, I'm here at home."
+    },
+    {
+     "ts": "42:00",
+     "text": "I think that one is that if you're looking to bring a high-level person onto the team, I would consider talking to their spouse."
+    }
+   ]
+  },
+  {
+   "name": "Keep the drive after the money arrives",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Entrepreneurs who start making more than they are used to often coast, so you need a love of the game or a mission that keeps pushing you.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "But either way, you have to find something that's going to keep driving you. So for me, it's the love of the game."
+    },
+    {
+     "ts": "38:00",
+     "text": "Some people don't enjoy business as much. And so it either has to be some mission that you have around the problem that you solve, like it actually has to light you up. Otherwise, you will make enough money and you'll stop pushing that."
+    }
+   ]
+  },
+  {
+   "name": "Delete before you add (cut to the bone)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Fix a department or company by deleting almost everything, then adding back only the few things that matter, instead of piling on more.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And so I bring this up because you have to delete until you have the fewest things that matter. It's like you want to cut to the bone."
+    },
+    {
+     "ts": "46:00",
+     "text": "So the first step that I did when I took over the media team was I deleted all media meetings."
+    }
+   ]
+  },
+  {
+   "name": "Define each department's output",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Zoom out and state what each department must produce; anything that does not serve that output is waste.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Have you ever thought about like what is the output of finance? The output of finance is information to make decisions. That's it."
+    }
+   ]
+  },
+  {
+   "name": "Ask what it would take",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Replace 'we can't' with 'what would it take', which assumes success and makes the trade-offs explicit.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Besides that, tell me a physic law or government law that prevents us from doing this thing in one tenth the time? Tell me the law. If not, then there is a way."
+    },
+    {
+     "ts": "34:00",
+     "text": "And by doing this, the reason I think it's such a powerful question, it also works for deals, it works for sales, it works for anything, is that it assumes the result occurs."
+    }
+   ]
+  },
+  {
+   "name": "Downsell",
+   "kind": "story",
+   "topic": "offers",
+   "gist": "A downsell almost nobody took was given away free as a lead generator, and lead flow tripled the next week.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Have you considered just giving it away for free to get more leads? And they ended up doing it and they tripled their lead flow the next week."
+    }
+   ]
+  },
+  {
+   "name": "Conversion rate optimization (constant split tests)",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Run three to ten split tests at all times on the key pipeline pages; efficiency gains compound and widen LTV to CAC, though well-optimized controls usually win.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "And so I'd say this year the companies that made the biggest gains had a discipline around conversion rate optimization. And so that means that at any given point they're running three to 10 different split tests."
+    },
+    {
+     "ts": "36:00",
+     "text": "What's cool about that is that when you have an efficiency improvement, it means your LTV to CAC ratio expands, which allows you to spend more money in advertising, more money in talent acquisition, all the way around the business."
+    },
+    {
+     "ts": "102:00",
+     "text": "And so basically the more optimized something is, the more likely a change from optimal results in a decrease. And so our first launch of the school games page did so well that we've done like 14, sorry, 16 major split tests, and only two of them have won."
+    }
+   ]
+  },
+  {
+   "name": "SCALE loop (start, compound, augment, leverage, expand)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Scale any system by cycling start, do more, do better, automate for consistency, then expand to the next channel or product.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "So you start and then you do more and then once you do more you try to get better once you get better and you know what works you try and automate it and make it consistent and have low volatility"
+    },
+    {
+     "ts": "44:00",
+     "text": "If we're thinking about this within the context of content, it's like we start posting on a channel, then we say, okay, well, one post a day works. Can we do three posts a day? So we do more."
+    }
+   ]
+  },
+  {
+   "name": "Pull up timelines (hours, not days)",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Ask how many hours something takes and set end-of-day deadlines instead of end-of-week; speed is a resource advantage and keeps capacity free for surprises.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "So rather than this is the classic, instead of doing end of week deadlines, you just make it end of day."
+    },
+    {
+     "ts": "48:00",
+     "text": "Because the most adaptable player in the system survives. That is what survival of the fittest means within the context of business."
+    }
+   ]
+  },
+  {
+   "name": "Know why you won or lost",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "A success you cannot explain is chance and cannot be repeated; learn from failures and become an expert by making the mistakes.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "Essentially it means that the success was purely chance, right? Which means you can't repeat it."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so an expert you can define as somebody who's made all the mistakes that you can possibly make in a very narrow field."
+    }
+   ]
+  },
+  {
+   "name": "Six horsemen of business stagnation",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Six recurring stuck points (underpriced, overcompensated staff, too many avatars, overextension, more than one business, no data), each a choice between short-term and permanent pain.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "And the reason that business owners get stuck here is because you have to choose between two apparently impossible choices. One is pain today, the other is pain forever."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "If you are at capacity but not making money, raise prices stepwise (every five customers, +20%) until sales stop; fewer customers at a higher price is more profit.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "And the process of raising price works like this. You get to the price and then you say a higher number and you keep going up until people stop buying."
+    },
+    {
+     "ts": "52:00",
+     "text": "So bump volume by 20, bump intensity by 5, and then volume will drop again, but now you have higher intensity."
+    },
+    {
+     "ts": "54:00",
+     "text": "if you sell three people at twice the price, it's better than selling five people at half the price."
+    }
+   ]
+  },
+  {
+   "name": "Fix overcompensation: backfill first, then renegotiate",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "When an employee's pay (e.g. revenue share) has outgrown the role, first hire a replacement at the new rate, then change the deal with a grace period.",
+   "quotes": [
+    {
+     "ts": "54:00",
+     "text": "And so the process that I'd recommend doing, number one, is you shore up the infrastructure, which means that you bring someone else in that can do the same thing as that person and do it at the new price that you want to pay them for."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "If you serve too many avatars, use the 80/20 rule: find your best 20% of customers, make the message and offer only for them, and price to their value.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "So that means you look at all of your customers and you say, what are the top 20%? Who are these people? What do they do? Where are they from?"
+    },
+    {
+     "ts": "146:00",
+     "text": "But I think this is important because a lot of us fall into this wide views vanity trap."
+    }
+   ]
+  },
+  {
+   "name": "Backfill yourself: the six-month test",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "Overextension is a who problem: before opening more locations, the business must run or grow six months without your direct involvement, because CEO and owner are different jobs.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "And so overextension is typically a who problem, which is you don't have enough good people that you left behind who can actually run it without you."
+    },
+    {
+     "ts": "60:00",
+     "text": "And so a lot of owners will mistakenly think that CEO and owner mean the same thing. You happen to be both, but they are not the same."
+    },
+    {
+     "ts": "60:00",
+     "text": "And the six-month test that I was alluding to is the business has to either maintain or grow for six straight months without your direct involvement."
+    }
+   ]
+  },
+  {
+   "name": "Pick one business",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Running two or three businesses because you cannot choose keeps all of them small; pick the one and go all in.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "Long-term risk, you never grow any of these things to any material size because you're too distracted. Pick."
+    }
+   ]
+  },
+  {
+   "name": "Track only data that changes a decision",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "If you don't collect data you can't find your constraint, but only track a metric if its going up or down would change what you do.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "So with no data daddy, the issue is you don't even know what your problem is because you don't collect any data."
+    },
+    {
+     "ts": "64:00",
+     "text": "So if we track our views on a social media channel, if the views go up, does it change what we do? If the views go down, does it change what we do?"
+    },
+    {
+     "ts": "64:00",
+     "text": "If the answer is no, then we don't need to track it. Because you can track unlimited variables in the world."
+    }
+   ]
+  },
+  {
+   "name": "Solve problems, not missed opportunities",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Problems are finite and missed opportunities are infinite; chasing opportunities leaves half-built bridges, so first solve the problems that block your goal.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "The reason that this stressed me out for so long, and this is the big one, is that problems in your business are actually finite. You can list all the number of problems in your business by and large. Missed opportunities are infinite."
+    },
+    {
+     "ts": "70:00",
+     "text": "And so the compounding that occurs in business happens from focus. It's from doing one or two things exceptionally well, not doing many things mediocre and misdiagnostic. Opportunities are the gateway drug to mediocrity."
+    }
+   ]
+  },
+  {
+   "name": "Park shiny ideas on a big money list",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Write new ideas on a list instead of acting on them; with bandwidth, pick one, and many ideas will have lost their appeal by then.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "And so what I do is I add this idea to my big money list. And then when we do have bandwidth, I say, what one big thing on this big money list are we going to attack?"
+    },
+    {
+     "ts": "72:00",
+     "text": "I'm in love with an idea and then a month later, two months later, I look at that idea on the list and I'm like, I can't even believe I was so into that."
+    }
+   ]
+  },
+  {
+   "name": "Rush is imaginary (choose who you compare yourself to)",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Feeling rushed comes from an arbitrary comparison; change the reference point or ask whether the comparison serves your long-term goals.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "I have realized that for me rush is actually linked to one thing which is my competition reference point which is fundamentally who I choose to compare myself to. And so my rush is entirely arbitrary because I just pick who I'm comparing myself to."
+    },
+    {
+     "ts": "74:00",
+     "text": "And so the question that follows from the comparisons is, how does this serve me? And if it doesn't, then why do it?"
+    }
+   ]
+  },
+  {
+   "name": "Brand investment takes years (New Balance 70/30 flip)",
+   "kind": "story",
+   "topic": "marketing-content",
+   "gist": "New Balance flipped spend to 70% top-of-funnel brand building, earned less for 18 months, then grew massively; brand must be measured in years.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "I want to take our spend, which right now is 70% bottom of funnel and 30% top of funnel. And I want to flip these two things."
+    },
+    {
+     "ts": "76:00",
+     "text": "And so after doing this, what was crazy is that for the first 18 months, they made less money."
+    },
+    {
+     "ts": "80:00",
+     "text": "which means that if you want to build a brand, you've got to expect, you gotta measure in years. You're not gonna build a brand in months."
+    }
+   ]
+  },
+  {
+   "name": "Give, give, give, ask (content)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Keep at least a three-to-one ratio of value to asks, so each person gets three or four positives before you ask for anything.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "I need to make sure that I always keep my ratio at least three to one in terms of value driven."
+    },
+    {
+     "ts": "78:00",
+     "text": "I want to make sure that someone's getting at least three or four positives from any kind before they have any kind of ask for me to do something."
+    }
+   ]
+  },
+  {
+   "name": "Personal brand",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "In B2B build brand by helping your audience reach their goals for free, helping people like them, and achieving something aspirational yourself.",
+   "quotes": [
+    {
+     "ts": "82:00",
+     "text": "And so category one is you help them accomplish their goals for free. Very simple. So a lot of this is going to be content, right?"
+    },
+    {
+     "ts": "86:00",
+     "text": "how do I help them do what they want? How do I help people like them? And how can I accomplish something aspirational in their mind or help other people like them accomplish that aspirational thing?"
+    }
+   ]
+  },
+  {
+   "name": "Work with the people who move towards you",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Don't keep selling people on your way of working; choose people eager to be there, and if the team admires nothing about you, change yourself or the team.",
+   "quotes": [
+    {
+     "ts": "88:00",
+     "text": "The second thing is work with the people who move towards you."
+    },
+    {
+     "ts": "88:00",
+     "text": "Like there's another person who is stoked to be here, will agree with the path, and it will be so much more efficient because they'll want to talk to me."
+    },
+    {
+     "ts": "90:00",
+     "text": "if your team doesn't admire some aspects of you, you either have to change them or you have to change you."
+    }
+   ]
+  },
+  {
+   "name": "Sawdust: turn existing waste and idle capacity into new value",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Recombine what you already pay for (space, calls, SOPs) into offers that check several boxes at once, like workshops that create deal flow, cash flow and content.",
+   "quotes": [
+    {
+     "ts": "90:00",
+     "text": "My favorite businesses in the world are businesses that are started off of waste from someone else."
+    },
+    {
+     "ts": "94:00",
+     "text": "And so it's like I don't want a single box check. I want like four boxes checked."
+    },
+    {
+     "ts": "96:00",
+     "text": "So for example, you probably have SOPs and checklists within your business, right? Of how you do whatever you do. Well, if you can take that and then turn those into lead magnets, then not only are they valuable for you, they also generate demand."
+    }
+   ]
+  },
+  {
+   "name": "Bet on IRL and AI",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Double down on both AI efficiency and in-person experiences, which build loyalty and referrals and are worth scaling even if hard.",
+   "quotes": [
+    {
+     "ts": "96:00",
+     "text": "So I believe that IRL and AI exist on polar opposite sides of a continuum. And I think that doubling down on both of these is a good decision."
+    },
+    {
+     "ts": "98:00",
+     "text": "The interesting thing about IRL is customers who have in-person experiences have tremendously different brand affinity. They're more loyal, they refer more, they rate higher, they buy more often."
+    }
+   ]
+  },
+  {
+   "name": "Give every business a customer community",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "A live community gives you reach to 100% of buyers, better feedback and reviews, and higher repeat purchase.",
+   "quotes": [
+    {
+     "ts": "102:00",
+     "text": "if you can reach 100% of people who bought your product, the feedback that you can get on the product, the reviews, the likelihood they buy the next thing goes way up."
+    }
+   ]
+  },
+  {
+   "name": "Talk to your customers",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Almost every problem in marketing, sales or product is solved by talking to customers more, however big you are.",
+   "quotes": [
+    {
+     "ts": "104:00",
+     "text": "you can solve almost every problem in a business by talking to your customers more. Like if your marketing isn't working, talk to your customers. If your sales isn't working, talk to your customers."
+    }
+   ]
+  },
+  {
+   "name": "Grand Slam Offer",
+   "kind": "story",
+   "topic": "offers",
+   "gist": "A superior offer, such as the School Games with a Cybertruck prize, gives a big lift to a business.",
+   "quotes": [
+    {
+     "ts": "104:00",
+     "text": "It was just, you know, the school games itself was a really cool offer that we came up with. And then we added in you can win a cyber truck if you if you win, which, which made it even crazier."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Overwhelm is the top reason people cancel, so make the product faster and easier by removing things and maximize value per second.",
+   "quotes": [
+    {
+     "ts": "104:00",
+     "text": "But a big part of it is is the number one reason people cancel things is overwhelm. And so overwhelm translates into zero value because they stop."
+    },
+    {
+     "ts": "106:00",
+     "text": "And so I have grown more and more affinity towards looking at what's there and saying, okay, we need to maximize value per second, not seconds of value."
+    }
+   ]
+  },
+  {
+   "name": "Build a flywheel",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Draw the loop where each step causes the next, remove friction, and get a wheel that feeds itself instead of a linear input-output business.",
+   "quotes": [
+    {
+     "ts": "108:00",
+     "text": "We talk about business stuff that gets businesses interested. We do deals with those businesses, those businesses get outcomes, which then we talk about in the media."
+    },
+    {
+     "ts": "108:00",
+     "text": "We want a wheel that feeds itself. And so the only thing that's required is to get the wheel moving."
+    }
+   ]
+  },
+  {
+   "name": "Remote vs in-person: decide role by role",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Decide per role why someone needs to be in person; in-person helps training and culture, and a 30-day hotel trial and signing bonus ease relocation.",
+   "quotes": [
+    {
+     "ts": "110:00",
+     "text": "I think remote teaches you how to manage better than in person does because there's so many ancillary small communications that occur in person that don't get documented remotely that still have a material impact on the business."
+    },
+    {
+     "ts": "112:00",
+     "text": "I also recommend having them come out for like 30 days and stay at a hotel just so that they don't like, you know, deplant their whole family."
+    }
+   ]
+  },
+  {
+   "name": "Big three of sleep",
+   "kind": "tactic",
+   "topic": "health-energy",
+   "gist": "Make the room pitch black, cold, and silent (earplugs), which noticeably lowered his resting heart rate.",
+   "quotes": [
+    {
+     "ts": "112:00",
+     "text": "So number one is pitch black and when I say pitch black I mean pitch black so tape the little lights on all the electronics in the room get blackout curtains"
+    },
+    {
+     "ts": "114:00",
+     "text": "So I now sleep with earplugs, which you get just the simple foam ones, like nothing crazy. And sleeping with earplugs had a four beats per minute drop to my resting heart rate."
+    }
+   ]
+  },
+  {
+   "name": "Minimum fitness in a heavy season",
+   "kind": "tactic",
+   "topic": "health-energy",
+   "gist": "In a busy season cut workouts to two non-negotiable long weekend sessions rather than dropping training or rushing short ones.",
+   "quotes": [
+    {
+     "ts": "116:00",
+     "text": "So because I was in this very heavy season, I decreased my workouts to two a week, which is pretty light for me. But I just made those the absolutes."
+    },
+    {
+     "ts": "118:00",
+     "text": "And I do think that it's okay to have seasons. Like I'm not saying I'm only going to work out twice a week forever."
+    }
+   ]
+  },
+  {
+   "name": "Kind, not nice (criticism vs insult)",
+   "kind": "framework",
+   "topic": "leadership",
+   "gist": "Give factual criticism as the gap between expected and actual plus steps to fix it, never insults, and tell people what to do instead.",
+   "quotes": [
+    {
+     "ts": "120:00",
+     "text": "A criticism is the gap between desired and actual. This is a commentary which is factual, which is the expectation is that you show up every day by 9 a.m. You've shown up every day at 9.05."
+    },
+    {
+     "ts": "124:00",
+     "text": "Instead, I would encourage you to go criticism and then steps. So the way to do this is you say tell them what to do instead. So don't just say don't do this, say do this instead of this."
+    },
+    {
+     "ts": "124:00",
+     "text": "And so the kindest thing that I can do for someone is give them clear feedback and opportunity to improve."
+    }
+   ]
+  },
+  {
+   "name": "A team that wins, not a family",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Run the company like a pro sports team: if you can't keep up you can't come, and keep an all-high-performer environment that polices itself.",
+   "quotes": [
+    {
+     "ts": "120:00",
+     "text": "The problem is that sometimes that goes into no man left behind. And we are not a government program. Instead, it should be if you can't keep up, you can't come."
+    },
+    {
+     "ts": "124:00",
+     "text": "we are a professional sports team trying to win the world championships. We are not a family because you're not going to FHIR your kid, you're not going to FHIR your spouse, you're not going to FHIR your mother."
+    },
+    {
+     "ts": "132:00",
+     "text": "You want to get it to the point where it's so self-managed and self-policed that if someone comes in and is isn't holding pulling their weight, they just get removed."
+    }
+   ]
+  },
+  {
+   "name": "What, who, when (meeting framework)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "End every discussion item with what, who owns it, and when, asking for hours instead of dates, recapping all items, and having people repeat it back.",
+   "quotes": [
+    {
+     "ts": "126:00",
+     "text": "I don't ask how many days, I don't ask what day you're going to get it done by. I say how many hours will this take?"
+    },
+    {
+     "ts": "126:00",
+     "text": "I would rather tell someone you did a great job seven times in a week than once a week."
+    },
+    {
+     "ts": "128:00",
+     "text": "And I kid you not, if you ask them to say it back, this is crazy. Like one out of three times, they'll just completely get get it wrong."
+    }
+   ]
+  },
+  {
+   "name": "Run every department like a sales team",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Use daily huddles, game tape, role play, capped calendars that expand with KPIs, and reviews where people correct their own bad work.",
+   "quotes": [
+    {
+     "ts": "130:00",
+     "text": "I believe that the way sales teams are structured and operated have already been optimized for performance because the feedback loops are so tight."
+    },
+    {
+     "ts": "130:00",
+     "text": "They listen to a lot of game tape. This works for customer service, this works for media, this works for sales, they watch a lot of the right way to do things."
+    },
+    {
+     "ts": "130:00",
+     "text": "And then we let the person who did the call correct themselves."
+    }
+   ]
+  },
+  {
+   "name": "Pay for performance (unlock discretionary effort)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Aligning pay with output (keep old salary and add performance on top, tiers, backtest) unlocks discretionary effort and more than doubled a team's output.",
+   "quotes": [
+    {
+     "ts": "134:00",
+     "text": "The thing is is that people typically have significantly more output potential. if you can tap into what we call discretionary effort, which is what is that effort above and beyond the minimum required to keep their job?"
+    },
+    {
+     "ts": "136:00",
+     "text": "My goal is to try and have everything be pay for performance to the highest degree possible."
+    },
+    {
+     "ts": "136:00",
+     "text": "One, if you make the transition, allow them to keep their existing salaries and then add the performance on top. And then for new people, bring them in and then just have the performance."
+    },
+    {
+     "ts": "128:00",
+     "text": "I'd rather have one guy who makes three times the money than three mediocre guys."
+    }
+   ]
+  },
+  {
+   "name": "Separate technical and management career tracks",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "If moving up means more headcount, you create perverse incentives, so let top experts earn more without managing people.",
+   "quotes": [
+    {
+     "ts": "132:00",
+     "text": "And in most companies, the only way to move up is to increase the headcount that's underneath of you. And so when I saw this within our company, I was like, this feels dumb. We should find a way for the best sales guys to keep making more and more money."
+    },
+    {
+     "ts": "134:00",
+     "text": "it incentivizes the managers and the whole team to always ask to hire more people because if you hire more people then it means they by default move up in the organization"
+    }
+   ]
+  },
+  {
+   "name": "Fire when things are good (prune bloat)",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Bloat builds in good times; letting low performers go then feels like discipline rather than loss and keeps the company lean for downturns.",
+   "quotes": [
+    {
+     "ts": "138:00",
+     "text": "FHIR when things are good, not when they are bad. So when things are good is when you have the most bloat."
+    }
+   ]
+  },
+  {
+   "name": "Patience and long game",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "Problems and solutions have delays: set upfront how long a fix should take to show results and endure until then without changing course.",
+   "quotes": [
+    {
+     "ts": "140:00",
+     "text": "You are living with problems that you created six months ago. And when you begin to implement your solution, the problem will not immediately go away."
+    },
+    {
+     "ts": "142:00",
+     "text": "so basically when you're about to do something to fix some problem say how long do I think this should take before I can say if it worked or not and then stick to that"
+    },
+    {
+     "ts": "142:00",
+     "text": "You don't need to change anything. You need to learn to endure because just because it's not working doesn't mean you're not on the right path."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose declines at the point growth stopped",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When a metric declines, look at when it stopped growing and what changed then; often the cause is a bad new hire.",
+   "quotes": [
+    {
+     "ts": "144:00",
+     "text": "Why did we stop growing? Not why did we start shrinking? And so you have to look at where the delta first occurred and then what happened in this, what happened leading up to here? What did we change? Oftentimes it's a who."
+    },
+    {
+     "ts": "144:00",
+     "text": "A lot of people think, oh, we must have lost someone key. Most of the times you added someone. You added someone terrible."
+    }
+   ]
+  },
+  {
+   "name": "Make educational content easy to understand",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "For education put the effort into pre-production, use examples relevant to your avatar and simple language, because being understood matters most.",
+   "quotes": [
+    {
+     "ts": "148:00",
+     "text": "And so with education, a lot of the effort is in the pre-production. With entertainment, a lot of the effort goes into post-production."
+    },
+    {
+     "ts": "148:00",
+     "text": "So I looked at this politics thing, this was before this election, but they had shown that the politician that spoke at the lowest grade level won every election."
+    }
+   ]
+  },
+  {
+   "name": "Proof, promise, plan (video intro)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Open every video within about 30 seconds with proof, a promise and a plan, and introduce yourself briefly for people who don't know you.",
+   "quotes": [
+    {
+     "ts": "150:00",
+     "text": "we came up with the three Ps, which is proof. Promise. Plan. And so every introduction of every video has to have these three things."
+    },
+    {
+     "ts": "150:00",
+     "text": "And so it's what are you gonna get from the video? Why should you believe me? And this is how we're gonna do it."
+    }
+   ]
+  },
+  {
+   "name": "Email and books as underrated channels",
+   "kind": "number",
+   "topic": "lead-generation",
+   "gist": "Email was the most improved channel and Amazon book sales drive about 15% of his traffic.",
+   "quotes": [
+    {
+     "ts": "152:00",
+     "text": "So email was kind of the MVP of the year for me, probably the the like the most improved, like didn't expect it."
+    },
+    {
+     "ts": "154:00",
+     "text": "The unbeknownst one was books. This is one that no one talks about, but Amazon is actually responsible for like 15% of my traffic, which is kind of cool"
+    }
+   ]
+  }
+ ]
+}

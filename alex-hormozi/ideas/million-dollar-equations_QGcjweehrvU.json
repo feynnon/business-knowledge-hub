@@ -1,0 +1,243 @@
+{
+ "file": "million-dollar-equations_QGcjweehrvU.md",
+ "video_id": "QGcjweehrvU",
+ "title": "Million Dollar Equations",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "scaling-growth",
+  "strategy-planning"
+ ],
+ "one_line": "Seven simple ratios (LTGP to CAC, gross profit, CAC, return on invested capital, payback period, sales velocity forecasts and TAM over risk) tell you whether a business is healthy and where it is heading.",
+ "use_when": "Someone wants to judge a business's unit economics, decide whether it can scale, or evaluate a business to buy or invest in.",
+ "ideas": [
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Lifetime gross profit per customer divided by the cost to acquire them is the core ratio of a business; keep it at least 3 to 1 or you can't scale.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "This is the fundamental economic unit of the business. You buy attention, you buy eyeballs to get customers, and then you sell those eyeballs something that you're going to make a profit from. All the profit that gets generated from the business comes from this one ratio."
+    },
+    {
+     "ts": "08:00",
+     "text": "You want to make sure that you're always at least greater than 3 to 1. Meaning your lifetime gross profit compared to how much it costs you to make that money is at least three times greater. Otherwise, you'll be too constrained to scale."
+    }
+   ]
+  },
+  {
+   "name": "Estimate customer lifespan from churn",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Back-of-napkin lifespan: measure the share of customers lost over one period and divide one by that churn rate.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "What we then do is we take one and we divide it by this number. Which then means that our average lifespan in this example would be 10 months or 10."
+    },
+    {
+     "ts": "02:00",
+     "text": "Number of people at the beginning, 100. Number of people at the end, 90. I lost 10, meaning I have a 10% churn. One divided by 10% equals 10. So the average number of months that someone stays is 10 months."
+    }
+   ]
+  },
+  {
+   "name": "Gross profit per customer",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Work out gross profit per customer by subtracting the delivery cost from the price, e.g. a service with one employee per ten customers.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If I sell customers for $1,000 a month, And I have an employee who costs me $4,000 per month. And each employee can handle 10 customers."
+    },
+    {
+     "ts": "02:00",
+     "text": "So now all we have to do is say, what is our gross margin? We're going to take the $10,000, we're going to subtract $4,000 from it, and that gives us $6,000 per month gross profit."
+    }
+   ]
+  },
+  {
+   "name": "Use lifetime gross profit, not revenue",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Judge what you can spend to acquire a customer by their lifetime gross profit, not lifetime revenue, or you will overspend on thin margins.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "This is probably one of the biggest mistakes that business owners make because what they do is they look at their lifetime revenue per customer and say, oh, as long as it costs me less than that in advertising, I'm making money."
+    },
+    {
+     "ts": "04:00",
+     "text": "But if my team comes to me and says, dude, we're killing it. We're spending $50 to get a $100 sale. We should do this all day. But what's really happening? I'm actually spending $50 to make $10 in gross profit lifetime. Not a good equation."
+    }
+   ]
+  },
+  {
+   "name": "Fully loaded CAC (include labor)",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Cost to acquire a customer must include labor and software as well as ad spend, divided by the customers won in the period.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So what a lot of people do is they just look at how much it costs them to advertise to figure out how much it costs them to get a customer."
+    },
+    {
+     "ts": "06:00",
+     "text": "That means that our total cost for as a company is $100,000 per month for all the customers that we acquired that month."
+    }
+   ]
+  },
+  {
+   "name": "Return on invested capital (cost to expand)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Know what it costs to open another location or unit and what it returns at capacity; he wants at least 3 to 1 per year, ideally 5 to 1, because his time is invested too.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "The question is first, how quickly do I make my money back, which is the payback period? Then what is my one year return? And then what am I making once it's at capacity?"
+    },
+    {
+     "ts": "10:00",
+     "text": "I actually really like to see at least, I mean, really, three to one, which means a 300% return per year, kind of at minimum, which sounds ridiculous, but I'm putting time and effort in."
+    }
+   ]
+  },
+  {
+   "name": "Payback period",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "How fast you recover the cost of acquiring a customer shows how cash-flow positive the business is, and matters most to small business owners.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "That number of how long it takes me to get paid back is given an indicator of how cash flow positive the business is."
+    },
+    {
+     "ts": "12:00",
+     "text": "For the big fancy investors, they don't care about as much because they're working with these massive companies and long payback cycles and all this stuff. But small business owners, that's how you live and that's how you expand."
+    }
+   ]
+  },
+  {
+   "name": "Shorten the payback period",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Pull cash forward with upfront payment, setup fees, upsells or third-party financing so a customer pays back their acquisition cost sooner.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "A second way to do that would be some sort of fee, which is I say, hey, I have an onboarding fee, an enrollment fee, an initiation fee, a setup fee."
+    },
+    {
+     "ts": "14:00",
+     "text": "Third way to do it is you could have an upsell of some sort. This is structured as a fee, the other is an upsell. This one is optional, this one is mandatory. Functionally, they're the same thing. We're trying to drag more revenue up front."
+    },
+    {
+     "ts": "14:00",
+     "text": "Four easy ways that you can think about to try and decrease your payback period and in other words get more cash faster."
+    }
+   ]
+  },
+  {
+   "name": "Forecast revenue from sales velocity times lifetime value",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Units sold per month times customer lifetime value shows where the business will level out, so you can see whether it will grow or shrink without changes.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If someone comes to me and they're doing $500,000 a month and they have these metrics, then I know that the business is going to double without doing anything, which is great."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so this gives you a really good idea of a snapshot of where someone's going to be versus where they are."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so the longer period of time you take the average over, realistically the more accurate it'll be."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Churn directly sets customer lifetime: halving churn doubles lifetime revenue, and rising churn from weaker delivery shrinks the business.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Well a churn goes from 5% to 10%, then it means you cut your lifetime revenue in half. Tough. But that's why churn numbers in retaining customers are so important. Because if you go from 10% churn to 5%, you also double the lifetime revenue of a customer."
+    },
+    {
+     "ts": "16:00",
+     "text": "And this is probably the more common one, their delivery started to drop. And so their churn started to increase."
+    }
+   ]
+  },
+  {
+   "name": "Sales velocity divided by churn gives your steady-state customer count",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "New customers per month divided by monthly churn tells you how many customers you will end up serving, so you can plan headcount before it breaks.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "This means that our hypothetical max in terms of logos or number of customers that the business is going to have to sustain or maintain is going to be a thousand customers."
+    },
+    {
+     "ts": "18:00",
+     "text": "This tells me how much money are we going to be making when we're at our hypothetical max, and this tells me how many customers are we gonna have to be servicing at our hypothetical max."
+    }
+   ]
+  },
+  {
+   "name": "Market size times lifetime gross profit divided by risk",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Size an opportunity as potential units times lifetime gross profit, discounted by the knowable risks in how you get customers and keep margins.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "When I'm analyzing an opportunity, it's number of potential units times lifetime gross profit divided by risk. And so this ultimately gets at how big of a company do I think this could ultimately be?"
+    },
+    {
+     "ts": "22:00",
+     "text": "But the main point for this one is how much risk am I exposed to that is knowable that I think could potentially break this equation from working in the future."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Big companies start by narrowly defining a problem for one avatar and widen the audience over time, so the starting market need not be big.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Amazon started as a bookstore, now it's an everything store. Facebook started as a social network for college kids and then became the everything social network."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so many huge examples start small because they want to narrowly define a problem for a specific avatar and they expand over time."
+    }
+   ]
+  },
+  {
+   "name": "Track your numbers in one monthly sheet",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Keep one spreadsheet that updates your key metrics automatically each month to see the business's health.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And by the way, if you don't have something like this, I'd recommend just put one Excel sheet together that tracks your numbers automatically every month because you'll get a much better idea of how your business is doing from a health perspective."
+    }
+   ]
+  }
+ ]
+}

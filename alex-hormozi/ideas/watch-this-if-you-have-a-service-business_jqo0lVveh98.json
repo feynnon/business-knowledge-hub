@@ -1,0 +1,303 @@
+{
+ "file": "watch-this-if-you-have-a-service-business_jqo0lVveh98.md",
+ "video_id": "jqo0lVveh98",
+ "title": "Watch This If You Have a Service Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "hiring"
+ ],
+ "one_line": "Find whether your service business is supply or demand constrained, fix pricing and cash flow first, pick customers who don't churn, and build the talent funnel and leverage to scale.",
+ "use_when": "A service business owner is stuck at a revenue plateau and needs to diagnose the bottleneck, customer type, pricing or hiring step.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "First decide whether you are supply constrained or demand constrained; only market more if you can actually serve the extra customers.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so for you, if you are not supply constrained and you're demand constrained, that means lead generation is the issue."
+    },
+    {
+     "ts": "22:00",
+     "text": "You're supply constrained and so you're like, how do I market more? I'm like, you can't even take people."
+    },
+    {
+     "ts": "24:00",
+     "text": "I don't think the solution is you selling a course because you just happen to have recorded it. I think that we need to sub fix the supply constraint first, and then you'll use all those things as marketing assets to increase demand when the time comes."
+    }
+   ]
+  },
+  {
+   "name": "Know your input-output equation",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Track attribution so you know what each dollar of spend returns, and define the core actions that increase revenue so your team knows them too.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Which is that we need we need attribution tracking so that you can know if you're putting a dollar in and getting $5 or $10 or $20 back out."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so every business needs to know what are the what are the core actions that I do that increase how much money I make. And if you can't define that for the business, then for sure as shit your employees don't know what it is if you don't know what it is, right?"
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "When stuck, cash flow is the biggest need; fix pricing and packaging first and use the freed cash for ads and talent.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "if you're in the swamp cash flow is actually the biggest thing that you need and so again the pricing and packaging is probably like again if I was to do order of operations pricing and packaging would probably be number one so we could free up cash flow"
+    },
+    {
+     "ts": "06:00",
+     "text": "We need to fix the pricing so that we can generate more cash flow, so that we can pay doctors, so that we can actually get the business to not rely on you as much."
+    }
+   ]
+  },
+  {
+   "name": "Local business: dominate your market, then the radius grows",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Local trust makes sales simple, but the market is small, so dominate it with ads then thought-leadership content, which widens how far people will travel and pay premium prices.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "For local, the good news is that it's easy to do because there's already so much trust locally that you don't need to have nearly the complexity of kind of like the funnels and indoctrination and education prior to someone making a purchasing decision."
+    },
+    {
+     "ts": "04:00",
+     "text": "what happens is your radius actually continues to expand."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "SMB customers at $1,500-3K a month stick only four to six months, while $300-400 a month services stick 30 to 40 months.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So you're right in the sweet spot of churn. Like that is like if you like $1,500 to $3K a month for an SMB. average stick is going to be four to six months."
+    },
+    {
+     "ts": "10:00",
+     "text": "they will pay $300 to $400 a month and they will stick on that. You'll get like 30 to 40 month stick rates on that."
+    }
+   ]
+  },
+  {
+   "name": "Avoid the middle: go very cheap or upmarket",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "SMBs make poor mid-priced customers; either sell a near-zero-delivery low-priced product or move upmarket to businesses with proven metrics and sales process.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "SMBs suck as customers. And so you have you have to do this one or the other. You have to go upmarket, you have to go downmarket it."
+    },
+    {
+     "ts": "12:00",
+     "text": "Those are the two models that work for what you want to do. So drop low, go high. And in the middle is just a dead zone. Where everyone dies."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "CAC only rises over time while churn eats margin, so plan growth around lifetime value versus acquisition cost.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "CAC will never be cheaper than it is today. So CAC will always go up and churn is going to start eating into the business because SMBs suck."
+    }
+   ]
+  },
+  {
+   "name": "Prepay to offset CAC",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "When doubling down on paid acquisition, have new customers prepay a quarter so cash flow covers the added media cost, without changing billing for existing customers.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And I would just see if you get them to prepay for the quarter so you can offset CAC."
+    },
+    {
+     "ts": "16:00",
+     "text": "I'm saying if you're doubling down on inbound, what will go up is CAC because you'll have media spend in addition to the sales commission."
+    }
+   ]
+  },
+  {
+   "name": "Don't solve problems that don't exist",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Don't pivot the product over a scary narrative such as AI decay unless a business metric like churn actually shows damage.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So I went on this long rant the other day about this particular topic, which is solving problems that don't exist."
+    },
+    {
+     "ts": "14:00",
+     "text": "I mean, like, if if you were like our churn is escalating by 10% per month, I'd be like, we have a problem. We need to change something."
+    }
+   ]
+  },
+  {
+   "name": "Use AI workflows to cut headcount and fund acquisition",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Reorganize workflows with AI, cut headcount, and lift margin so the added cash flow pays for acquisition.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "I would probably spend the next six months reorganizing the workflow, probably reduce headcount by 50% using AI workflows in order to actually do the same thing, increase the margin from 3.6 to like seven or more with the actual added cash flow."
+    }
+   ]
+  },
+  {
+   "name": "Operating leverage: offshore, data layer, then AI",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Raise each person's capacity 2-3x via offshore talent, build a data layer first, then add AI on top; being AI-first requires being data-first.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "But yeah, so I think that we need to create operating leverage. We have to look at basically how the service are being delivered so that we can figure out how to get each person two or three more, you know, X in terms of their ability to deal with customers."
+    },
+    {
+     "ts": "24:00",
+     "text": "The first thing that you have to do in order to have an AI-first company is you have to be a data-first company because AI works with data. If you don't have data, then there's no fucking AI."
+    }
+   ]
+  },
+  {
+   "name": "Want less or trade more",
+   "kind": "principle",
+   "topic": "work-life-family",
+   "gist": "Regret comes from imagining upside without its cost; dissatisfaction comes from wanting both, so either want less or trade more.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "I think we regret when we imagine the upside that we didn't get without also considering the downside that we didn't suffer to get it."
+    },
+    {
+     "ts": "28:00",
+     "text": "And I think the the dissatisfaction comes from wanting both. Right. Right? And so either want less or trade more."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Give up short-term profit to bring in higher-level talent who lead the growth, since the best people are always ahead of you.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "He said, the best, the best talent's always in the future. So whatever we have today, the best people are always ahead of you, not behind you."
+    },
+    {
+     "ts": "30:00",
+     "text": "Do you value having more profit or more time with your family in the short term? In the long term, you can make it up. You won't make up family time in the long term. You can make the profit up in the long term."
+    }
+   ]
+  },
+  {
+   "name": "Win on character and a bigger vision to attract talent",
+   "kind": "story",
+   "topic": "leadership",
+   "gist": "Small businesses attract world-class people through character and a vision big enough for their ambitions, as seen when his team sat across from a visibly stronger private-equity team.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "if you are a small business, which is the vast majority of people here, then you have to win on character. They have to want to work for you."
+    },
+    {
+     "ts": "44:00",
+     "text": "And every single person on his team was better than every single person on my team."
+    },
+    {
+     "ts": "44:00",
+     "text": "I just vowed that whatever the next business I was going to do, I needed to have a vision that was significantly bigger so I could attract a different level of talent so they could make something bigger happen."
+    }
+   ]
+  },
+  {
+   "name": "Build a recruiting machine parallel to demand gen",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "At scale, run sales hiring like the customer funnel (attract, nurture, interview, onboard, retain) and track its stats so you can spend on talent as reliably as on leads.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "It's just that we have to build a parallel structure within the business, always, so that we can, just like we spend money reliably in our demand gen side, we need to be able to spend money reliably on the supply gen side."
+    }
+   ]
+  },
+  {
+   "name": "Salesperson ROI: cost to acquire talent vs gross profit",
+   "kind": "number",
+   "topic": "hiring",
+   "gist": "A $200K salesperson producing about $1M gross profit is a five-to-one return, among the best returns in a business.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "So for me, I see this and I see a five to one, which, by the way, like some of the best returns you get in the business are just your cost to acquire talent versus lifetime gross profit per employee."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose a hiring fear: irrational or cash flow",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When afraid to hire, ask why: if it is just fear, get over it; if cash flow is the cause, work that decision tree.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "If it's like it's just between my ears and I have irrational fears for things, I'd be like, all right, let's get over it. If it's because we have no cash flow, then it's like, okay, we have cash flow issues and we have to go down that kind of decision tree."
+    }
+   ]
+  },
+  {
+   "name": "Four or five big seasons: focus",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "With limited productive years you only get a few big runs, and doing one big thing means giving up the other exciting things.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I've got like four or five big seasons in me left. And so that's it. And so I don't have like unlimited shots on goal. I've got four or five big runs in me."
+    },
+    {
+     "ts": "32:00",
+     "text": "But yeah, that's the like the cost of the big thing is all the new stuff you have to give up that you don't get to pursue."
+    }
+   ]
+  },
+  {
+   "name": "Keep passive money passive",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Don't turn passive investments into active work for a few points of return; put your time into active income.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I mean I'm not gonna tell you to sell your investments. I would say tr keep passive stuff passive, don't make it active."
+    }
+   ]
+  }
+ ]
+}

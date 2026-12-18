@@ -1,0 +1,275 @@
+{
+ "file": "business-owners-you-need-to-know-this-number_jzKpAtzKQ54.md",
+ "video_id": "jzKpAtzKQ54",
+ "title": "Business Owners: You NEED to Know This Number",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "retention-monetization",
+  "strategy-planning"
+ ],
+ "one_line": "The LTV to CAC ratio (lifetime gross profit per customer over the cost to acquire one) drives how far a business can scale, and you raise it by increasing LTV or cutting CAC.",
+ "use_when": "Send someone here when they don't know their unit economics, can't decide what to advertise or how much they can spend to get a customer, or confuse revenue with profit per customer.",
+ "ideas": [
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "The ratio of lifetime gross profit per customer to the cost of acquiring that customer is the fundamental economic unit that predicts how big a business can get.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And this is the fundamental economic unit of the business that propels the business and predicts how big it can get."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so people get obsessed in the stock market about 5%, 10% per year returns. Whereas the reason that businesses can create disproportionate wealth in very accelerated time periods is because you can put $1 in and get $100 back tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "Lifetime gross profit, not revenue",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Lifetime value must be counted as gross profit after the cost of delivering the product or service, otherwise a business can look profitable on paper while losing money.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The first number of this ratio is LTV, so lifetime value. Now, in common speak, people say lifetime value, but what they really mean is lifetime gross profit."
+    },
+    {
+     "ts": "04:00",
+     "text": "So $1,000 went to ad spend, $1,000 went to management. $0 left over. And I was like, so what you guys have figured out is a way to take $2,000 and turn it into zero."
+    },
+    {
+     "ts": "04:00",
+     "text": "You don't factor those into gross profit because if you sell an additional unit, that additional unit, that additional gross profit goes to you that you can either reinvest in the business or just pocket as a business."
+    }
+   ]
+  },
+  {
+   "name": "Cost of delivery in service businesses",
+   "kind": "tactic",
+   "topic": "money",
+   "gist": "Service businesses must divide delivery payroll across customers to get a real cost of delivery, then model how it changes as they hire per customer ratio.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "No, you have to take out the fact that you've got five guys on payroll and you've got 20 customers and you take that payroll and you divide it by 20 and that's what your cost of delivery is"
+    }
+   ]
+  },
+  {
+   "name": "How to calculate CAC",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "CAC is total marketing payroll, ad spend and sales commissions over a period divided by the new customers won, best measured over a full year to smooth volatility.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The CAC is actually very simple to understand. It's just how much it costs you to get the customer. And all you have to do here is just look historically."
+    },
+    {
+     "ts": "10:00",
+     "text": "And if you really want an accurate metric, look at over a year. Just say how much did I spend over this entire year in payroll for marketing, total in ad spend, total whatever, and you divide it by number of customers."
+    }
+   ]
+  },
+  {
+   "name": "Estimate LTV from churn",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Even a young business can estimate LTV by dividing price by monthly churn, which equals the average customer lifetime in months times the price.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "You can actually still get a hypothetical on this, which is you just simply say, I had 10 customers last month. Of the 10 that I started the month with, 30 days later, how many of those 10 are still with me? If nine are with you, then you have 10% churn."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so you divide your price by 10% and that gives you your LTV, which is the same as multiplying it by 10, which means the average duration they stay is 10 months."
+    }
+   ]
+  },
+  {
+   "name": "Starbucks: a huge LTV to CAC",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Starbucks funded 38,000 mostly corporate stores because each customer is worth about $14,000 over a lifetime at a tiny acquisition cost.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Every customer that comes into Starbucks, the lifetime value, how much money they make from a customer is $14,099."
+    },
+    {
+     "ts": "06:00",
+     "text": "If you have a $14,000 lifetime value and it costs you $10 to get somebody to walk in the door, you make a lot of money."
+    }
+   ]
+  },
+  {
+   "name": "Outspend competitors on acquisition",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A high LTV to CAC lets you afford a rising CAC, enter colder channels and win ad auctions, which is an ethical competitive moat.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The point is, is that if you have a massive LTV to CAC ratio, your CAC can double or triple and you're still printing money. And so that allows you to enter new marketing channels, new media channels, colder audiences, and outspend your competition."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so if you, in the purchase of the eyeball or of the click, you can outspend 100% of your competition, then you can ethically take all of their money and all of their customers."
+    }
+   ]
+  },
+  {
+   "name": "Know your data to scale",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Without knowing LTV and CAC a business stalls around $1-3 million a year because it can't confidently spend on the front end and know what it recoups.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The reason this is so important as a business owner is that if you don't know these metrics, you might be able to get to a million, two million, maybe $3 million a year, but you're not going to be able to scale beyond that because you're not going to have a consistent way to spend money on the front end and then know how much you're recouping and at what time."
+    }
+   ]
+  },
+  {
+   "name": "Stack LTV behind the best front end",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Advertise the offer with the best LTV to CAC and make the other offers its back end, so the ratio improves and you can market more aggressively.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Look at the LTV to CAC and then start with the thing that has the best LTV to CAC ratio and then stack behind it everything else."
+    },
+    {
+     "ts": "14:00",
+     "text": "So that means on average you make $5,000. So that took her LTV to CAC from 30 to 1 to 75 to 1."
+    }
+   ]
+  },
+  {
+   "name": "Productize the easy-to-sell offer",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Find the cheap, widely wanted, fast-to-deliver offer (the shower door) because a productized lower-ticket offer can beat custom high-ticket work on LTV to CAC and scalability.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so one guy could do five, 10 doors a day, whereas doing the custom glasswork might take months. So even though the ticket was higher, they could productize that service to such a higher degree. And the LTV to CAC was actually higher even though the average ticket was lower."
+    },
+    {
+     "ts": "18:00",
+     "text": "You want to find the shower door in your business that everyone immediately understands. They can come in that's really cheap. Many people want it. You can deliver that value quickly."
+    }
+   ]
+  },
+  {
+   "name": "Jam everything through a 100 to 1 machine",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "Hormozi's biggest wealth came in short periods when his LTV to CAC was absurd (100 to 1 in Gym Launch year one), and when you crack it you should push as hard as you can.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "My LTV to CAC ratio was 100 to 1. I spent $100,000 and made $10 million back."
+    },
+    {
+     "ts": "18:00",
+     "text": "And so when you have one of those things, and if you do crack this code, I highly recommend jam as much as you possibly can through that, through that machine."
+    }
+   ]
+  },
+  {
+   "name": "Business at the highest level is the same",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "At scale every business looks the same day to day, so pick the business with the best chance of succeeding rather than the one you are passionate about.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Business at the highest level is all the same. So if you succeed at your passion to a high enough degree, your business and what your day-to-day will look like will almost entirely be the same."
+    }
+   ]
+  },
+  {
+   "name": "Eight ways to raise LTV",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Raise LTV by raising price, cutting delivery cost, selling more purchases, cross-selling, upselling a better version, selling more quantity, or downselling a smaller version.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "You can increase the price, you can decrease the cost of delivery, you can get people to buy more times, you can cross-sell them additional things."
+    },
+    {
+     "ts": "20:00",
+     "text": "Every product that exists on the marketplace you can find a better version, a more version, a cheaper version, a fewer version, a cross-sold version, you decrease the cost of goods, you get them to buy more of them or you increase the price."
+    }
+   ]
+  },
+  {
+   "name": "Lower CAC: cheaper eyeballs or better conversion",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "CAC is a funnel of percentages, so you lower it either by buying cheaper attention or by increasing conversion after you've paid for the click, and nailing the offer is the closest thing to a silver bullet.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "To decrease CAC, you either have to get cheaper eyeballs, the raw unit that you're taking this price tag off of, or you improve the efficiency after you've paid for the eyeball to increase the likelihood that the person buys."
+    },
+    {
+     "ts": "24:00",
+     "text": "I would say the only thing that's the closest thing to a silver bullet in the CAC world is nailing your offer."
+    }
+   ]
+  },
+  {
+   "name": "Build LTV back to front, fix CAC front to back",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Stack LTV by starting from the most expensive thing and working backward, but optimise the CAC funnel from the front because early steps affect more people and have more headroom.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "I build LTV back to front, meaning I want to think about the most expensive thing and work my way backwards so that I can stack as much lifetime gross profit into my customers as I can. I think about CAC front to back."
+    }
+   ]
+  },
+  {
+   "name": "LTV is the moat, CAC is similar for everyone",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Acquisition costs for similar customers are roughly the same across competitors, so the winners are the ones who stack more LTV per customer.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "But CAC is much less variable between different players. And so the reason that some businesses stay around forever and others don't is that the CAC between the biggest businesses is oftentimes about the same."
+    }
+   ]
+  },
+  {
+   "name": "Learn the language of business",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Business decisions are often math problems, so become fluent in unit economics and judge every initiative by whether it gets more customers cheaper or makes them worth more.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So many business owners ask me questions that they can solve with math. Like this is an opinion thing. This isn't like well I talked to three mentors and one guy gave me this advice and that like this is a math problem, which is why you have to learn it."
+    },
+    {
+     "ts": "26:00",
+     "text": "You have to be able to breathe this stuff. This has to be your first language. If you want to get in business, this is the language of business."
+    },
+    {
+     "ts": "28:00",
+     "text": "If what you're doing is not getting you more customers cheaper or making those customers worth more, then you are probably wasting your time."
+    }
+   ]
+  }
+ ]
+}

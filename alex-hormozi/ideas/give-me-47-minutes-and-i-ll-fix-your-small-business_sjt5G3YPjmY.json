@@ -1,0 +1,347 @@
+{
+ "file": "give-me-47-minutes-and-i-ll-fix-your-small-business_sjt5G3YPjmY.md",
+ "video_id": "sjt5G3YPjmY",
+ "title": "Give Me 47 minutes, And I'll Fix Your Small Business",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "delegation",
+  "strategy-planning"
+ ],
+ "one_line": "Small businesses fail from single points of dependency on a person, a channel, a customer or a vendor, and each is fixed with redundancy, transferred skills and contract terms.",
+ "use_when": "Someone depends on one key person (often themselves), one lead source, one big client or one vendor, or wants to make a business sellable or less fragile.",
+ "ideas": [
+  {
+   "name": "Key man risk",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "If one person is vital to marketing, sales, product or operations, the business is a high-paying job rather than an asset, and more areas covered by one person means more risk.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "A single person that is vital to the operations of the business. And if they were gone, the business would decrease materially in the amount of money that it makes or disappear altogether."
+    },
+    {
+     "ts": "00:00",
+     "text": "If you have key man risk, you don't have an asset, you have a high-paying job."
+    },
+    {
+     "ts": "04:00",
+     "text": "Like it can happen in multiple places, even if it's one person. And in the mo and the more places one person is key man, the riskier the business is overall."
+    }
+   ]
+  },
+  {
+   "name": "Fix key man risk with process and people, or incentives",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Remove key man risk by systemizing what the person does and training others, or, if it is someone else, by incentives such as vesting shares.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "if it's you, you only have option one. If it's somebody else, other people, you have option one and option two."
+    },
+    {
+     "ts": "08:00",
+     "text": "if I said, hey, I will incentivize you to stay in this business by giving you some vesting of shares over a three or five year period, then that would make it less likely that the person's going to leave"
+    }
+   ]
+  },
+  {
+   "name": "R&D department: replace the innovator with a system",
+   "kind": "story",
+   "topic": "delegation",
+   "gist": "Hormozi removed himself as product innovator by building a process: gather ranked customer problems, fund tests across all customers' fees, test in representative markets, and hand winners to customers.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I would deploy resources. So this would be time. and money that ideally my customers couldn't deploy, but I could fractionalize that cost between all of my customers to create a much bigger individual investment that any one of them could afford."
+    },
+    {
+     "ts": "04:00",
+     "text": "And I followed this process for my RD so that I could replicate the person with a system."
+    }
+   ]
+  },
+  {
+   "name": "Transfer your skill to another person",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "After mastering a valuable skill, the most valuable next step is teaching it to someone else.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "as soon as you learn a very valuable skill, the most valuable thing that you can do next is learn how to transfer that skill to another person."
+    }
+   ]
+  },
+  {
+   "name": "Selling a business",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Make the business sellable whether or not you plan to sell: like fixing a house before listing, removing yourself as key man shows the business almost runs without you.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Whether you want to sell a business or not, making a business that is sell a bull makes it better for anyone."
+    },
+    {
+     "ts": "06:00",
+     "text": "If all of a sudden you remove yourself as key man in marketing and sales and product, all of a sudden you're like, huh, this business almost runs without me."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Write a checklist, do it in front of the learner, then have them do it in front of you; the lower their skill, the more steps the checklist needs.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So you document checklist, you demonstrate it in front of them, then they demonstrate it in front of you, which is basically duplication. And so that three step process is fundamentally how you can teach anyone to do anything."
+    },
+    {
+     "ts": "12:00",
+     "text": "your checklist that you create is going to depend on the level of the person that you're teaching the skill to. And the lower the level, the more checks are going to be on the list."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Delegation succeeded only if the function's performance stays neutral or rises after handoff; handing something over with no feedback loop is abdication.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "the easy litmus test for good delegation is that after you've given the responsibility away and someone else is actually doing the action, then the performance of the department or function either remains neutral or goes up. That is when you have successfully delegated."
+    }
+   ]
+  },
+  {
+   "name": "Ways to find employees",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Use lead-generation methods for hiring: warm outreach, cold recruiting, job posts, paid job ads, employee referrals, associations and staffing agencies.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so you can use warm outreach to ask your network. You can do cold outreach, which is basically recruiting. You can post content, which is basically posting job openings that you have available"
+    }
+   ]
+  },
+  {
+   "name": "When maxed out: raise prices, raise service ratio, then hand off",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "When demand exceeds fixed supply, first raise prices, then raise the service ratio (one-to-many), and finally have someone else do the work, which removes key man risk and moves you from owning a job to an asset.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "First is I would raise prices because that requires the least amount of work and can immediately make me money if I'm supply constrained."
+    },
+    {
+     "ts": "14:00",
+     "text": "so that means instead of doing one on one for example I would do one on five or one on ten."
+    },
+    {
+     "ts": "16:00",
+     "text": "It takes this job, takes the hat off your head, and puts it on someone else's. And then that shifts you towards owning an asset rather than owning a job."
+    }
+   ]
+  },
+  {
+   "name": "Single channel risk",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "If more than half of leads come from one place, a rule change or ban can halve sales overnight; one way to get customers is one way to lose them.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And the concept behind this is that if that were to stop, it would materially affect your business on a long time horizon."
+    },
+    {
+     "ts": "18:00",
+     "text": "Almost overnight, we had 50 to 70% fewer sales coming in from that primary channel. That is single channel risk."
+    },
+    {
+     "ts": "18:00",
+     "text": "if you have only one way to get customers, then you have one way to lose them."
+    }
+   ]
+  },
+  {
+   "name": "Nurture and referrals first, then add a second channel",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Shore up long-term nurture (content and email follow-up) and a referral engine for cash flow and padding, keep a bit of organic presence, then invest patiently in a second paid or outbound channel.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "The way that we solve this is a standardized process that I've now had to jump through with a lot of companies. So the first thing we do is we shore up long-term nurture."
+    },
+    {
+     "ts": "24:00",
+     "text": "The next engine that I like to make sure is very strong is my referral engine."
+    },
+    {
+     "ts": "24:00",
+     "text": "But the organic is just something that you can do even one post a week. It doesn't have to be a ton just to look like you have a pulse."
+    },
+    {
+     "ts": "26:00",
+     "text": "the way that it typically works is that you will see no outcome for an extended period and then all of a sudden it will start working."
+    }
+   ]
+  },
+  {
+   "name": "Never do two news",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "When starting a new channel, do not also put a new person on it; first transfer the old channel to someone else without a performance drop, then you take the new channel.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "here's one of the big no-nos is you don't do two news. So what does that mean? Well, if you're gonna start a new channel, that's one new. What you don't wanna do is put a new person on a new channel because then you don't know. which new is the problem."
+    },
+    {
+     "ts": "28:00",
+     "text": "my recommendation is transfer the skill on the first channel first to someone else. Make sure that they can handle that without decreasing performance. Ideally it goes up."
+    }
+   ]
+  },
+  {
+   "name": "Keep marketing, sales and delivery in-house",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Founders should deeply understand how customers are acquired and how value is delivered; outsource non-core functions like IT or payroll, not the core engine.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Which is why I'm such an advocate for founders to have deep understanding of the core processes of the business, which for me are understand how you get customers, which is going to be marketing and sales and understand how you deliver value."
+    },
+    {
+     "ts": "44:00",
+     "text": "I have been screwed so many times, which is why I think that marketing, sales, delivery should be in-house to a business because it's just too important."
+    }
+   ]
+  },
+  {
+   "name": "Key customer risk: four ways to fix",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "If one customer leaving drops revenue 20% or more, add more customers, lock the whale into a long contract with a breakup fee, land more whales, or pass on a whale you cannot repeat winning.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "If any customer or associated customers left tomorrow, would your revenue drop by 20% or more?"
+    },
+    {
+     "ts": "30:00",
+     "text": "and if you want to be smart about this just a little pro tip add a little breakup fee because some people are still going to back out on their agreement and you don't want to get into a legal battle"
+    },
+    {
+     "ts": "32:00",
+     "text": "So if someone has a five year deal, then I might say you got to pay a year if you're going to break up beforehand."
+    },
+    {
+     "ts": "32:00",
+     "text": "The third path is, and this is my preferred path, is you just get more damn whales."
+    }
+   ]
+  },
+  {
+   "name": "Turn down a whale you can't repeatably win",
+   "kind": "story",
+   "topic": "decision-making",
+   "gist": "A recruiting firm should have declined a huge one-off contract that would reshape its pricing and delivery, because a random whale is not a repeatable channel.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "So if the whale comes in through a tried and true channel, then this might make a ton of sense. But if you just get a random referral or you just meet somebody or you work from your network, building your entire business around an unsustainable or unpredictable way of getting this type of customer is probably not smart."
+    },
+    {
+     "ts": "34:00",
+     "text": "path four is you just realize that this whale might be someone else's customer and you let it swim on by."
+    }
+   ]
+  },
+  {
+   "name": "Key vendor risk: redundancy is insurance",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Always keep backups for anything important, including multiple approved payment processors, because redundancy gives negotiating leverage and is insurance against existential threats.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "So number one rule, always have backups for just about everything that's important."
+    },
+    {
+     "ts": "40:00",
+     "text": "Sometimes redundancy looks like waste, but is actually insurance the day you need it."
+    },
+    {
+     "ts": "38:00",
+     "text": "for every single business that I've had afterwards, I always have redundancies in processing. Meaning I have multiple processors that are approved, spun up, and can handle the entirety of my monthly volume at moment's notice."
+    },
+    {
+     "ts": "38:00",
+     "text": "Because I only had one payment processor, I had no ability to negotiate anything in terms of my fees as well."
+    }
+   ]
+  },
+  {
+   "name": "Vendor disasters I lived through",
+   "kind": "story",
+   "topic": "resilience-setbacks",
+   "gist": "A manufacturer stole $400,000 of prepayments, an outsourced dev shop raised its rates once it saw the revenue, and a payment processor charged $150,000 to leave.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "We found out that he ended up stealing about $400,000 in cash that I had sent."
+    },
+    {
+     "ts": "38:00",
+     "text": "Which is why I'm such an advocate of if you are going to start a software company, you want that person to be in-house."
+    },
+    {
+     "ts": "40:00",
+     "text": "And they said, oh, if you want to transfer away from us, that's going to cost $150,000."
+    }
+   ]
+  },
+  {
+   "name": "Mutually insured destruction",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "The bigger you are as a share of a vendor's business, the more they need to keep you, shifting you from their key vendor risk to their key customer risk.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "if the bigger you get the bigger you are as a percentage of their business the more they need to keep your business and not let you go because basically you shift from them being key vendor risk to you becoming key customer risk for them"
+    }
+   ]
+  },
+  {
+   "name": "Covenants and terms with vendors",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "As a customer of a key vendor, ask for a six to twelve month notice period, breakup fees and fines for missed service levels, and consider acqui-hiring a vendor you dominate.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "So we say, hey, if you want to stop doing business with us, you have to give us a six or 12 month lead time to letting us know that that's going to occur so that we can find another vendor."
+    },
+    {
+     "ts": "44:00",
+     "text": "Third is that you have fees or fines associated with service level agreements, meaning you're going to respond to us on this timeline."
+    },
+    {
+     "ts": "44:00",
+     "text": "if you become significantly bigger than they are or you're a huge percentage of their business and they're still important to you, that's where things like aqua hires and aqua acquisitions can be very strategic."
+    }
+   ]
+  }
+ ]
+}

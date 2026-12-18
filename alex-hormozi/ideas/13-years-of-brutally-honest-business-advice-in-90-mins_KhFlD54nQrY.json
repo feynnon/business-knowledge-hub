@@ -1,0 +1,627 @@
+{
+ "file": "13-years-of-brutally-honest-business-advice-in-90-mins_KhFlD54nQrY.md",
+ "video_id": "KhFlD54nQrY",
+ "title": "13 Years Of Brutally Honest Business Advice in 90 Mins",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "hiring",
+  "strategy-planning"
+ ],
+ "one_line": "Eleven hard business truths: sell premium first, pick one priority, hire and pay for A-players, get better before bigger, protect deep-work time, and fix the obvious weakness (usually the product) instead of chasing hacks.",
+ "use_when": "Someone is stuck growing a business and needs a broad reality check on priorities, talent, brand, focus and product quality.",
+ "ideas": [
+  {
+   "name": "Sell premium to rich people first",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Start by selling premium to a narrow wealthy niche; going down-market to the masses requires volume infrastructure and capital you don't yet have.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Brutal business truth number one. Sell to rich people until you have the money to sell all the poor people. The middle is where you get killed."
+    },
+    {
+     "ts": "04:00",
+     "text": "Either you build for volume day one and win on efficiency like Amazon or Walmart, or you build for a premium, which means you niche down and you completely solve problems for people."
+    },
+    {
+     "ts": "06:00",
+     "text": "If you are confused about how to sell rich people stuff, first off, the easiest hack for selling to rich people is do what somebody else is doing that sells to rich people and do it in half the time and charge twice the price."
+    }
+   ]
+  },
+  {
+   "name": "Value equation",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Wealthy buyers weigh the value equation toward certainty, speed and low effort, so sell them time saved and white-glove service, not money saved.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The richer they are, the more guaranteed they want it to be. Now you don't have to guarantee things, but you need the perception of the guarantee."
+    },
+    {
+     "ts": "08:00",
+     "text": "You're not going to sell someone who's wealthy on how much. money you're going to save them, you'll sell someone who's wealthy on how much time you're going to save them."
+    }
+   ]
+  },
+  {
+   "name": "Strategy is prioritization",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "You lack priorities, not information: strategy is allocating limited resources across unlimited options, which gets easy once you state current state, desired state and obstacle.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So I see strategy as priority. It's prioritization of resources, right? You have unlimited options, but you have limited resources, time, money, people, etc."
+    },
+    {
+     "ts": "10:00",
+     "text": "And when you have one clear goal for one clear company, for one clear customer, the prioritization actually gets pretty easy."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so if you can't clearly state current state, desired state, obstacle, you're running around like a chicken with your head cut off."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The business is only as strong as its weakest link, and founders tend to keep working on the area they like instead of the actual constraint.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so making sure that oftentimes the thing that you're not the most excited about, if you're a marketing entrepreneur, marketing is probably not your problem. If you're a product-driven entrepreneur, product's probably not your problem."
+    }
+   ]
+  },
+  {
+   "name": "Ask why you can't 10x it",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Find the constraint by asking what stops you from spending or producing 10x, then judge how solvable each answer is.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "Why aren't we spending $50,000 a day? I just asked the question, like why like what stops us from sending $50,000 a day?"
+    },
+    {
+     "ts": "62:00",
+     "text": "So like you can, you can quickly understand where the constraint of the business is by simply asking, why can't we 10x this?"
+    }
+   ]
+  },
+  {
+   "name": "Break the business into smallest input actions",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Convert any goal into the most basic repeatable actions and the volume of them required, then crank that input.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "Well it turns out it means that we need to reach out to a hundred people on LinkedIn in order to get one person hired."
+    },
+    {
+     "ts": "70:00",
+     "text": "So figure out the problem and then figure out the action that you actually do, not not the not the output, the action that you have to do, the inputs at the most basic level so that you can crank the hell out of it."
+    }
+   ]
+  },
+  {
+   "name": "Break your own limiters (think 10x)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Founders stop at the scale they are comfortable with; ask why you can't do far more, because the limit is belief.",
+   "quotes": [
+    {
+     "ts": "68:00",
+     "text": "You're a lot of you guys are comfortable at $1,000 a day in adspend and you just know how to do that and you can't get past that."
+    },
+    {
+     "ts": "68:00",
+     "text": "why can't I spend $10,000 a day? Why can't I hire 30 sales guys to do outbound in 90 days?"
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "When you don't know what good looks like, interview many people as education, and don't conclude a role can't be hired because one hire failed.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And the wrong conclusion is the person says, oh, I tried hiring sales directors. That doesn't work. No, you tried hiring John and John sucked."
+    },
+    {
+     "ts": "16:00",
+     "text": "One is I interview lots of people. And so if you think about the interview process as an education process in asking them as much as you possibly can, act like an ignoramus."
+    },
+    {
+     "ts": "16:00",
+     "text": "For school, Sam, the founder, interviewed 600 developers before he found his co-founder. 600. And the way that he did that is the process that I'm outlining."
+    }
+   ]
+  },
+  {
+   "name": "Interview for metrics and how the role makes money",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Judge candidates by how many and how good the metrics are that they use to describe the role, and whether they can say how their function makes the company money.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I will tell you what I personally look for now. I look for the quantity and quality of metrics that someone has to describe their role."
+    },
+    {
+     "ts": "22:00",
+     "text": "Because here's the thing, if they cannot describe an output of their job that ties to revenue for the business or ties to profit for the business, then you can be absolutely certain that they don't know how to do it and that they're not going to do it for you because they can't even tell you how it works."
+    },
+    {
+     "ts": "22:00",
+     "text": "One, I interview as many people as I possibly can so I can get a basis from which to make a judgment."
+    }
+   ]
+  },
+  {
+   "name": "Raise the bar with every hire",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Low standards make the team worse than you think; require every hire to raise the team's average, because companies otherwise dilute talent.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Business truth number three. Things are hard because your team isn't as good as you think they are. And that's because your standards are too low."
+    },
+    {
+     "ts": "26:00",
+     "text": "So one of the things to prevent against this is a rule from Amazon, which is that every person you hire, you want to raise the average bar of the team that they're getting hired into."
+    },
+    {
+     "ts": "26:00",
+     "text": "But what that really meant is that if you start making stupid rules, it's because your standards are too low and you're hiring stupid people."
+    }
+   ]
+  },
+  {
+   "name": "Hire experienced people so you skip the scars",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Bring in people with 10 years in the function who learned the lessons on someone else's dollar rather than growing novices into leadership roles.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "I would rather bring someone in who has 10 years of experience in customer success so that we can start the business on year 10 of customer success. I want that person to have learned all those lessons on someone else's dollar."
+    }
+   ]
+  },
+  {
+   "name": "Have the hard conversation: don't promote past competence",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "People get promoted into roles they can't do, and owners tolerate mediocrity at the bottleneck out of loyalty; the fix is a hard conversation, not avoidance.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so this is where a lot of the money that you want to make is on the other side of a few hard conversations and many people never have."
+    },
+    {
+     "ts": "30:00",
+     "text": "I think it's the PETA principle, which is that people will advance to their point of incompetency. And so someone does really well at sales and so then you put them in a sales manager and then they've never managed a sales team and they don't do really well at that, but they get promoted to their point of incompetence."
+    },
+    {
+     "ts": "32:00",
+     "text": "And again, this is what makes business hard. It's not that it's complicated, it's that you don't want to hurt someone's feelings."
+    }
+   ]
+  },
+  {
+   "name": "Pay for A-players (talent arbitrage)",
+   "kind": "number",
+   "topic": "hiring",
+   "gist": "An A-player costs more but produces 5-10x a B-player, so paying a premium for talent is among the biggest arbitrages in business.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "But if that guy or gal has the output, like an A player can get you 5x, 10x the output of a B player, meaning five people who are B players at $100,000 a year equal one A plus plus at 170, that's still a great return."
+    },
+    {
+     "ts": "36:00",
+     "text": "So I would rather pay 25%, 30% more for somebody, 50% more, for somebody who can move me 10 years forward."
+    },
+    {
+     "ts": "82:00",
+     "text": "And so the thing is that what's crazy is that the stories I just told you, the arbitrage on value actually increased as I spent more."
+    }
+   ]
+  },
+  {
+   "name": "Recruit talent proactively",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Treat recruiting as the top investment and message proven operators directly with a concrete bigger challenge.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Like one of the core functions we do at acquisition.com, probably the thing that we invest the most resources into is recruiting talent."
+    },
+    {
+     "ts": "34:00",
+     "text": "We have a direct-to-consumer business that's at $20 million. Would you be willing to take it from 20 to 200? Because we think you have the experience or do you know anybody who does?"
+    }
+   ]
+  },
+  {
+   "name": "Hire value stories: $50k, $300k, $1M employees",
+   "kind": "number",
+   "topic": "hiring",
+   "gist": "Each step up in salary returned more: $50k manager enabled a $250k-profit location, $300k salesperson brought $5M, $1M executive saved $3M a year.",
+   "quotes": [
+    {
+     "ts": "80:00",
+     "text": "My first million dollar employee immediately, in their first 90 days, saved me $3 million a year. Immediately."
+    },
+    {
+     "ts": "80:00",
+     "text": "Now, somebody might say, oh, well, why would you give up $50,000 when you could do that? Well, because I want to make $250,000 on the next thing."
+    }
+   ]
+  },
+  {
+   "name": "Mission attracts top talent",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "To attract top talent you must be worthy of it and have a mission that people find meaningful, as Musk frames every company as saving the world.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "and this is where small businesses get in trouble again, and I did this too, is that you have to be worthy of the level of talent that you need and have a mission that's aligned with what they find meaningful."
+    },
+    {
+     "ts": "80:00",
+     "text": "Every one of his companies he makes about saving the world. And by doing that you get people who will work night and day to save the world."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Spending time interviewing to find someone who takes 20 hours a week off your plate is a huge return; top entrepreneurs hire ahead of where they are.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "Like think about it, if you have to take 20 interviews to find the right person who can then take an entire 20 hours a week off your plate, I mean, geez, you spend 20 hours once to get 20 hours a week for life. What a great return."
+    }
+   ]
+  },
+  {
+   "name": "Clear direction needs skilled people",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "The more vague your direction, the more skilled the person must be, which is why smart people are more efficient to communicate with.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "The skill of an individual is inversely proportional to how vague your direction can be."
+    },
+    {
+     "ts": "64:00",
+     "text": "And so the more vague your direction, the more skilled the individuals you need to have in order to do it, which by the way is why smart people is a great investment because it's actually more efficient from a communication perspective."
+    }
+   ]
+  },
+  {
+   "name": "Better, not bigger (missionary over mercenary)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Getting better leads to growth while chasing bigger leads to bloat; missionaries obsessed with the product beat mercenaries chasing money, as with Chick-fil-A versus Boston Market.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Business truth number five, if you want to get bigger, get better. Better leads to growth, bigger leads to bloat."
+    },
+    {
+     "ts": "36:00",
+     "text": "he believed that if they were better and they just kept getting better, he said our customers will demand that we get bigger versus trying to get bigger for the sake of getting bigger."
+    },
+    {
+     "ts": "38:00",
+     "text": "You've got mercenaries, you got missionaries. And the missionaries always win in the long term."
+    }
+   ]
+  },
+  {
+   "name": "Be an order of magnitude better",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Enter a market only if you can be an order of magnitude better than existing solutions, as Musk does.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "if you're going to enter a new marketplace, you want to be an order of magnitude better than the existing solutions."
+    }
+   ]
+  },
+  {
+   "name": "100 golden BBs (one improvement per function)",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Each quarter pick one concrete improvement per function and add it to a checklist rather than swapping; many small improvements compound into word of mouth and higher LTV.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "And the way that you do this tactically is that you look at each function of the business and you say, what's one thing we can do better?"
+    },
+    {
+     "ts": "42:00",
+     "text": "And so it's 100 golden BBs, not one silver bullet that creates the outsized returns."
+    },
+    {
+     "ts": "42:00",
+     "text": "Fundamentally, growth is a lagging indicator. The things you do to create growth are the leading indicators."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Many businesses chasing cheaper leads actually don't earn enough per customer because they are mispriced or not good enough.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "The reality is they just don't make enough per customer because they're not that good. And either you're mispriced, which does happen for sure, or your thing's not that good, which is 100% under your control."
+    }
+   ]
+  },
+  {
+   "name": "Let fires burn",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Almost nothing kills a business within hours, so refuse to treat everything as urgent and accept that some fires burn.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And so if you allow everything to be urgent, it means that everything is a priority, which means nothing is."
+    },
+    {
+     "ts": "46:00",
+     "text": "And so what you have to get comfortable with is letting some fires burn and being able to say, yes, this sucks, but not getting the important work done will suck more."
+    }
+   ]
+  },
+  {
+   "name": "Protect the first four to six hours for the one thing",
+   "kind": "tactic",
+   "topic": "habits-discipline",
+   "gist": "Work uninterrupted for the first four to six hours of the day on the single highest-leverage thing.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "And so I spend, and I still do this, the first four to six hours of my day working on the things that I believe matter most."
+    },
+    {
+     "ts": "46:00",
+     "text": "And I like to think about that as what's the one thing that if it were true, all of my other problems would go away?"
+    }
+   ]
+  },
+  {
+   "name": "Batch meetings late and say no",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Do thinking work in the morning, take meetings in the afternoon (booked from the back of the day), and give people a big far-off reason for saying no.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "And so for me, I do my thinking work in the morning and then I do my meetings in the afternoon."
+    },
+    {
+     "ts": "48:00",
+     "text": "I would say, hey, I'm actually not taking meetings until after my book launches. And then once my book launches, I'll say, I'm not taking meetings until we sell this company."
+    },
+    {
+     "ts": "50:00",
+     "text": "If they are gonna do something and it's quote very urgent and they have a very strong argument, then I put it at the very end of my day and I and I book from the back forwards."
+    }
+   ]
+  },
+  {
+   "name": "Brand (what you say, what others say, what they experience)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Brand is an association with something people like, built through what you say, what others say and what customers experience, and it yields cheaper ads, higher prices and repeat buying.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "Branding is simply an association people make between something they know and something they don't know. And the thing they don't know is your business and the thing they do know should be something they like."
+    },
+    {
+     "ts": "54:00",
+     "text": "So it's what you say, what other people say, and what they actually experience."
+    },
+    {
+     "ts": "52:00",
+     "text": "It gives you the ability to get insane returns on advertising, price far above the market, and keep people only buying from you."
+    }
+   ]
+  },
+  {
+   "name": "Brand compounds like an investment",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Direct response is a paycheck that stops when spend stops, while brand is a long-term compounding investment measured over a longer horizon and shown in price premium.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "And so think about the direct response world as like your paycheck. It's like you're, you write a check in and you get money out. You write a check in and the moment you stop spending that money, you stop making money. Brand is like your long-term investment."
+    },
+    {
+     "ts": "56:00",
+     "text": "And you can measure the strength of a brand by how much above the commoditized price or what other competitors charge you can charge because of your brand premium."
+    },
+    {
+     "ts": "60:00",
+     "text": "If you look at the cutting-edge direct response world, the strategies that they use approximate a brand."
+    }
+   ]
+  },
+  {
+   "name": "State the facts and tell the truth",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Don't promise what you can't keep; describe what has happened and let people decide, and treat referrers well since they risk their own reputation.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "Don't make promises you can't keep and just say, hey, this is why I like using historic, which is like this is what has happened. I don't know if it'll happen for you."
+    },
+    {
+     "ts": "54:00",
+     "text": "when people refer people to your business, they have to be treated so well because that person who made the referral risks relational capital."
+    }
+   ]
+  },
+  {
+   "name": "Ad creation process: pre-work and remix",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Before writing ads, review your all-time best ads and ones you admire, remake and remix them, and produce a batch every week.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "I need you before you start to sit down and write ads that you're gonna look at the top 20 ads you've done of all time."
+    },
+    {
+     "ts": "66:00",
+     "text": "And so it's like, great, this is the process and you're gonna do this every week. And so that means that you're gonna spend half a day prepping and half a day filming every single week."
+    },
+    {
+     "ts": "66:00",
+     "text": "Show me the remixes that you did from the best performers. Show me your album that you've been saving for all the ads that you like. If they can't show me these things, they're not doing the fundamental actions."
+    }
+   ]
+  },
+  {
+   "name": "Stop looking for hacks",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Ignore algorithm tricks and trends; optimize for the platform's unchanging goal by making something so good people share it.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "Because unless the goal of a platform has fundamentally changed, all of this other stuff is just is just distraction."
+    }
+   ]
+  },
+  {
+   "name": "Value per second (distill, don't dump)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Information is free, so people want better, not more: do the work ahead of time and compress value into the smallest, densest form.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "And so it's not that people want more, they want better. They want us to do the work ahead of time."
+    },
+    {
+     "ts": "72:00",
+     "text": "Like people have Google. They can find out whatever they want. What they want is value per second, not seconds of value."
+    }
+   ]
+  },
+  {
+   "name": "Coats of paint (edit in passes)",
+   "kind": "tactic",
+   "topic": "learning-mastery",
+   "gist": "Quality comes from repeated editing passes, each looking for one type of flaw, and the money is made in the edit and distillation, not the first creation.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "I write the first draft and then I put another coat of paint on it, and then I put a third coat of paint on it, and the fourth coat of paint on it."
+    },
+    {
+     "ts": "74:00",
+     "text": "The fifth round, now all of a sudden, every time you're reading it, you're also going to catch other stuff too, but you're specifically looking for one type of thing."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Document the process that produces quality so new people can follow it and you can replace yourself.",
+   "quotes": [
+    {
+     "ts": "76:00",
+     "text": "But if you can document these things for yourself, which A, by the way, will make you better. B, it'd also make it easier for you to bring new people in so you can ultimately replace yourself and keep the quality where you want it to be."
+    }
+   ]
+  },
+  {
+   "name": "Face the big obvious problem: use your own product",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The real problem is usually the obvious one, such as the product not being great, and owners avoid it because it hurts the ego.",
+   "quotes": [
+    {
+     "ts": "82:00",
+     "text": "I'm like, Have you tried your food? Have you gone through the workouts you sell? Have you been a customer of your own product? And more times than not, the answer is no, not recently."
+    },
+    {
+     "ts": "82:00",
+     "text": "Let's be real, the reason your restaurant isn't growing isn't because your SEO isn't updated. It's not because your website isn't, you know, optimized. It's because your food sucks."
+    },
+    {
+     "ts": "82:00",
+     "text": "And so this is a quote from Williamson, Chris Williamson, he said, the magic you're looking for is the work in the work you're avoiding."
+    }
+   ]
+  },
+  {
+   "name": "Fix the product before pouring on advertising",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Test whether customers would tell the next person first; keep a mediocre product quiet, and only add ad spend once it grows on word of mouth.",
+   "quotes": [
+    {
+     "ts": "84:00",
+     "text": "they're like, how good would we have to make it that the next person they talked to, it was the first thing they brought up? And I love that as a litmus test for how good is the thing that I sell."
+    },
+    {
+     "ts": "84:00",
+     "text": "then you honestly want as few people as possible to find out about the product when it's mediocre rather than as many people as possible."
+    },
+    {
+     "ts": "86:00",
+     "text": "when you're starting to grow on your own based on the word of mouth because as soon as people leave your establishment, they leave your business, they get off a call with you, whatever it is, they then can't help but tell everybody they talked to that day about your thing, that is when you add the gasoline. That's when you pour it on."
+    }
+   ]
+  },
+  {
+   "name": "Back the truck up when an opportunity window opens",
+   "kind": "story",
+   "topic": "money",
+   "gist": "Wealth comes in distinct windows of arbitrage (30:1 on gym ads, 100:1 on Gym Launch) where you go all in; word of mouth in small niches amplifies returns.",
+   "quotes": [
+    {
+     "ts": "86:00",
+     "text": "The next arbitrage that occurred was in gym launch, where we got 100 to 1 for the first year. I spent 100 grand and made 10 million."
+    },
+    {
+     "ts": "88:00",
+     "text": "And as a side note, most of the very wealthy people that I know had distinct periods of time where opportunity presented itself and then they just backed the truck up. They just went all in on that thing."
+    },
+    {
+     "ts": "88:00",
+     "text": "The smaller the niche, the smaller the local market, the more connected it is, and the more word of mouth matters."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "file": "building-a-12-000-000-business-for-a-stranger-in-25-minutes_MH-IMJxbUY4.md",
+ "video_id": "MH-IMJxbUY4",
+ "title": "Building a $12,000,000 Business for a Stranger in 25 Minutes",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "marketing-content",
+  "sales"
+ ],
+ "one_line": "A live consult on a demand-constrained, single-channel business: fix creative with a user-generated content loop, then fix conversion with lead scoring, a parallel dialer and front-loaded damaging admissions.",
+ "use_when": "Someone's ad spend hits a ceiling on one channel, their cost to acquire a customer is too high, or their phone sales team is underused.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "First ask whether the business is supply- or demand-constrained, then walk the decision tree: new channel, lower cost to acquire (creative, conversion, offer) or just spend more.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "My first triage question that I'm always thinking through is this is supply or demand constrained business? And so this is demand-constrained business. Like you can handle more customers."
+    },
+    {
+     "ts": "24:00",
+     "text": "You have a demand-constrained business. So these are the paths. You know, we can spend more, which we tried. New channel, a little too hard for right now, in my opinion. Can we lower costs to acquire? Yes."
+    }
+   ]
+  },
+  {
+   "name": "Creative is the usual cap on ad spend",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "When ad spend hits a wall and cost per acquisition climbs, the cause is usually creative that is not good enough to convert beyond the most interested people.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So typically when there's a cap, sometimes it's a money cap, which is like we just can't afford to spend more and I'll cover that in a second. But like the creative unlock is usually why someone gets limited."
+    },
+    {
+     "ts": "12:00",
+     "text": "So if you're familiar with the old Spice commercial, the guy and the horse, my theoretical view of the world is that if you have a product that everyone could buy, then there is one ad that is good enough that could convert everyone."
+    }
+   ]
+  },
+  {
+   "name": "UGC loop (decentralized content machine)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Incentivize customers to post their results in exchange for a bonus and permission to reuse them, so a weekly flow of community videos can be tested and the winners promoted.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I think that what will unlock this is a decentralized content machine. So instead of you trying to be like, okay, we have to go make more ads, it's like every week we have 20, 30 videos that are coming from our community of the trips that they were able to take."
+    },
+    {
+     "ts": "08:00",
+     "text": "What we need to do is number one, we need to incentivize people to post the reels inside of the story."
+    }
+   ]
+  },
+  {
+   "name": "Kaleidoscope (remix the winning creative)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Once one piece of creative wins, generate many variations of it with AI filters, styles and re-films instead of starting from scratch.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "I want you to take this image and then AI fy a bunch of different versions of this. It's like, okay, how do I make this black and white? How do I do with a sepia filter?"
+    }
+   ]
+  },
+  {
+   "name": "Keep the winning copy, change the creative",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Winning copy and messaging last far longer than people expect; leave them alone and vary the creative around them.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So like when we ran the school games all last year and pushed it really, really hard, we had one version of the copy that we ran for six months and then a second version of the copy that we ran for three."
+    },
+    {
+     "ts": "10:00",
+     "text": "In a different company that we own, we spend, gosh, a couple hundred thousand a day. And after five years, there's three hooks."
+    }
+   ]
+  },
+  {
+   "name": "Good video beats images, images beat bad video",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Statics seem to work better only because most people make bad video; good content works and bad content does not.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And so most people are like, oh, statics work. Like, we can't get videos to work only statics work. It's just because the videos weren't good."
+    },
+    {
+     "ts": "10:00",
+     "text": "And it's the same thing as people who make content and are like, oh, content doesn't work. It's like, no, good content works, but bad doesn't."
+    }
+   ]
+  },
+  {
+   "name": "Native-style short video, then run winners as ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Make unpolished phone-selfie style videos with a native young creator, post them organically, and turn the organic winners into ads by adding a short call to action.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "You're trying to make these look professional, but they just need to be like iPhone selfie style and we can use like a pinned comment on the top of the video."
+    },
+    {
+     "ts": "12:00",
+     "text": "And then when you find your winners, just take that same post, add a five second CTA at the end, and then run that as an ad. It crushes."
+    }
+   ]
+  },
+  {
+   "name": "Model the top viral pages in your niche",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Study the most viral content in your category and layer your offer onto the same format.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And I would look at the top travel pages, look at the most viral content they have, and model that for my ads."
+    }
+   ]
+  },
+  {
+   "name": "Diversify the people in your ads (likeness)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "The ad algorithm shows ads to people who look like the person in them, so using diverse avatars widens your reachable audience without changing targeting.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Part of the reason that you have avatars that are retirees and business owners is that you are a retiree business owner. and they see your ads and also Facebook's AI reads who's in the ad and then displays the ads, whether or not you choose to target them based on who is most likely to convert."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so even though we're we could still target the exact same audience, but the algorithm will go target the subject of the images."
+    }
+   ]
+  },
+  {
+   "name": "Lead scoring by qualifying factors",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Add the qualifying questions to the opt-in form and call the leads that match the most factors first.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And that way it's like if your team's gonna make the outbound dials and your dialer probably can score leads or should be, you know, prioritizing the leads, then it's like, well, then we're gonna start with all the people who are spending over 5,000 year on their credit card and then 5,000 a year on their vacations, then it's like they're two for two, call those first."
+    }
+   ]
+  },
+  {
+   "name": "Front-load damaging admissions",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "When the offer sounds too good to be true, name all the downsides before the pitch so prospects self-qualify and then believe the good parts.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So one of the things that I want to do is we need to call it out before they do."
+    },
+    {
+     "ts": "20:00",
+     "text": "So it's like telling them all the reasons it's not gonna work up front so that they're like, okay."
+    }
+   ]
+  },
+  {
+   "name": "Parallel dialer for phone sales",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "With hundreds of leads a day and low pickup rates, a team on a parallel dialer maximizes talk time and makes the lead flow workable.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Their KPI should be like 300 dials a day each. And you can use something called a parallel dialer. What it does is it calls 10 numbers at once for each of them."
+    }
+   ]
+  }
+ ]
+}

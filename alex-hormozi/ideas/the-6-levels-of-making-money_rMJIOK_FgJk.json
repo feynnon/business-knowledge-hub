@@ -1,0 +1,179 @@
+{
+ "file": "the-6-levels-of-making-money_rMJIOK_FgJk.md",
+ "video_id": "rMJIOK_FgJk",
+ "title": "The 6 Levels of Making Money",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "money",
+  "strategy-planning",
+  "pricing"
+ ],
+ "one_line": "There are six ways to structure a trade for money, and you move up the ladder by taking on risk others overestimate and by controlling when and whether you get paid.",
+ "use_when": "Someone wants to understand how to structure pay, deals or contracts (employee, contractor, upfront, revenue share, insurance-style) to earn more.",
+ "ideas": [
+  {
+   "name": "Six levels of getting paid",
+   "kind": "framework",
+   "topic": "money",
+   "gist": "Money comes from trading, and there are six ways to structure the trade, ranked by risk and leverage.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "There are only four ways to get money. Steal, inherit, marry into it, trade for it."
+    },
+    {
+     "ts": "00:00",
+     "text": "Now within the element of trading stuff for it, there are six ways to structure those trades."
+    }
+   ]
+  },
+  {
+   "name": "I work, then you pay (employment)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Employment trades risk for reliability and is the lowest level, though owning a business is not automatically better.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So scheme number one is I work, then you pay. This is a very classic arrangement. This is a very standard W-2 employment agreement."
+    },
+    {
+     "ts": "00:00",
+     "text": "And as a fun fact, the average business owner, like almost half of business owners don't make any money at all. That means they work the whole year and end up poorer than they started."
+    }
+   ]
+  },
+  {
+   "name": "Contractors turn over faster than employees",
+   "kind": "number",
+   "topic": "entrepreneurship",
+   "gist": "Pay-as-we-go vendors face about five times the turnover of employees, so owning a business isn't less risky by default.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So employees have a 3.9 year average tenure, and that's according to the U.S. Bureau of Labor Statistics, versus a 3 to 12 month engagement for an independent contractor and only one to three months for a temp gig."
+    }
+   ]
+  },
+  {
+   "name": "You pay, then I work (get paid upfront)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "More leverage lets you command payment before doing the work, as surgeons and attorneys with retainers do.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Like, have you ever seen a surgeon say, I'll do the surgery and then you can pay me later? It doesn't really happen."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so typically the more leverage you have, the further up this pyramid you can go because you can ultimately command your own terms."
+    }
+   ]
+  },
+  {
+   "name": "Layaway payment plans",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Let customers design their own payment plan but only start the work once it's paid, so you carry no delivery risk.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So just having leeway nine times out of 10, letting them make their own payment plan and then telling them that that's when they start, people will pay for speed and lay weight is a lever to force that on them."
+    }
+   ]
+  },
+  {
+   "name": "When X happens, you pay me (outcome-based pay)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Rev share, profit share, bonuses and equity tie your pay to outcomes rather than hours, which rewards skill.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now, you'll notice that with this one, things occur and you get paid, which is divorced from your time commitment."
+    },
+    {
+     "ts": "06:00",
+     "text": "It just completely divorces my compensation from how much time I work and instead puts it on my ability to create an outcome, which is predicated on skills."
+    }
+   ]
+  },
+  {
+   "name": "You are paid in proportion to risk you take on",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Pay tracks risk, and the best-paid people take on risk that looks scary to others but is not really risky for them.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If there's a through line for this whole video, it's that you will be compensated in proportion to the risk you're willing to take."
+    },
+    {
+     "ts": "08:00",
+     "text": "Because the people who do this well have it be very risky for other people and not risky at all for them. And so the market overcompensates them because the market perceived this as very risky. This is fundamentally what investors call mispriced bets."
+    }
+   ]
+  },
+  {
+   "name": "Take outsized risks (long-tail returns)",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "People overestimate downside and count failures instead of absolute return, but business has a long-tail payoff so be bold.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "Jeff Bezos said this and I love it. He said humans overestimate the downside and underestimate the upside."
+    },
+    {
+     "ts": "16:00",
+     "text": "Given a 10% chance of a hundred times payoff, you should take that bet every time, but you're still going to be wrong nine times out of ten."
+    },
+    {
+     "ts": "16:00",
+     "text": "This long tail distribution of returns is why it's important to be bold. Big winners pay for so many experiments."
+    }
+   ]
+  },
+  {
+   "name": "Sell insurance: get paid to carry risk",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Insurance pays even when nothing happens, and any business can sell warranties and guarantees that take on risk for a premium.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And what's beautiful about this particular model is that when nothing happens, you still get paid."
+    },
+    {
+     "ts": "12:00",
+     "text": "You can absolutely sell a warranty. These are all things that are elements of risk."
+    }
+   ]
+  },
+  {
+   "name": "Get paid off the top line (royalties and rev share)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Move up by being paid first and on revenue instead of profit, which can be manipulated.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So if you're doing a profit share, it's way better to have a rev share. Why? Because somebody can play around with their profit, they can overspend, but a rev share is the revenue, right?"
+    }
+   ]
+  },
+  {
+   "name": "Control the money flow",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The top level is getting paid no matter what by controlling the flow of money, like payment processors and franchisors.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "But if you if you I would say the way to think about this is control of the money flow."
+    }
+   ]
+  }
+ ]
+}

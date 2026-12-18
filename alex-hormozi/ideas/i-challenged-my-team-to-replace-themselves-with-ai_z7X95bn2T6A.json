@@ -1,0 +1,135 @@
+{
+ "file": "i-challenged-my-team-to-replace-themselves-with-ai_z7X95bn2T6A.md",
+ "video_id": "z7X95bn2T6A",
+ "title": "I Challenged My Team To Replace Themselves with AI",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "productivity-focus",
+  "team-performance",
+  "scaling-growth"
+ ],
+ "one_line": "Challenge every team member to replace the repetitive parts of their own job with AI tools, which frees hours for higher-value work at the same cost.",
+ "use_when": "Send someone here when they want concrete examples of AI tools replacing work in sales, content, onboarding, recruiting and operations, or want to run an automate-yourself challenge with a team.",
+ "ideas": [
+  {
+   "name": "Challenge the team to replace themselves with AI",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Tell each team to replace as much of their own work as possible with AI tools within a week and report back what worked.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I told my entire team to replace themselves with AI in a week. Here's the nine AI tools they came back with across sales, marketing, HR training, recruiting, and operations."
+    }
+   ]
+  },
+  {
+   "name": "Automation frees capacity at the same cost",
+   "kind": "number",
+   "topic": "productivity-focus",
+   "gist": "Saving two hours a day on a 40-hour week equals 25% more output for the same cost, creating value for both company and employee.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now if you think about the breakdown of how much they replaced. Two hours per day on a 40 hour work week means 25% more output for the same cost. That's a win for me, it's a win for them because value is created."
+    }
+   ]
+  },
+  {
+   "name": "Personalized AI video to raise show-up rates",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Record one video and let AI swap in each prospect's name so every invite feels personal and more people show up.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "First, to increase show-up rates for meetings, we now send personalized videos of me using entirely AI."
+    },
+    {
+     "ts": "00:00",
+     "text": "Now to do that, they asked me to record one video, just one, where the AI would cut in and replace my mouth and move it in the right way to say a name that I never spoke."
+    }
+   ]
+  },
+  {
+   "name": "AI tools multiply content output",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Voice cloning, image editing and transcript-based video editing let a small content team put out 250 pieces per week.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Next, my content team came to me and how they were going to replace themselves. They used three different tools to get 250 pieces of content out per week."
+    }
+   ]
+  },
+  {
+   "name": "Protect focus from interruptions",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "A 30-second ask can cost 30 minutes of lost focus, so tools that remove small requests to the founder protect deep work.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And the best part is for me is that the team doesn't have to kind of disrupt my day. Hey, can you record this thing for it'll only take 30 seconds. That 30 second disruption might take 30 minutes for me to get back on track."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Make onboarding videos with AI avatars from a text document, so training updates by editing text and hundreds of hours of human labor disappear.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "One of the most expensive things for any new company is that they have to onboard new people."
+    },
+    {
+     "ts": "04:00",
+     "text": "What's cool about this is you can have a living document that you update as things change. So instead of going to a studio, setting everything up and then reshooting an entirely new video, you just change the text and boom."
+    }
+   ]
+  },
+  {
+   "name": "Education plus technology raises productivity",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Productivity per worker rises through education and technology, and AI-based training delivers both at once.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So there are two things that increase productivity per worker. One is education and the other one is technology. When you have AI based education, you're actually using both."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Don't rely on job boards, which only reach dissatisfied people; use personalized outreach to reach the best, already-employed talent, and take good interview notes.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If you only go through using job boards to get your talent, then you're only getting people who are dissatisfied and want to leave. But the highest producing people are always employed."
+    },
+    {
+     "ts": "04:00",
+     "text": "If you can now get more productive interviews, then it means you can get more productive people into your business."
+    }
+   ]
+  },
+  {
+   "name": "Fill calendar white space",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Use an AI calendar tool to reshuffle schedules so there are few gaps between meetings, since time is the most expensive resource.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now let's talk about the most expensive resource in every company. time and the number one time waster of time for those awkward like 30, 15 minute, 45 minute white spaces between meetings, and it's not enough time to do any deep work."
+    }
+   ]
+  }
+ ]
+}

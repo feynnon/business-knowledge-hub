@@ -1,0 +1,619 @@
+{
+ "file": "81-minutes-of-money-making-advice-you-needed-to-know-yesterday_U_s0ekwPK5g.md",
+ "video_id": "U_s0ekwPK5g",
+ "title": "81 Minutes of Money Making Advice You Needed to Know Yesterday",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "scaling-growth",
+  "sales"
+ ],
+ "one_line": "Hormozi answers audience questions on picking a business, finding the constraint, brand, niching, pricing, hiring, training behavior, and running sales teams.",
+ "use_when": "Someone asks how to start a business with no money, how to find what is holding a business back, how to build a brand, how to scale a service or agency business, or how to run a sales team.",
+ "ideas": [
+  {
+   "name": "Start a boring service business",
+   "kind": "tactic",
+   "topic": "entrepreneurship",
+   "gist": "With no money and limited skills, start a boring local service business around the body, because people value the human exchange and AI will not replace it easily.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I would probably build a boring business in services and I would probably pick something around the body."
+    },
+    {
+     "ts": "00:00",
+     "text": "People hire personal trainers because they want another human to talk to and to hold them accountable to showing up."
+    }
+   ]
+  },
+  {
+   "name": "Sell bulk services for a local business and take the spread",
+   "kind": "tactic",
+   "topic": "entrepreneurship",
+   "gist": "Negotiate a bulk low rate with a local provider, front the marketing, sell at a higher price and keep the spread, which is zero risk for the provider.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I would go find a business that was local, that I understood and that I could sell something expensive for. I would front the capital to market, I would work the leads, and I would sit at the front desk and sell and I would negotiate what they would be willing to do a big bulk of services at scale for."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so like when I lost everything, I immediately was able to make a hundred grand the next month by doing that playbook."
+    }
+   ]
+  },
+  {
+   "name": "Build, sell, lead (the three core skills)",
+   "kind": "framework",
+   "topic": "entrepreneurship",
+   "gist": "The three core money skills are building the product, selling and marketing it, and leading people.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "the three core skills are you gotta learn how to build, you gotta learn how to sell and you got to learn how to lead."
+    },
+    {
+     "ts": "04:00",
+     "text": "I prefer to solve a business from back to front, which is like can we find something that people actually like and want to continue to use and continue to pay for?"
+    }
+   ]
+  },
+  {
+   "name": "Flow over rules (80/20 on freedom and discipline)",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Work late when you are in flow and stop early when foggy; for creative work, optimize total flow state across the week rather than following fixed rules.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "when it comes to like writing or or making presentations or communication of some sort, it's more I try and optimize around how can I maximize over a week. how much flow state I can be in so I can just get the most total quality output."
+    }
+   ]
+  },
+  {
+   "name": "Free lottery ticket (quit when you have nothing to lose)",
+   "kind": "principle",
+   "topic": "confidence-fear",
+   "gist": "When you have nothing to lose, high-risk decisions have a disproportionate upside, and the pain of quitting is mostly other people's judgment.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "When you have nothing to lose, it also makes it the best time to make high-risk decisions because you have a disproportionate upside. Not quitting if you want to do something else, like if you have this desire to do something else, is like not taking a stranger up on a free lottery ticket on the street."
+    },
+    {
+     "ts": "06:00",
+     "text": "a lot of people place a disproportionate amount of weight on the opinions of other people who are going to judge them in the short term"
+    }
+   ]
+  },
+  {
+   "name": "Loyalty story: Layla in Hawaii",
+   "kind": "story",
+   "topic": "work-life-family",
+   "gist": "Layla left her business to join him, was told to leave months later, and still flew to Hawaii and ran the biggest launch they had done, which showed him her loyalty.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "when my world was crum crumbling around me and I really needed her to come through. She stood tall and she did it in a time that I probably didn't deserve that level of loyalty because I hadn't shown her any."
+    }
+   ]
+  },
+  {
+   "name": "Winner takes all (work 10x harder to be number one)",
+   "kind": "principle",
+   "topic": "work-life-family",
+   "gist": "Being number one captures 80 to 90 percent of the economics, so a small quality edge justifies far more effort, like gold versus silver.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "People want the lowest risk solution. And so if you have the best solution, then it is the lowest risk thing to buy. And so to be number one versus number two, 80% of the economics, sometimes 90% of the economics go to number one."
+    }
+   ]
+  },
+  {
+   "name": "Offers are mental, leads are activity",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "People get stuck perfecting offers, but money comes from actually letting people know about your stuff.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "many people will mentally masturbate to the idea of making these amazing offers, but I think former people make money. by actually letting people know about their stuff, which is leads."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "The single metric to judge a business is how much it costs to get a customer versus what they pay over their lifetime; fix churn before buying customers.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "At the end of the day, everything's gonna be CAC to LTV. So like if there was one single metric that I'm gonna look at a business, it's CAC to LTV ratio. So how much it costs me to get somebody and how much I make from them over the lifetime."
+    },
+    {
+     "ts": "16:00",
+     "text": "Like until you fix that, there's no point in acquiring customers because they're just gonna fall out the back end."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "For a subscription app, monthly churn should be under 3 percent and annual retention around 80 percent before scaling marketing.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "you have to get LTV to the point where like your churn should be under 3% in order to make this really work"
+    },
+    {
+     "ts": "16:00",
+     "text": "anyone can market their way to a $100,000 or a million a month even with an app like this. If you blow enough money enough people find out about it, you can do it. But then you only maintain it as long as you're spending that much money."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Pick a narrow avatar and go an inch wide and a mile deep, offering a wider selection to a narrower audience than the big player.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "if you niche down into a specific topic, then you can actually have a wider selection because Blinkus is just going to take the the bestsellers right for every every category"
+    },
+    {
+     "ts": "54:00",
+     "text": "there's 30 million small businesses you don't need to service them you like there's there's 50 000 gyms that fit the model that we have now if you want to build a $10 billion company then yeah you're gonna have to go after a bigger problem but if you want to build a nine figure company you can do that in almost any industry."
+    }
+   ]
+  },
+  {
+   "name": "Meta skills and breaking skills down",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "A meta skill helps you acquire other skills; write products at a level that assumes little skill so far more customers succeed.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "A meta skill is a skill that helps you acquire more skills. Learning how to read is a meta skill."
+    },
+    {
+     "ts": "18:00",
+     "text": "I can get 70% of people who read the book to get get leads versus 10% of people to get leads if I just cut out some of the steps and made assumptions about their skill level."
+    }
+   ]
+  },
+  {
+   "name": "Reward, punish, extinguish (training behavior)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Teaching is training behavior in context: reward what you want, extinguish by ignoring, and prefer reward because punishment fades and only works while the punisher is present.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "it really just comes down to three things, which is what do I reward, what do I punish, and what do I extinguish?"
+    },
+    {
+     "ts": "20:00",
+     "text": "at the end of the day, you have only taught someone if their behavior changes in the same context."
+    },
+    {
+     "ts": "22:00",
+     "text": "We try very hard to almost exclusively reward because punishment changes behavior faster, reward changes behavior behavior longer."
+    }
+   ]
+  },
+  {
+   "name": "Skittles story: reward then fade the reward",
+   "kind": "story",
+   "topic": "learning-mastery",
+   "gist": "A friend taught an autistic child to read in an afternoon by rewarding each word and bonus-rewarding records, then spacing out rewards until reading rewarded itself.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "when the kid would read a word, he would give them a Skittle. When he would read more words in a row than he ever had, like a record, he would give them two Skittles."
+    },
+    {
+     "ts": "24:00",
+     "text": "most people who are experts at anything get rewarded from the activity itself because once you develop a level of mastery in the skill, you enjoy it because you're good at it."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "A system grows until it hits its weakest link; find that one constraint, solve it, then move to the next, and if growth doesn't follow you picked the wrong one.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "a system will grow until it's constrained, until it's limit. So it's kind of like the idea of the the weakest link, right? So it's it's finding what the weakest link in the chain is or the constraint of the system is so that we can deconstrain it and then grow to the next natural constraint."
+    },
+    {
+     "ts": "26:00",
+     "text": "if you want to grow a business, you have to sell more clients or make them worth more or decrease risk."
+    }
+   ]
+  },
+  {
+   "name": "Finance as the constraint (portfolio CEO story)",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "A portfolio company stuck at 30 locations felt blind on cash flow; the real constraint was an underdeveloped finance function, and fixing it let them open locations aggressively.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "What you are feeling is finance as the constraint of your business. You do not have a finance function that is operationalized enough."
+    }
+   ]
+  },
+  {
+   "name": "Brand: associations that change behavior",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "A brand exists to change behavior; build it by pairing what people don't know (your name) with positive things they do know, like a bouquet of associations.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "the point of a brand is to change or elicit a desired behavior in the widest percentage of your target audience."
+    },
+    {
+     "ts": "28:00",
+     "text": "in order to build a brand, we simply pair things that people know with things that they don't know. The things they don't know is our logo, our tagline, our company with things that they do know and think are positive."
+    },
+    {
+     "ts": "30:00",
+     "text": "When you are making a brand move, you're basically always making a bet that you will gain more of your desired audience than you lose by making a change."
+    }
+   ]
+  },
+  {
+   "name": "Brand as the ultimate cheat code",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "With a strong brand, tactics like show-up rates and price objections stop mattering, but it takes patience to build.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "if you have a brand if you see the matrix everyone shows up to your calls. No one has price objections. Everyone is excited and refers their friends. It just takes longer to make associations because fundamentally all branding is, is teaching."
+    },
+    {
+     "ts": "68:00",
+     "text": "So for acquisition.com, our show rate on calls is nearly 100%."
+    }
+   ]
+  },
+  {
+   "name": "Prioritize problems by impact on sales, LTV and risk",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Value a business by sales velocity times lifetime value divided by risk, and only prioritize problems that trace back to one of those.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "if I have a problem, I have to be able to track it back to one of those three things. And if it doesn't really track one of those three things or there's another problem that has a much higher likelihood impact in terms of it's higher likely and it has a greater effect size, then I'm going to prioritize that."
+    }
+   ]
+  },
+  {
+   "name": "Four market positions (luxury, premium, mid-tier, low cost)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "There are four positions: luxury (price is the value), premium (a bit better at a lot), commoditized mid-tier, and low-cost leaders.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "There's basically four positions in the market. You have luxury all the way at the top, which is technically a Veblen good, which basic which means when I increase the price, demand goes up."
+    },
+    {
+     "ts": "36:00",
+     "text": "I'm more extreme about the price to value discrepancy than anything else and a lot of people get into trouble because they raise the price so much that it is it's just in excess of the value they provide and so then they actually create a negative experience."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Pricing higher weeds out bad customers, but it only works if you reinvest the premium into a superior product for a clearly defined avatar.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "when you price higher, you automatically weed out shitty customers."
+    },
+    {
+     "ts": "38:00",
+     "text": "they actually reinvest the premium price into a superior product and they are very clear about the avatar that they go after"
+    }
+   ]
+  },
+  {
+   "name": "Hire by the quality of data they track",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Interview many experts for information before hiring, and judge skill by the quality and quantity of metrics someone tracks about their department.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "The quality and quantity of data that someone chooses to collect around their particular department is almost directly proportional to their skill."
+    },
+    {
+     "ts": "42:00",
+     "text": "you want to interview for people who are sales managers and you don't want to hire anyone for a little bit, which sounds tough, but what you want to do is you basically want to interview for information."
+    }
+   ]
+  },
+  {
+   "name": "Learn from the candidate on the call",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "For high-level talent, the limit test is that you should be learning from them; talk to 20 to 30 candidates to learn what excellent looks like, found by LinkedIn outreach.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "the limit test that I have for high-level talent is that I should be learning from them on the phone call. So if I feel like I have to teach them stuff, they're not the right person."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "One amazing developer is worth 100 B developers; hiring skill you can't judge is the hardest part, so use a technical co-founder, your network and aptitude tests.",
+   "quotes": [
+    {
+     "ts": "80:00",
+     "text": "Anybody in the in the true high-tech world knows that one amazing developer is more valuable than 100 B developers. This is the hardest part of business is hiring people who are really good at something without knowing the in-depth knowledge."
+    },
+    {
+     "ts": "78:00",
+     "text": "if you're in a service business, the quality of the people that you use to provide the service is the product."
+    }
+   ]
+  },
+  {
+   "name": "Productize a narrow service so anyone can deliver it",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Coaching and consulting are hard to scale, so get narrower and productize with playbooks so someone with no expertise can deliver it.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "The other way is to productize the basically get narrower on the solution that you're providing and productize it to the greatest degree possible so that anyone could do it even if they have no knowledge of it in terms of like the implementation of the thing."
+    }
+   ]
+  },
+  {
+   "name": "Spell out the hidden work in your offer",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Agencies justify price by explaining the many small steps behind one outcome, since ignorant buyers think \"get me leads\" is easy.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "Creating the irresistible offer. isn't necessarily about having a zillion products. It's more about explaining and communicating the many small things that you have to do anyways."
+    }
+   ]
+  },
+  {
+   "name": "Price small-business services for their worst month",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Small business owners are volatile and cancel when cash is tight, so price on what you can keep in their worst month, such as a $300 automated service.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "It's not whether you can sell them, it's whether you can keep them on their worst month. The price isn't based on the value that you can deliver on the best month, but how much you can keep on the worst month."
+    }
+   ]
+  },
+  {
+   "name": "Choose your best customers (say no)",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Analyze your top 10 to 20 percent customers, serve only people like them and say no to the rest, even if it costs short-term money.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "You look at the customers that you have right now that are the best customers, like the top 20% or the top 10%. You say, okay, what characteristics do these people have that other people don't have in my client list?"
+    },
+    {
+     "ts": "54:00",
+     "text": "that's why most people stay poor. They can't say no. And what happens is you go for the short-term money and you sacrifice the long-term money."
+    },
+    {
+     "ts": "70:00",
+     "text": "sometimes you'll make more money just by saying no so that you can have the capacity to say yes to the few guys that matter more."
+    }
+   ]
+  },
+  {
+   "name": "Sell one great customer instead of five that leave",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Early customers stick because they get more value; scaling without scaling the value creates a revolving door, so sign fewer customers and deliver well.",
+   "quotes": [
+    {
+     "ts": "52:00",
+     "text": "instead of me trying to sell five this month. Why don't I just sell one and do a great job and then not lose them? And like that's the key to compounding in a service business"
+    }
+   ]
+  },
+  {
+   "name": "Be yourself to stand out",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Copying influencers produces a worse version; lean into your unique interests so super fans overlap on a few of them, and live your life publicly.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "you can stick out by actually being yourself I know it sounds trite but the real like this is real there are so many unique aspects of someone's life and the thing they're interested in compared to other people that if you just lean into those differences those unique as the things that you're actually into that are weird right"
+    },
+    {
+     "ts": "56:00",
+     "text": "there is only one version of you that's lived your life. So just live it publicly."
+    }
+   ]
+  },
+  {
+   "name": "Profit share instead of equity to scale a sales org",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Instead of franchise equity, use a contract profit share with overrides, like Chick-fil-A, plus a small symbolic buy-in.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "each location probably costs, I actually don't know the builder cost, but I would imagine it costs at least a million, probably one and a half to build a location for Chick-fil-A. And the operators put $10,000 in. And so it's more of a symbolic gesture than it is like them actually contributing capital"
+    }
+   ]
+  },
+  {
+   "name": "Hire an operator when people issues are the constraint",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "When every problem is a people problem, hire an experienced operator who has scaled a sales org from 10M to 100M and is leadership-driven.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "if I'm operating on the theory of constraint, which is what we do, I would say, okay, well then people issues seem to be the main problem for this business. So I'm going to hire somebody who has experience in this particular domain in a sales org who has gone from X to Z."
+    }
+   ]
+  },
+  {
+   "name": "Standardize info before the call so closers can close",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Use repeated materials (VSLs, webinars) to educate and qualify so closers start with \"you're ready to buy\" and spend 60 minutes closing, not teaching.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "I prefer having as much of the standardized information sharing being done before the call so that the closer's time can be maximized to closing. rather than just shit like teaching."
+    },
+    {
+     "ts": "64:00",
+     "text": "I want to create an experience that the highest percentage people get all of the information that they need prior to the closing conversation."
+    }
+   ]
+  },
+  {
+   "name": "Know the avatar, not just the product",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Sales teams under-prepare on the prospect and over-educate on the product; if you understand the avatar's pains you can pitch many things.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "a lot of sales teams under under prepare by under understanding the avatar, the prospect, and over-educate on the product."
+    }
+   ]
+  },
+  {
+   "name": "Hundred golden babies (show-up rates)",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Raising show rates comes from a lead nurture checklist of about 17 small things adding 2 to 5 percent each, such as fast response, personalized video and open loops.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "It's it's a hundred golden babies, no silver bullets. So when we when we go into a company, we have something we call a lead nurture checklist, and so it's just like 17. things that we do and each one of them adds like 2 to 5%. And so that's how we can get something from like 30, 40% show rates to 85% show rates."
+    },
+    {
+     "ts": "68:00",
+     "text": "Can we create an open loop between the set and the close that they're going to get information that they are they had got their inter their their interest peaked?"
+    }
+   ]
+  },
+  {
+   "name": "80-20 customer analysis (Vista)",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Vista private equity finds the 20 percent of customers worth more, then targets only those and says no to the rest, which can 5x a business at the same sales velocity.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "they look for the 20% of customers that are worth more than everyone else. And they then do a customer analysis and say, what do these 20% have that the other 80% don't? And then they exclusively look for customers that are that 20% and then they say no to everyone else."
+    }
+   ]
+  },
+  {
+   "name": "Reward script adherence, not closing",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Pay and praise salespeople for following the script, then fix the script if it isn't closing; this avoids lone wolves and false positives.",
+   "quotes": [
+    {
+     "ts": "70:00",
+     "text": "What you want to reward is adherence to the script, not closing."
+    },
+    {
+     "ts": "72:00",
+     "text": "sales is one of the biggest issues where you have false positives, where someone goes rogue and then closes and basically gets reinforced for doing the wrong thing."
+    },
+    {
+     "ts": "72:00",
+     "text": "the $5 actually matters less than the approval from the manager saying you did a good job."
+    }
+   ]
+  },
+  {
+   "name": "Sell the outcome, not the technology",
+   "kind": "principle",
+   "topic": "sales",
+   "gist": "Don't sell emerging tech or AI itself; sell the outcome the customer wants, such as accurate real-time financials for less money.",
+   "quotes": [
+    {
+     "ts": "72:00",
+     "text": "You don't sell emerging tech. You it's it's selling the plain flavors of the vacation."
+    },
+    {
+     "ts": "74:00",
+     "text": "The fact that I'm using AI is irrelevant. You just sell the outcome"
+    }
+   ]
+  },
+  {
+   "name": "AI business: pick an industry you know and one problem",
+   "kind": "tactic",
+   "topic": "entrepreneurship",
+   "gist": "For AI services, choose an industry you've worked in, one specific problem and a partner with domain knowledge, and don't be the custom guy.",
+   "quotes": [
+    {
+     "ts": "74:00",
+     "text": "how much time a founder has suffered and lived through a problem."
+    },
+    {
+     "ts": "76:00",
+     "text": "there's a hundred problems in a restaurant. Is there one very specific problem that I can solve well?"
+    }
+   ]
+  },
+  {
+   "name": "Value created times ease of implementation",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "To choose which problem to solve, multiply value created by ease of implementation, which is number of potential customers times gross profit per customer.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "If you're trying to figure out which of the problems to solve in an industry, it's just value created times ease of implementation. That's the equation, which if you chunk it up, it's number of potential customers times gross profit per customer."
+    }
+   ]
+  },
+  {
+   "name": "Give top talent ownership",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Great people can get paid more elsewhere, so give them a great place to work and upside, ideally real ownership.",
+   "quotes": [
+    {
+     "ts": "78:00",
+     "text": "you have to give them a great place to work and a financial incentive or some upside that they get exposed to that they wouldn't otherwise. Like you want them to feel like owners. And the best way to do that is for them to actually be owners."
+    }
+   ]
+  }
+ ]
+}

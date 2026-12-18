@@ -1,0 +1,319 @@
+{
+ "file": "learn-paid-ads-in-30-minutes_fSbqaTlWaYI.md",
+ "video_id": "fSbqaTlWaYI",
+ "title": "Learn Paid Ads in 30 Minutes!",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "lead-generation",
+  "marketing-content",
+  "scaling-growth"
+ ],
+ "one_line": "Paid ads scale when you lead with the customer's pain, back it with proof, filter leads with the right friction, retarget everyone, and squeeze every winning ad with endless variations.",
+ "use_when": "Someone wants to start or scale paid ads (local, B2B, e-commerce or coaching) and needs concrete funnel, creative, targeting and budget advice.",
+ "ideas": [
+  {
+   "name": "Lead with the customer's pain in the ad",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "The hook of an ad should name the specific pain of the target customer, and the ad copy itself tells the platform who to show it to.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The ads themselves are gonna be the same thing, lead with pain, like I was saying with the dentist, is what is the pain of that person, which is do you feel like you're wasting money by having your house sit empty every year as or every month as you keep paying your mortgage on something that doesn't get you a return?"
+    },
+    {
+     "ts": "00:00",
+     "text": "And then targeting, take your customer list, make it look like audience off that list. If dentist is in the copy, dentist is in the video, the AI and Facebook will also know to serve it to dentists, and it'll be pretty straightforward."
+    }
+   ]
+  },
+  {
+   "name": "Add good friction to filter leads",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Cold traffic is low quality, so add filters (like a VSL) that raise lead quality, and tune friction up or down depending on whether leads are bad or too few.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If I add a VSL, so a video sales letter to a page, it'll create friction, but it'll be good friction. So I'll increase the quality of the lead by doing that."
+    },
+    {
+     "ts": "10:00",
+     "text": "If you get too many that are bad, add friction. If you don't get enough, remove friction. And if you have almost no friction and there's still bad leads, the targeting's off."
+    }
+   ]
+  },
+  {
+   "name": "Local business ads: cheap paid offer, card on file, sell the plan",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "For a local service business run lead ads for a low-priced $19-29 first offer, keep a card on file, call every lead, and sell the longer plan before or right after the treatment.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So you can say free thing or $19 thing, since you probably your time costs a little bit more than maybe a low-skilled labor job, I'd probably go for the $19 to $99 thing, maybe somewhere in there, if I had to bet $19 to 29 would be where I'd start."
+    },
+    {
+     "ts": "02:00",
+     "text": "You still call all the leads yourself, you close them on the $19 thing to get a card on file."
+    },
+    {
+     "ts": "04:00",
+     "text": "I just prefer to have someone in pain, sell them the much longer thing that's going to permanently solve it, give them short-term relief afterwards, and set their next visit."
+    }
+   ]
+  },
+  {
+   "name": "Global retargeting (shadow funnel)",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Whenever traffic flows through anything, install pixels and retarget visitors on every platform because it is the cheapest, almost always profitable return on traffic already paid for.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "whenever you blow traffic through anything, you should always have global retargeting across all platforms because then you can scoop up everything else and it almost always is positive or OAS."
+    },
+    {
+     "ts": "04:00",
+     "text": "If you already have traffic, so you install a pixel for each of the platforms on your page, you'll start collecting data from every single visit that's already coming from your podcast. You can start retargeting."
+    }
+   ]
+  },
+  {
+   "name": "Always bid on your own search terms",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "A paid search campaign on your own brand terms always makes money, so run it first.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "You should probably also earn your PPC terms, it'll immediately make money. Like there's no PPC campaign for your own terms that doesn't make money."
+    }
+   ]
+  },
+  {
+   "name": "Lead magnet",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Put real effort into a free giveaway that is genuinely valuable, because a weak one makes people lose trust in whoever gave it.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Third thing is you have to come up with something that's really banger and like super, super valuable that you can give away for free."
+    }
+   ]
+  },
+  {
+   "name": "Proof over promise",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Every competitor makes the same promise, so differentiate with proof; most of his own ads are customer proof, not the founder.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Your promise is not unique. Your proof is. Everyone in the marketplace promises the same thing. The question is whether they can back it up and that is unique to you."
+    },
+    {
+     "ts": "06:00",
+     "text": "When I look at all the ads that we've done over the years, like I said earlier, 80% of them are about proof."
+    }
+   ]
+  },
+  {
+   "name": "Make proof as close to the prospect as possible",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Proof gets more compelling the more it is in person, live, from someone like the prospect, and showing the result they want.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Live is better than recorded. Like me is better than doesn't look like me. The result that I want is better than a result that's close to what I want."
+    }
+   ]
+  },
+  {
+   "name": "Believable mechanism differentiates the offer",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Since promises are the same everywhere, a differentiated and believable mechanism backed by proof is what sets an offer apart.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "The thing that will differentiate you will be the mechanism, how believable it is, which will be a function of the proof and the the way that you're describing it."
+    }
+   ]
+  },
+  {
+   "name": "Model the first three seconds of your best ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Take the opening three seconds of the top 5-10% of ads and attach or imitate them across many other ads to multiply creative per winner.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Look at the top. 10% or 5% of ads, look at the first three seconds of each of those ads and see if you can model those three seconds with all of the remaining ads that you have. You can even slice that first three seconds off of the best winners and paste it onto another hundred plus ads."
+    }
+   ]
+  },
+  {
+   "name": "Reskin your winning ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Spend most creative resources producing many variations of proven winners and run them longer and harder.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so for us, for context, we spend 80% of our resources taking winners and just reskinning them. 80%."
+    },
+    {
+     "ts": "14:00",
+     "text": "I will use and abuse it until it doesn't work at all. And so when you have your winners, you usually just need to run them way longer, way harder in a lot of different variations so you can squeeze way more out of it."
+    },
+    {
+     "ts": "14:00",
+     "text": "Now, when we had that ad, I made about a hundred versions of that ad. So I made a black and white version, I did a sepia filter version, I reordered the backend, we swapped out hooks, I put different headlines, I put different subheads, I changed the fonts, I did ever I ran it with different ad copy."
+    }
+   ]
+  },
+  {
+   "name": "Creative output as the core discipline",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A direct-to-consumer brand is a marketing company, and growing means producing ten to fifty times more creative with a system for capturing and repurposing UGC.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "You are a marketing company. And so doubling down on creative as a discipline is what's going to separate you from like if you want to get to 20 million a year, it's going to be you doing 10 times or 50 times more creative."
+    }
+   ]
+  },
+  {
+   "name": "Improve ROAS by lowering CAC or raising LTV",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Beyond spending more, better ROAS comes from either driving down acquisition cost or increasing what each customer is worth.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "but in terms of improving your ROAS itself, it means you either have to drive down CAC or increase LTV, right?"
+    }
+   ]
+  },
+  {
+   "name": "Bundle the consumables with the main purchase",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Offer a year's supply of the accessories or refills in a bundle at checkout, because a buyer already committed to using the product will take the savings.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Because think about it from the consumer. If I'm buying it's because I believe that I'm going to do this. And if I am going to do it, then I might as well get the savings on the stuff that goes with it."
+    }
+   ]
+  },
+  {
+   "name": "70-20-10 creative allocation",
+   "kind": "framework",
+   "topic": "productivity-focus",
+   "gist": "Spend 70% of ad-making effort on the proven main idea, 20% on adjacent variations and 10% on wild ideas, doing the 70 first.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So 70% is doing the main thing. So just the one ad that you have, 20% is adjacent to that."
+    },
+    {
+     "ts": "22:00",
+     "text": "10 is just wild ass ideas of maybe this would work. And so that's how you allocate resources."
+    }
+   ]
+  },
+  {
+   "name": "Spend more when ROAS is high and you have capacity",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If returns are strong and capacity is unfilled, raise spend and pace it to your fill rate; a waitlist only counts if people pay to be on it.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "The thing that you guys should do is spend more money. Because you have eight spots left in your assisted living and you're getting 20 to one and you should be okay with doing that as long as you have capacity."
+    },
+    {
+     "ts": "22:00",
+     "text": "Now if you're losing money every month that those things aren't full, then I would crank it and then turn it off."
+    }
+   ]
+  },
+  {
+   "name": "Spell out the savings math in the ad",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "For a B2B service, explain in the ad exactly how much money the client saves per unit, and pair it with a risk-reversing guarantee.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so what I would want to do is show how much money they save and how much more profit they make per roofer. And I would just literally explain it because a lot of people won't know."
+    },
+    {
+     "ts": "18:00",
+     "text": "So take $25,000 and instead pay six per year. So you get the spread, you get $19,000 back per person."
+    },
+    {
+     "ts": "20:00",
+     "text": "We'll give you the rest of the year of the VAs for free. That would be my offer."
+    }
+   ]
+  },
+  {
+   "name": "Freebie, then call every opt-in and close on the booked call",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Run freebie then scheduler page, phone all opt-ins to confirm, qualify and set the call, then close on the booked appointment to shorten the sales cycle.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Freebie is the first page, call thing is the second page, call all people who opt in for the freebie to confirm the call that they did and if they didn't book, set the call and then close on the call that's actually booked."
+    }
+   ]
+  },
+  {
+   "name": "Group funnel: four ways to convert a free group",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Use a free group as a lead magnet and convert members through onboarding calls, a five-video series, weekly webinars and DM setters.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "And so there's four conversion processes from a group. So one is that you add a free onboarding call to the free group."
+    },
+    {
+     "ts": "30:00",
+     "text": "And so most people are able to close 30 to 50% of calls they get on. And so you can target getting on call with one third of the people who opt in for the group and closing between 30 and 50%."
+    }
+   ]
+  },
+  {
+   "name": "Use a compliance audit firm for ad approvals",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "In regulated niches, a specialist compliance firm costing a few thousand dollars audits your ads and pages so they stop being shut down.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "So you go to these firms and usually just ask them what their approval rating is post-compliance. Usually it's 90% plus for the good ones. It doesn't cost that much. It's like five or six grand."
+    }
+   ]
+  },
+  {
+   "name": "Content and ads together build trust",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "When trust and ROAS are falling, long-term organic content compounds and makes you a weapon when combined with running ads.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "you'd be surprised it is slower but over time it does compound and it becomes a pretty big stream and if you know how to run ads and you can make content that's what makes you a weapon because it's like it's crazy when you can do both."
+    }
+   ]
+  }
+ ]
+}

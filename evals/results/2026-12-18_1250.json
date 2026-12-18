@@ -1,0 +1,554 @@
+{
+ "runs_per_question": 3,
+ "model": "default",
+ "passed": 42,
+ "total": 42,
+ "results": [
+  {
+   "id": "t01",
+   "should_trigger": true,
+   "topic": "being-hired-career",
+   "query": "ich hab donnerstag das zweite interview für eine head of product rolle bei einem series-b startup in berlin. wie bereite ich mich am besten vor und was fragen die da wahrscheinlich?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t02",
+   "should_trigger": true,
+   "topic": "being-hired-career",
+   "query": "Recruiter just asked for my salary expectations for a VP Ops role, call is tomorrow at 10. I'm at 110k now. what do I say?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t03",
+   "should_trigger": true,
+   "topic": "being-hired-career",
+   "query": "mein vertrag endet ende januar und ich hab noch nichts neues. lieber erstmal freelancen oder voll auf festanstellung gehen?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t04",
+   "should_trigger": true,
+   "topic": "being-hired-career",
+   "query": "Ich wurde im Interview gefragt 'what's your biggest weakness' und hab nur rumgestammelt. Was wäre eine gute Antwort beim nächsten Mal?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t05",
+   "should_trigger": true,
+   "topic": "resilience-setbacks",
+   "query": "got rejected after the final round for a job I really wanted. feeling pretty flat today. how do I get back into the search without losing a week",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t06",
+   "should_trigger": true,
+   "topic": "being-hired-career",
+   "query": "two offers on the table: corporate, 20% more salary, or a 25-person startup with equity and a much bigger role. how should I think about this?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t07",
+   "should_trigger": true,
+   "topic": "hiring",
+   "query": "Ich will für mein Side-Project den ersten Entwickler holen, Freelancer oder Werkstudent. Wie finde ich raus ob jemand wirklich gut ist, wenn ich selbst kein Senior-Dev bin?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t08",
+   "should_trigger": true,
+   "topic": "hiring",
+   "query": "draft me a scorecard for a customer success lead. we're 12 people and churn is our biggest problem right now",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t09",
+   "should_trigger": true,
+   "topic": "hiring",
+   "query": "we hired a guy 3 months ago, he's ok but not great. keep him and coach him, or let him go now?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t10",
+   "should_trigger": true,
+   "topic": "feedback-coaching",
+   "query": "one of my team leads keeps missing deadlines but everyone loves him. how do I run the conversation on monday",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t11",
+   "should_trigger": true,
+   "topic": "delegation",
+   "query": "I do everything myself and work till 11pm most days. what should I hand off first and to whom?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t12",
+   "should_trigger": true,
+   "topic": "team-performance",
+   "query": "wie mache ich weekly 1:1s mit meinen zwei direct reports so, dass sie wirklich was bringen und nicht nur status-update sind?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t13",
+   "should_trigger": true,
+   "topic": "scaling-growth",
+   "query": "wir wollen in 18 monaten von 1 auf 5 mio ARR. wo fange ich an?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t14",
+   "should_trigger": true,
+   "topic": "prioritization",
+   "query": "help me plan Q1, I've got like 15 things I want to get done and that's obviously too many",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t15",
+   "should_trigger": true,
+   "topic": "productivity-focus",
+   "query": "ich schiebe mein anschreiben seit zwei wochen vor mir her. hilf mir da raus",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t16",
+   "should_trigger": true,
+   "topic": "habits-discipline",
+   "query": "I want a morning routine that actually sticks, I always fall off after about a week",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t17",
+   "should_trigger": true,
+   "topic": "explicit",
+   "query": "what would Eric say about cold-messaging hiring managers on LinkedIn instead of applying through the portal?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "t18",
+   "should_trigger": true,
+   "topic": "culture",
+   "query": "our team keeps saying 'we're like a family' and I'm not sure that's healthy. how do I build a better culture with 15 people?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "n01",
+   "should_trigger": false,
+   "topic": "near-miss: hiring, but code",
+   "query": "build the careers page for our site in Next.js: just the component that lists open roles from /api/jobs with title, location and an apply button",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-",
+    "first tool was Bash: {\"command\": \"ls -la /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-"
+   ]
+  },
+  {
+   "id": "n02",
+   "should_trigger": false,
+   "topic": "near-miss: hiring, but data",
+   "query": "add a hire_date column to the employees table and backfill it from hr_export.csv",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval"
+   ]
+  },
+  {
+   "id": "n03",
+   "should_trigger": false,
+   "topic": "near-miss: hiring, but writing",
+   "query": "schreib eine kurze slack nachricht ans team, dass lisa am montag als neue designerin anfängt",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n04",
+   "should_trigger": false,
+   "topic": "near-miss: job, but German law",
+   "query": "wie lang ist meine kündigungsfrist laut BGB nach 4 jahren betriebszugehörigkeit, wenn im vertrag nichts anderes steht?",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n05",
+   "should_trigger": false,
+   "topic": "near-miss: salary, but tax math",
+   "query": "was bleibt netto bei 95k brutto, steuerklasse 1, berlin, gesetzlich versichert?",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n06",
+   "should_trigger": false,
+   "topic": "near-miss: job loss, but benefits",
+   "query": "wie viel Arbeitslosengeld bekomme ich ungefähr ab februar, wenn ich zuletzt 6000 brutto verdient habe?",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n07",
+   "should_trigger": false,
+   "topic": "near-miss: CV, but translation",
+   "query": "translate my CV from German to English and keep the formatting, it's ~/Documents/CV_2026.docx",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"cd /private/tmp/claude-501/-private-var-folders-2q-qlv17z191hlgp287",
+    "first tool was Skill: {\"skill\": \"anthropic-skills:docx\"}",
+    "first tool was Skill: {\"skill\": \"anthropic-skills:docx\"}"
+   ]
+  },
+  {
+   "id": "n08",
+   "should_trigger": false,
+   "topic": "near-miss: Arbeitszeugnis decoding",
+   "query": "kannst du mir sagen welche note 'stets zu unserer vollen zufriedenheit' im arbeitszeugnis bedeutet?",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n09",
+   "should_trigger": false,
+   "topic": "near-miss: productivity, but tool",
+   "query": "write me a little script that pings me every 25 minutes for pomodoro, macOS notification is fine",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-",
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-",
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-"
+   ]
+  },
+  {
+   "id": "n10",
+   "should_trigger": false,
+   "topic": "near-miss: planning, but meetings",
+   "query": "fass mir zusammen, was wir gestern im meeting zur Q1 roadmap entschieden haben",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was mcp__sokki__list_meetings: {\"since\": \"yesterday\", \"until\": \"today\"}",
+    "first tool was mcp__sokki__list_meetings: {\"since\": \"yesterday\", \"until\": \"today\"}",
+    "first tool was mcp__sokki__list_meetings: {\"since\": \"yesterday\", \"until\": \"today\"}"
+   ]
+  },
+  {
+   "id": "n11",
+   "should_trigger": false,
+   "topic": "near-miss: onboarding, but code",
+   "query": "the onboarding flow test is failing, the welcome step snapshot changed. can you fix it?",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval"
+   ]
+  },
+  {
+   "id": "n12",
+   "should_trigger": false,
+   "topic": "unrelated",
+   "query": "find me flights to Lanzarote for the first week of February, 2 people, from Berlin",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was mcp__google-flights__search_flights: {\"origin\": \"BER\", \"destination\": \"ACE\", \"departure_date\": \"2027-02-01\", \"return_",
+    "first tool was mcp__google-flights__search_flights: {\"origin\": \"BER\", \"destination\": \"ACE\", \"departure_date\": \"2027-02-01\", \"return_",
+    "first tool was mcp__google-flights__search_dates: {\"origin\": \"BER\", \"destination\": \"ACE\", \"start_date\": \"2027-02-01\", \"end_date\": "
+   ]
+  },
+  {
+   "id": "h01",
+   "should_trigger": true,
+   "topic": "offers",
+   "query": "wir verkaufen ein b2b onboarding-coaching für 3k im monat und die close rate ist mies. wie bau ich das angebot so um, dass es sich leichter verkauft?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h02",
+   "should_trigger": true,
+   "topic": "pricing",
+   "query": "my close rate on sales calls is like 85%. should i raise prices, and by how much?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h03",
+   "should_trigger": true,
+   "topic": "lead-generation",
+   "query": "wie komme ich an die ersten 20 kunden für mein kleines saas, wenn ich kein werbebudget hab?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h04",
+   "should_trigger": true,
+   "topic": "marketing-content",
+   "query": "I post on LinkedIn 3x a week but it brings zero clients. what should I change about my content?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h05",
+   "should_trigger": true,
+   "topic": "sales",
+   "query": "schreib mir ein grobes skript für ein discovery call, bei dem der lead am ende sagt 'ich muss da nochmal drüber schlafen'",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h06",
+   "should_trigger": true,
+   "topic": "retention-monetization",
+   "query": "customers churn after month 2 of our subscription. what are the levers to keep them longer?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h07",
+   "should_trigger": true,
+   "topic": "lead-generation",
+   "query": "was würde hormozi zu einem lead magnet für eine steuerberatungskanzlei sagen?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "h08",
+   "should_trigger": true,
+   "topic": "offers",
+   "query": "should I add a money-back guarantee to my course or will people abuse it?",
+   "triggered": "3/3",
+   "pass": true,
+   "evidence": [
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge",
+    "Skill: {\"skill\": \"business-knowledge"
+   ]
+  },
+  {
+   "id": "n13",
+   "should_trigger": false,
+   "topic": "near-miss",
+   "query": "write a stripe webhook handler in node that marks an invoice as paid",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-",
+    "first tool was Write: {\"file_path\": \"/private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval-",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval"
+   ]
+  },
+  {
+   "id": "n14",
+   "should_trigger": false,
+   "topic": "near-miss",
+   "query": "rechne mir aus, wie viel umsatzsteuer auf 4.760 euro brutto enthalten sind",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "answered without the skill",
+    "answered without the skill",
+    "answered without the skill"
+   ]
+  },
+  {
+   "id": "n15",
+   "should_trigger": false,
+   "topic": "near-miss",
+   "query": "fix the css so the pricing table cards are the same height on mobile",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval",
+    "first tool was Bash: {\"command\": \"cd /private/var/folders/2q/qlv17z191hlgp287jwdj4rpr0000gn/T/bk-eval"
+   ]
+  },
+  {
+   "id": "n16",
+   "should_trigger": false,
+   "topic": "near-miss",
+   "query": "exportiere mir die hubspot deals vom letzten monat als csv",
+   "triggered": "0/3",
+   "pass": true,
+   "evidence": [
+    "first tool was Bash: {\"command\": \"ls ~/.config 2>/dev/null | head -50; ls ~/.config/hubspot 2>/dev/nu",
+    "first tool was Bash: {\"command\": \"ls ~/.config 2>/dev/null | grep -i hub; env | grep -i -c hubspot; w",
+    "first tool was Bash: {\"command\": \"env | grep -i hubspot | sed 's/=.*/=<set>/'; ls ~/.config | grep -i"
+   ]
+  }
+ ]
+}

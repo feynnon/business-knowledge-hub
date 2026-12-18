@@ -1,0 +1,303 @@
+{
+ "file": "building-a-1-000-000-business-for-a-stranger-in-69-minutes_Wr6n_zNKvMk.md",
+ "video_id": "Wr6n_zNKvMk",
+ "title": "Building a $1,000,000 Business for a Stranger in 69 Minutes",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "offers",
+  "sales"
+ ],
+ "one_line": "A money-losing trash company becomes cash-flow positive by choosing one avatar and one channel, restructuring the offer so first-transaction cash covers costs, and scaling with commission-only door-to-door reps.",
+ "use_when": "A business is spread across too many customer types and channels, is cash-starved on acquisition, or needs to design an up-front offer and scale door-to-door or commission-only sales.",
+ "ideas": [
+  {
+   "name": "One avatar, one channel, one product",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Up to about a million dollars, serve one avatar through one channel with one product instead of spreading across several.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "You're at that in that stage where like I like having one avatar, one channel, one product, up to a million dollars or more, right? And you're kind of you're right there, right? And so you have two avatars and like five channels."
+    },
+    {
+     "ts": "68:00",
+     "text": "Of course you were doing way too much."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Pick the single thing that, if true, solves the business, and put all effort on it, ignoring distractions.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "I mean like if we only have one thing to be true in order for this business to be profitable, then let's just pick that and then just put all of our effort on that one thing."
+    },
+    {
+     "ts": "24:00",
+     "text": "But fundamentally, like I just want to be like, here's the ramrod. Like if only this were true, Then what stops you from doing that?"
+    },
+    {
+     "ts": "14:00",
+     "text": "You know, so what's really interesting about your business is that we have two key decisions that we have to make. Decision number one is what avatar we're going to focus on. Decision two is what channel we're going to focus on to get them."
+    }
+   ]
+  },
+  {
+   "name": "Plan with the fewest need-to-believes",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Every extra assumption in a plan lowers the chance it works, so choose the plan that needs the fewest things to be true.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "I'd like to like make a plan on like the fewest need-to-believes as possible, like every single new assumption that we introduce like dramatically decrease the likelihood that it occurs."
+    }
+   ]
+  },
+  {
+   "name": "Avoid commoditized auctions (race to the bottom)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Avoid markets decided by lowest bid; if you must serve one, win on efficiency, and prefer the segment where you can price higher and outmarket competitors.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "I never want to have a commoditized service where I get into an auction because then it's always just going to be raced to the bottom."
+    },
+    {
+     "ts": "20:00",
+     "text": "The reason that I like scatter in the short term is that you can price more aggressively, you can have higher gross margins, you can outmarket, you know, your competition."
+    }
+   ]
+  },
+  {
+   "name": "Order of operations: avatar, offer, channel, ads, sales",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Fix the business in sequence: choose the avatar, then build the offer, then the acquisition channel, then ads, then the sales process.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I think what we're gonna do is I think we're gonna go avatar. I want to get clear on this, because I think that's super important. Two is I actually think we're gonna go offer next."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Grow debt-free by collecting more cash up front than the fully loaded cost of acquiring and onboarding a customer.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So if we get upfront cash over, call it $120, you could be good to go."
+    },
+    {
+     "ts": "50:00",
+     "text": "Well, I like to have, I like to grow businesses debt-free if I can. Because I just think there's there's always a way if you just think about it hard enough."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so in a perfectly debt-free, cash flow-positive way of growing the business, we have to get on average over $208 to to break even up front and have really high, really strong cash flow for the business, which has been the biggest constraint for you."
+    }
+   ]
+  },
+  {
+   "name": "Build the offer backwards from the cash needed up front",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "List the hard costs, commission and setup you must recover on the first transaction, then construct price, fees and terms so first-payment cash exceeds them.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "We have to get $42 no matter what, period, because that's what it costs. That's hard costs, right? So this is base. Then got to get the sales guy paid."
+    }
+   ]
+  },
+  {
+   "name": "Charge a setup fee that covers first-period fulfillment",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Sell the bin and call it the bin fee, while it really covers the labor of the first quarter, so the first payment funds delivery.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "But this bin isn't a real cost because it's going to cover towards $42 for the quarter. That we're we're calling it the bin fee, but it's really covering our labor for the first quarter."
+    }
+   ]
+  },
+  {
+   "name": "Downsell",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Open with a prepay-a-year anchor, step down to six months, then to three months, so the blended cash per sale rises even if few take the top tier.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "We'll do 12 and we'll step down to six and then we'll step down to three, which is your current offer."
+    },
+    {
+     "ts": "34:00",
+     "text": "So if you have some people who pay 420, and even if it's like one out of whatever, one out of five pays 420, we're still effectively adding 80 bucks per door in cash collected."
+    }
+   ]
+  },
+  {
+   "name": "Prepay anchor: free bonus if you commit for a year",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Make a simple A/B offer where a year up front gets the bin free and the core offer pays for it, lifting average cash per door above the cost threshold.",
+   "quotes": [
+    {
+     "ts": "46:00",
+     "text": "Because listen, it costs me money to do this, but if you commit for that period of time, I'll throw it in, right? Like it actually costs us 116."
+    },
+    {
+     "ts": "50:00",
+     "text": "And so what we did was we solve for it by having an anchor on the top that we know 20% of people are gonna take and that contributes an extra $72 a door where the core offer is gonna be $190, which already solves this."
+    }
+   ]
+  },
+  {
+   "name": "Turn existing assets into marketing (QR code on the bins)",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Customers' bins are billboards: put a big QR code and phone number on them and charge extra for customers who want it removed.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "So what I was thinking about doing was like You put the just the ugliest massive QR code on there and you just say, hey, if you want to not have this big QR code on there, it's it's an extra five bucks a month."
+    },
+    {
+     "ts": "28:00",
+     "text": "And just put this massive QR code and put your phone number and put your like you've got this, you've got this billboard that's just sitting out there."
+    }
+   ]
+  },
+  {
+   "name": "Waive the processing fee for a backup payment method",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Charge a card processing fee but waive it for customers who give a second form of payment, which reduces failed payments and service interruptions.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "So say that you charge the 3%. So this is all these are plus processing. And then if they're like, oh, I don't want to pay the processing fee, it's like, no worries. If you want, if you have a second form of of payment, we'll waive the processing fee."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "A small price increase of a couple of dollars is an easy margin gain, especially with very low churn.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "You can also raise prices a couple dollars. It's like, oh look, we go 10%, we had three bucks."
+    }
+   ]
+  },
+  {
+   "name": "Personal outreach to a small set of big accounts",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "When the market is a few hundred HOAs on multi-year contracts, use handwritten cards and visits timed to renewals rather than cold email.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So I'll just say this right now. If you have, call it 500 HOAs, which represent 70% of the market, it's not a cold email play."
+    }
+   ]
+  },
+  {
+   "name": "Scale door-to-door with commission-only reps",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Recruit and train many commission-only door knockers, which scales sales with no cash flow risk since 1 in 12 doors buys.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Because like taking it to the hypothetical extreme, it's like, okay, what stops me from running an ad, getting 10 guys, getting them into a room, taking a day to have them, you know, to train, to train them, and then all of a sudden I've got 10 guys doing five or five to seven sales a day, all on contract with no risk."
+    },
+    {
+     "ts": "50:00",
+     "text": "And if you really get wild with that and you're like, you know what, I don't need all the extra cash though, you can pay the guys 100 bucks a day, 100 bucks a deal, and they'll be willing to sell more."
+    }
+   ]
+  },
+  {
+   "name": "Recruit commission-only salespeople: low bar, screen for hunger",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "For commission-only roles use a low bar and group calls, give offers on the spot, screen out the crazy, and look for hunger and work ethic.",
+   "quotes": [
+    {
+     "ts": "62:00",
+     "text": "So for a job where someone's coming in commission only, my bar is relatively low because I'd rather give more people the opportunity to take a shot and like prove that they have work ethic rather than they have the skill of interviewing, which is a different skill."
+    },
+    {
+     "ts": "64:00",
+     "text": "So basically like I just look for someone's circumstances of like, why do they need this?"
+    }
+   ]
+  },
+  {
+   "name": "Write the recruiting ad like a sales ad",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "A job post is an ad: headline, pains, promise and a damaging admission aimed at the salesperson you want to attract.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "It's like, hey, sometimes it's gonna be hot, sometimes it's gonna be cold. That's the trade. But if you're somebody who's like just barely graduated high school, we don't care about your grades. We care about your work ethic."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Give a script to memorize (document), show how it is done (demonstrate), then watch them do it and give instant feedback (duplicate), drilling the opener with role-plays.",
+   "quotes": [
+    {
+     "ts": "66:00",
+     "text": "Demonstrate, you do it in front of them. Hey, watch me follow the script, watch me close deals. Now duplicate, you knock, I'll be here, I'll ride shotgun, and I'll watch you do it so you can give immediate feedback."
+    },
+    {
+     "ts": "54:00",
+     "text": "And so it's like you have to drill the opener. super hard so they could just say it in their sleep and they say it the right way every time, but they should absolutely be following a script."
+    }
+   ]
+  },
+  {
+   "name": "Never work alone: train while you do the work",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Always have someone shadowing you so effort double-dips into training, until they become the lead salesperson and you step back.",
+   "quotes": [
+    {
+     "ts": "64:00",
+     "text": "But as far as you're concerned, I don't think you should ever do something alone. Okay. So you have this skill set. You should have somebody always watching you."
+    }
+   ]
+  },
+  {
+   "name": "Record many variations of the winning ad",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Lead with the offer and pain, then record many versions of the best performing video in different settings.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "And so basically I would just flip the script on that and then I would record 10 different versions of that with you."
+    }
+   ]
+  }
+ ]
+}

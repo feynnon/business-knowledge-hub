@@ -1,0 +1,367 @@
+{
+ "file": "the-top-1-of-business-owners-aren-t-smarter-than-you_q9OmYf_IlQ0.md",
+ "video_id": "q9OmYf_IlQ0",
+ "title": "The Top 1% of Business Owners Aren't Smarter Than You",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "strategy-planning",
+  "resilience-setbacks"
+ ],
+ "one_line": "To get unstuck, work out which business you are really in, name the one big hairy problem that blocks the next level, and push through it instead of jumping to a new business, unless a core assumption has been proven wrong.",
+ "use_when": "Send someone here when their business has plateaued, when they are tempted to start something new or switch niches, or when they are unsure whether to push or pivot.",
+ "ideas": [
+  {
+   "name": "Find the business you're really in",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "The business you think you are in is often not the one you are in; look at what people far ahead do and ask insiders what is hardest.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "One of the easiest ways to identify what business you're really in is to zoom all the way out to the people who are already a hundred steps ahead of you."
+    },
+    {
+     "ts": "14:00",
+     "text": "The problem that most businesses have is they don't know the business they're actually in. And they keep trying to solve the problem that they enjoy solving rather than the one that the business requires to be solved."
+    }
+   ]
+  },
+  {
+   "name": "Hormozi's three businesses: what he thought vs what it was",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "Gym, supplements and software each turned out to be a different business (sales, brand and distribution, product) than he assumed.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I thought I was going to be in the scientific fitness business when in reality I was in the sales and marketing business."
+    },
+    {
+     "ts": "04:00",
+     "text": "The actual business that I was in with supplements is actually in the brand and distribution business."
+    },
+    {
+     "ts": "06:00",
+     "text": "I thought I was in the marketing and sales business. Yet again, when in reality, I was in the product business and I didn't know anything about product from like a software."
+    }
+   ]
+  },
+  {
+   "name": "Don't outsource the core of your business to a misaligned vendor",
+   "kind": "story",
+   "topic": "strategy-planning",
+   "gist": "An hourly-billing dev shop had every incentive to do less and charge more, and without technical skill in-house he was trapped.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Number one is that I literally aligned myself with someone who had a disincentive to do a good job."
+    },
+    {
+     "ts": "08:00",
+     "text": "So think about this. They bill hourly. And so their incentive is to charge as much as humanly possible and do as little as possible in that period of time and just keep me on long enough that I don't cancel."
+    }
+   ]
+  },
+  {
+   "name": "Cost of acquiring talent vs lifetime gross profit per employee",
+   "kind": "framework",
+   "topic": "hiring",
+   "gist": "In a service business where talent is the constraint, compare what a new employee earns you in gross profit with what you spend to recruit one, and spend far more on recruiting.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Basically, this is how much it costs you to get people. This is how much you make from them."
+    },
+    {
+     "ts": "10:00",
+     "text": "So think about how wild this is. You're willing to pay $500 for $300,000 per year."
+    },
+    {
+     "ts": "12:00",
+     "text": "If you're doing a referral bonus, you can say that it's after they're productive at month six."
+    }
+   ]
+  },
+  {
+   "name": "Fix the weakest area, not your strongest",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A huge media company kept polishing content at 99 out of 100 while monetization was at 5; improving the weak area gives far more return.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So you've been deploying all your resources to go from 99 to 99.5% rather than taking those same resources."
+    },
+    {
+     "ts": "14:00",
+     "text": "And the thing is, is that when you're this low, going from 5 to like 25 probably takes less effort than going from 99 to 99.5."
+    }
+   ]
+  },
+  {
+   "name": "Turn a complaint into an 'I don't know how' question",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Rephrase the unsolvable problem you claim to have as 'I don't know how to...' so it becomes a question with an answer.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Of course it's scalable, you're just not good enough. But when you phrase it that way, now it becomes a problem that you can solve."
+    },
+    {
+     "ts": "18:00",
+     "text": "One is a complaint, the other is a question, and the question has an answer. And so as soon as you can actually ask the right question, you start walking down the path to getting the thing that your business actually needs rather than you just complaining and giving yourself an excuse for why your business isn't growing anymore."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Every business has one big hairy problem that blocks the next level; it needs a different skill set than what got you here.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "The big hairy problem is typically the problem that you need to solve to get to the next level. And it typically requires an entirely different skill set."
+    },
+    {
+     "ts": "26:00",
+     "text": "Most people can't confront that level of uncertainty or that level of dissatisfaction with themselves. And so they just start something else."
+    },
+    {
+     "ts": "20:00",
+     "text": "When in reality, you're just going to reach a plateau that you don't know and then you're going to stop again. So you have to confront the issue. You have to confront the problem."
+    }
+   ]
+  },
+  {
+   "name": "Price the big hairy problem by enterprise value",
+   "kind": "tactic",
+   "topic": "motivation-mindset",
+   "gist": "Estimate how much enterprise value solving the big problem unlocks; compared to that number, the effort looks cheap.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Now this $8 million business might be closer to worth maybe like $72 million. That's with a 9x."
+    },
+    {
+     "ts": "22:00",
+     "text": "I say, man, this big hairy problem is big and hairy. But if someone paid me $57 million to solve it, would I be willing to solve it?"
+    }
+   ]
+  },
+  {
+   "name": "Features vs bugs of a business",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Bugs can be fixed; features are inherent to the business model (like churn in fitness), so build around them instead of fighting them.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "We have to look at what are the features of our business versus what are the bugs of our business. The bugs of the business are the things that you can and should work on that can help you get to the next level."
+    },
+    {
+     "ts": "22:00",
+     "text": "I can tell you right now, you're never going to solve churn in fitness. You're not going to do it because it's a human problem. It's not a bug, it's a feature."
+    }
+   ]
+  },
+  {
+   "name": "The grass is greener: stay on the core business",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "New opportunities look attractive because you can't see their problems; anything that is not the core business is a distraction, and sticking with one thing for years beats most people.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "The one of us is if it's not the core business. It is a distraction from the core business because every one of these other things, every one of these other people in the street, every one of these other opportunities can look attractive because you don't know the shit on the other side."
+    },
+    {
+     "ts": "26:00",
+     "text": "The craziest part about all this is that you can beat just about everyone if you can stick with something for a few years."
+    },
+    {
+     "ts": "24:00",
+     "text": "The grass is always greener on the other side because no one sees that's fertilized with shit."
+    }
+   ]
+  },
+  {
+   "name": "Every business has a version that reaches $100 million",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Some version of nearly any business, even a restaurant or dry cleaner, can reach $100M of value on a long enough timeline; 'not scalable' usually means 'I don't know how'.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "I'm saying that there is a version of every business that's maybe adjacent or one or two steps away that can absolutely become it."
+    },
+    {
+     "ts": "32:00",
+     "text": "That means you have to get about $10 million in profit in the business between now and the time you die. Doable."
+    },
+    {
+     "ts": "48:00",
+     "text": "It's your ability to scale that is the problem, yours."
+    }
+   ]
+  },
+  {
+   "name": "Goals are achievable on a long enough timeline",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "The overlooked question behind any goal is the timeline; nearly every goal is reachable if you allow enough time.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "But what the subtext underneath of that is in what timeline? Because Almost all goals are accomplishable on a long enough timeline."
+    }
+   ]
+  },
+  {
+   "name": "Choose the problem you'd rather have",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When choosing between two paths, name the big hairy problem of each and pick the one you'd rather solve and are better equipped for.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "And then you ask the follow-up question, which is, which of these problems would I rather have? Follow-up to that is which problem do I feel more equipped to solve today?"
+    },
+    {
+     "ts": "32:00",
+     "text": "Ask people who are in the business what the hardest part of it is. Oftentimes they'll give you the big hairy problem and then you just get to say, is that the type of problem that I'd prefer to solve?"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship is eating glass: pain is the price",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "The job of an owner is solving problems nobody wants; the size of the payoff tracks the size of the pain, so tie your persistence to the enterprise value on the other side.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Elon has this really great quote that he has from somebody else, but he says, entrepreneurship is a lot like staring into the abyss and eating glass."
+    },
+    {
+     "ts": "48:00",
+     "text": "He said, if you want to make a million dollars, you must endure a million dollars of pain."
+    },
+    {
+     "ts": "48:00",
+     "text": "I like to consider how much enterprise value I'll get on the other side of this concrete wall that I'm going to bash my head into."
+    }
+   ]
+  },
+  {
+   "name": "Good hard vs bad hard: push or pivot",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Push when the underlying assumptions still hold and you only need iteration; pivot when an assumption is proven wrong by data.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "The good kind of hard is when you have underlying assumptions that you believe to be true from first principles and just have to push through via iteration."
+    },
+    {
+     "ts": "44:00",
+     "text": "Bad kind of hard is when your underlying assumptions are proven incorrect."
+    },
+    {
+     "ts": "44:00",
+     "text": "And so I just use this as a clear test of when I'm being stubborn versus when I'm being intelligent."
+    }
+   ]
+  },
+  {
+   "name": "Need to believes",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Before a big investment, write down the assumptions that must be true; keep pushing while they hold and change course when data disproves one.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "And so before making a big investment, I like to identify what I call the need to believes, right? Or the assumptions that I believe to be true or I must believe to be true in order for the remainder to follow as desired, right?"
+    },
+    {
+     "ts": "46:00",
+     "text": "Newspapers with their inherent business model are going to continue to exist in order for that business to be viable."
+    }
+   ]
+  },
+  {
+   "name": "Add a second acquisition channel and treat losses as an investment",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Multiple acquisition channels raise enterprise value by growing the business and reducing buyer risk, so spending to learn a new channel is worth it.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "To be clear, I don't see losing money on ads as losing money. I see it as investing in something that's going to increase the enterprise value by creating another acquisition channel and simultaneously diversifying how we get customers."
+    },
+    {
+     "ts": "40:00",
+     "text": "So if a business is worth $10 million, okay, and I can add a second acquisition channel that doubles the revenue and diversifies the rest, that might add $15 million to enterprise value."
+    }
+   ]
+  },
+  {
+   "name": "Frustration tolerance",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "How many times you retry before quitting is learned from past reward; raise it by expecting the first attempts to fail and only avoid running out of money.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "So there's something about human behavior around this, which comes down to frustration tolerance. So the basic behavior is how many times you try something again before you quit."
+    },
+    {
+     "ts": "42:00",
+     "text": "And so the only thing we have to do is just not run out of money while we try. That's it."
+    },
+    {
+     "ts": "42:00",
+     "text": "Of course it didn't work the first time. This is why you get paid to solve big problems."
+    }
+   ]
+  },
+  {
+   "name": "You never know the solution in advance",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Each business problem is one of a kind with familiar patterns; expecting to already know the answer makes entrepreneurship more painful.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "So the idea that you're going to know the solution is is a false belief that will make entrepreneurship significantly harder for you, or at least more painful for you."
+    }
+   ]
+  },
+  {
+   "name": "Investing is about saying no, not volume of deals",
+   "kind": "story",
+   "topic": "money",
+   "gist": "In investing, one great deal outperforms many mediocre ones, so the real job is rejecting deals fast.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "For me, what I thought I was in was the high volume discount deals. The business that I was really in was learning how to say no at a much higher velocity to a much higher number of deals because you only need one Facebook."
+    }
+   ]
+  },
+  {
+   "name": "Why ego-sized goals fail",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Giant goals driven by ego collapse under the difficulty; the founders who build massive companies are missionaries.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "Is if it's just for ego, you're probably never going to make it because it's too hard and you already have satisfied your material needs."
+    }
+   ]
+  }
+ ]
+}

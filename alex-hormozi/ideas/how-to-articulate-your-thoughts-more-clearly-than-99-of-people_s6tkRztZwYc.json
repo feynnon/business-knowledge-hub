@@ -1,0 +1,203 @@
+{
+ "file": "how-to-articulate-your-thoughts-more-clearly-than-99-of-people_s6tkRztZwYc.md",
+ "video_id": "s6tkRztZwYc",
+ "title": "How to Articulate Your Thoughts More Clearly Than 99% of People",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "leadership",
+  "team-performance",
+  "learning-mastery"
+ ],
+ "one_line": "To get people to do what you want, diagnose why they didn't (didn't know, didn't know how, no deadline, no incentive, blocked) and break vague labels like 'be nicer' into specific, observable actions.",
+ "use_when": "Someone has to give hard feedback, delegate, train or motivate an employee, or explain why handed-off work keeps going wrong.",
+ "ideas": [
+  {
+   "name": "Getting other people to do things (the most valuable skill)",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The most valuable skill is getting other people to do things for you, because then they can build every other part of the business.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The single most valuable skill set you can have is getting other people to do things for you because fundamentally if you know how to do that, then you can get somebody else to do every other portion of the business and they can build it on your behalf."
+    }
+   ]
+  },
+  {
+   "name": "Management diamond (five reasons people don't do it)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "When someone doesn't do what you asked, check five causes in order: they didn't know, didn't know how, had no deadline, had no incentive, or were blocked; fix each that applies.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The first and obvious reason is they didn't know what you wanted them to do. And so you fix this one through communication."
+    },
+    {
+     "ts": "00:00",
+     "text": "So we assign deadlines when we tell people to do things. And that's just again to hold them responsible."
+    },
+    {
+     "ts": "02:00",
+     "text": "It's like, there's five reasons that you didn't do it. You didn't know what it was, how to do it, when I wanted it. You are an incentivizer or someone's blocking you."
+    }
+   ]
+  },
+  {
+   "name": "Hard conversation script (diagnose, don't blame)",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "Open a hard conversation by stating what you asked, then walk through the diagnostic questions to find the reason together instead of accusing.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "This is, by the way, a really good framework for having hard conversations when someone's not doing a good job."
+    },
+    {
+     "ts": "00:00",
+     "text": "And so you say, hey, Carly, I wanted you to do this and you haven't done it. So I just want to figure out what the reason was so we can solve it or make it less likely to happen in the future."
+    }
+   ]
+  },
+  {
+   "name": "Remove the blocker",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "A motivated, skilled person can still fail because of an external blocker, so find it and remove it if you can afford to.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I could have the best chef in the world who's the most motivated know that I want to make an omelet knows how to do it knows I want it in the next five minutes. He's like, bro, I don't have eggs."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "If work gets worse after you hand it off, you abdicated rather than delegated; a handoff needs a written, structured format, not a single talk.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so that's a very easy litmus test. If you hand it off and it gets better or it's neutral, then you actually delegated it."
+    }
+   ]
+  },
+  {
+   "name": "Bundling and unbundling terms",
+   "kind": "framework",
+   "topic": "leadership",
+   "gist": "Vague labels like 'be charismatic' or 'stop being a dick' are bundles of behaviors; unbundle them into specific actions to do or stop doing.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So I call it bundling and unbundling terms, and this is fundamentally why I think my content does better than most people's, is that like you've heard me define terms."
+    },
+    {
+     "ts": "04:00",
+     "text": "So rather than saying be charismatic, I say, I need you to do these six things or stop doing these six things that you are doing."
+    }
+   ]
+  },
+  {
+   "name": "Checklists show whether the person or the training is wrong",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Give people a checklist and score against it; if they follow it fully and still underperform, the checklist is incomplete, which is on the manager.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Now, if she, if Sarah follows the checklist and she does all 11 and her scores are way below the other girls, then it means the checklist is wrong, which means that's on you, not on her."
+    }
+   ]
+  },
+  {
+   "name": "Reinforcement and feedback loops (what motivates people)",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "People act because of what happens after they do something, so managers must add feedback loops to long tasks and learn what each person is deprived of.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so as a manager, you have to basically artificially input more feedback loops into longer project timelines or jobs that require more complex tasks that motivate people through reinforcement."
+    },
+    {
+     "ts": "08:00",
+     "text": "which is people do things because of what happens after they do them, not because of what happened before."
+    },
+    {
+     "ts": "08:00",
+     "text": "But motivation fundamentally comes from deprivation, which is what are you most deprived of?"
+    }
+   ]
+  },
+  {
+   "name": "Logic, evidence, utility (bullshit detector)",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Test any claim by asking what it means, how you know, and so what.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so we walk through a framework when we're trying to basically detect bullshit. which is logic evidence utility, which is what does this mean? How do you know? And then so what?"
+    }
+   ]
+  },
+  {
+   "name": "Focus on observable behavior, not labels",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "Replace feelings, intentions and labels with the observable activities someone does, and ask what they want you to do about it.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And I, for the most part, have just erased feelings, intentions, beliefs, all of these words from my vocabulary in terms of what influences behavior, because I just only focus on what can we observe."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so I don't care if you feel motivated or not. If you do these activities, people will describe you that way."
+    }
+   ]
+  },
+  {
+   "name": "Think second-order before reacting to disrespect",
+   "kind": "tactic",
+   "topic": "leadership",
+   "gist": "In a heated moment, ask what outcome you want and say what makes it likelier, rather than counter-punishing and losing influence.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "But you're like, okay, well, what do I want to have happen? Well, if I insult them, they're going to be more resistant to me in the future. But I need to have more influence over them, not less."
+    }
+   ]
+  },
+  {
+   "name": "Instruction detail depends on skill level",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Training fails when you assume skills the person lacks; the less skilled they are, the more specific your instruction must be, and senior people can take vague ones.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so usually when training does not work, it's because we made an assumption of a skill set that they didn't have. And so the more advanced someone is, the vaguer the instruction can be."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so fundamentally, the more skilled the person is, the bigger the instruction can be. And so if you have low-level people, you don't have a lot of room for vagueness, so you have to be more specific with your instruction."
+    }
+   ]
+  },
+  {
+   "name": "Mastery means more ways to be rewarded",
+   "kind": "principle",
+   "topic": "learning-mastery",
+   "gist": "Experts have more things that reward them in the same context, which is what mastery development is.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so experts fundamentally just have more ways to be rewarded within the same context. Like if you're really good at editing video, then you have many things that reward you because you have more skills."
+    }
+   ]
+  }
+ ]
+}

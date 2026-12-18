@@ -1,0 +1,299 @@
+{
+ "file": "business-is-hard-until-you-do-this_CoPs-Bk8M9Y.md",
+ "video_id": "CoPs-Bk8M9Y",
+ "title": "Business is hard until you do this",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "If your business plateaus and churns, you are probably selling to customers who can't afford the value, so pick a better customer, reprice for them, and transition even if revenue drops first.",
+ "use_when": "Someone is stuck at a revenue plateau with high churn, price pressure and demanding low-paying customers, and needs to decide whether to move up market.",
+ "ideas": [
+  {
+   "name": "Selling to the wrong customer is a foundation of sand",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "When your customers are volatile small businesses, your own business inherits their volatility and can't scale.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "But the reason this is so difficult to transition away from, it's why it's one of the seven deadly sins of business, is that when you have the wrong avatar, the volatility of your business is based on the volatility of your customers."
+    },
+    {
+     "ts": "00:00",
+     "text": "The thing is, if you try to build a big business off of small businesses, it's basically having a terrible foundation. It's building a castle on a foundation of sand."
+    }
+   ]
+  },
+  {
+   "name": "Look at who the biggest players sell to",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Test your market by asking what the ultimate version of the business looks like and who its customers are.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And one of the easiest Litman tests to think about this for whatever industry. you're in is to think about what is the ultimate version of this business look like. Are the people who have the biggest agencies in the world, for example, are they selling to small business owners? The answer is no."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Structural churn is customers leaving for reasons core to their business, which caps retention no matter how good you are.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Structural churn is the percentage of customers that leave every month not because they hate you, but because of something else that happens that's core to their business."
+    },
+    {
+     "ts": "04:00",
+     "text": "Your business at best, in the hypothetical maximum case scenario, when you're selling to small businesses in that example, could only get to at best 70% of customers chained year over year."
+    }
+   ]
+  },
+  {
+   "name": "Custom for the top, templated for the bottom",
+   "kind": "framework",
+   "topic": "offers",
+   "gist": "Custom high-touch service only suits high-end customers; small customers get templated or DIY solutions, and the middle is where businesses die.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "You certainly don't offer custom. You offer templated solutions. You offer DIY solutions. You offer things that they can go at their own pace because fundamentally they cannot afford the amount of help that they need."
+    },
+    {
+     "ts": "04:00",
+     "text": "The middle is certainly where people go to die. This is where they go kind of mid price and they sell to small customers"
+    }
+   ]
+  },
+  {
+   "name": "Red flags of a bad customer base",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Short lifespans, excess support, price resistance, dissatisfaction despite good service, overpromising and selling people who will suck all signal the wrong customer.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "They have price resistance and they constantly are trying to ask for discounts or like, hey, can I take off this month or can I have half price this month? This is a tough month for me. Can you extend the terms of payment?"
+    },
+    {
+     "ts": "06:00",
+     "text": "But a small business owner just thinks that because this $1,000 means a ton to them, it should mean a ton to you."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "LTV, CAC and payback period all get worse with the wrong customer, and payback period is the cash flow constraint.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So there's three kind of forces in acquisition. You've got LTV. Right, lifetime value per customer is basically what's the gross profit you're going to collect off a customer over their lifespan. You've got CAC, which is how much it costs you to make that amount of money, what you got to spend to get it. And then this happens within the context of payback period."
+    },
+    {
+     "ts": "08:00",
+     "text": "All three of these things, number one, number two, and number three payback period, are all negatively impacted when you have the wrong customer."
+    }
+   ]
+  },
+  {
+   "name": "Hidden costs of bad customers",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Bad customers add operational strain, price compression, team burnout and opportunity cost.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "You're gonna have operational strain. You're going to have to increase your cost basis to deliver for these customers because they cost so much. And on top of that, you're gonna have price compression because there's always gonna be somebody who's willing to serve this customer for cheaper who knows less about business than you."
+    },
+    {
+     "ts": "08:00",
+     "text": "Here's the real real that people don't talk about, which is that you also have the opportunity cost here."
+    }
+   ]
+  },
+  {
+   "name": "Bad customers wreck your reputation and acquisition cost",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Cold customers who expected a savior spread negative word of mouth, and acquisition cost rising faster than ad costs is the tell.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And I promise you, you never want to sell to somebody who wants you to be their savior. Only you can save yourself and that goes for them too."
+    },
+    {
+     "ts": "10:00",
+     "text": "Of course word of mouth affects you in negative. It actually is usually five or ten times more potent on the negative side because Negative news spreads far faster."
+    },
+    {
+     "ts": "10:00",
+     "text": "If the ad platforms haven't doubled their rates for CPMs, which they typically don't over any kind of period of time, that's like a year or two, and your cost to acquire customers have doubled, then usually you have this invisible hand that's working against you."
+    }
+   ]
+  },
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "At stage four (prioritize, five to ten staff) the constraint is unqualified leads, solved by adding qualification, specializing and pricing for a narrower customer.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So this is where you first have kind of like your first team, you operate as a manager. Typically you have maybe five to ten employees, sometimes contractors who are helping you out."
+    },
+    {
+     "ts": "12:00",
+     "text": "You have to add qualifications and friction so the extra volume becomes self-selective, right? This is the whole like we have to say no to people. We have to specialize our product."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Serve the customer you can give the most value and charge several times more, rather than a lukewarm price for everyone.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "What's very interesting about this is that you can often make more money. Taking your service that was once $500 of cost to you and making $1,000 of cost to you, but selling something for three or four times as expensive."
+    },
+    {
+     "ts": "14:00",
+     "text": "Because fundamentally, the whole point of business is to think about what customer can I provide the absolute most value to. That's the person you sell to. That is how you make an exceptional business."
+    },
+    {
+     "ts": "20:00",
+     "text": "if you only sold to that top 20% what would your new price be? Probably way higher. Why? Because you can provide more value to those people."
+    }
+   ]
+  },
+  {
+   "name": "Be willing to go backwards (local maximum)",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "Sometimes revenue must drop to build a better foundation; ego attachment to today's revenue keeps you on a local maximum.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So sometimes you reach something called a local maximum. You climb this hill here and you're like, why can't I go any further than this? Sometimes you have to go down in order to go back up."
+    },
+    {
+     "ts": "16:00",
+     "text": "Would you rather get your goal in five years or would you rather get to your goal never? Sometimes the fastest way to build a $10 million business is not the fastest way to build a $1 million business."
+    }
+   ]
+  },
+  {
+   "name": "Do the inevitable thing today",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "If a change has to happen eventually, do it now and on your terms rather than waiting for the market to force it.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "One of my big kind of rules in life is that if I know something has to happen eventually, I might as well do it today."
+    },
+    {
+     "ts": "16:00",
+     "text": "I want to read the writing on the wall before it happens. I want to skate to where the puck's going, not where the puck is."
+    }
+   ]
+  },
+  {
+   "name": "Customer profitability analysis",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Study your best past customers by who they are, what they do and what actions they took, then clone that type.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So this is super tactical, but this is actually how you fix this. So number one is you're going to conduct a customer profitability analysis. So the way it works is this. You look at all the customers that you've had to date."
+    },
+    {
+     "ts": "18:00",
+     "text": "The point is is that we have who they are, what they're doing when they're coming in, and then what they did as a result of our product or service in order to maximize value."
+    },
+    {
+     "ts": "18:00",
+     "text": "What is the 80-20 of my business? If I could cut and only clone one specific type of customer, what would they be?"
+    }
+   ]
+  },
+  {
+   "name": "Realign everything to the new ICP and qualify",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Once the ideal customer is defined, offer, headlines, testimonials, onboarding and sales must all match, and unqualified buyers get a no.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So what that means is your offer has to match that type of customer. Your headlines have to match that type of customer. The testimonials you show should be those types of customers. The onboarding experience should be for those types of customers. Your sales team should not be allowed to sell people who are not this type of customer."
+    },
+    {
+     "ts": "20:00",
+     "text": "You have to be willing to say no to small money today to make big money tomorrow. That means that you have to implement some sort of qualification process."
+    },
+    {
+     "ts": "20:00",
+     "text": "One of the telltale signs of a small business that they suck is they say yes to everyone."
+    }
+   ]
+  },
+  {
+   "name": "Phase out bad customers gradually",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Cap how many low-end customers you sell, grow the share of top customers until they become the whole base, then stop selling the rest.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And that may mean that you have to put a cap in the short term, which is like we can only sell 30% of customers below this amount."
+    },
+    {
+     "ts": "22:00",
+     "text": "You're going to decrease the percentage of the pie that's these bad customers, increase the percentage of the of the pie that's the 20%, and then over time the 20% becomes the 80%."
+    }
+   ]
+  },
+  {
+   "name": "Own your mistake when you must lay people off",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "If your hiring mistake forces layoffs, take full responsibility, pay severance and leave the door open.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Here's a very tough line. which is you made a mistake and you should get fired as CEO or founder from your business, but you can't get fired. And so it means that someone else is ultimately going to have to pay the burden."
+    },
+    {
+     "ts": "24:00",
+     "text": "If you kind of leave the door open rather than slamming it shut, you'll also maintain better long-term relationships."
+    },
+    {
+     "ts": "24:00",
+     "text": "The real world is like sometimes when you play chess, you have to sacrifice pawns."
+    }
+   ]
+  },
+  {
+   "name": "Sell something people don't want to cancel",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If almost nobody leaves you grow regardless, and sometimes the fix is changing who you sell to.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "But if all of a sudden your amount of people who leave goes to zero or goes to very, very small numbers, you grow pretty much no matter what. That's ultimately what you want to solve for is how do I sell something that people don't want to cancel out of?"
+    }
+   ]
+  }
+ ]
+}

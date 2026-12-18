@@ -1,0 +1,275 @@
+{
+ "file": "i-confronted-a-stranger-with-a-failing-business_6Fg4VXjRphQ.md",
+ "video_id": "6Fg4VXjRphQ",
+ "title": "I Confronted a Stranger With a Failing Business...",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "pricing",
+  "sales"
+ ],
+ "one_line": "A money-losing business with three units and plenty of traffic gets fixed by killing the loser, pointing all traffic at the one offer that makes money, and raising its price.",
+ "use_when": "Someone runs a business that loses money, spreads attention over several products or audiences, underprices services, or has traffic but weak monetization.",
+ "ideas": [
+  {
+   "name": "Point all traffic at the one money path",
+   "kind": "framework",
+   "topic": "strategy-planning",
+   "gist": "Instead of splitting one traffic source across several offers, push every traffic source into the single most efficient monetization vehicle.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "You had one source of eyeballs, right, and you were splitting it between three different places. The new way is you now have three different sources of eyeballs and you're forcing all of them through the most efficient monetization vehicle."
+    },
+    {
+     "ts": "26:00",
+     "text": "We're going from spraying the traffic all over place into places that lose money to pointing three different places to the one place that makes money and doing more of what already works."
+    }
+   ]
+  },
+  {
+   "name": "Kill the money-losing business unit",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "When one unit burns cash and distracts from the profitable one, shut it down instead of spreading attention.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I'm gonna say that this isn't really a business. I'm gonna say this is a charity. You might even want to operate like a nonprofit because it doesn't make any profit anyways"
+    },
+    {
+     "ts": "08:00",
+     "text": "But the thing is is that on long enough time horizon you'll help no one if we don't make this business profitable."
+    }
+   ]
+  },
+  {
+   "name": "Redirect what you already have",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Often nothing new needs to be built; existing audience and assets are just monetized badly and need rerouting.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "We don't have to build anything. We just have to take what we already had, redirect it through a better monetization vehicle, and that's it."
+    },
+    {
+     "ts": "36:00",
+     "text": "all the work that you spent doing over the last however many years was not wasted. You just didn't monetize it well."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Name the current constraint (here demand), fix it, and expect the next one (supply of lawyers) to break next.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So our constraint right now on your framework on the scaling workshop is demand. It's demand."
+    },
+    {
+     "ts": "32:00",
+     "text": "the next thing that's going to break is you're going to run out of lawyers. So the next issue you're going to run into is supply constraint."
+    }
+   ]
+  },
+  {
+   "name": "Six big mistakes of small business owners",
+   "kind": "framework",
+   "topic": "entrepreneurship",
+   "gist": "Small business owners typically sell to too many avatars, lack focus, over-expand, overpay, underprice, and rely on a single product.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So I have my little my little moniker for the six big mistakes that small business owners make."
+    },
+    {
+     "ts": "30:00",
+     "text": "So you were selling to too many different avatars. So that's number one. Focus, which is that you had more than one business."
+    },
+    {
+     "ts": "32:00",
+     "text": "But the good news is that these are the mistakes that most small business owners make and it's normal and it's okay and that's why we're fixing it."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Services priced at a few hundred dollars were far too cheap; moving the offer to about $5,800 is the single biggest lever.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So this is what I want you to do. I would love you to charge 5,000. I feel like that's gonna be a stretch for you emotionally. So how about we start at three?"
+    },
+    {
+     "ts": "18:00",
+     "text": "I'll meet you in the middle. 5,800. Okay. All right. This is what we're gonna sell."
+    }
+   ]
+  },
+  {
+   "name": "Sell the outcome, not the hour",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Hourly billing makes your incentives adverse to the client; charge for the outcome instead.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "When we do it by the hour, we're incentivized to take as long as humanly possible. So it means it costs you more and it takes longer. That sucks. So what we're gonna do is we're just gonna charge you for the outcome, period, that's it."
+    },
+    {
+     "ts": "18:00",
+     "text": "I prefer outcome personally because I don't want you to be tied to hourly if you can if you can afford not to."
+    }
+   ]
+  },
+  {
+   "name": "Price anchor with a percentage option",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Offer a low upfront fee plus a percentage of the win, or a much higher flat fee without the percentage, so the cheaper option feels affordable.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "if you're like, oh, I don't want to pay that percentage, then you can pay us 25,000. So we'll do 25,000 without the percentage or we'll do 5,800 with the percentage."
+    }
+   ]
+  },
+  {
+   "name": "Gross margin target for services",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "Run at least 80% gross margin, because marketing, admin and sales eat most of the rest before profit.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "I wanna I want to make sure that I'm running at at least 80% gross margins for service minimum."
+    },
+    {
+     "ts": "34:00",
+     "text": "But that sounds greedy when you're like, oh my God, there's 80. It's like, yeah, but we got to do all the other costs out of the 80. And then whatever's left is our profit."
+    },
+    {
+     "ts": "34:00",
+     "text": "So if you're less than $1,100 in terms of total cost for this To deliver that, then you can, then you charge $5,800."
+    }
+   ]
+  },
+  {
+   "name": "Supply, demand and leverage",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "When supply is low and demand is high, raise the price instead of launching a cheaper product.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Two most important concepts in business. Supply and demand and leverage. So if supply is low and demand is high, what happens to price?"
+    },
+    {
+     "ts": "08:00",
+     "text": "Rather than just saying, I don't have enough supply, pay me more."
+    }
+   ]
+  },
+  {
+   "name": "Qualify with budget, authority, need, timing",
+   "kind": "framework",
+   "topic": "sales",
+   "gist": "Pre-qualify leads on money, decision power, need and timing, not on vanity metrics like follower counts.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So what we're gonna do is income, but we're gonna do through budget authority need timing. That's the the big four, right?"
+    },
+    {
+     "ts": "16:00",
+     "text": "You want to take the people who have the money and want to do it now and are able to make the decision. That's the qualification."
+    }
+   ]
+  },
+  {
+   "name": "Pre-call VSL and triage to a downsell",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Send booked callers a short video sales letter, and on the call move unqualified people to a cheaper education product so the call time is still used.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So instead I just need you to make one seven minutes, you know, five to seven minutes doesn't need to be long. Just explaining how you do things in your process."
+    },
+    {
+     "ts": "20:00",
+     "text": "I'm gonna wager that you don't need like if you're getting people to buy this in a on a checkout page. Typically you can triple the price with a phone call of the same thing."
+    },
+    {
+     "ts": "20:00",
+     "text": "But the only purpose of that is just so that you can maximize your time on the call so that you can still kind of have something."
+    }
+   ]
+  },
+  {
+   "name": "Use the book as a lead magnet for the unqualified",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Give a free copy of your book to prospects who are not ready for the paid service, to invest in the relationship without complicating the funnel.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "you could say, hey, it doesn't look like you're ready for our level of services, but because I want to, you know, invest in the relationship long term, here's a copy of my book."
+    }
+   ]
+  },
+  {
+   "name": "Calls to action on every video",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Every old video is a mini ad; update the call to action in the video, description, pinned comment and profile to send traffic where it converts.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And each of them are basically like little mini ads that are always running. And underneath of the video or the quality ad, I have my actual call to action."
+    },
+    {
+     "ts": "14:00",
+     "text": "Why are we doing that? Because it already works. So I'm not trying to break it."
+    }
+   ]
+  },
+  {
+   "name": "DM every new follower to find leads",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Ask each new follower whether they want content or help; those who want help are leads, and a small close rate on hundreds a month adds up.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And then every person who says they want help is a lead. So right now, if you think about that, you got 800 new leads a month that you can work."
+    },
+    {
+     "ts": "22:00",
+     "text": "Realistically, you close 5% of those. I mean, it's 40 more sales a month. At 6K, there's 240."
+    }
+   ]
+  },
+  {
+   "name": "Opportunity cost of stage speaking",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Do not chase long-term distribution like speaking while the core business is not demand constrained; price it at what you would otherwise earn.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "The thing is, is that you're currently not demand constrained. So you speaking on stages will just generate more demand that you can handle."
+    },
+    {
+     "ts": "36:00",
+     "text": "If you focus on the business and you continue to grow the firm, the stages still be there because you'll just be bigger."
+    }
+   ]
+  }
+ ]
+}

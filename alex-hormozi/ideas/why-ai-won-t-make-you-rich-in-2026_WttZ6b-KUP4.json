@@ -1,0 +1,123 @@
+{
+ "file": "why-ai-won-t-make-you-rich-in-2026_WttZ6b-KUP4.md",
+ "video_id": "WttZ6b-KUP4",
+ "title": "Why AI won't make you rich in 2026",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "productivity-focus",
+  "scaling-growth"
+ ],
+ "one_line": "AI is one form of leverage among many; it only makes money when aimed at the true constraint, and good decisions about priorities beat automation.",
+ "use_when": "Someone is pouring time and tokens into AI without more revenue, or asks whether AI replaces fundamentals like offers, sales and leverage.",
+ "ideas": [
+  {
+   "name": "AI doesn't cancel other forms of leverage",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Capital, media, teams and process design remain powerful and multiply with AI, so AI does not replace them.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "there are a lot of forms of leverage, and many forms of leverage are multiplicative. So for example, capital still has tremendous leverage. AI coming in didn't somehow erase the leverage that capital uses."
+    },
+    {
+     "ts": "06:00",
+     "text": "AI, though it increases leverage, does not cancel other forms of leverage."
+    }
+   ]
+  },
+  {
+   "name": "Automating low priorities doesn't make money",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Extra capacity from AI lets owners do lower-priority things faster, but doing unimportant work automatically is still unimportant.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "But the thing is, those things that they otherwise wouldn't have done were lower priorities. And so now they're doing things that were less important, faster, and automated."
+    },
+    {
+     "ts": "02:00",
+     "text": "And so one of the interesting things about not having AI is that it forces you to prioritize better."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Use every form of leverage to solve the business's true constraint; automating more without knowing the constraint doesn't earn more.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "you want to use every form of leverage that you have at your disposal to solve the constraint of the business. If you don't know what the constraint of the business is, you just doing more shit automated does not make you more money."
+    },
+    {
+     "ts": "08:00",
+     "text": "Has implementing AI in my business made me more money? If it hasn't, then you are likely using it in the wrong place, which means that you need to return to the thing that matters most, which is identifying your true constraint"
+    }
+   ]
+  },
+  {
+   "name": "Leverage without AI (group, async, sales education)",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Move one-on-one to one-to-many, use asynchronous appointments, and educate prospects so fewer salespeople close the same volume.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "If you have a one-on-one business, you can go to one on, you know, one to one to many. It's like that would create a lot of leverage, or even one to small group. It's if you want one-on-one to one-on-10, you have 10x leverage."
+    },
+    {
+     "ts": "04:00",
+     "text": "So instead of needing 10 salespeople, need two, and they close the same amount because you've, you know, basically educated your prospects throughout the sales process more fully"
+    }
+   ]
+  },
+  {
+   "name": "Making good decisions is the highest leverage",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Deciding that something is not a priority gets more out of your team than automating it, so good decisions beat AI.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Making good decisions."
+    },
+    {
+     "ts": "06:00",
+     "text": "it is more efficient for me to determine that something is not a priority than for me to automate something that is not a priority."
+    }
+   ]
+  },
+  {
+   "name": "Fundamentals still drive growth",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "What grows businesses is still generating demand, converting more of it and delivering quality, and a terrible offer isn't rescued by AI.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "The things that are growing it are the things that have always grown it, right? We need to generate more demand. We need to convert a higher percentage of that demand and we need to create we need to deliver, you know, very high quality stuff."
+    },
+    {
+     "ts": "06:00",
+     "text": "Like if you have a terrible offer. Then AI on the back end is not going to help you."
+    }
+   ]
+  },
+  {
+   "name": "Focus your speck of resources on the one thing",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Every business has only a speck of resources, and the skill of focusing it on the one needle-mover earns more than AI, which is just a tool.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "and our ability to focus that tiny speck of resource on the one thing that's going to move the needle, our skill at being able to do that is the thing that will ultimately make you more money. Even more than AI. AI is just a tool."
+    }
+   ]
+  }
+ ]
+}

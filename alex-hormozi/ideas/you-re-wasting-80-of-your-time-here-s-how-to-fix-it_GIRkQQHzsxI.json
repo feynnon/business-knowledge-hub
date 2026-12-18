@@ -1,0 +1,351 @@
+{
+ "file": "you-re-wasting-80-of-your-time-here-s-how-to-fix-it_GIRkQQHzsxI.md",
+ "video_id": "GIRkQQHzsxI",
+ "title": "You’re Wasting 80% of Your Time (here’s how to fix it)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "productivity-focus",
+  "team-performance",
+  "delegation"
+ ],
+ "one_line": "Makers need big uninterrupted blocks and managers need many small slots, so schedule each type of work differently, protect maker time, and cut meetings.",
+ "use_when": "Someone feels busy but unproductive, drowns in meetings or interruptions, manages creative or technical people, or wants to design a calendar and meeting culture.",
+ "ideas": [
+  {
+   "name": "Productivity is money out per time in",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Time is what you invest and money the return, so the best investors of time earn the most.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Productivity is how much money you get out for the time you put in. I know this because I went from $0 at age 23 to $100 million plus net worth at age 31 simply by better investing my time."
+    },
+    {
+     "ts": "00:00",
+     "text": "So if time is what we invest and money is what we make from that investment, then the people who are the best investors of time are the ones who make the most money."
+    }
+   ]
+  },
+  {
+   "name": "Maker schedule vs. manager schedule",
+   "kind": "framework",
+   "topic": "productivity-focus",
+   "gist": "Managers cut time into 15-minute slots and want a full calendar; makers need a few big blocks and want an empty one.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so it turns out there are two specific types of entrepreneurs and you'll switch hats throughout your day or throughout your week."
+    },
+    {
+     "ts": "02:00",
+     "text": "The main objective of the manager is to use up all their chunks in the day so that they maximize their time. A fully booked day is a maximally invested manager."
+    },
+    {
+     "ts": "04:00",
+     "text": "So for the maker, when you get into maker mode, instead of many small slivers like the manager has, you have only a few large chunks. And the reason for that is because if you put a meeting or you interrupt a four hour long blog, block, then you often can't get back to the work that you were doing before."
+    },
+    {
+     "ts": "06:00",
+     "text": "For the maker, an empty time slot is not a lost opportunity. The empty time block is the opportunity to get the return."
+    }
+   ]
+  },
+  {
+   "name": "Maker time moves the business forward",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Looking back, nearly everything that truly advanced your business happened in deep, uninterrupted maker blocks, not meetings.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And when you look back on your month or your quarter or your year, the few things that you remember that actually move the ball forward. that actually move your business forward in the long term were these chunks of work."
+    },
+    {
+     "ts": "12:00",
+     "text": "at the end of the month when I look back on what I actually accomplished, 100% of it is stuff that I accomplished during maker time, not manager time."
+    }
+   ]
+  },
+  {
+   "name": "Be ruthless with your time",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Hormozi's top success habit is guarding his time hard, trusting that relationships will wait while he keeps producing.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "I get asked all the time about what's the one habit that you have that has been the highest, you know, predictor of your success. And I really genuinely believe that it has been this, is that I have been ruthless with my time."
+    },
+    {
+     "ts": "12:00",
+     "text": "I have a fundamental belief that as long as I continue to achieve and I continue to make things that are valuable for the world, those meetings, those connections, those synergies, that friend dinner will always be there."
+    }
+   ]
+  },
+  {
+   "name": "A meeting costs a maker ten times more",
+   "kind": "number",
+   "topic": "productivity-focus",
+   "gist": "One meeting uses a tenth of a maker's weekly work blocks but a sliver of a manager's slots.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So if someone takes one meeting in the morning, they blew one of your 10 work blocks per week if you only work five days a week. And so someone's taking 10% of your total output by having one meeting."
+    },
+    {
+     "ts": "16:00",
+     "text": "And when you ask for a meeting, it costs them 10 times more. You use up one of their 10 time slots per week, whereas you use up only one of your 100 or more time slots."
+    }
+   ]
+  },
+  {
+   "name": "Meetings are open loops (Zeigarnik effect)",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "A meeting later in the day occupies your mind and drains focus even before it starts.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "This is called the Ziegernik effect. It's that we tend to remember open loops and meetings are open loops because you have to set timers so you don't forget it."
+    }
+   ]
+  },
+  {
+   "name": "Checking in on makers causes the delay",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Managers who interrupt a lagging maker create a vicious cycle that makes both sides lose.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "To make matters worse, if a maker is falling behind, the manager's solution is to interrupt them more, which creates a vicious cycle. This means managers prevent the work that they check in on."
+    }
+   ]
+  },
+  {
+   "name": "Managers: ask whether it can wait",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Before booking an ad hoc meeting with a maker, check honestly if it is only a convenience for you.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "you gotta be really real with yourself, can it wait? Is this just a convenience thing for me or a preference? If it is, then don't destroy the poor man or poor woman's time."
+    }
+   ]
+  },
+  {
+   "name": "The maker's no",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "When a maker declines a meeting, managers should treat it as protecting their commitments, not as an offense.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "if a maker declines a meeting Don't take offense. See it as them actually trying to keep their larger commitment to you, the company, and other people to get the meaningful work they need to get done, done."
+    }
+   ]
+  },
+  {
+   "name": "Ask your team what their ideal day looks like",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Let makers design their ideal week, such as bunching meetings and keeping other days free, and follow it.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Step three for managers is actually ask your team what an ideal day would look like for them. Like what's a maximally productive day look like and allow them"
+    },
+    {
+     "ts": "18:00",
+     "text": "our media team leaders asked the editing team underneath of them, hey, what's the perfect day for you guys? What's a perfect weekly calendar look like? And as a team, they were like, well, if we could just bunch all the meetings here and we could have all the rest of the days free, that would be awesome."
+    },
+    {
+     "ts": "18:00",
+     "text": "a lot of work doesn't have to be done at the same time. Everyone doesn't need to work on the same thing at the same moment to get the most done, as long as everything gets done by this period of time."
+    }
+   ]
+  },
+  {
+   "name": "Turn a broken block into a manager block",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "If a meeting lands in the middle of a maker block, stack other meetings into that block and wear the manager hat.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so if your manager is going to choose to put a time block in the middle of your morning or the middle of your afternoon, then switch that whole block into a manager schedule, fight FHIR with FHIR, and try to knock out as many meetings as you can in that formerly free time."
+    }
+   ]
+  },
+  {
+   "name": "Wear the maker hat or the manager hat",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Let your calendar match the work type and tell others which hat you are wearing so the rules of engagement are clear.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so the thing is is that you don't want to identify as one or the other. You just want your calendar to reflect the nature of the work."
+    },
+    {
+     "ts": "28:00",
+     "text": "So I literally say, hey, I'm putting my maker hat on today. Hey, manager hat before I step into something. And that gives me and them a mental cue to know how I'm operating for that day and kind of the rules of engagement."
+    }
+   ]
+  },
+  {
+   "name": "Set standard meeting blocks",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Accept meetings only in designated afternoons, since few meetings are truly urgent.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Step two for makers. standard meeting times where you accept meetings. So you say, hey, you know, Monday and Thursday afternoons is when I have all of my meeting times open. So whenever someone requests a meeting, ask them if they can make it in those times."
+    },
+    {
+     "ts": "20:00",
+     "text": "It's rare that a meeting is truly urgent. So if you can push them off to those designated blocks that you set ahead of time, you will make a lot more money with the time that you have remaining."
+    }
+   ]
+  },
+  {
+   "name": "Maker time in three versions",
+   "kind": "framework",
+   "topic": "productivity-focus",
+   "gist": "V1: carve maker time from early mornings and weekends; V2: half the day maker, half manager; V3: whole maker days plus one stacked manager day.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "The first one is you basically have to do nights and weekends in early mornings in order to get your maker time in. But you have to do it."
+    },
+    {
+     "ts": "24:00",
+     "text": "The V2 of this is I I think is the 50-50 split. The first half of your day is maker, the second half of your day is manager, and you work it from back to front."
+    },
+    {
+     "ts": "24:00",
+     "text": "The V3 version, which is what I do currently right now, is that I have entire maker days."
+    }
+   ]
+  },
+  {
+   "name": "Plan your calendar back to front",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Schedule meetings from the end of the day backwards so the morning stays one big uninterrupted block.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "Start planning your day back to front. So what I mean by that is someone wants a meeting, you start at it ends at 5 and starts at 4. If someone else wants a meeting, then you say it ends at it ends at 4 and starts at 3.30. And you work your calendar from back to front. That way your front of the day is still the most open you possibly can have."
+    }
+   ]
+  },
+  {
+   "name": "Every role needs some maker time",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Even operators with mostly manager days need one maker day for leverage, and makers need a manager day; the ratio differs by role.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "For her, she has probably one maker day per week and four manager days, where I have four maker days per week and one manager day. And so you can have an inverted schedule, but the important thing is that she has to have that maker day because it's what gives her leverage, gets her higher returns on the other four days of the week."
+    }
+   ]
+  },
+  {
+   "name": "Communicate how you'll communicate",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "Tell people ahead of time when you will be slow to respond; unmet expectations, not delays, upset people.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "Tell people when you're going to be slow to respond, specifically during your maker's box. So people have an amazing ability to adapt if you tell them ahead of time. People really only get upset when you have unmet expectations."
+    }
+   ]
+  },
+  {
+   "name": "Mandated quiet time and quiet days",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Give maker teams quiet days with no meetings or messages, applying it only to roles that need deep work.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "step one, consider mandated quiet time on the calendar. So during these times, entire teams can't message one another or meet."
+    },
+    {
+     "ts": "26:00",
+     "text": "for us, Wednesdays are quiet days for the editing team. Like no one talks, there are no meetings, they can just crank on one or two big projects they want to work on throughout that day."
+    },
+    {
+     "ts": "26:00",
+     "text": "It doesn't need to apply to the entire organization, only the ones where you have makers."
+    }
+   ]
+  },
+  {
+   "name": "Trust makers, measure output",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "For remote and maker teams, extend long stretches of trust with clear deadlines, remove obstacles, and judge by output.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "you have to have an element of trust. And you still need to measure on output. So you can give, I would say basically extend longer periods of trust where you say, hey, we have this big project, this is the deadline for that project. And then you want to remove as many obstacles as you possibly can to allow that person to work."
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship is relinquishing control",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Freedom requires giving up control at each level and extending trust with guardrails and output measures.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "At some point, I see the entrepreneurial journey as a relinquishing of control. And at every level of entrepreneurship, you need to learn a new level of giving up control."
+    },
+    {
+     "ts": "32:00",
+     "text": "So you cannot have both absolute control and absolute freedom at the same time. And so if you want freedom, you have to relinquish control. You have to extend trust to people."
+    }
+   ]
+  },
+  {
+   "name": "Audit and delete meetings",
+   "kind": "tactic",
+   "topic": "productivity-focus",
+   "gist": "After each meeting ask whether it must recur or a person or system can replace it, and delete meetings before filling the week.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "And so at the end of every one of these meetings, I'm telling you, like if you could just put a little reminder to yourself those, do I need to do this again? A? Like, does this meeting even need to occur again? And secondarily, is there somebody else or a system we can put in place to eliminate this altogether?"
+    },
+    {
+     "ts": "32:00",
+     "text": "Every single week, she starts her week by looking at all of her meetings and deletes. She deletes first."
+    }
+   ]
+  },
+  {
+   "name": "Meetings cost real money (the Chili's test)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "A one-hour meeting with ten people costs hundreds of dollars, like taking the team to Chili's, so attendees should feel free to leave if they add no value.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "Now, if we took the whole team out to Chili's and we spent $400 on drinks and chips and whatever, it'd be considered a major expense, right? But every day, all the time, you're taking the whole team out to Chili's 10 times a day."
+    },
+    {
+     "ts": "34:00",
+     "text": "hey, you can get up in the middle of a meeting and say, hey, I've just got stuff I to do it, I don't think I'm relevant here, or I don't think I'm adding value. That's you returning time to the company."
+    }
+   ]
+  }
+ ]
+}

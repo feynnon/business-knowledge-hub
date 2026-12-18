@@ -1,0 +1,82 @@
+{
+ "file": "my-employees-don-t-take-my-business-serious-why_JDkiAxSd5Ms.md",
+ "video_id": "JDkiAxSd5Ms",
+ "title": "\"My Employees Don't Take My Business Serious...Why?\"",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "team-performance",
+  "leadership"
+ ],
+ "one_line": "People don't do what you want when they weren't told, don't know how, or aren't motivated; flip each one and diagnose with a question that attacks the activity, not the person.",
+ "use_when": "An employee is not doing what the boss wants and the boss needs a way to find out why and a script for the conversation.",
+ "ideas": [
+  {
+   "name": "Communicate, train, motivate triangle",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "People fail to do a task for one of three reasons (not told, not trained, not motivated); fix expectations, training and motivation together.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "On the flip side you can reverse those things and make sure that you set expectations, you record it, you talk about it frequently, you give them the metrics to talk about it about, train them on how to do it, you train them how you prefer they do it, and then you train them on how to do it within the context of the larger workload they have."
+    }
+   ]
+  },
+  {
+   "name": "Boss's job is to motivate and to train (Andy Grove)",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "From Andy Grove: people fail because they don't want to or don't know how; Hormozi adds a third reason, that they were never told.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "In his mind he's that either someone doesn't want to do it or they don't know how to do it. I add in the third piece which is that they didn't know that you wanted to do it to begin with, which I think happens a lot."
+    }
+   ]
+  },
+  {
+   "name": "Diagnose with \"it's not like you\"",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Open with a line that protects the person's ego and attacks the activity, then offer the three reasons as boxes for them to answer.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Is say, hey, Johnny. It's not like you to not attend to the details. Is it that you didn't know, you don't know how, or is it that you don't want to?"
+    },
+    {
+     "ts": "02:00",
+     "text": "One, we protected the person's ego because we said it's not like you. So I'm not attacking you, I'm attacking the activity."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Training means showing how the task is done, how you prefer it, and how to fit it into their workload and priorities.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Don't train them around what you want them to do in general. Don't train them on how to prioritize their time so that they can get it done given their workload."
+    }
+   ]
+  },
+  {
+   "name": "Give the work a purpose that touches people they care about",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Show how a task helps colleagues they care about, appeal to their values, then to their self-interest such as more money or a bonus.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "You don't want to show how it benefits other people that they care about within the company."
+    },
+    {
+     "ts": "02:00",
+     "text": "So I appeal to values and then you can also appeal to self-interest in the most tangible way. You make more money by doing this."
+    }
+   ]
+  }
+ ]
+}

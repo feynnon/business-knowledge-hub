@@ -1,0 +1,146 @@
+{
+ "file": "how-to-become-rich-with-social-media-my-exact-playbook_21flGkcZO3A.md",
+ "video_id": "21flGkcZO3A",
+ "title": "How to become rich with social media (my exact playbook)",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "marketing-content",
+  "lead-generation"
+ ],
+ "one_line": "If you use content to get customers, optimize for the content that makes money from your most valuable buyers, not for views, even if views and subscribers drop.",
+ "use_when": "Someone chasing views or followers with their content when the goal is to sell a product or service.",
+ "ideas": [
+  {
+   "name": "Content for revenue, not views",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "The algorithm rewards what most people like, not what the most valuable people like, so views are the wrong signal for a business.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so the reason this is so important is that the algorithm will give you the wrong signal for your business. And so the algorithm will tell you what the most people like, not the most valuable people like."
+    },
+    {
+     "ts": "00:00",
+     "text": "But the vast majority of people who are making content are not trying to build media businesses. They're usually trying to build businesses and use media as a way to get customers."
+    }
+   ]
+  },
+  {
+   "name": "Top-of-funnel test: views up, sales down",
+   "kind": "story",
+   "topic": "marketing-content",
+   "gist": "Broader beginner content broke view records but lowered book sales, leads and applications; the top-viewed videos made no sales.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "And so after doing that quarter what was really interesting is that we we broke all of our views records and so all the numbers like all the vanity metrics were going up the problem was but Book sales were down, leads were down, portfolio company applications were down."
+    },
+    {
+     "ts": "02:00",
+     "text": "So what's interesting about these videos is they made no sales. Think about how wild that is. Zero, none."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "story",
+   "topic": "marketing-content",
+   "gist": "A tiny, hyper-niche account of a few thousand followers can earn a million a year because every follower is a buyer.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And all she talked about was being a registered dietitian and how to bill insurance as a registered dietitian."
+    },
+    {
+     "ts": "00:00",
+     "text": "And she was doing over a million dollars a year just from that. And I was like, this is crazy."
+    }
+   ]
+  },
+  {
+   "name": "Vertical value in broad content",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "Make content that gives value to beginners and advanced people alike, while still attracting the high-paying buyers.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "We want to make videos that apply in terms of value equally to people at all stages in business, which is different than only having something that's valuable for somebody who makes over a certain amount."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so if I'm going broad, I still want what I'll call vertical value. I want the starter and the $100 million guy to both be able to get value from this video."
+    }
+   ]
+  },
+  {
+   "name": "Make content for your top 20% buyers",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Study the top 20% of customers by spend, find their common problems, and make content that solves those.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If you want to get more buyers in your content, you have to make videos for your buyers."
+    },
+    {
+     "ts": "08:00",
+     "text": "And if you don't know who your buyers are, you look at your customer base, you look at the people who spent the most money, look at the top 20%, look at the common factors they have, look at what messages and problems they had, and then create messaging and video topics that solve the problems that the people have the most money in your audience had and then make content about that."
+    }
+   ]
+  },
+  {
+   "name": "Money is concentrated in a small share of the audience",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "Most of the audience has little money and a small share has most of it, so chasing the majority is a mistake.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so you're trying to fight for this 50% of the audience that has $2, whereas the other 50% of the audience has $98, right?"
+    }
+   ]
+  },
+  {
+   "name": "Low views are fine: you serve a different audience",
+   "kind": "principle",
+   "topic": "confidence-fear",
+   "gist": "Deeper content gets fewer views because it reaches fewer, more valuable people; accept lower view and subscriber counts for higher sales.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And do not think that when you get low views, you are somehow, you know, disserving your audience. you're serving a different audience. And the algorithm has gotten so good at transcribing and knowing exactly what you're talking about that they will serve it to only those people."
+    },
+    {
+     "ts": "10:00",
+     "text": "prepared to see your view counts go down, your subscriber counts go down, but your sales go up."
+    }
+   ]
+  },
+  {
+   "name": "Qualume (quality and volume)",
+   "kind": "principle",
+   "topic": "marketing-content",
+   "gist": "A video that both makes revenue and gets many views is the ideal.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "It's like, well, that's nirvana, right? That's what we call qualume, right? That's quality and volume put together."
+    }
+   ]
+  },
+  {
+   "name": "Track content to revenue with UTMs and CTAs",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Put UTM links in descriptions and calls to action in videos to see which content turns into revenue.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Yeah, and from a tracking perspective, we just put UTMs on the links that were below the descriptions in the videos and I'd make CTAs inside the videos to take the next step of whatever kind, a lead magnet, whatever."
+    }
+   ]
+  }
+ ]
+}

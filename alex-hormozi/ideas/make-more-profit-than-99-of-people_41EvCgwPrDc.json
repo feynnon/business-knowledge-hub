@@ -1,0 +1,275 @@
+{
+ "file": "make-more-profit-than-99-of-people_41EvCgwPrDc.md",
+ "video_id": "41EvCgwPrDc",
+ "title": "Make More Profit than 99% of People",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "pricing",
+  "retention-monetization",
+  "strategy-planning"
+ ],
+ "one_line": "Pricing is the strongest profit lever: match price to recurring value, bill annually to cut churn, sell things people don't cancel, and test prices with math.",
+ "use_when": "Someone is setting or changing prices, choosing monthly versus annual billing, struggling with churn, or deciding whether to use contracts.",
+ "ideas": [
+  {
+   "name": "Pricing is the strongest profit lever",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "Optimizing price lifts profit far more than getting more customers or reducing churn.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Optimizing pricing has a six times stronger increase on profitability than getting more customers and two times stronger increase of profitability than decreasing churn or getting people to buy more times."
+    }
+   ]
+  },
+  {
+   "name": "Price-to-value discrepancy",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "People cancel when the value they get falls to the price, so keep value above price and price above your cost, leaving profit for you and customer surplus for them.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Now, if our price doesn't change and the value does, when will people cancel? Here, when the price and the value are matched or when it's underneath."
+    },
+    {
+     "ts": "02:00",
+     "text": "Right? So ideally you have really high value, you've got a price that's still high relative to your cost basis as a business owner. And so this is the fundamentals of pricing in a visual."
+    }
+   ]
+  },
+  {
+   "name": "One-time value versus consumable value",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Separate what delivers value once (a course) from what is consumed continuously (community, support, hosting) and price each accordingly.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "As soon as you learn how to build websites, the value of that course drops to zero. You already have the skill."
+    },
+    {
+     "ts": "04:00",
+     "text": "I think that a superior pricing model better matches the price to value discrepancy that you're shooting for on a regular basis."
+    }
+   ]
+  },
+  {
+   "name": "Big head, long tail pricing",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Charge a higher one-time fee up front for the one-time value and a small recurring fee for the consumable value.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "what you do is you have something called a startup or a one-time fee, which is associated with the thing that has one-time value, and then you have a lower consumable or recurring billing thing that's associated with the consumable recurring value."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so what happens is is that this might have to be $5,000 and this might be $300 per month or $200 per month and that's okay."
+    }
+   ]
+  },
+  {
+   "name": "Billing cadence cuts churn",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Monthly billing churns about 10.7% a month, quarterly 5% and annual 2%, which lifts LTV on a $100 plan from about $950 to $5,000.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So if you bill monthly, the average churn across all memberships is about 10.7% per month. That means if you have 100 people, you're gonna have 89 at the end of the next month."
+    },
+    {
+     "ts": "08:00",
+     "text": "Alright, if you bill quarterly, that churn drops to 5%. Okay, less than half. Literally simply by changing the billing cadence. Now, what happens if you bill annually? It drops all the way to 2%."
+    },
+    {
+     "ts": "08:00",
+     "text": "Now, if I have 5% churn, my LTV is now $2,000. If I have 2% churn, my LTV is $5,000. Wow. So we went from $950 to $5,000 just by changing the cadence that we bill."
+    }
+   ]
+  },
+  {
+   "name": "Back-of-napkin LTV: price divided by churn",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Estimate lifetime value by dividing price by churn rate.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So you take price and you divide by churn, and this gives you your back of napkin LTV, all right, meaning lifetime value, how much somebody's worth over time."
+    }
+   ]
+  },
+  {
+   "name": "Extend the look-back window",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Customers judge a renewal on the value received since the last bill, so longer billing periods average out volatile months and raise renewal.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "It's about what have you done for me lately? It's about what have you done in the look back window between billing cycles."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so for that reason, extending the look back window gives you a higher likelihood that people are going to renew it."
+    }
+   ]
+  },
+  {
+   "name": "Show cumulative results, not this month's",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Report value on a cumulative basis over the whole relationship, like Instacart's total savings, to frame price against a longer horizon.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "For example, if you look at Instacart, they say we saved you this many hours of going shopping and driving or whatever. And so it is over the duration of the time that you've had Instacart, they will show you what your savings are, not what I saved you this month."
+    }
+   ]
+  },
+  {
+   "name": "Sell what people already don't cancel",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Rather than obsessing over making people stick, pick products like insurance, alarms, banking or phones that people structurally don't cancel, unlike gym memberships.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so I spent the first part of my career trying to obsess about what gets people to stick, how to get people to pay again and again and again. And where I have switched to in my career is I just look for things that people already don't cancel from. And then I just try and sell those."
+    },
+    {
+     "ts": "14:00",
+     "text": "So if you look at alarm systems and insurance and payment processing and banking and other things like that, you're going to find things that people in general don't cancel or switch from."
+    }
+   ]
+  },
+  {
+   "name": "Price for retention, not the maximum today",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Take less up front on an annual plan with the same close rate because renewal is much higher, and price on what customers will pay in their worst month.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So it's like if it's 12k for a year versus 5K paid up front for a year, I'd rather have the 5 because I know that my annual my new renewal rate will be much higher."
+    },
+    {
+     "ts": "20:00",
+     "text": "billing based on what you think someone is going to continue to pay for, what they're going to pay for on their worst month, rather than what you can as much as you can get them to say yes to today."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Recurring customers stack year over year into a compounding business, while relying only on new customers each month leaves the business exposed to any channel shutting down.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "If you keep selling at this rate, that means that you get all of last year's sales to stack on top of this year's sales. And guess what happens in the third year? You have last year's, the year before's, and this year's that stack on top of each other."
+    },
+    {
+     "ts": "18:00",
+     "text": "because they think that the only way that they can grow their business is to increase the number of customers that they're selling every month. And that simply is a very terrible way to live."
+    }
+   ]
+  },
+  {
+   "name": "Annual plan with a discount and VIP status",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Offer monthly plus annual at about 16% off and attach status and perks to the annual tier, since the LTV gain far outweighs the discount.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "But it's very typical to have monthly at this rate, annual at 16% less because it's you know, buy 10, get two free."
+    },
+    {
+     "ts": "26:00",
+     "text": "So it's like you have your standard and your VIP. Even if it's the same pricing, you'll get way more people to take it because they want the status associated."
+    }
+   ]
+  },
+  {
+   "name": "Cash flow",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Annual billing front-loads a year of cash, letting you offset acquisition cost and spend more aggressively on growth.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "you're front loading a year of revenue. Meaning your ability to offset the cost to acquire a customer skyrockets because you get so much more cash collected up front."
+    },
+    {
+     "ts": "26:00",
+     "text": "It's like, okay, well, I get half as many, but I get 10 times the upfront cash. So I still get 5x upfront cash as I did before into monthly."
+    }
+   ]
+  },
+  {
+   "name": "Add a CPI clause to continuity contracts",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "Include a clause allowing price increases matched to inflation, and use it only every couple of years because people dislike price changes.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "every continuity contract, I would include a clause that says that you can match the CPI or the consumer price index that allows you to map up the price with inflation that's up to you."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Keep raising prices until conversion rate times price yields less money, comparing revenue per conversation rather than guessing.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "if I get on the phone with 100 people and I can sell 10 people at $10,000, I have a you know 10% conversion rate, which means I make $100,000 from 100 from 100 calls. That's $1,000. a call."
+    },
+    {
+     "ts": "22:00",
+     "text": "Now, if I can all of a sudden get to 30% close rate with a $5,000 thing, then it means that I make $150,000 on those 100 calls."
+    },
+    {
+     "ts": "22:00",
+     "text": "So it's not necessarily about raising prices or lowering prices. It's about what is the total absolute amount of gross profit you can maximize. And so this is a math problem, not a Alex, what should I price it at problem."
+    }
+   ]
+  },
+  {
+   "name": "Start low and test prices upward",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "It is much easier to raise prices over time than to lower them, so start lower and step up while testing.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "it's way easier to go low to high to then high to low. All right. And so If you sell at a price that's more expensive over time, that works out okay. If you if you go the other direction, it can kind of suck."
+    }
+   ]
+  },
+  {
+   "name": "Contracts only matter for enterprise",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "With consumers, contracts mostly add friction to the sale without reducing cancellation, so skip them and improve the product; they matter for large enterprise customers.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Number one is the contract that you lock someone in on is only worth the quality of the signature on the contract."
+    },
+    {
+     "ts": "28:00",
+     "text": "if the contract doesn't matter either way, all it does is decrease sales because people factor it in to their purchase, but they don't factor it into their cancellation. And so it's like you increase friction on the front end, but you don't decrease friction on the back end."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "file": "building-a-2-500-000-business-for-a-stranger-in-36-minutes_OQf2Ba-Lp_4.md",
+ "video_id": "OQf2Ba-Lp_4",
+ "title": "Building a $2,500,000 Business for a Stranger in 36 Minutes",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "lead-generation",
+  "pricing"
+ ],
+ "one_line": "A profitable HVAC-cleaning business grows by raising prices, fixing the ad landing page and creative, spending more on proven ads, reactivating past customers and building affiliate partners, all as incremental improvements.",
+ "use_when": "Send someone here when a profitable local service business wants to grow: pricing, ad landing pages and creative, reactivation emails, affiliate deals.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "First work out whether the business is demand-constrained or supply-constrained; don't fix a problem whose fix makes the existing bottleneck worse.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Right off the bat, in every business, I think the first problem I try to delineate is this is a supply constrained business or a demand-constrained business? Meaning if we can double the lead flow and they can handle it, then it's a demand-constrained business."
+    },
+    {
+     "ts": "04:00",
+     "text": "And I think this is such a common thing that I see with business owners. They're trying to fix a problem that's already a problem that if you fix it, makes your existing problem worse."
+    }
+   ]
+  },
+  {
+   "name": "Incremental improvement over Hail Marys",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "When a business already works, grow it through a series of small proven improvements instead of risky big bets.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so I think this is going to be a game of incremental improvement. Like no Hail Marys. This is just consistent yardage."
+    }
+   ]
+  },
+  {
+   "name": "Business stages (scaling levels)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Businesses behave in patterns; the free scaling roadmap tells you which stage you are at and what the constraints and fixes are.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "Corey's at stage five on the $100 million scaling roadmap. He's at productize. So he's got 10 to 19 people who work in the business."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so if you're like, shoot, that's almost exactly what he's going through, that's because businesses behave in patterns."
+    }
+   ]
+  },
+  {
+   "name": "Pricing (charge more)",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Raising prices on a normal service raises the customer's belief you can deliver, so it often increases close rate and profit; a very high close rate signals underpricing.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "if you have what I would consider a normal business providing a normal service or product, if you raise your prices, what sometimes happens is that the conviction of the customer that you can actually deliver on the promise you're making goes up."
+    },
+    {
+     "ts": "08:00",
+     "text": "Some of the biggest levers that exist in the business is simply charging more because people actually believe you can deliver the service now. So whenever I hear 80% or over 80% close rates, I usually know that there's room."
+    },
+    {
+     "ts": "08:00",
+     "text": "Thing is is that 10% price raise for you equals roughly a 25% increase in net profit."
+    }
+   ]
+  },
+  {
+   "name": "Stay debt-free",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "Debt adds risk, and risk compounds over a long horizon, so pay it off.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And the single argument that I have around it is basically debt increases risk. Risk, when multiplied over a long time horizon, tends to come due."
+    }
+   ]
+  },
+  {
+   "name": "Dedicated landing page: one offer, one step",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Send ad traffic to a dedicated page with a clear offer and nothing else, because every extra step loses about half the visitors.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Just for every step you add, it's usually about half or more that you lose."
+    },
+    {
+     "ts": "10:00",
+     "text": "We want to basically build a specific lander for ads, which isn't the home page, because this page serves one function, which is conversion."
+    }
+   ]
+  },
+  {
+   "name": "Spend more when the return is known",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If a dollar of ads reliably returns several dollars, spend as much as you can; the barrier is emotional, and a doubt about attribution is a data problem.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So let me ask you a question. If for every dollar you gave me, I gave you $5 back. What would your budget of dollars that you'd give me be? If you answer that correctly, the answer would be as many dollars as you possibly could."
+    },
+    {
+     "ts": "10:00",
+     "text": "But if you know that's where the money's coming from, by all means spend more."
+    }
+   ]
+  },
+  {
+   "name": "Fix the funnel, then the ads, then raise spend",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Sequence matters: improve landing page and ads first, then increase ad spend, because the fixes may already double lead flow.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "Now that we fix these two things, so it's like, let's go make a better funnel, let's go fix the ads, then we will increase the ad spend, and we're just gonna keep doing this kind of infinitely."
+    }
+   ]
+  },
+  {
+   "name": "Test ads as organic first, run many variations",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Check ads at phone size, lead with the offer, run dozens of variations, and test cheaply by posting as organic and adding a call to action to the best performers.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "you should literally text, she should text you the image of the ad because it's going to be about as big as it's going to be on someone's phone on social."
+    },
+    {
+     "ts": "12:00",
+     "text": "Then I would run 40 variations of this."
+    },
+    {
+     "ts": "14:00",
+     "text": "So just take the best performing ones, add the five seconds on the back, and then basically each one of them become good, typically pretty good ads because the algorithm already does the testing for you."
+    }
+   ]
+  },
+  {
+   "name": "Seasonal pain-point messaging",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Pick one seasonal pain point and use it across emails, ads and search for a couple of months; one or two such themes cover the whole year.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so we only need like one or two kind of seasonal pain points to go pre- during post, twice basically on two cycles a year."
+    },
+    {
+     "ts": "18:00",
+     "text": "All of our messaging for the next two months is going to be anti-allergy. And that's going to be through the emails, that's going to be through the ads, that's going to be through Google PBC."
+    }
+   ]
+  },
+  {
+   "name": "Reactivation email campaigns",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Email past customers on a monthly rhythm using several angles (I owe you, savings, allergies, case studies) as short mini-sequences; it costs nothing and is nearly all profit.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "What you've proven is that just telling people you exist tends to get more business, which is like first, first objective."
+    },
+    {
+     "ts": "22:00",
+     "text": "So it's almost like three six mini campaigns more than six individual emails."
+    }
+   ]
+  },
+  {
+   "name": "Own your branded search terms",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Bid on your own brand and name in search ads so competitors can't take the customers who are already looking for you.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Quick pro tip for just about anybody. If you advertise at all or even have some level of word of mouth, people will search for your business or your name."
+    },
+    {
+     "ts": "22:00",
+     "text": "Someone could just outbid you on your own terms and then it becomes a problem."
+    }
+   ]
+  },
+  {
+   "name": "Affiliate offer: let the partner sell your lead magnet",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Referral partnerships only work with a compelling offer: let partners sell your low-cost lead magnet and keep the revenue, then upsell the core service to those customers.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "Referrals everyone promises, no one delivers. And so it's like you need to have something that they're going to like, you know, get into bed with you on."
+    },
+    {
+     "ts": "26:00",
+     "text": "The reason they do it, the other business, is because they make all this money on the 175 bucks that they don't have to do anything for. You like it because it might cost you only $25 to deliver that $175 thing."
+    }
+   ]
+  },
+  {
+   "name": "Corey: $1.25M to about $2.4M in a year",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "One year after following the plan, the HVAC business roughly doubled revenue and grew monthly leads from about 120 to about 200.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "our our lead flow after kind of making some of those conversions from the landing page marketing upping ad spend we were sitting about 120 leads a month and now we're about close to 200 which is really great and they're higher quality"
+    },
+    {
+     "ts": "36:00",
+     "text": "You know, crushed it, almost doubled within a year, just walking through the stuff that we went through."
+    }
+   ]
+  }
+ ]
+}

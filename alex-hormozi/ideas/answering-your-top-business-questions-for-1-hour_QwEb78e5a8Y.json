@@ -1,0 +1,315 @@
+{
+ "file": "answering-your-top-business-questions-for-1-hour_QwEb78e5a8Y.md",
+ "video_id": "QwEb78e5a8Y",
+ "title": "Answering Your Top Business Questions for 1 Hour",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "scaling-growth",
+  "team-performance",
+  "strategy-planning"
+ ],
+ "one_line": "Live Q&A with business owners: before you launch something new, exhaust what already works, find the constraint, collect data, and be specific about behaviors when training people.",
+ "use_when": "Send someone here when they want to pivot to a new customer or business line instead of scaling the current one, struggle with churn or low consumption, can't get leaders to change behavior, or are supply-constrained on staff.",
+ "ideas": [
+  {
+   "name": "Make it more than right (turn a failure into an ambassador)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "When you wrong a customer, overcompensating turns a hater into your biggest ambassador, and a refund alone is not enough.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "I remember hearing the stat from Disney, which is that it takes 37 magical moments to overcome one tragic moment."
+    },
+    {
+     "ts": "02:00",
+     "text": "And I think that that's in some ways, as terrible as it is, when you do have one of those tragic moments, just see it as an opportunity to flip someone from a hater into an ambassador."
+    }
+   ]
+  },
+  {
+   "name": "Book a meeting from a meeting (BAMFAM) and personal onboarding",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Fix low consumption and churn with a one-on-one onboarding before group sessions, booking the next session at the end of each one, and a reminder sequence.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "You'll probably want to do something in the neighborhood of four to six sessions that are one-on-one."
+    },
+    {
+     "ts": "04:00",
+     "text": "And I would book it with everybody so that I'm keeping people forward."
+    },
+    {
+     "ts": "04:00",
+     "text": "And you have to back that up with probably the reminder sequence that they're going to get because it's actually a scheduled session."
+    }
+   ]
+  },
+  {
+   "name": "Get data before you ideate solutions",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Most entrepreneurs have a problem but no data on it; collect the data first and the solution becomes obvious.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "But most times when I ask more questions, I'd say nine times out of 10 the entrepreneur has a problem but doesn't collect any data that precedes the problem."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so when you don't know what to do, get data first and then it makes the path easy."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "Ask why you can't do more of what already works; the answer is your constraint, and solving it is the lowest-risk move.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "Fundamentally, you want to ask why can't we do more? And the answer to that question is the constraint."
+    },
+    {
+     "ts": "10:00",
+     "text": "The the lowest risk-adjusted return move in any business is to do more of what's already working."
+    },
+    {
+     "ts": "08:00",
+     "text": "I will exhaust more before I look at anything new."
+    }
+   ]
+  },
+  {
+   "name": "Don't start a new avatar until you run out of the current one",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Moving from B2C to B2B or any new customer is a whole new business with the same old problems; only switch when the existing market is exhausted, and add a channel instead.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "And the only, in my opinion, proper constraint for deciding to go after a new avatar is that you run out of the existing avatar."
+    },
+    {
+     "ts": "12:00",
+     "text": "I would rather you go diversity of channel rather than changing customers."
+    }
+   ]
+  },
+  {
+   "name": "Scale ad spend by improving every piece of the funnel",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "The gap between spending 5k and 100k a day profitably is how good the lead magnet, creative, landing pages and sales efficiency are, improved one at a time.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "And so typically that's gonna be you're gonna need to have option one, better lead magnet, option two, better creative, option three, superior CRO conversion rate optimization, just on the pages, option four, improve sales efficiency."
+    },
+    {
+     "ts": "12:00",
+     "text": "And like fundamentally the difference between companies that can spend 100,000 a day and 5,000 a day profitably is how good they are."
+    }
+   ]
+  },
+  {
+   "name": "Hire for the smallest skill deficiency",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Hire the person whose missing skills are quickest to train, since traits are just series of skills.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "which is that fundamentally when we're hiring anyone we look for the smallest skill deficiency possible."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so if it's two days to train sales and two months to train kindness, take this person who's kind and then train them on sales."
+    }
+   ]
+  },
+  {
+   "name": "Operationalize traits into behaviors",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "Vague labels like lazy or patient can't be acted on; define what behaviors they mean and tell people what to do, not who to be.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so it's telling someone what they actually have to do, not who they have to be."
+    },
+    {
+     "ts": "14:00",
+     "text": "Stop being lazy is very hard for someone to solve."
+    }
+   ]
+  },
+  {
+   "name": "Stop, start, keep feedback",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Give feedback as specific behaviors to stop, start and keep.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Is Sarah, I need you to stop doing this, I need you to start doing this, and I need you to keep doing this."
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "framework",
+   "topic": "team-performance",
+   "gist": "Train with a behavior-level checklist, show how you do it, then have them do it in front of you.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So the big framework that we use for training in general is document, demonstrate, duplicate."
+    },
+    {
+     "ts": "18:00",
+     "text": "Now you do it in front of me."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Many people fix process when they actually lost the championship in the draft: recruit well first.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "So Chick-fil-A's head of people said this. She said a lot of people are trying to fix process when they really lost the championship in the draft."
+    }
+   ]
+  },
+  {
+   "name": "Find your highest-leverage channel",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "List every way customers come in, then pick the one that makes the most money for the least time or least money.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So either that's going to be which thing is taking you the least amount of time that makes the most amount of money, or which one's the thing that costs you the least amount of money that makes the most amount of money."
+    }
+   ]
+  },
+  {
+   "name": "Volume negates luck",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "If one speaking event a year brings significant revenue, do 50; his friend grew a brokerage by speaking at 66 events in one quarter.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And so in Q4 he did 66 speeches. And in 24 months he took from 200 million to 1.2 billion in revenue."
+    },
+    {
+     "ts": "20:00",
+     "text": "like I see that and think okay well we could 50x the business if we just did 50 of those"
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "A portfolio with no focus sits in no man's land; commit either to a synergistic vertical or to a few companies you can really support.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "So this gentleman who had a had a PE firm suffered from a classic issue that I cover in the offers book, which is that he had not committed to the niche."
+    },
+    {
+     "ts": "24:00",
+     "text": "And the crazy thing is, and this is true of entrepreneurship, is there's a lot of ways up the mountain. The bigger the goal is, the fewer the ways up the mountain there are."
+    }
+   ]
+  },
+  {
+   "name": "Cut to the 20% that drives 80%",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When overextended, find what drives 80% of value, go passive or exit the rest, and double down on what you're good at.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "okay, what's the 20% that's driving 80% of the, of the enterprise value? And trim."
+    }
+   ]
+  },
+  {
+   "name": "Roll-up: centralize costs, spread best practices",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Buy many similar companies, centralize costs and implement each founder's best practices across all.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "So you take the best practices from each of them individually and then you implement them across all of them."
+    },
+    {
+     "ts": "24:00",
+     "text": "And so you get this cost savings off the bottom line by centralizing costs and then you distribute out best practices."
+    }
+   ]
+  },
+  {
+   "name": "Recruiting works like lead generation",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "When supply-constrained on staff, treat recruits as customers and use the same outreach, ads, referral and content channels.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "You're not actually in the physical therapy business. You're in the recruiting physical therapists business."
+    },
+    {
+     "ts": "28:00",
+     "text": "And so we have to approach this the same way we approach getting customers. They are just now the customer."
+    }
+   ]
+  },
+  {
+   "name": "Pay for talent in proportion to the profit it brings",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Quantify the gross profit per hire and offer referral or recruiting incentives sized to it, not token amounts.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "So if I told you that I could add $350,000 in gross profit per year to your business, how much would you be willing to pay for that in the first year?"
+    },
+    {
+     "ts": "30:00",
+     "text": "If you said, I'll give you $20,000 for a referral, I'll bet you'll get them to move."
+    },
+    {
+     "ts": "32:00",
+     "text": "Like with enough incentive, you can move the world."
+    }
+   ]
+  },
+  {
+   "name": "Fix the real problem, don't change the business model",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "When a model works, the lowest-risk move is to solve its actual constraint, and most businesses are either supply- or demand-constrained.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And so for me, the lowest risk thing to do is not change the business model. but just figure out the problem of the business and solve it."
+    },
+    {
+     "ts": "30:00",
+     "text": "Most businesses are either comp supply constrained or demand constrained."
+    }
+   ]
+  }
+ ]
+}

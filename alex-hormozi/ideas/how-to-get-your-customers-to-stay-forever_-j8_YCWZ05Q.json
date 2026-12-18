@@ -1,0 +1,279 @@
+{
+ "file": "how-to-get-your-customers-to-stay-forever_-j8_YCWZ05Q.md",
+ "video_id": "-j8_YCWZ05Q",
+ "title": "How to Get Your Customers to Stay FOREVER",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "pricing",
+  "scaling-growth"
+ ],
+ "one_line": "Retention is the highest-ROI lever in a recurring business: measure churn, get people past day 90, learn why people cancel and stay, and make the product simpler and stickier.",
+ "use_when": "Someone has a subscription, membership, community or other recurring-revenue business with churn, or wants benchmarks and a checklist to retain customers longer.",
+ "ideas": [
+  {
+   "name": "Retention (churn)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Treat churn like a leaky bucket: track joins versus cancels monthly and label the business growing, flat or declining, and compare against retention benchmarks.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "And so tactically, what you want to do is track those two numbers on a monthly basis, joins versus cancels, and then force yourself to label the businesses growing, flat, or declining based on that."
+    },
+    {
+     "ts": "00:00",
+     "text": "the platform average across school is 80% monthly retention so said differently is 20% churn so 80% stay 20% leave that's the platform average Now the best groups have less than 10% churn, aka 90% retention month over month."
+    }
+   ]
+  },
+  {
+   "name": "Small churn drops double LTV",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Moving monthly churn from 20% to 10% doubles customer lifetime, so below 70% retention it is the highest-ROI thing to work on.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Now to put this in context, if you take your churn from 20% to 10%, Or said differently, you take your retention from 80 to 90%, you didn't just get a 10 or 12% boost. You got a double in the LTV per customer, meaning customers stay twice as long when you make that change."
+    }
+   ]
+  },
+  {
+   "name": "Get customers past day 90 and month six",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Churn falls sharply with tenure, so aim to get people past day 90 and month six; young businesses will always show inflated churn.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "It basically drops in half if you get people to day 90. Now by month six, so another 90 days after that, churn gets extremely low. So it goes from like 10% to 2%."
+    },
+    {
+     "ts": "04:00",
+     "text": "An easier way to think about decreasing your churn is not how do I make this number go down, but how do I get someone to stay past day 90. How do I get these people to stay past month six?"
+    },
+    {
+     "ts": "04:00",
+     "text": "Day 90 is probably gonna have to deliver some sort of outcome, some sort of change in behavior for them. Month six, it's usually them connecting with other people within that community."
+    }
+   ]
+  },
+  {
+   "name": "Activation and onboarding in the first month",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Month one is the biggest churn month, so win it with activation, onboarding, expectation setting and selling the right promises up front.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "if you had to focus on three tactics, have a very specific strategy for getting people past the first month, because that's the biggest month of churn. So that's going to come from activation, onboarding, expectation setting, selling the right promises on the front end, showing up every day, making sure that you're providing content in that in that environment."
+    }
+   ]
+  },
+  {
+   "name": "Ask cancelers why they left",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Message everyone who cancels, tag the reasons, and every ~20 cancels fix the top one or two patterns rather than reacting to single responses.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so tactically message people who are canceling and say, hey, why are you canceling? And don't knee-jerk you know on one response to be clear. Don't be like, oh, this one person canceled. Like look for patterns, collect enough feedback to see them."
+    },
+    {
+     "ts": "06:00",
+     "text": "And you can look at that and for every 20 cancels or so, review the top one or two reasons and then fix those."
+    }
+   ]
+  },
+  {
+   "name": "Ask your best members why they stay",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Interview your longest-tenured customers about what made them stay, and whatever repeats becomes your retention engine.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So we're asking the bad people why they leave, we're asking the good people why they stay, and then do more of that."
+    },
+    {
+     "ts": "06:00",
+     "text": "So identify the longest tenured people, aka the most engaged members, and then ask them like what made you stay? What's the number one value that you get here? And so then tactically, whatever shows up repeatedly becomes your kind of retention engine."
+    }
+   ]
+  },
+  {
+   "name": "Subtract, don't add: remove friction",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Fix retention by making the core promise easier to achieve, not by adding more features.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "If you can only do one thing that gets people to stay, why would you do five? And this is a lesson that took me too long to learn because oftentimes we believe that in order to fix things, we need to fix them through addition. When oftentimes we need to fix them through subtraction and amelioration, aka making it better rather than adding more stuff."
+    },
+    {
+     "ts": "06:00",
+     "text": "And so the businesses, the products, and the services that win are the ones that simply make all the things that suck about achieving the good thing go away."
+    }
+   ]
+  },
+  {
+   "name": "Price objections: lower tier only for ideal customers",
+   "kind": "tactic",
+   "topic": "pricing",
+   "gist": "If ideal customers say it's too expensive, add a cheaper tier (School went from $99 to $9); if non-ideal people complain, ignore it because price is filtering.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Now, tactically, if your ideal customers, this is a very important point, if your ideal customers say the price is the issue, then you can add a lower tier or a standard plan. If non-ideal people say it's too expensive, just ignore it. That means that the price is actually acting as a good filter, right?"
+    }
+   ]
+  },
+  {
+   "name": "Overwhelm: do less to retain more",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "After price, overwhelm is the top churn driver; extra features make customers feel they use only a fraction of what they pay for, so keep the one or two things they value (Planet Fitness).",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "When you have five things that you pay for, but you only use one, you feel like you're only getting 20% of the value. If for the same price you just offer that one thing, people feel like they're getting 100% of the value."
+    },
+    {
+     "ts": "10:00",
+     "text": "They deleted content that they had and they took their churn from 30% month over month to five. They had a 6x increase in LTV by simply having fewer things."
+    },
+    {
+     "ts": "10:00",
+     "text": "hey, if I were to delete everything, what one thing would you fight for? And on the inverse, if I were to keep everything and just remove only one feature, which one thing would you not mind seeing go?"
+    },
+    {
+     "ts": "12:00",
+     "text": "And so we want to think about value per second, not seconds of value. And in the digital world, that might mean just one post, one call recording, or just one single action that you need to take that's valuable for them."
+    }
+   ]
+  },
+  {
+   "name": "Design for the extremes",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Give busy people a simple weekly path and heavy users optional depth, so both can get value.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "have a busy path, like the person who's just kind of like a dabbler dipping their toe in the water, and then also have kind of like the power user depth."
+    },
+    {
+     "ts": "12:00",
+     "text": "make an explicit start here slash weekly cadence flow for the busy people while leaving optional kind of like side quests in depth for the kind of like heavy users"
+    }
+   ]
+  },
+  {
+   "name": "Front-load the win (snakes and ladders)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Remove friction and put the stickiest thing and a fast win in onboarding so new customers hit value within 24 hours.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So we use snakes and ladders as a concept. So you want to remove the snakes, aka the friction, the confusion, the overwhelm. And if there's a long ladder, the thing that makes people stick, put it in the onboarding."
+    },
+    {
+     "ts": "12:00",
+     "text": "And you want to pin, this is now a school specific thing, but it still works with any onboarding, is you want to pin the fast win up front so new members hit that value ideally within the first 24 hours."
+    }
+   ]
+  },
+  {
+   "name": "Show up daily and care",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Owners who show up every day, read complaints, reward good behavior and delete bad actors have higher retention.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "this is something that we saw across all communities is that the owners who showed up in the community on a daily basis had significantly higher retention than the people who didn't."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so if a member feels like the owner is inactive or doesn't care, they leave."
+    },
+    {
+     "ts": "14:00",
+     "text": "On the other hand, delete bad stuff and delete bad people. I cannot tell you how powerful deleting cancerous is."
+    }
+   ]
+  },
+  {
+   "name": "One big thing per week",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "A weekly live call with a recording plus a weekly best-of post keeps customers engaged without overload.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And so live voice slash face deepens relationships. And so recordings kind of just like let busy people keep up."
+    },
+    {
+     "ts": "14:00",
+     "text": "So if you're unsure what kind of communication cadence to stick with, just default to like one big thing per week and then like a best of post."
+    }
+   ]
+  },
+  {
+   "name": "Annual plan with a discount",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Annual plans churn less because customers decide once instead of twelve times and are more committed; a 16-17% discount (buy 10, get 2) is typical.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "that annual always has lower churn than monthly, and it's because you only need to decide one time rather than 12. And so annual buyers churn less."
+    },
+    {
+     "ts": "16:00",
+     "text": "Now, a common practice here is 16 or 16 or 17%, which you usually buy 10 get two."
+    }
+   ]
+  },
+  {
+   "name": "Belonging: one friend and 10 true regulars",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Get each customer to make one real friend and anchor the community on 10 regulars you spotlight and introduce to newcomers.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "if an employee has a friend that they are friends with outside of work, they stay five times longer at their job. Think about how wild that is. Just one friend outside of work or one person that they're like really good friends with."
+    },
+    {
+     "ts": "18:00",
+     "text": "But within the digital community, so going back down to school, you can anchor engagement in a community with 10 regulars. That's it. You just need 10 regulars."
+    },
+    {
+     "ts": "18:00",
+     "text": "identify the top 10 people. These are your model citizens. the best customers, your best avatars, DM them, figure out their goals, spotlight them, meaning give them public kudos, invite them to contribute, not just like watch them do it."
+    }
+   ]
+  },
+  {
+   "name": "Growth is a flat retention curve",
+   "kind": "principle",
+   "topic": "habits-discipline",
+   "gist": "Implement retention tactics one at a time; mastering retention is a hundred small things done consistently, and growth is what a flat retention curve produces.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Just take one thing off the list, do it, add it in consistently, and then once you get consistent with that one, add another one off the list."
+    },
+    {
+     "ts": "18:00",
+     "text": "remastering retention just comes down to doing a hundred small things consistently over a very long period of time."
+    }
+   ]
+  }
+ ]
+}

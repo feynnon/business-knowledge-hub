@@ -1,0 +1,395 @@
+{
+ "file": "your-business-is-not-what-you-think-it-is_rj7rzOdj84A.md",
+ "video_id": "rj7rzOdj84A",
+ "title": "Your Business Is NOT What You Think It Is",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "entrepreneurship",
+  "resilience-setbacks"
+ ],
+ "one_line": "Most businesses stall because the owner works on the wrong problem; find the real big hairy problem in your business, price it by the value on the other side, and push through it unless a core assumption is proven false.",
+ "use_when": "Someone is plateaued, tempted by a new shiny business, or unsure whether to push or pivot on a hard problem.",
+ "ideas": [
+  {
+   "name": "Know which business you are really in",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "The business you think you are in (product, results) is often not what drives the economics (sales and marketing, brand and distribution, recruiting), so find the real one.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The gym business is actually about sales and marketing. And so I got into it because I was like, I'm passionate about fitness and I'm passionate about getting people results."
+    },
+    {
+     "ts": "02:00",
+     "text": "In the supplement business, it's about brand, media, and distribution. Like that's actually the business you're in."
+    }
+   ]
+  },
+  {
+   "name": "Every business has a big hairy problem",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Every business has one hard core problem, and asking people already in the market for their hardest part reveals it before you enter.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so as a recommendation, if you are going to enter into a new marketplace, Talk to people who are in it and ask them what the hardest part of their business is."
+    },
+    {
+     "ts": "12:00",
+     "text": "And the good news for us as entrepreneurs is that we get paid to solve that problem. We get paid very well to solve that problem."
+    }
+   ]
+  },
+  {
+   "name": "Beat a new boss at every level",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "What got you to the last stage will not get you to the next; each stage has a new problem and a new skill to learn.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "The entrepreneur likes doing a certain thing. They keep doing a certain thing, but what got you from zero to a million or one to 10 million isn't what's going to get you from 10 to 30."
+    },
+    {
+     "ts": "14:00",
+     "text": "You learn how to beat one boss, you start making money. And you're like, oh, let me see if I can beat that boss over and over again at the at in different businesses. And that's how I'm going to grow. But it's not that. You have to beat a new boss every time."
+    }
+   ]
+  },
+  {
+   "name": "Woman in the red dress (shiny object)",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "Entrepreneurs hit a hard problem, jump to a new opportunity that seems to fit their skills, and end up at the same revenue level facing hidden problems there too.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "This is why so many entrepreneurs start and keep starting businesses and starting over and they get to the same size and then they just move over to another woman of the red dress who promises a different outcome with the same skills they have and they get to the same level."
+    },
+    {
+     "ts": "16:00",
+     "text": "They encounter a problem, they think it's the opportunity vehicle, they think they need to switch women, they think they need to go after the woman in the red dress."
+    }
+   ]
+  },
+  {
+   "name": "Outsourced product dependence (software lesson)",
+   "kind": "story",
+   "topic": "entrepreneurship",
+   "gist": "In software he could sell anything but the product could not deliver, and with no technical talent in-house the outsourced dev shop held him hostage.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so I had no technical proficiency myself. I had nobody on my internal team that was like a W-2 employee or at least an equity employee, anybody who actually knew code. And so I was absolutely at their mercy and it sucked."
+    }
+   ]
+  },
+  {
+   "name": "Flip customer acquisition into talent acquisition",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "When talent is the bottleneck, run recruiting like a sales funnel: leads and applications, interviews, onboarding and training, then promotion.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And so once we we started walking through this, I was like, oh, you're in the recruiting and training business. And I just saw his whole his whole eyes change."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so you need to think about what is my acquisition for talent? How do I generate leads and applications for talent? Instead of sales, how do I interview? Instead of instead of onboarding customers, how do I onboard a new employee and how do I train them so that they can be proficient so that I can then manage or ascend them up inside of the organization."
+    }
+   ]
+  },
+  {
+   "name": "Professional service firms are recruiting machines",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Service businesses that scale attract and train top talent and profit from the spread between pay and what the expertise sells for, and they use partnerships to keep that talent from leaving.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "You look at McKinsey, you look at Bain, you look at Ernst Young, look at KPMG, you look at the biggest firms, accounting, you look at law, look at consulting. What are what are they? They're recruiting machines."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so that's the fundamental arbitrage if you're in a service-based business where you sell expertise is the return on arbitrage between what you pay somebody and what you can charge for that person's expertise."
+    }
+   ]
+  },
+  {
+   "name": "Investing is saying no at high velocity (power law)",
+   "kind": "principle",
+   "topic": "money",
+   "gist": "In investing a few deals produce nearly all the returns, so the real skill is rejecting a huge number of deals.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "So investing I thought it was about doing lots of deals at good prices, and to some degree it is, but in reality, at least in my experience, it's been way more about learning how to say no at a much higher velocity to a much higher number of deals because you only need one Facebook."
+    },
+    {
+     "ts": "10:00",
+     "text": "So like we did 22 deals over the last two and a half years and Four of those deals are the ones that are 90% of the returns that we have."
+    }
+   ]
+  },
+  {
+   "name": "Almost any business can reach a billion",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "With a long enough time horizon almost any business can become a billion-dollar company, if you keep beating the next problem.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "the reality is that almost any business can be taken to a billion dollars with a long enough time horizon. This is truth Almost any business can get to a billion dollars in terms of value with a long enough time horizon."
+    }
+   ]
+  },
+  {
+   "name": "Price the concrete wall by what is on the other side",
+   "kind": "framework",
+   "topic": "motivation-mindset",
+   "gist": "Attach a dollar value in enterprise value to the hard problem so the unknown number of hammer swings feels worth it.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "I know that there's 200 million on the other side. I just don't know how far I got to go."
+    },
+    {
+     "ts": "22:00",
+     "text": "And so I like to ascribe one, how much enterprise value am I going to get on the other side of this concrete wall? And that helps pull me through the fact that I'm going to have to swing this hammer and I don't know how many times I'm going to have to swing it."
+    }
+   ]
+  },
+  {
+   "name": "Good hard versus bad hard",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Good hard is iterating on a problem whose underlying first-principles assumptions still hold; bad hard is when those assumptions are false.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "So there's two very different types of hard in business. And there's the good kind of hard and there's the bad kind of hard."
+    },
+    {
+     "ts": "18:00",
+     "text": "So the good kind of hard as I see it is that you have You have underlying assumptions that you believe to be true from a first principles level."
+    }
+   ]
+  },
+  {
+   "name": "Push or pivot: pivot only when assumptions are disproven",
+   "kind": "framework",
+   "topic": "decision-making",
+   "gist": "Write down the assumptions before a big investment, keep iterating while they hold, and pivot only when data proves one wrong.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "I have pivoted a number of times in my career and I've pushed a hell of a lot more. But I pivot when my underlying assumptions are proven incorrect."
+    },
+    {
+     "ts": "22:00",
+     "text": "So if, for example, a report came out from TikTok and they said we have banned accountants because we don't want financial people on our platform, then I would say, no, we don't push here."
+    },
+    {
+     "ts": "24:00",
+     "text": "I will lose whatever investment I had there, but I don't even see that as losing. I see that as learning and we invested to learn data that no one else knows."
+    }
+   ]
+  },
+  {
+   "name": "Treat test spend as an investment in enterprise value",
+   "kind": "principle",
+   "topic": "decision-making",
+   "gist": "Losing money while testing a new channel is an investment, not a loss, when the payoff in enterprise value is large.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "I don't see me losing money on the ads as quote losing money. I see that as me investing in something that's going to increase the enterprise value of my company because I'm going to get another acquisition channel."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so if I lose 100 grand trying to figure out how to run ads profitably on TikTok and it takes me six months, if I reframe the question as, hey, will you invest $100,000 and wait six months for a $10 million return, would I do it?"
+    }
+   ]
+  },
+  {
+   "name": "Diversify acquisition channels",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "A second way of getting customers lowers risk, which raises enterprise value even before it adds profit.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "It's like, okay, if I have a company that has one way of getting customers and I can get a second way of getting customers and I diversify risk in terms of my client acquisition, that meaningfully increases the enterprise value."
+    }
+   ]
+  },
+  {
+   "name": "Repeat purchase rate decides a consumer product",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "For consumer packaged goods the key metric is what share of ideal customers buy again; without a product people reorder, marketing and branding are wasted.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "I said, what percentage of people who drink your drink for the first time buy it again? And she didn't have that metric."
+    },
+    {
+     "ts": "28:00",
+     "text": "Because take it to its absolute extreme, all the marketing branding in the world You're simply going to tell everybody you have a mediocre product, they'll never buy it again."
+    },
+    {
+     "ts": "40:00",
+     "text": "Otherwise, you spend all the money to acquire a customer, they drink it once. There's no LTV and consumer package goods unless people get repre purchases."
+    }
+   ]
+  },
+  {
+   "name": "Do things that don't scale: sample hand to hand",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "With little money and a good product, shrink to a local area, sample in person, and give store staff commission so they sell for you.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "You need to go from a thousand distribution places to shrinking all the way down to regional and you need to go on foot. and talk to each of the local sellers that sell your product at their liquor stores or at their you know convenience stores and you need to stand there and sample and sample and sample and sample and tell your story."
+    },
+    {
+     "ts": "28:00",
+     "text": "And then all of a sudden the salespeople hear you saying it and then you make sure that they get commission commissions when they sell your product and then all of a sudden they start moving it for you."
+    }
+   ]
+  },
+  {
+   "name": "Missionary heart versus mercenary",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "A 10 to 15 year slog needs a personal mission behind it; chasing market arbitrage on charts is not enough to carry you.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "But what I didn't sense was what I call a missionary heart. Now, there's mercenaries who are like, look at the arbitrage, look at the charts, look at blah, blah, blah like this is the opportunity that I could, I could tap into."
+    },
+    {
+     "ts": "30:00",
+     "text": "And if she had said, there's a hole in my heart and I want this drink to be in the world because it changed my life, then I'd be like, awesome."
+    }
+   ]
+  },
+  {
+   "name": "Niche down (who to serve)",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "A narrow niche with few competitors, entered through one anchor contract that gives credibility, lets a small player win.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "And the thing is, is there you only have to outcompete like two or three other people."
+    },
+    {
+     "ts": "32:00",
+     "text": "Because you can leverage that one sale that gives you all the credibility to get the rest of your meetings."
+    },
+    {
+     "ts": "40:00",
+     "text": "If you can just do that, that becomes your niche and then you try and own as much of that market as humanly possible."
+    }
+   ]
+  },
+  {
+   "name": "Set a Hail Mary test, then shut down fast",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Give a struggling business one last high-leverage test with a clear pass/fail, so the owner learns quickly rather than losing years.",
+   "quotes": [
+    {
+     "ts": "30:00",
+     "text": "I'll give you one Hail Mary and if this Hail Mary doesn't work, you shut down the business and you move on."
+    },
+    {
+     "ts": "32:00",
+     "text": "And I would rather her learn that quickly than waste another three years not making progress on potentially a different business that would be better suited for her skill set."
+    }
+   ]
+  },
+  {
+   "name": "When money comes easy, go hard",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Follow the money that comes easily; businesses often start as an accidental side line that makes more than the main one.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "And I was like, okay, so let me tell you a little lesson that I've learned in my life for being an entrepreneur. When money comes easy, I go hard. When money comes hard, I go easy."
+    },
+    {
+     "ts": "34:00",
+     "text": "And he realized that he was so good at getting people financing. that he was making more money on the financing than he was on the actual agency services."
+    }
+   ]
+  },
+  {
+   "name": "Spend your time on what makes the most money",
+   "kind": "principle",
+   "topic": "productivity-focus",
+   "gist": "Do more of the thing you are already good at and confront the one problem you avoided, instead of splitting time on a side business that earns less.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "I was like, well, then why don't you just do all of your time on the thing that makes you the most money?"
+    },
+    {
+     "ts": "36:00",
+     "text": "Well, maybe we do more of the thing that you're really good at that you have all the experience of, and then we confront the problem that you didn't want to confront, the big hairy thing, which was she didn't know how to scale that business."
+    }
+   ]
+  },
+  {
+   "name": "Say 'I don't know how to' instead of 'it can't be done'",
+   "kind": "tactic",
+   "topic": "motivation-mindset",
+   "gist": "Reframe 'this isn't scalable' as 'I don't know how to scale this' to turn a circumstance into a problem you control.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "And I said, so what I want you to do, instead of saying this isn't scalable, I want you to say, I don't know how to scale this. And then that becomes a problem that you can solve."
+    },
+    {
+     "ts": "36:00",
+     "text": "It's the same as saying, there's no salespeople who sell like me. No, you don't know how to get salespeople to sell like you. There's no marketing doesn't work for my business. No, I don't know how to make marketing work for my business."
+    }
+   ]
+  },
+  {
+   "name": "Break 'impossible' down to physics",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "When someone says a business can't scale, demand the physical reason it is impossible; usually it is merely difficult.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "whenever someone says this business isn't scalable, you have to break it down to physics. Tell me why physically it's impossible to scale property development."
+    }
+   ]
+  },
+  {
+   "name": "Quick win versus long win",
+   "kind": "principle",
+   "topic": "resilience-setbacks",
+   "gist": "People stop at the first problem they have never seen and switch to something they can win quickly, instead of grinding through the long win.",
+   "quotes": [
+    {
+     "ts": "38:00",
+     "text": "And so usually people progress through the easier problems they know how to solve and then they stop when it's a problem they've never seen before."
+    },
+    {
+     "ts": "38:00",
+     "text": "They move because they know how to win in this other thing. And so they they go for the quick win rather than the long win, which is you get through getting punched in the face over and over again and sledgehamming your way through the wall that you don't know how thick it is."
+    }
+   ]
+  }
+ ]
+}

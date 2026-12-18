@@ -1,0 +1,215 @@
+{
+ "file": "building-a-3-000-000-business-for-a-stranger-in-31-minutes-scale-or-fa_j2TZMFkj71Q.md",
+ "video_id": "j2TZMFkj71Q",
+ "title": "Building a $3,000,000 Business for a Stranger in 31 Minutes | Scale or Fail",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "lead-generation",
+  "scaling-growth",
+  "offers"
+ ],
+ "one_line": "A launch-driven low-ticket membership business scales by spending more on ads (more creative, pain-aware hooks, a higher allowable CPA) and by restructuring the front end around an annual-only offer or a trial.",
+ "use_when": "Send someone here when scaling paid ads for a launch or low-ticket membership: spend cadence, creative volume, awareness levels, CPA ceilings, trial and annual offers.",
+ "ideas": [
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Check whether delivery would break if customers doubled; if not, the problem is pure demand.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Just so I'm clear on the delivery side, if you double the amount of customers you have, does it break anything? No. Okay. So this is a pure demand issue, which is nice."
+    }
+   ]
+  },
+  {
+   "name": "Launch spend cadence",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Spend only 5-10% of the budget in the first week to test creative, run the next two weeks flat, and put the bulk of spend into the last days.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Then once we have our creative, the next two weeks are pretty much flat. Now we scale it up, obviously, but then we try and spend as much as possible."
+    },
+    {
+     "ts": "08:00",
+     "text": "This is where you're probably going to be at 50% is like literally in the last three days, right?"
+    }
+   ]
+  },
+  {
+   "name": "Raise your allowable CPA",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If profit and lifetime value are high, you are capping spend for no good reason; choose a much higher acceptable cost per acquisition and stop being afraid to spend.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I often finish a launch thinking, I should have spent more. Why didn't I spend more?"
+    },
+    {
+     "ts": "12:00",
+     "text": "And I'll say number four is the decision, which is that I want to challenge you to be willing to do a hundred dollar cack."
+    },
+    {
+     "ts": "26:00",
+     "text": "This is a very simple plan. I just want you to not be afraid to spend more. You can't be afraid."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "Judge front-end ad cost against the lifetime gross profit of the customers it produces; if the front end nearly pays for itself, the net cost per member is tiny.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "So then that would mean you have $200 to acquire 22 customers is what the net net actually works out to. So that LTB to CAC is crazy."
+    }
+   ]
+  },
+  {
+   "name": "Creative volume: make many ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Scaling ads needs far more creative: go from a handful to dozens or hundreds using statics, variations of top ads in different settings, and AI.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "So there's no reason why you shouldn't have a ton of static ads. Because these take two seconds to make."
+    },
+    {
+     "ts": "12:00",
+     "text": "So it's like if we're going from four ads to 80 ads and that's just from this and we still have all of these."
+    },
+    {
+     "ts": "22:00",
+     "text": "And if that works, then all the game is going to be is how do I make 800 ads and spend $100,000 on my next lunch."
+    }
+   ]
+  },
+  {
+   "name": "Turn customers into ad creative",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Give new customers a quick-win activation (make the product and post it, unlock a bonus) so every customer produces user-generated content you can use as ads.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I would have a super secret sticker set, SSS set, right? Which they can unlock if they show themselves making a sticker."
+    },
+    {
+     "ts": "10:00",
+     "text": "So it's a quick win, but then every single customer makes you an ad. Then around and around we go. And so if you have 200 customers for every launch on the low side, that's 200 ads."
+    }
+   ]
+  },
+  {
+   "name": "Capture and clip what you already do",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Clip existing lives, Q&As and tips into short videos and use them as organic and paid content.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I just want you to clip because you're already doing it. I've got so many previous yeah so just clip them and these can both go as organic and paid."
+    }
+   ]
+  },
+  {
+   "name": "Five levels of awareness (pain-aware hooks)",
+   "kind": "framework",
+   "topic": "marketing-content",
+   "gist": "To keep ads performing at scale, add hooks for pain- or problem-aware audiences, not only product- or offer-aware ones.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "The Five Levels of Awareness is a framework by Eugene Schwartz where every person in a market falls into five categories, so your advertising should speak to them differently."
+    },
+    {
+     "ts": "12:00",
+     "text": "But if all of a sudden it triples or something like that, typically it's because you have ads that are only really targeted at a very specific audience."
+    }
+   ]
+  },
+  {
+   "name": "Drain a hundred ponds, not the ocean",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Scale comes from many sub-specific avatar call-outs rather than one message to everyone.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "the game is now a game of a hundred pawns. and no oceans. Like you're you're draining a hundred ponds of audiences to get your scale more than trying to advertise to the ocean."
+    },
+    {
+     "ts": "24:00",
+     "text": "Right. And so if you want to get the scale you have to go down, which is counterintuitive."
+    }
+   ]
+  },
+  {
+   "name": "Sell annual only, with a physical bonus",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "During the launch offer only the annual plan with bonuses (including a cheap-to-ship physical bundle), then sell the plain monthly plan to everyone else after the cart closes.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "So step one, add the annual, make that the only offer available. I want to be clear, the only offer available is the annual with the bonuses."
+    },
+    {
+     "ts": "16:00",
+     "text": "Let's say this is 149 for my full physical bundle. You can say, but hey guys, if you're gonna, if you do the annual, I'll throw the 149 in."
+    },
+    {
+     "ts": "16:00",
+     "text": "your cost on this is gonna be like $10, maybe plus another $10 in shipping. Who cares?"
+    }
+   ]
+  },
+  {
+   "name": "Trial front end into continuity",
+   "kind": "tactic",
+   "topic": "offers",
+   "gist": "Position the paid challenge as a trial of the membership so every buyer is already signed up for the recurring plan, then push them to annual.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "is that we position the boot camp as a seven day trial of your $27 membership."
+    },
+    {
+     "ts": "18:00",
+     "text": "Well they will, but this is such a good onboarding too. Like the seven day challenge is also just onboarding for all the members."
+    }
+   ]
+  },
+  {
+   "name": "De-risk with a split test",
+   "kind": "tactic",
+   "topic": "decision-making",
+   "gist": "Test a bold change as a split test at the same price point with the same ads so the downside is limited.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And we've de-risked this test by being able to just run it as a split test with the exact same price point, $10, $10 on both. That way the ads can be the same. One just includes a trial and one doesn't."
+    }
+   ]
+  },
+  {
+   "name": "Media arbitrage: buy clicks for less than they earn",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A funnel business is fundamentally buying clicks for less than they earn, so once the math works it scales by spending more.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And in the business that she's in, she's in a media arbitrage business, which is fundamentally, can she buy clicks for less than she can make on them because it's a very scalable business. And so like honestly, once just the math gets right, she can just do this."
+    }
+   ]
+  }
+ ]
+}

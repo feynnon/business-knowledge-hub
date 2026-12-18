@@ -1,0 +1,343 @@
+{
+ "file": "if-i-wanted-to-create-a-business-that-runs-itself-here-s-what-i-d-do_mr4Pw66_490.md",
+ "video_id": "mr4Pw66_490",
+ "title": "If I Wanted to Create a Business That Runs Itself, Here's What I'd Do",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "delegation",
+  "scaling-growth",
+  "hiring"
+ ],
+ "one_line": "A business that needs you is not worth much, so inventory what you do, hand it off in stages to A-players, remove yourself from marketing and stress-test with a 90-day absence.",
+ "use_when": "Someone is stuck as the bottleneck in their own company, wants to delegate, hire managers, stop being the face of marketing or build a business that can be sold.",
+ "ideas": [
+  {
+   "name": "A business that requires you isn't a business",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "A company that only works when the owner works is a job; it becomes valuable once it can run and create value without the owner.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Conceptually, this is the big idea. A business that requires you isn't a business. And I'm going to say that in a technical sense, anything that generates a profit with an LLC is a business."
+    },
+    {
+     "ts": "00:00",
+     "text": "And once something goes from valuable to you to valuable to anyone, it means it's something that other people would want to buy."
+    }
+   ]
+  },
+  {
+   "name": "Frustrated Fred vs wealthy William (owner-independent business is worth far more)",
+   "kind": "number",
+   "topic": "money",
+   "gist": "Two equal $2M-profit businesses differ hugely in wealth if one runs without the owner and sells at a multiple, since salary is taxed heavily while enterprise value is not.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "It's very, very inefficient to become wealthy off of regular income because it's taxed to oblivion. You don't get 10 years of work. You get one year divided by two after taxes."
+    },
+    {
+     "ts": "04:00",
+     "text": "So the difference is like a 20x difference between a valuable company that can sell for 10x versus one that can't."
+    }
+   ]
+  },
+  {
+   "name": "Self-inventory and time study",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "List everything you do, using a 15-minute time study if needed, and break each item into something someone else can do.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So the first step of actually taking it from frustrated Fred to wealthy William is you do a self-inventory."
+    },
+    {
+     "ts": "04:00",
+     "text": "You just take an Excel sheet, and you write times on one side every 15 minutes and you simply put in a timer, you turn your timer, and every 15 minutes you just note what you did."
+    }
+   ]
+  },
+  {
+   "name": "Red, yellow, green slotting of tasks",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "Turn each task into a person, process or project; green means hand to someone now, yellow means install a process you know how to build, red means a skill or hire you lack, and you solve green first.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "So it's either a project, a process, or a person that's gonna install in each of these little slots next to it."
+    },
+    {
+     "ts": "06:00",
+     "text": "My yellow is there's a one-time project or process that I have to install here, but I can do it and I know how to do it. The red is where it's something that I either don't know how to do or there's a person that I know I need to have but I don't have."
+    }
+   ]
+  },
+  {
+   "name": "If-this-then-that decision trees and spending limits",
+   "kind": "tactic",
+   "topic": "delegation",
+   "gist": "Document decisions as if-then rules for common scenarios and give each role a dollar limit under which they can act without approval.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "we want to start saying, if this, then that. These are rules of behavior, right? They're decision trees for common scenarios."
+    },
+    {
+     "ts": "08:00",
+     "text": "Well, we decide that under $500 or under $1,000, under $10,000, it depends on the size of your company, under $100,000 sometimes. This person can act independently without your supervision."
+    }
+   ]
+  },
+  {
+   "name": "How does your role make the company money?",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Ask every employee how their role makes the company money, then reverse the possible mistakes into KPIs and a scorecard so they see their impact.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "You can say, how do you and your role make the company money? It sounds like a very simple question."
+    },
+    {
+     "ts": "10:00",
+     "text": "And I think that when people have the understanding of how what they do relates to how the company makes money, it gives more meaning to like what impact."
+    }
+   ]
+  },
+  {
+   "name": "Delegation",
+   "kind": "principle",
+   "topic": "delegation",
+   "gist": "Graduate a replacement when someone at 80% of your skill gets 100% of the result, and believe that someone with all their time can beat you with part of yours.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "The next thing is we have to have some sort of test to graduate the person, which is can someone, 80% as you, get 100% of the result?"
+    },
+    {
+     "ts": "12:00",
+     "text": "Number one is if I can do it right with part of my time, someone else can do it better with all of their time."
+    }
+   ]
+  },
+  {
+   "name": "You can't outwork everyone in your business",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Trade doing for managing: leverage through people multiplies output tenfold at each layer because you cannot outwork the whole organization.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Okay, here was the second belief I just remembered, which is you can outwork anyone in your business. You will not be able to outwork everyone."
+    },
+    {
+     "ts": "12:00",
+     "text": "I can do a mountain of work, but I can't do Mount Everest. That requires more hands and more shovels."
+    },
+    {
+     "ts": "12:00",
+     "text": "So here's the simple math behind this. Like there's actual math here, which is let's say you swap 200 hours a month, so you know, roughly 50 hours a week of work for doing 20 hours of managing."
+    }
+   ]
+  },
+  {
+   "name": "Leave test (does it burn down without me?)",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "The baseline test is whether the business survives you leaving for a month or three, and the better test is whether it grows while you are gone.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And that's kind of my my litmus test. Is the the baseline is does it burn down without me?"
+    },
+    {
+     "ts": "14:00",
+     "text": "But where it gets really nasty and really exciting is where you can leave for a month and when you come back, it's in a better position than it was when you left."
+    },
+    {
+     "ts": "16:00",
+     "text": "And so your job becomes attracting talent and aligning incentives. And so the ultimate test for you is can you take three months off? and have the business grow anyways"
+    }
+   ]
+  },
+  {
+   "name": "Training employees (document, demonstrate, duplicate)",
+   "kind": "framework",
+   "topic": "delegation",
+   "gist": "Hand off in three stages: they shadow you, you supervise them doing it, then you support their independence until they own it, accepting 60-80% quality at first.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So you'll shadow train. So this is where they watch you do it. The next is you supervise. them doing it. So they do it in front of you."
+    },
+    {
+     "ts": "14:00",
+     "text": "And then after that, you kind of just support their independence and you're available, but not involved."
+    }
+   ]
+  },
+  {
+   "name": "Hire for rate of learning, not starting level",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "Judge employees by how fast they improve; intelligence is rate of learning, so a faster learner often beats a more experienced one.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "And I'll give you a little pro tip. I used to measure employees by how well they started. I measure employees today on how fast they improve."
+    },
+    {
+     "ts": "14:00",
+     "text": "So intelligence, I measure as rate of learning."
+    }
+   ]
+  },
+  {
+   "name": "Don't expand before the first location runs without you",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If a business shrinks when the owner steps away, a second location doubles liability and spreads talent thin; overexpansion is a top cause of failure.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Now all of a sudden you've got double the liability, double the debt, double the overhead, half the talent because it's spread, and now you have more risk and less profit."
+    },
+    {
+     "ts": "16:00",
+     "text": "That's why overexpansion is one of the number one reasons people go out of business."
+    }
+   ]
+  },
+  {
+   "name": "Hiring A-players",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Good candidates describe their role in detail through metrics; the quality and quantity of metrics they track shows their skill.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Is we want to look for people who describe their role in metrics in as much detail as humanly possible, right? So I can measure someone's skill in any endeavor based on the quality and the quantity of metrics they track."
+    }
+   ]
+  },
+  {
+   "name": "Interview more people than you think you should",
+   "kind": "tactic",
+   "topic": "hiring",
+   "gist": "Interview many candidates, including in groups for frontline roles, to build the pattern recognition that tunes your hiring judgment.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "Also, I highly encourage group interviews pretty high up."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so what happens is it starts to tune your picker because fundamentally. The reason I think we've been able to grow businesses faster and faster and faster with each each next company that we start is because pattern recognition becomes one of your biggest assets."
+    }
+   ]
+  },
+  {
+   "name": "Leaders should teach you",
+   "kind": "principle",
+   "topic": "hiring",
+   "gist": "At leadership level and above, a candidate who can't teach you something is a waste of time, and learning from people out of your league is the cheapest education.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "When you're doing all those interviews, if you aren't learning from the person, especially if it's in a leadership role or above, waste of time."
+    },
+    {
+     "ts": "22:00",
+     "text": "But at a leadership role and above, that person should be teaching you."
+    },
+    {
+     "ts": "26:00",
+     "text": "We have to be willing to get taught by these people, which is, by the way, the cheapest learning you can do is get people who are way out of your league to teach you about the role and you learn a ton in the process of also finding great talent."
+    }
+   ]
+  },
+  {
+   "name": "Remove yourself from marketing",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "If customer acquisition depends on the founder's face, the founder is a key-man risk, so the business must become able to get customers without them.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "If the business relies on you to get customers, which is very common in founder-led companies, like you're the breadwinner, you're the promoter, you're the one who brings the business in, this is one of the biggest risk factors in business because this is why you can't leave."
+    },
+    {
+     "ts": "22:00",
+     "text": "But the idea is that you actually, in order to make an important business, you need to become less important."
+    }
+   ]
+  },
+  {
+   "name": "Systems that capture customer proof without the founder",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Install processes that produce ads from customers: weekly screenshots of praise, testimonial incentives such as trials, and paying support reps per mini-testimonial.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "In those communities, you should have a standard process weekly where you screenshot people saying nice things about you. Then all of a sudden all those screenshots become ads that get pushed to you every single week."
+    },
+    {
+     "ts": "24:00",
+     "text": "So you give someone a trial of a higher level of service if they provide a testimonial. It allows you to ascend customers who love your stuff and get more marketing."
+    },
+    {
+     "ts": "24:00",
+     "text": "Another process you can put in place is that your customer support, if you have a customer support line, is that you can pay a customer support person five bucks for every person that they get like a mini testimonial in chat format from."
+    }
+   ]
+  },
+  {
+   "name": "Lifecycle ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Record sales, onboarding and delivery calls, then compress a happy customer's whole journey, including early doubt, into a timeline ad.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "The next one is something I call lifecycle ads, which basically you probably already have functions in the business that already occur, which is you probably record your sales calls, hopefully, you record your onboarding calls for, you know, a new customer, you record delivery checkpoints, and maybe if they have a good experience, you would record some sort of testimonial from them."
+    },
+    {
+     "ts": "24:00",
+     "text": "And then what happens, you can compress that into a timeline that also becomes another advertisement."
+    }
+   ]
+  },
+  {
+   "name": "Turn existing reviews into ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "Most businesses sit on hundreds of reviews that never become marketing; even one-star reviews can be used to repel the wrong customers.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "What's crazy is that those reviews rarely get made into marketing."
+    },
+    {
+     "ts": "26:00",
+     "text": "You can take the hilarious one stars and take a page out of Liquid Death's marketing book and just say like, hey, if you were one of these people, you won't like our stuff."
+    }
+   ]
+  },
+  {
+   "name": "90-day absence stress test",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Take 90 days off, fix whatever breaks, and repeat until nothing breaks; then the business runs without you.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "And then finally, actually take your 90 days off and something will break. But you continue this process until eventually nothing breaks. And then once nothing breaks, you actually have a business that can run without you."
+    }
+   ]
+  }
+ ]
+}

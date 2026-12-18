@@ -1,0 +1,459 @@
+{
+ "file": "the-mathematics-of-business-explained_A_tx40lNpf8.md",
+ "video_id": "A_tx40lNpf8",
+ "title": "The Mathematics of Business, Explained",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "strategy-planning",
+  "pricing",
+  "retention-monetization"
+ ],
+ "one_line": "Twelve rules of thumb (close rate vs price, LTV to CAC, rule of 100, 60-second lead response, 30-day payback, 80% gross margin, retention, prepay) tell you whether a number in your business is a problem to fix or just something to watch.",
+ "use_when": "Send someone here when they want benchmarks to check their business (pricing vs close rate, LTV to CAC, gross margin, payback, retention) or ask how to pull cash forward.",
+ "ideas": [
+  {
+   "name": "Pricing (charge more)",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Your close rate tells you how underpriced you are: above 80% means 3-4x underpriced, 30-40% is about right, and below 30% means fix the avatar or sales motion before touching price.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "If you're closing at 80% or more in whatever you sell, so four out of five people you talk to buy your thing, you're typically underpriced by 3 to 4x."
+    },
+    {
+     "ts": "02:00",
+     "text": "Now, if you're below 30%, so that means that less than one out of three people who you talk to buy, then you either have an avatar issue, you're selling to the wrong person, you have a sales motion issue."
+    },
+    {
+     "ts": "56:00",
+     "text": "Typically if it's higher than that, I will raise price. If it's below that, then then I will fix the process before I would even consider lowering the price."
+    }
+   ]
+  },
+  {
+   "name": "Service businesses only go up in price",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "In a service business, rising demand forces you to raise prices, and the faster you climb that loop the better your margins, reputation and talent become.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And the faster you spin that loop to going up in price, the more you will progress in business because your gross margins will go up, your reputation will go up, you'll be able to hire better talent because you can pay them now, and it becomes a virtuous cycle versus the vicious cycle of trying to serve more people and paying less, having lower gross margins, hiring worse people, having worse customers at lower prices and around and around you go into the toilet."
+    }
+   ]
+  },
+  {
+   "name": "Rules of thumb are ratios between paired numbers",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Good benchmarks pair two opposing numbers (speed and quality, CAC and LTV) and are guideposts, not laws.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "it's always gonna be relationships between two things that are paired which create rules of thumb and again these are not written in stone these are rules of thumb"
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "framework",
+   "topic": "scaling-growth",
+   "gist": "The target LTV to CAC ratio rises with every step (attraction, conversion, delivery) that needs a human: 3:1 fully automated, 6:1 with one human step, 9:1 with two, 12:1 with three, to absorb the lumpiness of new hires.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "I want to say it is true under specific conditions which only apply to like 5% of businesses."
+    },
+    {
+     "ts": "08:00",
+     "text": "As soon as you add a human in the loop, as soon as you add a human to the system, you're going to have lumpiness or inconsistency."
+    },
+    {
+     "ts": "10:00",
+     "text": "and then finally along the same line of thinking if I have three people all the way through I've got humans who are doing the attraction humans who are doing the conversion and humans who are doing the delivery then I want to be at 12 to one"
+    },
+    {
+     "ts": "12:00",
+     "text": "And so you see 12 to one people are like, that's crazy. I'm like, this is the minimum."
+    }
+   ]
+  },
+  {
+   "name": "Drive CAC to zero or LTV to infinity",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "The biggest companies get extraordinary LTV to CAC by pushing one side toward zero (brand, virality) or toward huge enterprise lifetime value.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "Now what is there's only two ways to improve that ratio, right? Way one is you drive CAC down to zero because there's only two long-term winning strategies in business."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so to make this extraordinary LTV to CAC ratios, one of these has to approach zero or infinity."
+    }
+   ]
+  },
+  {
+   "name": "Gym Launch 100 to 1 arbitrage window",
+   "kind": "story",
+   "topic": "scaling-growth",
+   "gist": "In the first year of Gym Launch he spent 100 grand and made 10 million, and most of his money came from short windows where acquisition cost and customer value were hugely out of line.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "The first year of gym launch, my LTV CAC was 100 to 1. I spent 100 grand and made 10 million."
+    },
+    {
+     "ts": "12:00",
+     "text": "Most of the money that I've made in my life has happened during these distinct windows of opportunity where there was huge arbitrage between what it cost me to get a customer and what a customer is worth to me."
+    }
+   ]
+  },
+  {
+   "name": "Rule of 100",
+   "kind": "framework",
+   "topic": "lead-generation",
+   "gist": "Take 100 outreach or content actions a day for 100 days on a channel (and repeat on each new channel); it works at every business size.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "I have never seen a business not grow when they implement the rule of 100 when they're starting out."
+    },
+    {
+     "ts": "16:00",
+     "text": "And what happens when you take 10,000 actions in one specific direction? you tend to get results."
+    }
+   ]
+  },
+  {
+   "name": "Feast or famine is a volume problem",
+   "kind": "principle",
+   "topic": "lead-generation",
+   "gist": "Lumpy sales are a symptom of too little advertising volume, and companies that sell 30 times more usually do 30 times more advertising.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "But that volatility or the perception of volatility is a symptom of insufficient volume. You're not doing enough to get enough out."
+    },
+    {
+     "ts": "20:00",
+     "text": "Companies that are doing 30 times more sales than you are typically doing 30 times more advertising than you are."
+    }
+   ]
+  },
+  {
+   "name": "Diminishing returns are still returns",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Don't stop scaling an action because the return per action falls; as long as you still get more total, keep going, and optimizing alone never gets you the most.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "And I think this is the piece that people really mess up is they see diminishing returns and then think, oh, I should stop because my return per action has gone down, rather than thinking, I'm still getting more and it's still worth it."
+    },
+    {
+     "ts": "20:00",
+     "text": "You can be like, I want to optimize. It's like, fine, you can get the most for the least, but you're not going to get the most, period."
+    }
+   ]
+  },
+  {
+   "name": "Speed to lead (call within 60 seconds)",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Call new leads within 60 seconds; slow response multiplies acquisition cost and lowers close rate and margin.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "So, rule of thumb here, for the love of God, please call your leads within 60 seconds."
+    },
+    {
+     "ts": "22:00",
+     "text": "Do you hate having more revenue and more profit in the business? Would you prefer to pay four times more per customer than you currently are?"
+    },
+    {
+     "ts": "24:00",
+     "text": "Look at how much it costs you to get a customer. If you divided that by four, would that improve your LTV to CAC ratio?"
+    }
+   ]
+  },
+  {
+   "name": "70% calendar utilization for salespeople",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "Keep sales calendars about 70% full (never above 85 or below 60) so prospects can book soon and conveniently and reps have room to work their pipeline.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "So I've found 70% is kind of the sweet spot. I don't let it get above 85 and I try not to let it drop below 60."
+    },
+    {
+     "ts": "28:00",
+     "text": "And I will say as a as a personal note, I have yet to make less money by hiring more salespeople."
+    }
+   ]
+  },
+  {
+   "name": "Payback period (recover CAC in 30 days)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Aim to earn back customer acquisition cost within 30 days so that credit-card float funds unlimited growth without outside capital.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "Because just about every business owner, at least in America and at least the developed world, can typically gain access to a credit card which gives you 30 days of interest-free money."
+    },
+    {
+     "ts": "28:00",
+     "text": "Now the reason that's important is that if you have interest-free money, then it means that you can grow that money out of pocket. And that allows you to have limitless growth."
+    },
+    {
+     "ts": "42:00",
+     "text": "We want the gross profit or the cash we collect in that first 30 days to be greater than this plus this."
+    }
+   ]
+  },
+  {
+   "name": "Pull cash forward",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Use setup fees, onboarding fees, bundles, multi-month packages and prepaid last months to collect cash on day one.",
+   "quotes": [
+    {
+     "ts": "32:00",
+     "text": "Can I sell a bundle of an extended period of time to cash flow at day one? Can I do it buy one, get two? Can I get them to pay for the last month up front?"
+    },
+    {
+     "ts": "32:00",
+     "text": "All of these are different tactical versions of solving for the same problem, which is I want to pull cash forward so I can recover CAC within that first month."
+    }
+   ]
+  },
+  {
+   "name": "Prepay discounts and bonuses",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Offer at least 10% off for paying in full and add faster, safer or easier bonuses; expect 15-20% to take a free-months deal and 30-40% with bonuses.",
+   "quotes": [
+    {
+     "ts": "48:00",
+     "text": "Everybody here should at least give a 10% discount for getting paid in full today."
+    },
+    {
+     "ts": "48:00",
+     "text": "How can I deliver something to them faster? How can I make it less risky? And then how can I make it easier?"
+    },
+    {
+     "ts": "50:00",
+     "text": "Now when you have a a moderate discount plus one of one or more of those kind of like ancillary benefits that I just rattled off you should expect 30 to 40 percent of people to prepay."
+    }
+   ]
+  },
+  {
+   "name": "Split payments and layaway",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "If a customer can't prepay, split it half now and half in a month, or sell on layaway where they get the product once they finish paying, which pulls cash forward and removes delivery risk.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "Half now, half in a month, I might sell three months or six months of stuff. There's no need for me to wait three to six months to get paid."
+    },
+    {
+     "ts": "52:00",
+     "text": "And so the way it works is simple. You start paying now and when you finish paying, you get the thing."
+    },
+    {
+     "ts": "54:00",
+     "text": "And so what's cool about layaway is that when people understand that like the faster they pay, the faster they get. They are now incentivized to pay it off as fast as possible rather than you trying to pull it forward, which is why I'm such a big fan of layaway as a payment option."
+    }
+   ]
+  },
+  {
+   "name": "Third-party financing",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Financing partners can lift sales about 35% and bring cash forward, but they cannot rescue a bad product.",
+   "quotes": [
+    {
+     "ts": "50:00",
+     "text": "People who would not have been able to buy are now willing to because they have more convenient ways of paying."
+    },
+    {
+     "ts": "50:00",
+     "text": "Now I will I will put this little caveat in place, which is that financing will not save your business."
+    }
+   ]
+  },
+  {
+   "name": "Gross margin of at least 80%",
+   "kind": "framework",
+   "topic": "pricing",
+   "gist": "Net margin can never exceed gross margin, so he refuses businesses under 80% gross margin, including service businesses.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "But your gross margins are very important because it is what dictates everything else in the business."
+    },
+    {
+     "ts": "36:00",
+     "text": "My rule of thumb for services is at least 80."
+    },
+    {
+     "ts": "38:00",
+     "text": "And so this is why I'm so adamant that 80% is my minimum. I target like that's my baseline."
+    }
+   ]
+  },
+  {
+   "name": "Gross margin math: 70% versus 90%",
+   "kind": "number",
+   "topic": "pricing",
+   "gist": "On a $100 cost, 70% margin needs a $333 price while 80% needs $500 and 90% needs $1,000, so small-looking margin gaps are huge.",
+   "quotes": [
+    {
+     "ts": "36:00",
+     "text": "So at 80%, at 80%, this $100, I have to have $500 has to be my price."
+    },
+    {
+     "ts": "38:00",
+     "text": "Look at how like when people are like, oh, well, my my margins are at 60%, so I'm close to 80. It's like, bro, we're not even close, like you're in a different stratosphere."
+    }
+   ]
+  },
+  {
+   "name": "Charge on the value of the outcome, not your own wallet",
+   "kind": "principle",
+   "topic": "pricing",
+   "gist": "Small owners undercharge because they price from their own finances or because the work feels easy to them; price off what the customer's life looks like with the problem solved.",
+   "quotes": [
+    {
+     "ts": "34:00",
+     "text": "and traditionally small business owners will undercharge because they sell out of their own wallet, right?"
+    },
+    {
+     "ts": "34:00",
+     "text": "But to a customer, we have to sell off the value of what their life would be like if they didn't have this problem solved. That is what we have to charge off of."
+    }
+   ]
+  },
+  {
+   "name": "Decommoditize the offer",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "High margins are impossible when customers see your service as interchangeable; reconfigure the offer so it isn't comparable.",
+   "quotes": [
+    {
+     "ts": "40:00",
+     "text": "If a customer can look at your thing and somebody down the street's thing and say, these are about the same, I'll buy the cheaper one, you sell a commoditized service, just like you can sell a commoditized product."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Most businesses can't get big because they keep refilling a leaky bucket; aim for 80%+ annual retention in B2B, measured on the original cohort.",
+   "quotes": [
+    {
+     "ts": "42:00",
+     "text": "The reason that most businesses cannot get big is because they are always filling a leaky bucket."
+    },
+    {
+     "ts": "44:00",
+     "text": "He said, you don't want to be in the sales business, you want to be in the reselling business."
+    },
+    {
+     "ts": "44:00",
+     "text": "good benchmarks for anything B2B is you probably want to be above 80% in terms of retention annually."
+    }
+   ]
+  },
+  {
+   "name": "Retention turns into a CAC arbitrage",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Divide annual revenue per customer by churn to get LTV; since CAC is similar across competitors, the company that keeps customers longer can outspend everyone on acquisition.",
+   "quotes": [
+    {
+     "ts": "44:00",
+     "text": "Now, you can take whatever your annual retention is and then you can basically reverse engineer into what your lifetime value of a customer is."
+    },
+    {
+     "ts": "46:00",
+     "text": "The cost of getting customers between different businesses is typically very commoditized. So CAC in an industry is a commodity."
+    }
+   ]
+  },
+  {
+   "name": "Nail it, then scale it",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Don't scale until the unit economics work; ego tied to the number pushes owners to expand before the model is proven.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "The reason this is so difficult for people to wrap their heads around is that most people want to scale when their business model has not been nailed yet. And so that's why we say nail it, then scale it."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so people get ahead of their skis, they overexpand, they they bring on, you know, they try to open more locations or bring on more reps too fast because their ego is tied to the number, rather than looking at the fundamental economics of their business and saying, is this ready to scale?"
+    }
+   ]
+  },
+  {
+   "name": "Conversion benchmarks by channel",
+   "kind": "number",
+   "topic": "sales",
+   "gist": "Reference conversion rates: about 10% of Meta leads for in-person services, 2-5% of webinar opt-ins, 1-2% for web pages, 35% for a good salesperson.",
+   "quotes": [
+    {
+     "ts": "56:00",
+     "text": "If you're closing off of meta leads for in-person, it's like you should close 10% of the leads that it that you have. So you get 100 leads for an in-person service business, you should close about 10%."
+    },
+    {
+     "ts": "56:00",
+     "text": "Web pages, most times it's going to be between one and two percent in terms of conversion rate on those pages."
+    }
+   ]
+  },
+  {
+   "name": "Ignore industry averages",
+   "kind": "principle",
+   "topic": "motivation-mindset",
+   "gist": "Industry averages describe mediocre businesses; only physics limits what you can achieve, so don't use an average as your bar.",
+   "quotes": [
+    {
+     "ts": "58:00",
+     "text": "if the average American is in debt, divorced twice, overweight, and just mid as fuck, right? Why would I want to have that be my bar to compare myself against?"
+    },
+    {
+     "ts": "60:00",
+     "text": "Because fundamentally, when you quote an average to say this is good enough, you have accepted that you are no longer going to try to get better."
+    },
+    {
+     "ts": "60:00",
+     "text": "Like, there is only like one rule that matters, which is physics. If it's as long as the rules of physics allow it to exist, there's no reason these that that we cannot get this outcome that we desire."
+    }
+   ]
+  },
+  {
+   "name": "A business is a value-adding black box",
+   "kind": "principle",
+   "topic": "entrepreneurship",
+   "gist": "A business transforms inputs into something worth more, so know-how can justify extreme margins, as with a machine costing $17k that sells for $400k.",
+   "quotes": [
+    {
+     "ts": "60:00",
+     "text": "And so if you think about what a business is, a business is functionally a black box. That transforms raw materials into an output where the value is higher than the inputs."
+    },
+    {
+     "ts": "60:00",
+     "text": "He builds machines that he sells to big industries that automate a huge function of different workflows, and he will charge $400,000 and a machine will cost him $17,000 because he has know-how."
+    }
+   ]
+  }
+ ]
+}

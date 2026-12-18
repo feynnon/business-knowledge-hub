@@ -1,0 +1,319 @@
+{
+ "file": "i-tried-this-simple-business-strategy-for-60-days-this-is-what-happene_yPDQCfrwh8E.md",
+ "video_id": "yPDQCfrwh8E",
+ "title": "I Tried This Simple Business Strategy for 60 Days. This is what happened",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "scaling-growth",
+  "team-performance"
+ ],
+ "one_line": "In 60 days he added about $6 million of enterprise value to a portfolio company by tracking time to first value, choreographing onboarding, commissioning customer success and adding a paid back end.",
+ "use_when": "Send someone here when their customers churn, they have no back-end offer or customer-success metrics, or they want a worked example of fixing retention and ascension with data.",
+ "ideas": [
+  {
+   "name": "Problem-solution cycle",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Every solved problem creates the next one (doubling sales strains fulfillment), so plan for the next bottleneck.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So the problem is when you solve a problem with a solution, you then create another problem. So if I 10x your sales, what's the next problem gonna be?"
+    }
+   ]
+  },
+  {
+   "name": "Time to first value",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Find the key moment that turns a customer into a long-term one and pull it as early as possible by breaking the outcome into small chunks with leading indicators of progress.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "Breaking Bad, for example, is one of the best shows of all time. They found that if someone made it to the third episode, they had like an 87% likelihood of finishing the entire five seasons if they got to that point."
+    },
+    {
+     "ts": "02:00",
+     "text": "But what you want to do is break it into many small chunks and show leading indicators of success."
+    },
+    {
+     "ts": "02:00",
+     "text": "And the more times that you can break down an outcome into tinier chunks, the more reinforced the customer will be for staying with you."
+    }
+   ]
+  },
+  {
+   "name": "Communicate work in small daily proofs",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Without changing the work, tell the client what you did every day so they get 14 positive touches in two weeks instead of one.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "I onboard them and then every day I send them what I did to work on their behalf at the end of that two weeks they would have had 14 different positive interactions with me versus one."
+    },
+    {
+     "ts": "02:00",
+     "text": "You can take what you're currently doing, not change much about it, and simply communicate it differently so that they can perceive a faster time to first value."
+    }
+   ]
+  },
+  {
+   "name": "Spend resources on the activation point",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "When one milestone (a high-ticket sale in seven days) triples LTV, put heavy resources into making every customer hit it, even working through it with them on a call.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "For example, in the gym launch world, in the beginning it was if we can get someone to do a high-ticket sale in the first seven days, it would triple the LTV for us."
+    },
+    {
+     "ts": "06:00",
+     "text": "So if I know that I need to get somebody to get their first sale in seven days, that's high ticket in order to triple their lifetime value. Think about the resources that I can put there."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Keeping a customer with about $60 of staff time beats paying $1,000 to acquire one, so put effort into retention first.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "The reason this is so important is that it is one of the largest profit drivers in a business."
+    },
+    {
+     "ts": "04:00",
+     "text": "But look at my return. The $60 to get the X versus the $1,000 to get the X is like 17 times more profitable."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so I should be allocating as much effort into that bucket until I can't do any more in this bucket and then go to my less efficient ways of allocating capital."
+    }
+   ]
+  },
+  {
+   "name": "Proactive, milestone-based check-ins",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Customer success should know which problem a client has at each week of the program and open with that, instead of agendaless 'how are things' calls.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Meaning they would just be like, hey, what's going on? Let me go take some of your time with no agenda. Rather than being one proactive and two, knowing what problem the person should already be experiencing at this point in their 16-week implementation."
+    },
+    {
+     "ts": "06:00",
+     "text": "So if you know that everyone in week one or two is gonna be suffering from one of these two problems, then you'd start the call with saying, hey, most people at this point are at point A or point B. Where are you right now?"
+    }
+   ]
+  },
+  {
+   "name": "Back end: sell the next problem",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "After truly solving the first problem, introduce the next one you know better than the customer does (loose skin, six-pack) and sell the follow-on solution.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Because if you properly solve the first problem that they're presenting with with your solution, then you should also introduce the next problem. And here's the key point. You should know what that problem is better than your customer does."
+    },
+    {
+     "ts": "10:00",
+     "text": "Most businesses don't solve the first problem and then don't give themselves the opportunity to solve the next one. And as a result, don't make nearly as much money as they could."
+    }
+   ]
+  },
+  {
+   "name": "Continuity offer: no free forever, pay to stay",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Giving free lifetime access after the program creates endless liability and slows client action; adding a paywall at the end drives faster results and ascension.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "But it actually creates lots of problems because what you do is you create an endless liability for a one-time income, right?"
+    },
+    {
+     "ts": "08:00",
+     "text": "If I know that I can do it whenever, it means I do it never."
+    },
+    {
+     "ts": "18:00",
+     "text": "So rather than saying it's 16 weeks and then after that, you just get this community, we said, you have to pay to stay."
+    }
+   ]
+  },
+  {
+   "name": "Track the metric to improve it",
+   "kind": "principle",
+   "topic": "team-performance",
+   "gist": "What you don't measure won't improve, and once metrics exist you can tie incentives to them.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "You know what I can absolutely promise you is that if you don't measure a metric, you're not going to improve it."
+    },
+    {
+     "ts": "10:00",
+     "text": "And so one of the beautiful things about once you start tracking the metrics is that then you can tie incentives to achieving those metrics."
+    },
+    {
+     "ts": "10:00",
+     "text": "You can predict how good someone is at whatever a skill is based on the quality and the quantity of the data they track."
+    }
+   ]
+  },
+  {
+   "name": "Constraint (find the bottleneck)",
+   "kind": "principle",
+   "topic": "strategy-planning",
+   "gist": "Fixing retention and a back end is not the right move for every business; early-stage companies often lack these pieces and it may not be their constraint.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "I don't want this video to be taken as like I need to stop what I'm doing and start doing this. This might not be the constraint of your business."
+    }
+   ]
+  },
+  {
+   "name": "Choreographed onboarding in the first 24 hours",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "People form a lasting impression within 24 hours of purchase, so open and fulfill several small promises in that window and always book the next meeting.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "So here's a fun stat for you. People will make a lasting impression about your business within the first 24 hours after the transaction."
+    },
+    {
+     "ts": "12:00",
+     "text": "I wanna get like four, five, six promises opened and fulfilled within the first 24 hours because they're like, man, these guys are on it."
+    },
+    {
+     "ts": "12:00",
+     "text": "Take that one thing that has six checkpoints and make it six individual promises and fulfill all of them."
+    },
+    {
+     "ts": "12:00",
+     "text": "Book a meeting from a meeting. There should never be a client who's in no man's land."
+    }
+   ]
+  },
+  {
+   "name": "Sales-to-CS handoff: pass the goal, reset expectations, resell the why",
+   "kind": "tactic",
+   "topic": "sales",
+   "gist": "Capture the client's goal on the sales call, hand it to customer success, restate what sales promised, and resell them on their why with stories of similar customers.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "So on the sales call, we would ask client what their goal is. We could understand why they really wanted to buy this thing. Then what we did was we passed it on to the customer service team"
+    },
+    {
+     "ts": "14:00",
+     "text": "If you're disconnected to disjointed between sales and CS, it creates a lot of dissonance and people are like, wait, this isn't what I signed up for."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so we want to resell them on their why and why it's going to be worth it. Tell them some stories of people just like them who were in the same position who saw the outcome they ultimately want."
+    }
+   ]
+  },
+  {
+   "name": "Leading indicators of churn",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Churn is a lagging result; find and drive the leading indicators (not showing up, not logging in) that predict who leaves or stays.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Our lagging indicators are like churn, is that you don't fix churn. Churn is a result. So you have to do things before the bad result happens to fix it."
+    },
+    {
+     "ts": "16:00",
+     "text": "One of the biggest unlocks in a business, especially in a recurring revenue business, is figuring out what are the leading indicators that get someone to leave or stay and then driving towards those leading indicators to make sure that they don't leave."
+    }
+   ]
+  },
+  {
+   "name": "Commission customer success on metrics",
+   "kind": "tactic",
+   "topic": "team-performance",
+   "gist": "Pay customer success a commission weighted by how far client metrics reach their target range, since much of the profit comes from retention and activation.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "A lot of people think that the only people who should get commissions are salespeople. And I think that's silly. Because believe it or not, a lot more of your profit is driven from customer success."
+    },
+    {
+     "ts": "18:00",
+     "text": "So if you're at 100%, you're gonna get 2x. If you're at 50%, you're gonna get x. If you're at 0%, you're gonna get 0x."
+    }
+   ]
+  },
+  {
+   "name": "Ascension rate result: 10% to 27%",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "After success metrics improved and the paywall went in, 10% of customers ascended to the paid option, rising to 27% in 60 days.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And so right as soon as we rolled it out, we got 10% of customers to ascend into the paying option. which is great. And then as we tracked it over the next 60 days, we got it up to 27% of people ascending into the paid option."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If your cost to acquire stays the same but you double LTV, you can sometimes market ten times more, not just twice as much.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "because if your cost to acquire stays the same but you double your LTV you can sometimes market 10 times more not just twice as much"
+    }
+   ]
+  },
+  {
+   "name": "Enterprise value from a recurring back end",
+   "kind": "number",
+   "topic": "scaling-growth",
+   "gist": "A recurring back end both lowers revenue risk and adds profit that is multiplied; $140,000 of back end in 60 days at a roughly 6x multiple meant about $6 million of enterprise value.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "One was when you add a recurring element into a business it decreases the risk that revenue will disappear right so if there's recurring revenue it will become more valuable"
+    },
+    {
+     "ts": "22:00",
+     "text": "we went from zero dollars to $140,000 in backend that we were able to create."
+    },
+    {
+     "ts": "22:00",
+     "text": "And if you multiply that by six, which would probably be a standard enterprise value multiple for a company of this size, then we added about $6 million in enterprise value to the business."
+    }
+   ]
+  },
+  {
+   "name": "Customer satisfaction surveys and their bias",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Segment surveys by rep to keep staff honest, but remember only very happy or very unhappy customers respond and timing skews the score.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "the only people who choose to respond to a customer satisfaction survey are typically either very happy or very sad but you usually lose the middle."
+    },
+    {
+     "ts": "22:00",
+     "text": "It just keeps people more honest."
+    }
+   ]
+  }
+ ]
+}

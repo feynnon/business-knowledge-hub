@@ -1,0 +1,110 @@
+{
+ "file": "my-final-update_tGhe3sBuk34.md",
+ "video_id": "tGhe3sBuk34",
+ "title": "My final update",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "A behind-the-scenes look at the final month before the Money Models launch, with a short definition of a money model and the idea of making more from each customer.",
+ "use_when": "Send someone here when they want a quick definition of a money model or a glimpse of how a large launch is run (ads, warehouses, fulfillment).",
+ "ideas": [
+  {
+   "name": "Money model",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "A money model is how you monetize and collect money, and offering the right thing at the right time in the right way to the right customer.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "It's your monetization structure, how you collect money, how you charge for what you do. So I started writing money models in 2021."
+    },
+    {
+     "ts": "04:00",
+     "text": "And so money models is offering the right thing at the right time in the right way to the right customer."
+    },
+    {
+     "ts": "08:00",
+     "text": "Businesses rarely die of starvation. They often die of indigestion. Fundamentally, you need another way to attract customers. Your business isn't growing because you don't have a good enough money model."
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "If customers cost too much to acquire, do what you control and make more from each customer.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "If you're struggling to get as many customers as you want, or it's costing you too much to get customers, rather than thinking, oh, I'm spending too much to get customers, do what you can control. Make more from each one."
+    }
+   ]
+  },
+  {
+   "name": "Pull cash forward to spend more on ads",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Accelerating cash conversion lets you spend as much as possible on ads while staying at break-even or better.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "This one I'm demonstrating the concept of the book, which is a money model. So basically how do you pull cash forward? accelerate cash conversion within a business so that you can scale and so I want to demonstrate that with the launch."
+    },
+    {
+     "ts": "08:00",
+     "text": "So basically the goal is to spend as much money as humanly possible while maintaining break-even or better and the end result should be more good people knowing about it."
+    }
+   ]
+  },
+  {
+   "name": "Document your knowledge into an artifact",
+   "kind": "story",
+   "topic": "learning-mastery",
+   "gist": "A mentor told him to document his crystallized knowledge, which became 400+ pages and then all three $100 million books.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "I had a mentor who told me that I should document like the artifact or the crystallized knowledge of that. I took that advice and I ended up writing just this massive tone that was 400 something pages."
+    }
+   ]
+  },
+  {
+   "name": "Remix proven hooks into new ads",
+   "kind": "tactic",
+   "topic": "marketing-content",
+   "gist": "For new ads, reuse the hooks that worked in existing winners and in organic posts.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So I just grabbed basically every hook that's been working for the existing winners, plus A bunch of the organic ones that did well."
+    }
+   ]
+  },
+  {
+   "name": "Plan fulfillment capacity before the launch",
+   "kind": "tactic",
+   "topic": "scaling-growth",
+   "gist": "Check inventory, warehouse staffing and shipping time in person before a launch so that volume does not break delivery.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "We're striving very, very aggressively to get all of the shipments out within 72 hours, which is just a Herculean feat because I think we're gonna pass all of the launch sales that we did last time before we even released the book this time."
+    }
+   ]
+  },
+  {
+   "name": "Exceptional at every touchpoint",
+   "kind": "principle",
+   "topic": "leadership",
+   "gist": "The launch is a lot of work because high standards mean the brand should be exceptional at any surface area people touch.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "It's a lot because we have high standards. It really just comes down to that. It's a lot because we want it to be exceptional for everyone at any touchpoint, any surface area that you're exposed to to the brand."
+    }
+   ]
+  }
+ ]
+}

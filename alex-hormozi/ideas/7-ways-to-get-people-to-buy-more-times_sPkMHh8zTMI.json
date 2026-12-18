@@ -1,0 +1,310 @@
+{
+ "file": "7-ways-to-get-people-to-buy-more-times_sPkMHh8zTMI.md",
+ "video_id": "sPkMHh8zTMI",
+ "title": "7 Ways to Get People to Buy More Times",
+ "speaker": "Alex Hormozi",
+ "topics": [
+  "retention-monetization",
+  "scaling-growth"
+ ],
+ "one_line": "Seven retention tactics (exit interviews, reachouts, events, handwritten cards, attendance tracking, onboarding, unlockables) that cut churn from 11% to 6% and roughly doubled customer lifetime value.",
+ "use_when": "Someone has a subscription, membership or recurring service with too much churn, or wants to raise customer lifetime value instead of buying more leads.",
+ "ideas": [
+  {
+   "name": "Copy what the top 1% already do (survey the winners)",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "To find answers to hard questions, survey the population and interview the top performers who already have the result you want.",
+   "quotes": [
+    {
+     "ts": "00:00",
+     "text": "So in this instance, I looked at all the gym owners and said, who is the top 1% of gyms that have the lowest churn?"
+    },
+    {
+     "ts": "00:00",
+     "text": "But when I looked at all of the data across every one of these gyms that were in the top 1%, all of them were doing five things."
+    }
+   ]
+  },
+  {
+   "name": "Exit interviews",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Make a call with every cancelling customer a condition at signup, to learn what to fix and to save or upgrade them.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "Meaning when someone signs up, we say, just FYI, if you do choose to cancel or when you choose to cancel, we just ask that you do an extra interview."
+    },
+    {
+     "ts": "04:00",
+     "text": "But if you can save half of the people by simply adding this one step, guess what? You cut down on churn."
+    }
+   ]
+  },
+  {
+   "name": "Only one person can be the angry boat",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "With an angry customer, be angrier than they are, at the problem rather than at them, so they feel validated and calm down.",
+   "quotes": [
+    {
+     "ts": "02:00",
+     "text": "If someone's angry about you or your product or your business, the only way that you can actually solve the problem is get more angry than them."
+    },
+    {
+     "ts": "02:00",
+     "text": "But you're getting angry not at them, but at the problem. And so they're angry at the problem. And then they feel validated when you're even more angry."
+    }
+   ]
+  },
+  {
+   "name": "Upsell at the exit interview",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "When a cancelling customer says they needed more help, credit what they paid toward a higher tier, which can erase revenue churn.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "And so if half your customers or half of that half upsell to something that's two times or three times more expensive, your revenue churn just disappears."
+    }
+   ]
+  },
+  {
+   "name": "Reachouts (personal relationship at scale)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Give each team member a small list of customers to check in on as humans every two to three weeks, without selling, so the business feels like a relationship.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "And it's a lot easier, you can write this one down, a lot easier to quit a membership than it is to quit a relationship."
+    },
+    {
+     "ts": "06:00",
+     "text": "So if you've got 40 customers, it means you reach out to 10 or 15 people a week. Not a big deal. And you just check in, which hopefully you want to do anyways."
+    }
+   ]
+  },
+  {
+   "name": "Dunbar's number caps small recurring businesses",
+   "kind": "principle",
+   "topic": "scaling-growth",
+   "gist": "Without systems you can only keep about 100 to 150 personal relationships, which is why recurring service businesses stall around that many customers.",
+   "quotes": [
+    {
+     "ts": "04:00",
+     "text": "So the reason that most gyms and many small businesses that are recurring, especially in the service industry, get stuck around 100 to 150 customers is because of something called Dunbar's number."
+    }
+   ]
+  },
+  {
+   "name": "Systematize the personal touch, don't automate it",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Customer care must be systematized but real; if people can tell it is automated it will not work.",
+   "quotes": [
+    {
+     "ts": "28:00",
+     "text": "And so the best way and this is a Laylaism, the best way to get people to think that you care about them, this is a really key trick, is to actually care about them."
+    }
+   ]
+  },
+  {
+   "name": "Overdeliver beyond the offer (surprise and delight)",
+   "kind": "principle",
+   "topic": "offers",
+   "gist": "Tell customers just enough to get them to buy and keep the rest as surprise and delight.",
+   "quotes": [
+    {
+     "ts": "06:00",
+     "text": "Like your offer that you give someone, you don't have to tell them everything you do. You need to tell them enough to get them to buy and then everything else becomes surprise and delight."
+    }
+   ]
+  },
+  {
+   "name": "Member events with an open loop",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Run events customers can bring friends to, which pay for themselves in sales, and always announce the next event so people have something to look forward to.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "And so the key to making events work is the open loop. You have to tell them when the next event is going to be while or right before they have this event."
+    },
+    {
+     "ts": "08:00",
+     "text": "And so if anyone, if you should pay for any lead the most, it should be referrals or be willing to pay the most for referrals."
+    }
+   ]
+  },
+  {
+   "name": "Handwritten card with a PS that asks for a referral",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Send a handwritten thank-you card every six weeks or so, with a PS asking them to text a photo of it to a friend in a three-way to invite them to the event.",
+   "quotes": [
+    {
+     "ts": "08:00",
+     "text": "Now the key to making the referral thing work is that you send them a handwritten card with their name, you sign it, whatever, and you say, hey, we appreciate you."
+    },
+    {
+     "ts": "08:00",
+     "text": "You put PS at the bottom and you say, take a picture of this card and text it to a friend in a three-way."
+    }
+   ]
+  },
+  {
+   "name": "Attendance tracking (early warning on consumption)",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Churn lags; the usage drop-off comes first, so track consumption and step in at the first missed session.",
+   "quotes": [
+    {
+     "ts": "10:00",
+     "text": "which, by the way, the easiest correlation with cancellation is lack of consumption. So if you want people to stay and pay, you got to get them to use it."
+    },
+    {
+     "ts": "12:00",
+     "text": "And so attendance tracking helped us get an early indicator that someone is about to fall off. And if you don't have early indicators in your business, that's what you need to have because churn, people canceling is a lagging indicator."
+    }
+   ]
+  },
+  {
+   "name": "Escalate outreach to customers who stop using it",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Unlike leads, where you reach out less each day, reach out to disengaged customers more each day.",
+   "quotes": [
+    {
+     "ts": "12:00",
+     "text": "With customers, when you reach out, you reach out once the first day. If they don't respond, you reach out twice the next day. If they still don't respond, you reach out three times. Basically you escalate."
+    }
+   ]
+  },
+  {
+   "name": "Onboarding (set expectations, reconfirm the decision)",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "After the sale, resell the buying decision, set expectations, give a roadmap and walkthrough, and meet small expectations often to stop early cold feet.",
+   "quotes": [
+    {
+     "ts": "14:00",
+     "text": "A lot of people in the first 24 hours is where they get cold feet, they back out, they just say, hey, you know what, charge, you know, charge back, refund, whatever it is."
+    },
+    {
+     "ts": "14:00",
+     "text": "And so you want to reconfirm the buying decision, tell them why it was a great idea, give other reasons that they didn't mention, and also confirm the ones they used to buy."
+    },
+    {
+     "ts": "14:00",
+     "text": "In the same seven days, they're going to get seven positive feedback cycles with you and your business of you setting expectations and meeting expectations."
+    }
+   ]
+  },
+  {
+   "name": "Define and drive activation",
+   "kind": "framework",
+   "topic": "retention-monetization",
+   "gist": "Find the early action that long-staying customers took, then point all onboarding effort at getting every new customer to do it.",
+   "quotes": [
+    {
+     "ts": "16:00",
+     "text": "Now, if you haven't defined what activation is, you look at the customers that have stayed with you the longest and you ask them what are the things they did early that provided the most value."
+    },
+    {
+     "ts": "18:00",
+     "text": "For gym launch, it was if we get someone a $2,000 sale in the first seven days, the likelihood they stay and continue to pay was monstrous."
+    }
+   ]
+  },
+  {
+   "name": "Three-way text intro for referrals",
+   "kind": "tactic",
+   "topic": "lead-generation",
+   "gist": "Ask happy customers to introduce you to a friend in a group text so the friend can't ignore it.",
+   "quotes": [
+    {
+     "ts": "18:00",
+     "text": "And if you're like, I don't hate my friends, I'd be like, then let's meet, let's hang out, introduce me, let's do a three-way."
+    },
+    {
+     "ts": "20:00",
+     "text": "That way they can't ignore you and you have it on the iPhone so it's all blue and everyone knows everyone's legit."
+    }
+   ]
+  },
+  {
+   "name": "Upsell",
+   "kind": "principle",
+   "topic": "retention-monetization",
+   "gist": "Selling an existing customer something else or bigger is one of the best ways to retain them, because they get an itch to buy.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "and they found out that the single greatest thing that you could do to retain customers is get them to buy something else."
+    },
+    {
+     "ts": "20:00",
+     "text": "And so as silly as this sounds, sometimes the best way to retain someone is to sell someone. again and sell them something else or bigger."
+    }
+   ]
+  },
+  {
+   "name": "Unlockables at milestones",
+   "kind": "tactic",
+   "topic": "retention-monetization",
+   "gist": "Attach a big bonus to the actions you want (activate, testimonial, referral, buy more) or to tenure milestones, placed just past where people currently cancel.",
+   "quotes": [
+    {
+     "ts": "20:00",
+     "text": "Now the unlockables are another fancy word for bonuses that someone gets after they do a certain thing."
+    },
+    {
+     "ts": "26:00",
+     "text": "And for example, if you're currently, people are currently staying four months, then put it at month five. Just try and get them to get over that edge."
+    }
+   ]
+  },
+  {
+   "name": "Retention (churn)",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "No single tactic is a silver bullet; stacking all of these took monthly churn from 11% to 6%.",
+   "quotes": [
+    {
+     "ts": "22:00",
+     "text": "And you just keep adding and plugging the holes in the bucket because I promise you with retention it's not the silver bullet it's all of these things put together and when we did this it took our turn from 11% to 6% monthly"
+    }
+   ]
+  },
+  {
+   "name": "LTV to CAC",
+   "kind": "number",
+   "topic": "retention-monetization",
+   "gist": "Doubling customer lifetime value more than doubles profit and lets you outspend competitors on acquisition.",
+   "quotes": [
+    {
+     "ts": "24:00",
+     "text": "if you can double how much your customers are worth you more than double well one you double your revenue but secondly you'll more than double your profit because you don't have to pay the additional cost of acquisition every time to make that extra revenue"
+    },
+    {
+     "ts": "24:00",
+     "text": "But by putting, by going from 2,000 to 3,800, that's an 8, we went from $2 million per month in the business to $2 million per week."
+    }
+   ]
+  },
+  {
+   "name": "Order to implement retention tactics by bang for buck",
+   "kind": "tactic",
+   "topic": "strategy-planning",
+   "gist": "Start with the cheap, high-return fixes (onboarding, unlockables, exit interviews), then attendance tracking and reachouts, then events and cards.",
+   "quotes": [
+    {
+     "ts": "26:00",
+     "text": "I would probably think about this both in cost to put into place and then return from it. Because some of these things might be really powerful but take a long time and I'd rather you do this in order of like bang for buck."
+    }
+   ]
+  }
+ ]
+}
